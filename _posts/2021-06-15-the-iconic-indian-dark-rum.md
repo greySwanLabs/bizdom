@@ -6,7 +6,7 @@ subtitle: Drinking Old Monk gave you a halo, a personality, and a social standin
 description: How we define an iconic brand? One which outlives their creators. And,
   in our generation, OLD MONK is one of that Iconic Brand.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623771189/oldMonk_ck78zi.png
-category: desibrand
+category: brands
 author: sidart
 tags:
 - BusinessHouses

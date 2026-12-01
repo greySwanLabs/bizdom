@@ -3,7 +3,7 @@ title: The Great Gambler of Borrowed Capital
 date: '2020-11-28 19:50:33'
 author: sidart
 layout: post
-category: scams
+category: markets
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624025881/Sahara_v81fdz.png
 description: Almost all the entrepreneurs are gamblers, but then most of them gamble
   with their blood, sweat, and money. A post about a Man who wanted to be the next

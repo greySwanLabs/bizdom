@@ -1,7 +1,7 @@
 ---
 title: Before Essar became Essar
 author: sidart
-category: brands
+category: business-houses
 date: '2020-08-18 09:00:00'
 layout: post
 image: /assets/img/uploads/essar-ledgers.jpg

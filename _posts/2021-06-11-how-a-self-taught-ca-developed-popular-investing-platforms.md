@@ -1,6 +1,6 @@
 ---
 title: How a self-taught CA developed popular investing platforms?
-category: stocks
+category: markets
 layout: post
 date: '2021-03-26 16:41:31'
 author: sidart

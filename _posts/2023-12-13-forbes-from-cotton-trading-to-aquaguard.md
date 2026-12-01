@@ -6,7 +6,7 @@ subtitle: "How a Scots purser who arrived in Bombay in 1764 built one of the cit
 description: "The 250-year history of Forbes & Company: from John 'Bombay Jock' Forbes and East India Company finance, through the Campbells and the Tatas, to Eureka Forbes and the Aquaguard."
 image: /assets/img/uploads/forbes-from-cotton-trading-to-aquaguard.jpg
 optimized_image: /assets/img/uploads/forbes-from-cotton-trading-to-aquaguard.jpg
-category: BusinessHouses
+category: business-houses
 tags:
   - BusinessHouses
   - Personality

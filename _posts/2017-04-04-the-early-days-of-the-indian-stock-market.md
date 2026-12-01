@@ -1,7 +1,7 @@
 ---
 title: The Early Days of the Indian Stock Market
 author: sidart
-category: economy
+category: markets
 date: 2017-04-04 09:00:00
 layout: post
 subtitle: Cotton bubble fortunes, jobbers in the trading ring, badla finance, and the family membership cards that preceded screen-based trading.

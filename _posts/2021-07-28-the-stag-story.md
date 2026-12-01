@@ -6,7 +6,7 @@ author: sidart
 tags:
 - BrandsHistory
 - DesiBrand
-category: desibrand
+category: brands
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631943457/Stag_iqslxb.png
 subtitle: India's pioneering umbrella maker, Stag.
 description: This is the story of how India’s first umbrella brand came to be. The

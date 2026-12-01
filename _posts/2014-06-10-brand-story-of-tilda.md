@@ -5,7 +5,7 @@ layout: post
 subtitle: 'The Story of Tilda: From Uganda to West'
 image: http://4.bp.blogspot.com/--RqbLq1ItzI/U4pmnJ4KCII/AAAAAAAAEf4/J6Tha9ZM_As/s1600/Tilda-Pouches.jpg
 optimized_image: http://4.bp.blogspot.com/--RqbLq1ItzI/U4pmnJ4KCII/AAAAAAAAEf4/J6Tha9ZM_As/s1600/Tilda-Pouches.jpg
-category: desibrand
+category: brands
 tags:
 - IndianBusinessHistory
 - DesiBrand

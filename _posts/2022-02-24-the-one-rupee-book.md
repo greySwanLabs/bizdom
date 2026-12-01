@@ -1,7 +1,7 @@
 ---
 title: The One-Rupee Book
 author: sidart
-category: brands
+category: madeinindia
 date: 2022-02-24 09:00:00
 layout: post
 subtitle: How Dina Nath Malhotra met Allen Lane, built Hind Pocket Books on five-paise margins, and sold paperbacks at railway stalls, barbershops, and finally to Penguin itself.

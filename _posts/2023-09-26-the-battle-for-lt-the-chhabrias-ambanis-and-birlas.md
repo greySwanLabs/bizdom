@@ -6,7 +6,7 @@ subtitle: "How a professionally managed engineering giant without a promoter fam
 description: "The story of L&T — from Holck-Larsen and Toubro's 15-square-metre office to the Chhabria buildup, the Ambani chairmanship, the Grasim open offer and the birth of UltraTech."
 image: /assets/img/uploads/the-battle-for-lt-the-chhabrias-ambanis-and-birlas.jpg
 optimized_image: /assets/img/uploads/the-battle-for-lt-the-chhabrias-ambanis-and-birlas.jpg
-category: BusinessHouses
+category: business-houses
 tags:
   - Personality
   - Capitalmarket

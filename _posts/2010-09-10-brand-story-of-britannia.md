@@ -5,7 +5,7 @@ layout: post
 subtitle: 'The Story of Britannia: From Calcutta to Bombay'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britannia_pqrudx.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britannia_pqrudx.png
-category: desibrand
+category: brands
 tags:
 - IndianBusinessHistory
 - DesiBrand

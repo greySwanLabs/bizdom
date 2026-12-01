@@ -10,7 +10,7 @@ optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v159413956
 tags:
 - IndianBusinessHistory
 - BusinessHouses
-category: community
+category: business-houses
 date: '2020-02-22 21:46:16'
 subtitle: Know more about the Origin of some famous Indian Mercantile Surname.
 ---

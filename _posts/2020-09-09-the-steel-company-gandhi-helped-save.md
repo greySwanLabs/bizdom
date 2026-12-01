@@ -1,7 +1,7 @@
 ---
 title: The Steel Company Gandhi Helped Save
 author: sidart
-category: commodities
+category: business-houses
 date: 2020-09-09 09:00:00
 layout: post
 subtitle: The story of Mukand and a business partnership between the Bajaj and Shah families that has lasted for over eight decades.

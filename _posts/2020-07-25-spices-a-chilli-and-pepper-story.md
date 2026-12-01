@@ -5,7 +5,7 @@ date: '2020-07-25 03:30:32'
 subtitle: What made European to explore different sea routes for India?
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595627412/Spices_vmr8zf.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595627412/Spices_vmr8zf.png
-category: commodity
+category: commodities
 tags:
 - Commodities
 author: sidart

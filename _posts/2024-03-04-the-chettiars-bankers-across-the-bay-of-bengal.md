@@ -6,7 +6,7 @@ subtitle: "How the Nattukottai Chettiars of Chettinad built a vast banking netwo
 description: "The story of the Nattukottai Chettiars (Nagarathars): from salt trading in Chettinad to running 1,650 banking offices in Burma by 1930, the Sunday interest-rate meetings at the Rangoon temple, and the Great Depression's fallout."
 image: /assets/img/uploads/the-chettiars-bankers-across-the-bay-of-bengal.jpg
 optimized_image: /assets/img/uploads/the-chettiars-bankers-across-the-bay-of-bengal.jpg
-category: brands
+category: business-houses
 tags:
   - IndianBusinessHistory
 author: sidart

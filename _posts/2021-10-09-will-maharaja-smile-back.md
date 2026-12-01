@@ -3,7 +3,7 @@ title: Will Maharaja smile back?
 author: sidart
 layout: post
 image: https://pbs.twimg.com/media/FBMjlI2UUAcRNS3?format=jpg&name=large
-category: tata
+category: business-houses
 subtitle: Air India story goes back to pre-independent India in the 1930s, all driven
   by a passionaied JRD Tata.
 description: In 1953, the government passed the Air Corporations Act, giving birth

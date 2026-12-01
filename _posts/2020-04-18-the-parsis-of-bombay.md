@@ -12,7 +12,7 @@ subtitle: 'How Bombay became the epicenter of Parsi commercial and cultural acti
 description: How Parsis laid the foundation of the modern Bombay. Earliest to enter
   Trade & modern industries, and able to maintain their lead-in until the end of World
   War I.
-category: community
+category: business-houses
 ---
 
 ## Bombay Before Bombay

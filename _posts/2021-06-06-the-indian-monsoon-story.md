@@ -8,7 +8,7 @@ description: Sunshine, rains, storm, squalls—it’s all in a day’s work for 
   The monsoon brings with it more than just winds.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622929560/Monsoon_svhu3v.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622929560/Monsoon_svhu3v.png
-category: commodity
+category: economy
 author: sidart
 tags:
 - Capitalmarket

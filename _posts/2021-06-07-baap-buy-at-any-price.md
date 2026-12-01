@@ -9,7 +9,7 @@ description: 'A few months back, many in Indian stock heard a term maybe for the
   history, though from the infamous NIFTY-FIFTY.'
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623083515/Baap_dhxd16.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623083515/Baap_dhxd16.png
-category: stocks
+category: markets
 tags:
 - Capitalmarket
 ---

@@ -1,7 +1,7 @@
 ---
 title: Salman Khan and Campa Cola
 author: sidart
-category: Entertainment
+category: culture
 date: 2022-03-04 09:00:00
 layout: post
 subtitle: Before Maine Pyar Kiya, there was an underwater swim at Sea Rock Hotel — how a pool trick won Salman Khan his first-ever advertising assignment for Campa Cola.

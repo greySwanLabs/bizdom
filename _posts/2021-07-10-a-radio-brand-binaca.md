@@ -3,7 +3,7 @@ title: 'A Radio Brand: Binaca'
 author: sidart
 layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625908694/bina1_gsypvm.jpg
-category: desibrand
+category: brands
 tags:
 - DesiBrand
 subtitle: Binaca got changed to Cibaca, but still lost.

@@ -13,7 +13,7 @@ subtitle: How Harsh Mariwala built one of India's largest packaged consumer prod
   company.
 description: Mariwala were once just an oils traders. Today, one of their offshoot
   (Marico) is an FMCG giant.
-category: madeinindia
+category: brands
 ---
 
 ## Origin

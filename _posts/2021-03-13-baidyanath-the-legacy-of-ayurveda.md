@@ -6,7 +6,7 @@ description: About a Century-old company, their origin (role of SHIVA in that), 
   and how are the family related to Politics and the Poster boy of the Indian internet.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda_se52uv.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda_se52uv.png
-category: desibrand
+category: brands
 author: sidart
 tags:
 - IndianBusinessHistory

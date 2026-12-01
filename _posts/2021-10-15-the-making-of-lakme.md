@@ -4,7 +4,7 @@ author: sidart
 layout: post
 date: '2021-10-12 13:19:17'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1634284466/The_making_of_lakme_from_Tata_vybmxf.png
-category: tata
+category: brands
 tags:
 - DesiBrand
 description: Just when the Nehru government was getting ready to take away one of

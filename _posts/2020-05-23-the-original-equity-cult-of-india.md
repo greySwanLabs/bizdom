@@ -5,7 +5,7 @@ layout: post
 date: '2020-05-23 03:09:31'
 subtitle: The Making of Reliance.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624485991/1977_glpwxb.png
-category: stocks
+category: markets
 tags:
 - Personality
 - Reliance

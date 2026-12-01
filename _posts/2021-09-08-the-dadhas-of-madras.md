@@ -1,7 +1,7 @@
 ---
 title: The Dadhas of Madras
 author: sidart
-category: brands
+category: business-houses
 date: 2021-09-08 09:00:00
 layout: post
 image: /assets/img/uploads/dadhas-of-madras.jpg

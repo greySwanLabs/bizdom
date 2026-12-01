@@ -1,6 +1,6 @@
 ---
 title: The fairytale success of Lijjat Papad
-category: desibrand
+category: brands
 layout: post
 date: '2021-01-25 06:55:50'
 subtitle: Shri Mahila Griha Udyog Lijjat Papad.

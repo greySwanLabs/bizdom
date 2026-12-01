@@ -11,7 +11,7 @@ tags:
 - BusinessHouses
 - IndianBusinessHistory
 - Sugar
-category: community
+category: business-houses
 date: '2021-01-02 20:08:17'
 subtitle: Thomas Parry goes the honour of founding the first industrial factory (on
   record) in Madras.

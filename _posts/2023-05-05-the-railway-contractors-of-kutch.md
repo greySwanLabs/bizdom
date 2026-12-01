@@ -6,7 +6,7 @@ subtitle: "How the Mistris of Kutch — many of whom had barely studied beyond t
 description: "The story of the Kutch Gurjar Kshatriyas, the Mistris of Kutch, who migrated from Kutch to build India's railway network between 1850 and 1930, and then moved into coal mining and bridge construction."
 image: /assets/img/uploads/railway-contractors-of-kutch.jpg
 optimized_image: /assets/img/uploads/railway-contractors-of-kutch.jpg
-category: brands
+category: business-houses
 tags:
   - IndianBusinessHistory
 author: sidart

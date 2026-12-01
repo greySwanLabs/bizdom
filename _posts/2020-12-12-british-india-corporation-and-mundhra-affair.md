@@ -3,7 +3,7 @@ title: British India Corporation and Mundhra Affair
 author: sidart
 layout: post
 date: '2020-12-12 08:15:46'
-category: scams
+category: markets
 image: https://pbs.twimg.com/media/EpC_TxMVoAAxydg?format=jpg&name=small
 description: Once an Iconic company from Kanpur, how this company got involved with
   post-independence first scam.

@@ -7,7 +7,7 @@ tags:
 - DesiBrand
 - Kanpur
 - Tatas
-category: desibrand
+category: brands
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
 subtitle: From Sarabhai to Karsanbhai to finally a Surfactant maker.

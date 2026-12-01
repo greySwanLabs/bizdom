@@ -10,7 +10,7 @@ image: http://images.livemint.com/mint-top/img//13-04-2021/What-the-fact-LIC.jpg
 subtitle: Life insurance began to be sold in India under British influence.
 description: Let us look at the key milestones that life insurance sector has gone
   through in independent India.
-category: madeinindia
+category: economy
 ---
 
 The Latin root of security "securus" literally means ' without care", and Secura means “without doubts”. Insurance ultimately comes from the Latin securus, meaning free from care or danger. 

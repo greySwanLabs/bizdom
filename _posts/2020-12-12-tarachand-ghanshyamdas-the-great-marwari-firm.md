@@ -6,7 +6,7 @@ subtitle: "The Shekhawati firm whose hundi desks trained a generation of Marwari
 description: "The story of Tarachand Ghanshyamdas, the great Marwari firm of the Poddars: opium-era hundi discounting in Calcutta, 800-branch petroleum distribution, and its role as the training ground for India's merchant families."
 image: /assets/img/uploads/tarachand-ghanshyamdas-the-great-marwari-firm.jpg
 optimized_image: /assets/img/uploads/tarachand-ghanshyamdas-the-great-marwari-firm.jpg
-category: brands
+category: business-houses
 tags:
   - IndianBusinessHistory
   - Marwadi

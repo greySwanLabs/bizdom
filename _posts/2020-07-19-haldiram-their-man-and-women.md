@@ -5,7 +5,7 @@ date: '2020-07-19 17:10:50'
 subtitle: 'Haldiram: From Bikaner to Everywhere'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram_lkahzg.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram_lkahzg.png
-category: desibrand
+category: brands
 tags:
 - IndianBusinessHistory
 - DesiBrand

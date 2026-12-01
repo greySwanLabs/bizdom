@@ -1,7 +1,7 @@
 ---
 title: The Making of India's Ceramic Industry
 author: sidart
-category: economy
+category: madeinindia
 date: 2025-03-18 09:00:00
 layout: post
 subtitle: The story of Morbi, the Somany family and how Indian companies built a market for branded tiles.

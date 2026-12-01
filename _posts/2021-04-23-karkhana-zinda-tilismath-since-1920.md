@@ -4,7 +4,7 @@ date: '2021-04-23 01:07:26'
 layout: post
 author: sidart
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625945975/Zinda_kp26vj.jpg
-category: desibrand
+category: brands
 tags:
 - DesiBrand
 - Hyderabad

@@ -1,7 +1,7 @@
 ---
 title: Why Is It Called Portland Cement?
 author: sidart
-category: BusinessHouses
+category: business-houses
 date: 2022-03-01 09:00:00
 layout: post
 subtitle: The Isle of Portland, a Leeds bricklayer's 1824 patent, and how India's cement story began with seashells in Madras before Tata took managing agency of Porbandar.

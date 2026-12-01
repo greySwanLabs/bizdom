@@ -7,7 +7,7 @@ subtitle: What monetary policy came via his ‘‘fit of absent-mindedness"?
 description: 'Isaac Newton was a genius of his age, and we all know this. But he also
   had Bubble Investments. Post which he said: “I can calculate the motions of heavenly
   bodies, but not the madness of people”'
-category: stocks
+category: markets
 tags:
 - Personality
 - Capitalmarket

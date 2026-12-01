@@ -1,7 +1,7 @@
 ---
 title: The Making of Delhi Press
 author: sidart
-category: media
+category: madeinindia
 date: '2026-11-25 09:00:00'
 layout: post
 image: /assets/img/uploads/delhi-press.jpg

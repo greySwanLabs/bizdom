@@ -1,7 +1,7 @@
 ---
 title: 'Murugappa: From Burma to Madras'
 author: sidart
-category: BusinessHouses
+category: business-houses
 date: 2023-03-03 09:00:00
 layout: post
 subtitle: A Nattukottai Chettiar banking house in Moulmein, cycles and abrasives in Ambattur, and the 1981 acquisition that carried the family back to Thomas Parry's Dare House.
