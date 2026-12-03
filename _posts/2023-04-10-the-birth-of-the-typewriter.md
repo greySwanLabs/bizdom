@@ -1,0 +1,27 @@
+---
+date: 2023-04-10 09:00:00
+layout: post
+title: The Birth of the Typewriter
+subtitle: The QWERTY keyboard, developed during the evolution of Sholes' typewriter, survives today even on our smartphones.
+description: The QWERTY keyboard, developed during the evolution of Sholes' typewriter, survives today even on our smartphones.
+image: /assets/img/uploads/the-birth-of-the-typewriter.jpg
+optimized_image: /assets/img/uploads/the-birth-of-the-typewriter.jpg
+category: technology
+tags:
+  - IndianBusinessHistory
+  - DesiBrand
+author: sidart
+paginate: false
+---
+
+On 7 January 1714, Queen Anne granted English inventor Henry Mill a patent for a machine that could reproduce letters on paper or parchment with the appearance of printed text. Mill envisaged its use in preparing legal documents and public records that would be difficult to alter or counterfeit.
+
+Mill subsequently became a waterworks engineer with London's New River Company in 1720. However, no drawings of his proposed writing machine survive, and there is no evidence that he actually built one.
+
+Around 1808, Italian inventor Pellegrino Turri developed a writing machine for his blind friend, Countess Carolina Fantoni da Fivizzano. Some of the letters she typed have survived.
+
+In 1868, American journalist Christopher Latham Sholes and his associates patented a more practical typewriter. Its commercial manufacturing was undertaken by Remington, an American firearms manufacturer, which introduced the machine in 1874 at a price of $125. Among its early customers was novelist Mark Twain.
+
+In India, Godrej began manufacturing its indigenously developed M-9 typewriter in 1955. Its design was based on an American Woodstock typewriter, and subsequent models incorporated technical assistance from Optima, an East German manufacturer.
+
+The QWERTY keyboard, developed during the evolution of Sholes' typewriter, survives today even on our smartphones.
