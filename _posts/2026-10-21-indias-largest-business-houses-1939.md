@@ -18,8 +18,6 @@ paginate: false
 
 **The Lost Companies of India — Part 1**
 
-![TheBizdom cover: India's Largest Business Houses in 1939](/assets/img/uploads/indias-largest-business-houses-1939-cover.jpg)
-
 *Editorial illustration, generated for TheBizdom; the archival-style documents and buildings are illustrative, not original historical records.*
 
 In 1939, the assets controlled by Martin Burn, India's second-largest business group, were worth nearly four times those of the Birlas. Two other business houses, Bird and Andrew Yule, individually controlled more assets than the Birla, Walchand and Mafatlal groups put together.
