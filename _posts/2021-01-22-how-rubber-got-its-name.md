@@ -1,0 +1,32 @@
+---
+date: 2021-01-22 09:00:00
+layout: post
+title: "How Rubber Got Its Name"
+subtitle: "Before the invention of the eraser, people commonly used pieces of soft bread to remove pencil marks from paper."
+description: "Before the invention of the eraser, people commonly used pieces of soft bread to remove pencil marks from paper."
+image: /assets/img/uploads/how-rubber-got-its-name.jpg
+optimized_image: /assets/img/uploads/how-rubber-got-its-name.jpg
+category: curiosity
+tags:
+  - WordOrigin
+author: sidart
+paginate: false
+---
+
+Before the invention of the eraser, people commonly used pieces of soft bread to remove pencil marks from paper.
+
+In 1770, Joseph Priestley, the British chemist better known for his experiments with oxygen, published a book titled *A Familiar Introduction to the Theory and Practice of Perspective*. In its preface, he described a substance:
+
+“Excellently adapted to the purpose of wiping from paper the marks of a black-lead-pencil.”
+
+Priestley also mentioned Edward Nairne, a scientific instrument maker whose shop was situated opposite London's Royal Exchange. Nairne sold half-inch cubes of the material for three shillings apiece, claiming they would last several years.
+
+The material was previously known in Europe as *caoutchouc*. Indigenous communities in Central and South America had been using it for centuries to manufacture bouncing balls and waterproof articles.
+
+By 1788, the *New Royal Cyclopaedia* recorded that the substance was popularly called 'rubber' or 'lead-eater', owing to its ability to erase pencil marks.
+
+Its industrial applications remained limited until the nineteenth century. In 1823, Scottish chemist Charles Macintosh developed a rubber-coated waterproof fabric, giving his name to the Mackintosh raincoat. Charles Goodyear's subsequent development of vulcanisation made rubber more resistant to changes in temperature.
+
+In 1876, Henry Wickham transported rubber tree seeds from Brazil to London's Royal Botanic Gardens at Kew. Seedlings were subsequently dispatched to Ceylon and Southeast Asia, laying the foundations of the Asian rubber industry.
+
+In India, experimental rubber cultivation had begun at Calcutta's Botanical Gardens in 1873. The country's first commercial plantation of *Hevea brasiliensis* was established at Thattekadu, Kerala, in 1902.
