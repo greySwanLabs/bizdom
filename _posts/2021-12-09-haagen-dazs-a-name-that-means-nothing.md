@@ -1,7 +1,7 @@
 ---
 date: 2021-12-09 09:00:00
 layout: post
-title: Häagen-Dazs: A Name That Means Nothing
+title: "Häagen-Dazs: A Name That Means Nothing"
 subtitle: How an immigrant family in the Bronx invented an imaginary Danish identity for premium ice cream.
 description: How an immigrant family in the Bronx invented an imaginary Danish identity for premium ice cream.
 image: /assets/img/uploads/haagen-dazs-a-name-that-means-nothing.jpg
