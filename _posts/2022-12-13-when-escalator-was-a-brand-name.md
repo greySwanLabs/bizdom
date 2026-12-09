@@ -1,0 +1,22 @@
+---
+date: 2022-12-13 09:00:00
+layout: post
+title: "When Escalator Was a Brand Name"
+subtitle: "How Otis lost its trademark to its own advertising, and what the moving stairway's name became once anyone could use it."
+description: "How Otis lost its trademark to its own advertising, and what the moving stairway's name became once anyone could use it."
+image: /assets/img/uploads/when-escalator-was-a-brand-name.jpg
+optimized_image: /assets/img/uploads/when-escalator-was-a-brand-name.jpg
+category: brands
+tags:
+  - Trivia
+author: sidart
+paginate: false
+---
+
+One of the ads that helped cost Otis a trademark was headed 'The Meaning of the Otis Trademark'. It referred to passengers on 'Otis elevators and escalators'. The words sounded like two kinds of machinery made by one company. At the time, *Escalator* was itself a registered brand name.
+
+The moving stairway had several inventors. At Coney Island in 1896, visitors could ride Jesse Reno's 'inclined elevator', which carried people uphill on a sloping conveyor belt. Charles Seeberger took a different route. He acquired patents from George Wheeler for a design with moving steps, teamed up with Otis and registered the name *Escalator* in 1900. Their wooden moving staircase won a Grand Prix at the Paris Exposition that year. Otis later bought Seeberger's rights and then acquired Reno's company.
+
+In 1950, the rival Haughton Elevator Company challenged the trademark. People were already using *escalator* for moving stairways made by any company. Otis's ads showed that it was using the word much the same way, alongside the ordinary noun *elevator*. The U.S. Patent Office cancelled the registration.
+
+Otis tried another name. In 1963, it registered *Escal-Aire*. The goods listed on the registration were 'moving stairways and parts thereof'.
