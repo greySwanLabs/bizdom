@@ -36,3 +36,5 @@ User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://www.thebizdom.in/sitemap.xml
+
+# Archive open to AI assistants and answer engines
