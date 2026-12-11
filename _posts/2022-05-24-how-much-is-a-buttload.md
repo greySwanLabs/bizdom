@@ -1,0 +1,27 @@
+---
+date: 2022-05-24 09:00:00
+layout: post
+title: "How Much Is a Buttload?"
+subtitle: "The medieval wine cask that was a real unit of measurement, the ship tonnage it gave us, and the slang it probably didn't."
+description: "The medieval wine cask that was a real unit of measurement, the ship tonnage it gave us, and the slang it probably didn't."
+image: /assets/img/uploads/how-much-is-a-buttload.jpg
+optimized_image: /assets/img/uploads/how-much-is-a-buttload.jpg
+category: curiosity
+tags:
+  - OriginStories
+  - Trivia
+author: sidart
+paginate: false
+---
+
+In medieval England, a butt was an actual unit of measurement used by wine merchants. It also referred to the large wooden cask in which wine was stored and transported.
+
+A butt of wine, alternatively known as a pipe, traditionally held 126 wine gallons (approximately 477 litres). Two butts made a tun, while half a butt was called a hogshead.
+
+The tun also gave us the word 'tonnage'. Ships carrying wine were assessed for their cargo capacity according to the number of tuns they could accommodate.
+
+Another surviving expression is 'water butt', still commonly used in Britain for a container that collects rainwater.
+
+These measurements varied depending on the commodity being traded, with different standards for wine, beer and ale.
+
+However, despite the tempting historical connection, there is no conclusive evidence that the modern American slang 'buttload' originated from this medieval unit of measurement.
