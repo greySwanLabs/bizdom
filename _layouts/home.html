@@ -25,11 +25,20 @@ layout: main
 .bd-zone-title { font-size: 1.35rem; letter-spacing: .02em; margin: 2.4rem 0 1.1rem; color: var(--text, #eaf2ef); }
 .bd-zone-title small { display: block; font-size: .85rem; font-weight: 400; opacity: .65; margin-top: .3rem; letter-spacing: 0; }
 .bd-colgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+a.bd-colcard { color: inherit; text-decoration: none; }
 .bd-colcard { display: block; background: var(--block-bg, rgba(255,255,255,.04)); border: 1px solid var(--border, rgba(255,255,255,.09)); border-radius: 10px; padding: 18px 20px 16px; transition: border-color .18s ease, transform .18s ease; }
 .bd-colcard:hover { border-color: #2ec4b6; transform: translateY(-2px); }
 .bd-colcard .bd-count { font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; color: #2ec4b6; }
-.bd-colcard h3 { margin: .45rem 0 .5rem; font-size: 1.08rem; line-height: 1.3; }
-.bd-colcard p { margin: 0; font-size: .88rem; line-height: 1.5; opacity: .75; }
+.bd-colcard h3 { margin: .45rem 0 .5rem; font-size: 1.08rem; line-height: 1.3; color: #f2f7f5; }
+.bd-colcard p { margin: 0; font-size: .88rem; line-height: 1.5; color: #c8d4d0; opacity: 1; }
+/* Latest dispatches — compact custom cards (theme box-item only works inside #grid.flex-grid) */
+.bd-dispatch { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; }
+a.bd-dispatch-card { display: flex; gap: 14px; align-items: flex-start; background: var(--block-bg, rgba(255,255,255,.04)); border: 1px solid var(--border, rgba(255,255,255,.09)); border-radius: 10px; padding: 14px; color: inherit; text-decoration: none; transition: border-color .18s ease, transform .18s ease; }
+a.bd-dispatch-card:hover { border-color: #2ec4b6; transform: translateY(-2px); }
+.bd-dispatch-card img { width: 96px; height: 96px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+.bd-dispatch-card .bd-dc-meta { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; color: #2ec4b6; display: block; margin-bottom: .35rem; }
+.bd-dispatch-card h3 { margin: 0 0 .35rem; font-size: 1rem; line-height: 1.3; color: #f2f7f5; }
+.bd-dispatch-card p { margin: 0; font-size: .84rem; line-height: 1.45; color: #c8d4d0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .bd-ask { background: linear-gradient(120deg, #062a2e, #0b3d43); border: 1px solid rgba(46,196,182,.35); border-radius: 12px; padding: 26px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; margin-top: 2.6rem; }
 .bd-ask h3 { margin: 0 0 .35rem; font-size: 1.2rem; }
 .bd-ask p { margin: 0; font-size: .9rem; opacity: .78; max-width: 560px; }
@@ -39,8 +48,8 @@ layout: main
 .bd-chip { display: inline-block; border: 1px solid var(--border, rgba(255,255,255,.14)); border-radius: 999px; padding: 7px 15px; font-size: .84rem; opacity: .9; }
 .bd-chip:hover { border-color: #2ec4b6; opacity: 1; }
 .bd-browse { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 2.6rem; }
-.bd-browse h3 { margin: 0 0 .2rem; font-size: 1.05rem; }
-.bd-browse .bd-note { font-size: .85rem; opacity: .7; margin: 0 0 .6rem; }
+.bd-browse h3 { margin: 0 0 .2rem; font-size: 1.05rem; color: #f2f7f5; }
+.bd-browse .bd-note { font-size: .85rem; color: #c8d4d0; margin: 0 0 .6rem; }
 .bd-links { list-style: none; margin: .4rem 0 0; padding: 0; }
 .bd-links li { margin: .3rem 0; font-size: .9rem; }
 .bd-hero-cat { display: inline-block; font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; margin-bottom: .7rem; color: #9be8df; }
@@ -76,39 +85,21 @@ layout: main
         <!-- Zone 2: Latest Dispatches -->
         <div class="bd-zone">
             <h2 class="bd-zone-title">Latest Dispatches<small>Fresh stories from the archive, newest first.</small></h2>
-            <div class="bd-colgrid">
+            <div class="bd-dispatch">
                 {% for post in site.posts limit: 3 offset: 1 %}
-                    <article class="box-item" style="display:block">
-                        <span class="category">
-                            {% include catlabel.html cat=post.category %}
-                            <a href="{{ site.baseurl }}/category/{{ post.category }}/"><span>{{ catlabel }}</span></a>
-                        </span>
-                        <div class="box-body">
-                            <a class="cover" href="{{ post.url | prepend: site.baseurl }}">
-                                {% include loader.html %}
-                                {% if post.optimized_image %}
-                                    <img src="/assets/img/placeholder.png" width="100%" data-url="{{ post.optimized_image }}" class="preload">
-                                    <noscript><img src="{{ post.optimized_image }}" width="100%"></noscript>
-                                {% elsif post.image %}
-                                    <img src="/assets/img/placeholder.png" width="100%" data-url="{{ post.image }}" class="preload">
-                                    <noscript><img src="{{ post.image }}" width="100%"></noscript>
-                                {% endif %}
-                                {% include new-post-tag.html date=post.date %}
-                                {% include read-icon.html %}
-                            </a>
-                            <div class="box-info">
-                                <time datetime="{{ post.date | date_to_xmlschema }}" class="date">
-                                    {% include date.html date=post.date %}
-                                </time>
-                                <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
-                                    <h2 class="post-title">{{ post.title }}</h2>
-                                </a>
-                                <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
-                                    <p class="description">{{ post.description }}</p>
-                                </a>
-                            </div>
+                    {% include catlabel.html cat=post.category %}
+                    <a class="bd-dispatch-card" href="{{ post.url | prepend: site.baseurl }}">
+                        {% if post.optimized_image %}
+                            <img src="{{ post.optimized_image }}" alt="{{ post.title }}" loading="lazy">
+                        {% elsif post.image %}
+                            <img src="{{ post.image }}" alt="{{ post.title }}" loading="lazy">
+                        {% endif %}
+                        <div>
+                            <span class="bd-dc-meta">{{ catlabel }} · {% include date.html date=post.date %}</span>
+                            <h3>{{ post.title }}</h3>
+                            <p>{{ post.description }}</p>
                         </div>
-                    </article>
+                    </a>
                 {% endfor %}
             </div>
         </div>
