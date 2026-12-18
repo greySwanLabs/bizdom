@@ -1,15 +1,15 @@
 ---
 title: The man who gave Microsoft its start
 author: sidart
-category: technology
+category: tech
 date: 2010-04-02 09:00:00
 layout: post
 image: /assets/img/uploads/microsoft-start-altair.jpg
 optimized_image: /assets/img/uploads/microsoft-start-altair.jpg
 description: How Ed Roberts' Altair 8800 kit on the cover of Popular Electronics set Bill Gates and Paul Allen on the path to founding Micro-Soft in Albuquerque — and how the 'father of the personal computer' became a country doctor in Georgia.
 tags:
-  - Personality
-  - technology
+  - Technology
+  - License Raj
 ---
 
 In January 1975, the American electronics magazine *Popular Electronics* featured a rather unusual machine on its cover. Called the Altair 8800, it was a computer that could be assembled at home and was available as a kit for $395. It had neither a keyboard nor a display, and users had to operate it through a series of switches on its front panel.

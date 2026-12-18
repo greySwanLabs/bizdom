@@ -6,9 +6,11 @@ subtitle: "Sumati Morarjee (1909–1998), a freedom fighter, industrialist and P
 description: "Sumati Morarjee (1909–1998), a freedom fighter, industrialist and Padma Vibhushan awardee, was once described as 'one of the richest working women in the world'."
 image: "/assets/img/uploads/sumati-morarjee-the-lioness-of-indian-shipping.jpg"
 optimized_image: "/assets/img/uploads/sumati-morarjee-the-lioness-of-indian-shipping.jpg"
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
+  - Consumer & Retail
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

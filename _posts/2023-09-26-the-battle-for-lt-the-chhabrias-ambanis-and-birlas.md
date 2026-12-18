@@ -6,12 +6,11 @@ subtitle: "How a professionally managed engineering giant without a promoter fam
 description: "The story of L&T — from Holck-Larsen and Toubro's 15-square-metre office to the Chhabria buildup, the Ambani chairmanship, the Grasim open offer and the birth of UltraTech."
 image: /assets/img/uploads/the-battle-for-lt-the-chhabrias-ambanis-and-birlas.jpg
 optimized_image: /assets/img/uploads/the-battle-for-lt-the-chhabrias-ambanis-and-birlas.jpg
-category: business-houses
+category: founders
 tags:
-  - Personality
-  - Capitalmarket
-  - BusinessHouses
-  - IndianBusinessHistory
+  - Heavy Engineering
+  - Bombay
+  - License Raj
 author: sidart
 ---
 In 1938, two Danish engineers, Henning Holck-Larsen and Søren Kristian Toubro, established a partnership in Bombay, initially representing European manufacturers of dairy equipment. Both had come to India as representatives of F.L. Smidth, a Danish manufacturer of cement machinery. Their first office, at Mercantile Chambers in Ballard Estate, occupied barely 15 square metres.

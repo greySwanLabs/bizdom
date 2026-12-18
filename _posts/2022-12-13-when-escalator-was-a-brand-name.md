@@ -8,7 +8,9 @@ image: /assets/img/uploads/when-escalator-was-a-brand-name.jpg
 optimized_image: /assets/img/uploads/when-escalator-was-a-brand-name.jpg
 category: brands
 tags:
-  - Trivia
+  - Heavy Engineering
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

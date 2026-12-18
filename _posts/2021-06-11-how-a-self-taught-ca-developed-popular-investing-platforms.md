@@ -1,15 +1,15 @@
 ---
 title: How a self-taught CA developed popular investing platforms?
 category: markets
+tags:
+  - Finance & Markets
+  - North India
+  - Post-1991
 layout: post
 date: '2021-03-26 16:41:31'
 author: sidart
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623294275/Screener_bwrtpr.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623294275/Screener_bwrtpr.png
-tags:
-- Capitalmarket
-- Startups
-- Lucknow
 description: Stock trading has become more complicated and overwhelming than ever
   before. There is an endless sea of information about stock trading and trying to
   make sense of it all can be a daunting task.

@@ -6,9 +6,11 @@ subtitle: Apart from being an economist, Keynes was also an accomplished investo
 description: Apart from being an economist, Keynes was also an accomplished investor. Between 1921 and 1946, he managed the endowment fund of King's College, Cambridge.
 image: /assets/img/uploads/keynes-the-fund-manager.jpg
 optimized_image: /assets/img/uploads/keynes-the-fund-manager.jpg
-category: economy
+category: markets
 tags:
-  - Trivia
+  - Finance & Markets
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

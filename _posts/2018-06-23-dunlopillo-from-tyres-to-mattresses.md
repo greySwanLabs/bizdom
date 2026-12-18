@@ -8,7 +8,9 @@ image: "/assets/img/uploads/dunlopillo-from-tyres-to-mattresses.jpg"
 optimized_image: "/assets/img/uploads/dunlopillo-from-tyres-to-mattresses.jpg"
 category: brands
 tags:
-  - BrandsHistory
+  - Commodities
+  - Bengal
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -8,7 +8,9 @@ image: /assets/img/uploads/wartime-origins-fanta.jpg
 optimized_image: /assets/img/uploads/wartime-origins-fanta.jpg
 description: Cut off from Coca-Cola concentrate by wartime trade restrictions, Max Keith brewed a soft drink from apple pulp, whey and beet sugar in 1940s Germany — and asked his employees to use their Fantasie to name it.
 tags:
-  - BrandsHistory
+  - Food & Beverage
+  - Global
+  - License Raj
 ---
 
 In 1940, Max Keith, who headed Coca-Cola's operations in Germany, faced a peculiar problem. Wartime trade restrictions disrupted the supply of Coca-Cola concentrate from the United States, threatening the operations of its German bottling plants.

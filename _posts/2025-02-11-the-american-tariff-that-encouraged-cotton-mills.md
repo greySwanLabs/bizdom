@@ -6,10 +6,11 @@ subtitle: "How Jefferson's embargo gave American mills room to grow, and why Con
 description: "How Jefferson's embargo gave American mills room to grow, and why Congress taxed cheap cloth as if it cost 25 cents a yard."
 image: "/assets/img/uploads/the-american-tariff-that-encouraged-cotton-mills.jpg"
 optimized_image: "/assets/img/uploads/the-american-tariff-that-encouraged-cotton-mills.jpg"
-category: economy
+category: markets
 tags:
-  - OriginStories
-  - Commodities
+  - Textiles
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

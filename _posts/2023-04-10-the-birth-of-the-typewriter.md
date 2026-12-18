@@ -6,10 +6,11 @@ subtitle: The QWERTY keyboard, developed during the evolution of Sholes' typewri
 description: The QWERTY keyboard, developed during the evolution of Sholes' typewriter, survives today even on our smartphones.
 image: /assets/img/uploads/the-birth-of-the-typewriter.jpg
 optimized_image: /assets/img/uploads/the-birth-of-the-typewriter.jpg
-category: technology
+category: tech
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
+  - Publishing & Media
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

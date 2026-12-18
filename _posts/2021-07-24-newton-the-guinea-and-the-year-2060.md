@@ -6,9 +6,11 @@ subtitle: "The Master of the Mint who fixed Britain's coins, lost his savings in
 description: "The Master of the Mint who fixed Britain's coins, lost his savings in a bubble, and privately calculated the end of the age."
 image: /assets/img/uploads/newton-the-guinea-and-the-year-2060.jpg
 optimized_image: /assets/img/uploads/newton-the-guinea-and-the-year-2060.jpg
-category: curiosity
+category: brands
 tags:
-  - Trivia
+  - Finance & Markets
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

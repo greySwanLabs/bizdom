@@ -7,9 +7,9 @@ subtitle: The Making of Reliance.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624485991/1977_glpwxb.png
 category: markets
 tags:
-- Personality
-- Reliance
-- IndianBusinessHistory
+  - Finance & Markets
+  - Gujarat
+  - License Raj
 description: Dhirubhai Ambani floated Reliance Industries on the stock market in 1977,
   becoming an icon to India’s first generation of retail investors.
 ---

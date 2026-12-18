@@ -6,11 +6,11 @@ subtitle: The Italian bee had become a considerably larger business in India tha
 description: The Italian bee had become a considerably larger business in India than the Italian wasp.
 image: /assets/img/uploads/the-vespa-story-bajaj-lml-and-the-italian-connection.jpg
 optimized_image: /assets/img/uploads/the-vespa-story-bajaj-lml-and-the-italian-connection.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
-  - Auto
-  - Kanpur
+  - Auto & Mobility
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -1,7 +1,11 @@
 ---
 title: The long journey of ‘ginger’
 author: sidart
-category: curiosity
+category: brands
+tags:
+  - Commodities
+  - Kerala
+  - Pre-1947
 date: '2022-05-25 09:00:00'
 layout: post
 image: /assets/img/uploads/ginger-journey.jpg
@@ -10,8 +14,6 @@ subtitle: How a word for an Indian root spice sailed from the Malabar coast to E
 description: "The English word for ginger carries an Indian passport. From Prakrit
   singabera to Greek zingiberis to Old English gingiber, the story of a word that
   travelled with the spice trade."
-tags:
-- Trivia
 ---
 
 Ginger is one of those ingredients we can hardly do without in an Indian kitchen. The English word for the spice also has an Indian connection, going back to the days when spices from the Malabar coast found their way into the markets of the Roman Empire.

@@ -9,13 +9,12 @@ description: Today's startup’s ecosystem is crowded with people talking, screa
   of patience with outcomes.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmint_pa2wd1.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmint_pa2wd1.png
-category: startups
-author: sidart
+category: tech
 tags:
-- IndianBusinessHistory
-- Capitalmarket
-- Startups
-- Raipur
+  - Heavy Engineering
+  - Gujarat
+  - Post-1991
+author: sidart
 ---
 
 ## The Steel Industry in India

@@ -7,11 +7,11 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623208325/fckohli_
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623208325/fckohli_khpjmk.jpg
 description: Kohli’s out-of-the-box thinking made TCS the first Indian software and
   services company to set up an overseas unit in New York.
-category: personality
+category: founders
 tags:
-- Personality
-- Tatas
-- TCS
+  - Technology
+  - Bombay
+  - License Raj
 ---
 
 ## The Kohli's

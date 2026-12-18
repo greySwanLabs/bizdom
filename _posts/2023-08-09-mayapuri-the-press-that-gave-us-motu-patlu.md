@@ -6,11 +6,11 @@ subtitle: "From a Lahore calendar press to Lotpot, Chacha Chaudhary and the film
 description: "The story of Mayapuri and Lotpot: how S.L. Bajaj's Arorbans Press moved from Lahore to Delhi, launched the comic magazine that gave us Chacha Chaudhary and Motu Patlu, and named Mayapuri."
 image: /assets/img/uploads/mayapuri-the-press-that-gave-us-motu-patlu.jpg
 optimized_image: /assets/img/uploads/mayapuri-the-press-that-gave-us-motu-patlu.jpg
-category: madeinindia
+category: clusters
 tags:
-  - Media
-  - Publishing
-  - DesiBrand
+  - Publishing & Media
+  - Delhi
+  - License Raj
 author: sidart
 ---
 

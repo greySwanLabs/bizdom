@@ -8,7 +8,9 @@ image: /assets/img/uploads/making-of-nirma.jpg
 optimized_image: /assets/img/uploads/making-of-nirma.jpg
 description: How Karsanbhai Patel, a government chemist in Ahmedabad, cycled door to door selling detergent at ₹3.50 a kilogram and built Nirma — the brand that forced Hindustan Lever to launch Wheel.
 tags:
-  - Personality
+  - FMCG
+  - Gujarat
+  - License Raj
 ---
 
 In 1966, while awaiting his final-year college results, Karsanbhai Patel received an offer from New Cotton Mills in Ahmedabad to work as a chemist in its laboratory. Three years later, he joined the Gujarat government's Department of Geology and Mining as a senior chemist.

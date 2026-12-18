@@ -6,9 +6,11 @@ subtitle: "From the Sassoons' Byculla silk mill and Surat's Tanchoi weavers to p
 description: "The story of Bombay's forgotten silk mills: the Sassoon and Alliance Silk Mill in Byculla, Parsi weaver Pestanji Kapadia, Surat's Chinese-trained Tanchoi weavers, and the Murugappa family's Jaya Spun Silk Mills."
 image: /assets/img/uploads/the-forgotten-silk-mills-of-bombay.jpg
 optimized_image: /assets/img/uploads/the-forgotten-silk-mills-of-bombay.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Commodities
+  - Bombay
+  - Pre-1947
 author: sidart
 ---
 

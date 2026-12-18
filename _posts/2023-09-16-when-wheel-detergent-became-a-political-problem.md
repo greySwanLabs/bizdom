@@ -8,9 +8,8 @@ image: /assets/img/uploads/when-wheel-detergent-became-a-political-problem.jpg
 optimized_image: /assets/img/uploads/when-wheel-detergent-became-a-political-problem.jpg
 category: brands
 tags:
-  - BrandsHistory
-  - Polity
-  - Television
+  - FMCG
+  - License Raj
 author: sidart
 paginate: false
 ---

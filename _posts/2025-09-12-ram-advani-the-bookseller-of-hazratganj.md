@@ -6,10 +6,11 @@ subtitle: In 1951, Advani shifted to Hazratganj's Mayfair Building, which also h
 description: In 1951, Advani shifted to Hazratganj's Mayfair Building, which also housed the British and American libraries, Mayfair Cinema and Kwality restaurant.
 image: /assets/img/uploads/ram-advani-the-bookseller-of-hazratganj.jpg
 optimized_image: /assets/img/uploads/ram-advani-the-bookseller-of-hazratganj.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Lucknow
+  - Publishing & Media
+  - North India
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -6,9 +6,10 @@ subtitle: In July 1881, when American President James Garfield was shot, his doc
 description: In July 1881, when American President James Garfield was shot, his doctors struggled to locate the bullet lodged inside his body. Fourteen years before Wilhelm Röntgen's discovery of X-rays, Alexander Graham Bell offered to help.
 image: /assets/img/uploads/alexander-graham-bell-and-the-metal-detector.jpg
 optimized_image: /assets/img/uploads/alexander-graham-bell-and-the-metal-detector.jpg
-category: curiosity
+category: tech
 tags:
-  - Trivia
+  - FMCG
+  - Pre-1947
 author: sidart
 paginate: false
 ---

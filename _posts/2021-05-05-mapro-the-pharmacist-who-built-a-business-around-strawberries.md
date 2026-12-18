@@ -8,7 +8,9 @@ image: /assets/img/uploads/mapro-the-pharmacist-who-built-a-business-around-stra
 optimized_image: /assets/img/uploads/mapro-the-pharmacist-who-built-a-business-around-strawberries.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Food & Beverage
+  - Bombay
+  - License Raj
 author: sidart
 ---
 *How Mahabaleshwar and Panchgani acquired a commercial identity beyond being hill stations.*

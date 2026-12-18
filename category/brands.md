@@ -1,7 +1,6 @@
 ---
-title: Brands
+title: "Brands & Battles"
 layout: category
 slug: brands
-description: Brand History
+description: "Brand histories, trademark wars, advertising sagas, and the desi names that became household words — from Dalda to Duke's."
 ---
-

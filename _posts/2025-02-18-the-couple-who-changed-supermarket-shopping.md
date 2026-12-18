@@ -6,9 +6,11 @@ subtitle: How Edwina Dunn and Clive Humby built the business behind Tesco's Club
 description: How Edwina Dunn and Clive Humby built the business behind Tesco's Clubcard.
 image: /assets/img/uploads/the-couple-who-changed-supermarket-shopping.jpg
 optimized_image: /assets/img/uploads/the-couple-who-changed-supermarket-shopping.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Consumer & Retail
+  - Delhi
+  - Post-1991
 author: sidart
 paginate: false
 ---

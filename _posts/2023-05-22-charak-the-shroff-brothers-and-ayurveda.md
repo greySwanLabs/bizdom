@@ -8,9 +8,9 @@ image: /assets/img/uploads/charak-the-shroff-brothers-and-ayurveda.jpg
 optimized_image: /assets/img/uploads/charak-the-shroff-brothers-and-ayurveda.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
-  - Pharma
+  - Pharma & Healthcare
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

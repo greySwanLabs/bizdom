@@ -6,11 +6,11 @@ subtitle: "An archaeologist's printing problem, a struggling Tata company and th
 description: "An archaeologist's printing problem, a struggling Tata company and the making of India's largest watchmaker."
 image: "/assets/img/uploads/how-the-indus-valley-script-led-to-titan.jpg"
 optimized_image: "/assets/img/uploads/how-the-indus-valley-script-led-to-titan.jpg"
-category: madeinindia
+category: clusters
 tags:
-  - OriginStories
-  - Tata
-  - DesiBrand
+  - Publishing & Media
+  - South India
+  - License Raj
 author: sidart
 paginate: false
 ---

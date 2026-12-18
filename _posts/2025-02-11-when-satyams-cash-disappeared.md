@@ -6,10 +6,11 @@ subtitle: The money was missing from the balance sheet. The customers, employees
 description: The money was missing from the balance sheet. The customers, employees and bills were still there.
 image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
 optimized_image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
-category: market
+category: markets
 tags:
-  - Scams
-  - Capitalmarket
+  - Finance & Markets
+  - Bombay
+  - Post-1991
 author: sidart
 paginate: false
 ---

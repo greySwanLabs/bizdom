@@ -6,9 +6,10 @@ subtitle: Joseph Weizenbaum built ELIZA to see how a computer might carry on a c
 description: Joseph Weizenbaum built ELIZA to see how a computer might carry on a conversation. A psychiatrist at Stanford saw a way to make therapy available to hundreds of people an hour.
 image: /assets/img/uploads/the-first-chatbot-and-its-reluctant-creator.jpg
 optimized_image: /assets/img/uploads/the-first-chatbot-and-its-reluctant-creator.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Technology
+  - License Raj
 author: sidart
 paginate: false
 ---

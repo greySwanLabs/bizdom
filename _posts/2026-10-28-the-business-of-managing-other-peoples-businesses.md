@@ -6,12 +6,11 @@ subtitle: "The rise and abolition of India's managing agency system."
 description: "The rise and abolition of India's managing agency system."
 image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cover.jpg
 optimized_image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cover.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
-  - Capitalmarket
-  - Bombay
+  - Finance & Markets
   - Calcutta
+  - License Raj
 author: sidart
 paginate: false
 ---

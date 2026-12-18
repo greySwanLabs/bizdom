@@ -6,9 +6,10 @@ subtitle: Though the expression sounds somewhat old-fashioned in contemporary Am
 description: Though the expression sounds somewhat old-fashioned in contemporary American English, it continues to be part of everyday conversation in Luxembourg, where it is spelt Tipptopp.
 image: /assets/img/uploads/tiptop-an-english-word-that-found-a-home-in-luxembourg.jpg
 optimized_image: /assets/img/uploads/tiptop-an-english-word-that-found-a-home-in-luxembourg.jpg
-category: curiosity
+category: brands
 tags:
-  - WordOrigin
+  - Technology
+  - License Raj
 author: sidart
 paginate: false
 ---

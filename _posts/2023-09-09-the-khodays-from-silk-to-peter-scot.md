@@ -6,9 +6,11 @@ subtitle: "The Bangalore business house that fought two rather interesting trade
 description: "The Bangalore business house that fought two rather interesting trademark battles."
 image: /assets/img/uploads/the-khodays-from-silk-to-peter-scot.jpg
 optimized_image: /assets/img/uploads/the-khodays-from-silk-to-peter-scot.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Food & Beverage
+  - South India
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -6,10 +6,11 @@ subtitle: "From wines at Barygaza in the first century to Sula, Fratelli and KRS
 description: "The history of Indian wine — from the Periplus and Goan port-style wines to Champagne Indage, Grover Vineyards, Sula, Fratelli and the geography of Nashik, Nandi Hills and Hampi."
 image: /assets/img/uploads/the-making-of-indias-wine-industry.jpg
 optimized_image: /assets/img/uploads/the-making-of-indias-wine-industry.jpg
-category: economy
+category: markets
 tags:
-  - economy
-  - trivia
+  - Food & Beverage
+  - South India
+  - Post-1991
 author: sidart
 ---
 In the first century CE, an anonymous Greek-speaking merchant documented the maritime trade between Egypt and India in a book now known as *The Periplus of the Erythraean Sea*. Among the commodities imported at Barygaza (present-day Bharuch in Gujarat) were Italian, Arabian and Laodicean wines. Finer varieties were imported specifically for the local ruler.

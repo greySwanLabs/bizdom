@@ -6,9 +6,11 @@ subtitle: The stories of Harrison, Link, Tiger and Pavna, and the industrial eco
 description: The stories of Harrison, Link, Tiger and Pavna, and the industrial economy that developed around a small metal object.
 image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry.jpg
 optimized_image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Heavy Engineering
+  - North India
+  - License Raj
 author: sidart
 paginate: false
 ---

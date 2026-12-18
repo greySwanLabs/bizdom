@@ -6,10 +6,11 @@ subtitle: "From a Najibabad zamindar family to The Times of India, the Jnanpith 
 description: "The story of the Sahu Jain family: Shanti Prasad Jain's stewardship of Bennett Coleman, the Mussoorie division of the Dalmia empire by Gita Press's Hanuman Prasad Poddar, and the Jnanpith and Moortidevi awards."
 image: /assets/img/uploads/the-sahu-jains-of-najibabad.jpg
 optimized_image: /assets/img/uploads/the-sahu-jains-of-najibabad.jpg
-category: business-houses
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Marwadi
+  - Finance & Markets
+  - Delhi
+  - License Raj
 author: sidart
 ---
 

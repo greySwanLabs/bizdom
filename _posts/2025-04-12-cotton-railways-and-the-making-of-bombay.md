@@ -6,12 +6,11 @@ subtitle: How Lancashire's search for an alternative to American cotton transfor
 description: How Lancashire's search for an alternative to American cotton transformed the commercial geography of Western India.
 image: /assets/img/uploads/01-cotton-crisis-1846.jpg
 optimized_image: /assets/img/uploads/01-cotton-crisis-1846.jpg
-category: economy
+category: markets
 tags:
-  - IndianBusinessHistory
+  - Commodities
   - Bombay
-  - Cotton
-  - Capitalmarket
+  - Pre-1947
 author: sidart
 paginate: false
 ---

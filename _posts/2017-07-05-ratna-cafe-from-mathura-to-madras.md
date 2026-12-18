@@ -9,7 +9,9 @@ image: /assets/img/uploads/ratna-cafe.jpg
 optimized_image: /assets/img/uploads/ratna-cafe.jpg
 description: How a 1948 establishment on Triplicane High Road became Chennai's idli-sambar institution — the Gupta family's Ratna Cafe, its unlimited sambar, and cook Kaliaperumal's 3,500-litre daily ritual.
 tags:
-  - DesiBrand
+  - FMCG
+  - Madras
+  - Post-1991
 ---
 
 One of Chennai's most famous establishments serving idli-sambar owes its origins to a family from Mathura, Uttar Pradesh. In 1948, the Gupta family established Ratna Cafe on Triplicane High Road, not far from the centuries-old Parthasarathy Temple. Triloknath Gupta ran several South Indian restaurants, of which Ratna Cafe became the sole survivor.

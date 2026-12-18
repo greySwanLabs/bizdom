@@ -4,9 +4,11 @@ author: sidart
 layout: post
 date: '2022-07-02 12:15:05'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1656738922/Presentation1_nn9nig.png
-category: commodities
+category: markets
 tags:
-- IndianBusinessHistory
+  - Finance & Markets
+  - South India
+  - Pre-1947
 description: History is not merely a record of the past. History is a full of stories.
   Stories of strife and conflict, sacrifice and triumph, deceit and treachery, hope
   and despair. This is a history of Hopeium of Gold.

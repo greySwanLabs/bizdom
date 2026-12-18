@@ -6,9 +6,11 @@ subtitle: "In the 22 February 1945 edition of The Indian Listener, an advertisem
 description: "In the 22 February 1945 edition of The Indian Listener, an advertisement for Vino-Cod used the imagery of the Second World War to sell a health tonic."
 image: "/assets/img/uploads/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta.jpg"
 optimized_image: "/assets/img/uploads/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta.jpg"
-category: curiosity
+category: brands
 tags:
-  - OriginStories
+  - Pharma & Healthcare
+  - Bengal
+  - License Raj
 author: sidart
 paginate: false
 ---

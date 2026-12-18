@@ -1,14 +1,16 @@
 ---
 title: The Colonel in fiction
 author: sidart
-category: curiosity
+category: brands
 date: 2021-09-11 09:00:00
 layout: post
 image: /assets/img/uploads/colonel-sanders-fiction.jpg
 optimized_image: /assets/img/uploads/colonel-sanders-fiction.jpg
 description: How Colonel Sanders, the founder of KFC, escaped the fast-food counter to become a character in Murakami's Kafka on the Shore, DC Comics, a Victorian romance novella and a dating simulator.
 tags:
-  - Trivia
+  - Publishing & Media
+  - Global
+  - Post-1991
 ---
 
 Haruki Murakami’s novel *Kafka on the Shore*, the Oscar-winning French animated film *Logorama*, a romance novella titled *Tender Wings of Desire* and a series of DC Comics have one character in common: Colonel Sanders, the founder of Kentucky Fried Chicken (KFC).

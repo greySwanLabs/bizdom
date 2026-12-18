@@ -6,10 +6,11 @@ subtitle: The regular requirement of chartering ships for transporting sugar fam
 description: The regular requirement of chartering ships for transporting sugar familiarised the family with the economics of shipping.
 image: /assets/img/uploads/great-eastern-shipping-the-sugar-traders-who-bought-a-ship.jpg
 optimized_image: /assets/img/uploads/great-eastern-shipping-the-sugar-traders-who-bought-a-ship.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Commodities
   - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -8,8 +8,9 @@ image: /assets/img/uploads/nerolac-the-british-tata-and-japanese-connection.jpg
 optimized_image: /assets/img/uploads/nerolac-the-british-tata-and-japanese-connection.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - Tata
+  - FMCG
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

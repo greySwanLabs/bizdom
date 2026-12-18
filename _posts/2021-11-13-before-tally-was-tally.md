@@ -1,15 +1,16 @@
 ---
 title: Before Tally was Tally
 author: sidart
-category: technology
+category: tech
 date: 2021-11-13 09:00:00
 layout: post
 image: /assets/img/uploads/before-tally.jpg
 optimized_image: /assets/img/uploads/before-tally.jpg
 description: How Shyam Sundar Goenka’s search for simple accounting software led his son Bharat to build The Accountant at Peutronics in 1986 — the company that became Tally Solutions and, decades later, applied for a small finance bank licence.
 tags:
-  - Finance
-  - technology
+  - Technology
+  - Bengal
+  - Post-1991
 ---
 
 Shyam Sundar Goenka moved from Calcutta to Bangalore to establish a business supplying machinery and raw materials to textile manufacturers. As the business grew, maintaining accounts manually became increasingly difficult. Goenka looked for an accounting software package but could not find one that was simple enough for his requirements.

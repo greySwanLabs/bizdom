@@ -8,7 +8,9 @@ image: /assets/img/uploads/how-dada-became-dalda.jpg
 optimized_image: /assets/img/uploads/how-dada-became-dalda.jpg
 category: brands
 tags:
-  - DesiBrand
+  - FMCG
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

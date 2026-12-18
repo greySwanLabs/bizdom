@@ -6,9 +6,11 @@ subtitle: "How the country's atomic energy ambitions helped create an industry o
 description: "How the country's atomic energy ambitions helped create an industry of heavy engineering, speciality metals, industrial pumps and precision manufacturing."
 image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.jpg
 optimized_image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.jpg
-category: technology
+category: tech
 tags:
-  - Capitalmarket
+  - Heavy Engineering
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

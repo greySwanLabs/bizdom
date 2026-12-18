@@ -6,10 +6,11 @@ subtitle: "How merchants from Gujarat's ports financed East India Companies, clo
 description: "How merchants from Gujarat's ports financed East India Companies, clothed East Africa, and turned duka shops into industrial empires."
 image: /assets/img/uploads/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean.jpg
 optimized_image: /assets/img/uploads/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean.jpg
-category: madeinindia
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Gujarat
+  - Commodities
+  - Indian Ocean
+  - Pre-1947
 author: sidart
 paginate: false
 ---

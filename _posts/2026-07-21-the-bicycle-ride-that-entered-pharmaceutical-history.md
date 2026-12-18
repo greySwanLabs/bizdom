@@ -6,10 +6,11 @@ subtitle: "How a Swiss dye maker's research into a fungus that ruined rye harves
 description: "How a Swiss dye maker's research into a fungus that ruined rye harvests produced LSD-25."
 image: "/assets/img/uploads/the-bicycle-ride-that-entered-pharmaceutical-history.jpg"
 optimized_image: "/assets/img/uploads/the-bicycle-ride-that-entered-pharmaceutical-history.jpg"
-category: curiosity
+category: brands
 tags:
-  - OriginStories
-  - Pharma
+  - Pharma & Healthcare
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

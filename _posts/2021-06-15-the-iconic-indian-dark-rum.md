@@ -7,12 +7,11 @@ description: How we define an iconic brand? One which outlives their creators. A
   in our generation, OLD MONK is one of that Iconic Brand.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623771189/oldMonk_ck78zi.png
 category: brands
-author: sidart
 tags:
-- BusinessHouses
-- Lucknow
-- Personality
-- DesiBrand
+  - Auto & Mobility
+  - North India
+  - License Raj
+author: sidart
 ---
 
 ## Mohan's

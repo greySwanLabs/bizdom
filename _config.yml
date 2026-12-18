@@ -15,10 +15,20 @@ paginate: 12
 menu:
   - title: Home
     url: /
+  - title: Brands & Battles
+    url: /category/brands/
+  - title: Founders & Houses
+    url: /category/founders/
+  - title: Clusters
+    url: /category/clusters/
+  - title: Markets
+    url: /category/markets/
+  - title: Tech
+    url: /category/tech/
+  - title: Collections
+    url: /collections/
   - title: About
     url: /about
-  - title: Contact
-    url: /contact
   - title: Newsletter
     url: /newsletter
 

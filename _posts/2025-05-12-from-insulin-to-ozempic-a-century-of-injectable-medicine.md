@@ -6,10 +6,11 @@ subtitle: "How two pharmaceutical companies, a succession of medical discoveries
 description: "How two pharmaceutical companies, a succession of medical discoveries and the engineering of a simple injection created the modern business of obesity treatment."
 image: /assets/img/uploads/from-insulin-to-ozempic-a-century-of-injectable-medicine.jpg
 optimized_image: /assets/img/uploads/from-insulin-to-ozempic-a-century-of-injectable-medicine.jpg
-category: technology
+category: tech
 tags:
-  - Capitalmarket
-  - Pharma
+  - Pharma & Healthcare
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

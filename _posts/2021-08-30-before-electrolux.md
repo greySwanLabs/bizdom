@@ -8,7 +8,8 @@ image: /assets/img/uploads/before-electrolux.jpg
 optimized_image: /assets/img/uploads/before-electrolux.jpg
 description: The story of AB Lux, a Stockholm kerosene lamp maker founded in 1901, whose vacuum cleaner business — championed by Axel Wenner-Gren — became AB Electrolux in 1919.
 tags:
-  - BrandsHistory
+  - Energy
+  - Pre-1947
 ---
 
 In 1901, Swedish designer and industrialist Sven Carlsson, along with a few business associates, established AB Lux in Stockholm. Its principal product was a kerosene lamp, popularly known as the Lux lamp, which found customers among factories and municipalities looking for better lighting arrangements.

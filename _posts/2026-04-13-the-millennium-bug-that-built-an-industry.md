@@ -6,10 +6,11 @@ subtitle: "How an impending computer crisis in America helped turn India into th
 description: "How an impending computer crisis in America helped turn India into the software outsourcing capital of the world."
 image: "/assets/img/uploads/the-millennium-bug-that-built-an-industry.jpg"
 optimized_image: "/assets/img/uploads/the-millennium-bug-that-built-an-industry.jpg"
-category: technology
+category: tech
 tags:
-  - OriginStories
-  - Capitalmarket
+  - Technology
+  - Global
+  - Post-1991
 author: sidart
 paginate: false
 ---

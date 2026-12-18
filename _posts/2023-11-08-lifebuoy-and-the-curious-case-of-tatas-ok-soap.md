@@ -8,9 +8,9 @@ image: /assets/img/uploads/lifebuoy-and-the-curious-case-of-tatas-ok-soap.jpg
 optimized_image: /assets/img/uploads/lifebuoy-and-the-curious-case-of-tatas-ok-soap.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - Tata
-  - BrandsHistory
+  - FMCG
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

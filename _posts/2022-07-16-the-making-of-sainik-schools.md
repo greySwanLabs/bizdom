@@ -6,9 +6,10 @@ subtitle: "How independent India created an affordable path from ordinary classr
 description: "How independent India created an affordable path from ordinary classrooms to the armed forces' officer cadre."
 image: /assets/img/uploads/the-making-of-sainik-schools.jpg
 optimized_image: /assets/img/uploads/the-making-of-sainik-schools.jpg
-category: curiosity
+category: tech
 tags:
-  - Trivia
+  - Commodities
+  - License Raj
 author: sidart
 paginate: false
 ---

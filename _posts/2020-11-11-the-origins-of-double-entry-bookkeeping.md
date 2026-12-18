@@ -1,15 +1,16 @@
 ---
 title: The origins of double-entry bookkeeping
 author: sidart
-category: economy
+category: markets
 date: 2020-11-11 09:00:00
 layout: post
 image: /assets/img/uploads/double-entry-bookkeeping.jpg
 optimized_image: /assets/img/uploads/double-entry-bookkeeping.jpg
 description: From Fibonacci's Liber Abaci to Luca Pacioli's 1494 Summa and the Indian Bahi-Khata system of Rokar, Nakal and Khata Bahis — the contested origins of double-entry bookkeeping and the Diwali tradition that survives.
 tags:
-  - History
-  - Finance
+  - Finance & Markets
+  - Delhi
+  - License Raj
 ---
 
 In 1202, Leonardo da Pisa, better known as Fibonacci, wrote *Liber Abaci*, introducing European merchants to the practical applications of Hindu-Arabic numerals in calculating interest, converting currencies and determining commercial profits. The gradual adoption of these numerals made commercial arithmetic considerably easier than it had been with Roman numerals.

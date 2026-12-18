@@ -8,7 +8,9 @@ image: /assets/img/uploads/tips-name.jpg
 optimized_image: /assets/img/uploads/tips-name.jpg
 description: How the Taurani brothers went from trading gramophone records on Bombay’s Lamington Road to building TIPS — ‘To Introduce Promising Singers’ — one of the biggest catalogues of Hindi film music.
 tags:
-  - DesiBrand
+  - Publishing & Media
+  - Bombay
+  - License Raj
 ---
 
 In the 1970s, brothers Ramesh and Kumar Taurani were engaged in the business of trading gramophone records on Bombay’s Lamington Road. Over the years, they became prominent dealers for some of the biggest names in the Indian music industry, including HMV, Music India and CBS.

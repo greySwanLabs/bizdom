@@ -7,13 +7,15 @@ subtitle: Without tea, the British Empire and British industrialism could have t
 description: A 3-letter commodity that will topple a kingdom, create a new nation,
   forced China to get out of self-imposed isolation, create a sea-ports, and will
   become a symbol of consumerism.
-tags:
-- Economics
-- Commodities
 author: sidart
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593954977/Tea_fyqmce.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593954977/Tea_mini_p9eiqv.png
-category: commodities
+category: markets
+category: markets
+tags:
+  - Food & Beverage
+  - Global
+  - Pre-1947
 ---
 
 Tea is more than just a beverage. It's a way of life! It is such an integral part of culture and society in so many countries. It's the entree into an elegant affair. It flows in its own rhythm in many countries all over the world, with every person whose lips touch the cup adding their own nuances to the flavor, aroma and traditions associated with drinking this refreshing drink.

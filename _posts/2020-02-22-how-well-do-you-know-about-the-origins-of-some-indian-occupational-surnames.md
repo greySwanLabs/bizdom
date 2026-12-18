@@ -7,10 +7,11 @@ description: There are many Indian surnames that were named after the occupation
   Kapadia - Cloth (Kapada) seller.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_fgezuh.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_fgezuh.png
+category: founders
 tags:
-- IndianBusinessHistory
-- BusinessHouses
-category: business-houses
+  - Textiles
+  - Gujarat
+  - Pre-1947
 date: '2020-02-22 21:46:16'
 subtitle: Know more about the Origin of some famous Indian Mercantile Surname.
 ---

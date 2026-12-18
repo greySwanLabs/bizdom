@@ -6,9 +6,11 @@ subtitle: "The unintended ecological legacy of India's dependence on American fo
 description: "The unintended ecological legacy of India's dependence on American food aid."
 image: "/assets/img/uploads/americas-wheat-and-indias-congress-grass.jpg"
 optimized_image: "/assets/img/uploads/americas-wheat-and-indias-congress-grass.jpg"
-category: economy
+category: markets
 tags:
-  - OriginStories
+  - Commodities
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -6,11 +6,11 @@ subtitle: "In his 1776 book, The Wealth of Nations, Adam Smith discussed the var
 description: "In his 1776 book, The Wealth of Nations, Adam Smith discussed the various commodities that had historically served as money."
 image: "/assets/img/uploads/money-metals-and-greshams-law.jpg"
 optimized_image: "/assets/img/uploads/money-metals-and-greshams-law.jpg"
-category: economy
+category: markets
 tags:
-  - OriginStories
-  - London
-  - Money
+  - Finance & Markets
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

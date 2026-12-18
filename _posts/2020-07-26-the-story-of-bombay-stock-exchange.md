@@ -8,10 +8,11 @@ description: Another Parsi contribution in Bombay Story. Scams. And, Who coined 
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595685377/BSE_rxkiow.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595685377/BSE_rxkiow.png
 category: markets
-author: sidart
 tags:
-- BombayStockExchange
-- Capitalmarket
+  - Finance & Markets
+  - Bombay
+  - Pre-1947
+author: sidart
 ---
 
 ## Bombay of 18th century

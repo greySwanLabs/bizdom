@@ -8,7 +8,9 @@ image: /assets/img/uploads/bas-the-bat-makers-of-jalandhar.jpg
 optimized_image: /assets/img/uploads/bas-the-bat-makers-of-jalandhar.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Publishing & Media
+  - Punjab
+  - Post-1991
 author: sidart
 ---
 

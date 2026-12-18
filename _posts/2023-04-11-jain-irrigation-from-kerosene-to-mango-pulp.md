@@ -8,7 +8,9 @@ image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
 optimized_image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Energy
+  - Global
+  - Post-1991
 author: sidart
 ---
 In 1887, the ancestors of Bhavarlal Hiralal Jain migrated from Rajasthan to Wakod, a small village near the Ajanta Caves in Maharashtra, where they took up farming. Having graduated in commerce and law from Bombay University, Bhavarlal qualified for the Maharashtra state civil services. However, persuaded by his mother, Gaurabai, he decided to enter business.

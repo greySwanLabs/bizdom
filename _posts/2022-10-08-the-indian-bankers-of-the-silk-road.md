@@ -6,9 +6,11 @@ subtitle: "From Multan and Shikarpur to Bukhara and Astrakhan — the Khatri, Bh
 description: "The story of India's forgotten Silk Road bankers: Burnes's letter of credit payable in Bukhara, the Indeiskoi Dvor at Astrakhan, Marwari merchants on the Volga, and the moneylending networks that died with the Russian Revolution."
 image: /assets/img/uploads/the-indian-bankers-of-the-silk-road.jpg
 optimized_image: /assets/img/uploads/the-indian-bankers-of-the-silk-road.jpg
-category: business-houses
+category: founders
 tags:
-  - IndianBusinessHistory
+  - Commodities
+  - Indian Ocean
+  - Pre-1947
 author: sidart
 ---
 

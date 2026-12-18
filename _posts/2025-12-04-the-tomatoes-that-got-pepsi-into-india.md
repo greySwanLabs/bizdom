@@ -8,7 +8,9 @@ image: /assets/img/uploads/the-tomatoes-that-got-pepsi-into-india.jpg
 optimized_image: /assets/img/uploads/the-tomatoes-that-got-pepsi-into-india.jpg
 category: brands
 tags:
-  - Trivia
+  - Food & Beverage
+  - Punjab
+  - License Raj
 author: sidart
 paginate: false
 ---

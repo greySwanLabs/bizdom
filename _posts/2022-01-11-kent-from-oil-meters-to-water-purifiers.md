@@ -8,7 +8,9 @@ image: /assets/img/uploads/kent-from-oil-meters-to-water-purifiers.jpg
 optimized_image: /assets/img/uploads/kent-from-oil-meters-to-water-purifiers.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Commodities
+  - Bombay
+  - Post-1991
 author: sidart
 ---
 In 1975, Mahesh Gupta graduated in mechanical engineering from IIT Kanpur and subsequently underwent training at the Indian Institute of Petroleum, Dehradun. He joined Indian Oil Corporation in 1978, working in its technical services division.

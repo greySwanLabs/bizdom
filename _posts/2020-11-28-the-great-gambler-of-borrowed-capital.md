@@ -4,18 +4,16 @@ date: '2020-11-28 19:50:33'
 author: sidart
 layout: post
 category: markets
+tags:
+  - Finance & Markets
+  - Bengal
+  - Post-1991
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624025881/Sahara_v81fdz.png
 description: Almost all the entrepreneurs are gamblers, but then most of them gamble
   with their blood, sweat, and money. A post about a Man who wanted to be the next
   Dhirubhai Ambani of India.
 subtitle: Trust is critical to the economy, business, our daily lives. It is a huge
   part of who we are and how we do business.
-tags:
-- BusinessHouses
-- Lucknow
-- Scams
-- Personality
-- polity
 ---
 
 ## The Back Story

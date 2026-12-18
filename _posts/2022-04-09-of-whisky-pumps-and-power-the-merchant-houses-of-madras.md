@@ -6,11 +6,11 @@ subtitle: "The interconnected histories of McDowell's, Best & Crompton, United B
 description: "The interconnected histories of McDowell's, Best & Crompton, United Breweries and Crompton Greaves, and the industrial families that inherited them."
 image: /assets/img/uploads/of-whisky-pumps-and-power-the-merchant-houses-of-madras.jpg
 optimized_image: /assets/img/uploads/of-whisky-pumps-and-power-the-merchant-houses-of-madras.jpg
-category: madeinindia
+category: clusters
 tags:
-  - Capitalmarket
-  - OriginStories
-  - BrandsHistory
+  - Food & Beverage
+  - Madras
+  - License Raj
 author: sidart
 paginate: false
 ---

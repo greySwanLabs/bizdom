@@ -1,14 +1,16 @@
 ---
 title: The lyricist who hit the jackpot
 author: sidart
-category: curiosity
+category: brands
 date: 2021-07-15 09:00:00
 layout: post
 image: /assets/img/uploads/rajendra-krishan-jackpot.jpg
 optimized_image: /assets/img/uploads/rajendra-krishan-jackpot.jpg
 description: How Rajendra Krishan, one of Hindi cinema's most prolific lyricists, won a near-₹49-lakh jackpot at Bombay's Mahalaxmi Racecourse — and how the taxman eventually followed him there with Section 194BB.
 tags:
-  - Trivia
+  - Publishing & Media
+  - Bombay
+  - License Raj
 ---
 
 Rajendra Krishan was among the most prolific lyricists of Hindi cinema. His repertoire included popular songs such as *Chup Chup Khade Ho*, *Mere Piya Gaye Rangoon*, *Eena Meena Deeka* and *Govinda Ala Re*. Apart from writing lyrics, he also wrote dialogues and screenplays for several Hindi films.

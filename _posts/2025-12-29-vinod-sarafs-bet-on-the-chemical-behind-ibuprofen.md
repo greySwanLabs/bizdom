@@ -6,9 +6,11 @@ subtitle: "How a Marwari trader's son built Vinati Organics on isobutyl benzene,
 description: "How a Marwari trader's son built Vinati Organics on isobutyl benzene, the chemical that made Indian ibuprofen possible."
 image: /assets/img/uploads/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen.jpg
 optimized_image: /assets/img/uploads/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen.jpg
-category: personality
+category: founders
 tags:
-  - Marwadi
+  - Heavy Engineering
+  - Gujarat
+  - Post-1991
 author: sidart
 paginate: false
 ---

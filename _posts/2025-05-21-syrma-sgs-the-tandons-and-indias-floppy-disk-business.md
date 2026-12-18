@@ -6,10 +6,11 @@ subtitle: "The story of an Indian family that supplied floppy disk drives to IBM
 description: "From Jugi Tandon's $800 lens-polishing machine to IBM's PC floppy drives, SEEPZ's sewing-machine coil winders, Western Digital's $49 million acquisition and the Syrma SGS IPO."
 image: /assets/img/uploads/syrma-sgs-the-tandons-and-indias-floppy-disk-business.jpg
 optimized_image: /assets/img/uploads/syrma-sgs-the-tandons-and-indias-floppy-disk-business.jpg
-category: technology
+category: tech
 tags:
-  - IndianBusinessHistory
-  - Capitalmarket
+  - Technology
+  - Global
+  - License Raj
 author: sidart
 ---
 *The story of an Indian family that supplied floppy disk drives to IBM, the electronics factories of Santacruz and Madras, and an unexpected connection with FreeCharge and CRED.*

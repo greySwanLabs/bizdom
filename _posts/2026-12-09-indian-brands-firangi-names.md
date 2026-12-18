@@ -8,8 +8,9 @@ image: /assets/img/uploads/indian-brands-firangi-names.jpg
 optimized_image: /assets/img/uploads/indian-brands-firangi-names.jpg
 category: brands
 tags:
-  - BrandsHistory
-  - DesiBrand
+  - Food & Beverage
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

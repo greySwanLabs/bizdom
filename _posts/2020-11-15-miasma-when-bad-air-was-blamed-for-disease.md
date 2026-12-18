@@ -6,9 +6,11 @@ subtitle: For centuries, physicians attributed diseases to poisonous vapours ema
 description: For centuries, physicians attributed diseases to poisonous vapours emanating from decomposing organic matter, stagnant water, sewage and dead bodies.
 image: /assets/img/uploads/miasma-when-bad-air-was-blamed-for-disease.jpg
 optimized_image: /assets/img/uploads/miasma-when-bad-air-was-blamed-for-disease.jpg
-category: curiosity
+category: tech
 tags:
-  - Trivia
+  - Pharma & Healthcare
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

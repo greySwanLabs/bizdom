@@ -1,7 +1,7 @@
 ---
 title: Agricultural Subsidies and the Growth of the Drug
 author: sidart
-category: commodities
+category: markets
 layout: post
 date: '2021-09-24 21:54:56'
 image: https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/9/1/2/132912_shutterstock_534833482.jpg

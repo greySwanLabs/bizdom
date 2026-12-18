@@ -9,7 +9,9 @@ image: /assets/img/uploads/making-of-navneet.jpg
 optimized_image: /assets/img/uploads/making-of-navneet.jpg
 description: The story of Navneet Publications — Dhanjibhai Gala's Dhanlal Brothers bookshop, the 1959 examination guide that started it all, the '21 Most Likely Question Sets', and the 2016 acquisition of Encyclopaedia Britannica's Indian school business.
 tags:
-  - DesiBrand
+  - Publishing & Media
+  - Gujarat
+  - License Raj
 ---
 
 The origins of Navneet lie in the entrepreneurial journey of the Gala family, which migrated from Kutch to Bombay. Dhanjibhai Gala's interest in literature led him and his brother Laljibhai to set up a bookshop called Dhanlal Brothers. While dealing in books, the family discovered that there was a ready market for educational books, particularly those that helped students prepare for examinations.

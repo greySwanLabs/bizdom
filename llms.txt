@@ -13,7 +13,9 @@ equity cults of India, missed-call economics).
 ## Core sections
 
 - [All stories](https://www.thebizdom.in/): the full archive, newest first
-- [Indian business history stories](https://www.thebizdom.in/tags/): browse by tag — IndianBusinessHistory, BrandsHistory, DesiBrand, Trivia, BusinessHouses
+- [Reading Collections](https://www.thebizdom.in/collections/): six curated trails through the archive
+- [Browse by pillar](https://www.thebizdom.in/category/brands/): five primary categories — Brands & Battles, Founders & Houses, Industrial Clusters, Markets & Institutions, Tech & Commercialization
+- [Browse by tag](https://www.thebizdom.in/tags/): each story is tagged with one sector (e.g. FMCG, Commodities, Finance & Markets), one geography (e.g. Bombay, Gujarat, Global) and one era (Pre-1947, Licence Raj, Post-1991)
 - [Newsletter](https://www.thebizdom.in/newsletter/): TheBizdom newsletter, also on Substack
 - [Ask the archive](https://www.thebizdom.in/): every page carries Bizdom Assistant, an AI guide trained on the publication's stories
 

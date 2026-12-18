@@ -6,9 +6,11 @@ subtitle: "The 22-year-old printer who arrived in Lucknow in 1858 and built Indi
 description: "The story of Munshi Nawal Kishore and his Lucknow press: government textbook contracts, lithographed Qurans sold by instalment, the newspaper Avadh Akhbar, and a family that became one of India's great publishing dynasties."
 image: /assets/img/uploads/nawal-kishore-empire-of-books.jpg
 optimized_image: /assets/img/uploads/nawal-kishore-empire-of-books.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Publishing & Media
+  - North India
+  - Pre-1947
 author: sidart
 ---
 

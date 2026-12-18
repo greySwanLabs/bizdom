@@ -1,7 +1,11 @@
 ---
 title: The company that IBM left behind
 author: sidart
-category: technology
+category: tech
+tags:
+  - Technology
+  - Delhi
+  - Post-1991
 date: '2020-09-01 09:00:00'
 layout: post
 image: /assets/img/uploads/tcs-cmc.jpg
@@ -10,10 +14,6 @@ subtitle: How a company created to maintain IBM's abandoned computers changed th
 description: "When IBM left India in 1978, CMC inherited 800 installations and the
   engineers who knew them. One of its projects, computerised railway reservations,
   became the most widely used piece of software in the country."
-tags:
-- TCS
-- technology
-- IndianBusinessHistory
 ---
 
 In the 1970s, when IBM decided to wind up its operations in India, the government was faced with a peculiar problem. Hundreds of computers installed by IBM across the country would require regular maintenance, spare parts and the services of trained engineers. Among the users of these computers were government departments, banks, industrial enterprises and the Indian Railways.

@@ -6,10 +6,11 @@ subtitle: "How a Calcutta family built India's dominant shaving blade brand, nam
 description: "How a Calcutta family built India's dominant shaving blade brand, named after a Cold War spy novel."
 image: /assets/img/uploads/the-malhotras-and-the-making-of-topaz.jpg
 optimized_image: /assets/img/uploads/the-malhotras-and-the-making-of-topaz.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
+  - Heavy Engineering
+  - Bengal
+  - License Raj
 author: sidart
 paginate: false
 ---

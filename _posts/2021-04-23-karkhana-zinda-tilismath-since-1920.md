@@ -6,8 +6,9 @@ author: sidart
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625945975/Zinda_kp26vj.jpg
 category: brands
 tags:
-- DesiBrand
-- Hyderabad
+  - Pharma & Healthcare
+  - South India
+  - License Raj
 subtitle: Made during the Nizams rule in Hyderabad.
 description: Har Ghar Ki Dawa, Zinda Tilismath! One of the most trusted remedy passed
   on by generations (in Hyderabad) to treat many household ailments.

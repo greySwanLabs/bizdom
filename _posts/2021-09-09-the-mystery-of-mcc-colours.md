@@ -6,7 +6,11 @@ layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631429639/MCC_yfxgjx.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631429639/MCC_yfxgjx.png
 subtitle: The original colour was blue, and it changed during Victorian times.
-category: curiosity
+category: brands
+tags:
+  - Consumer & Retail
+  - Global
+  - Pre-1947
 description: The Marylebone Cricket Club (MCC) is the world's most famous cricket
   club. Know more about their GIN connection.
 ---

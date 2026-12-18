@@ -8,9 +8,9 @@ image: /assets/img/uploads/the-sardas-of-darjeeling-the-vahdam-story.jpg
 optimized_image: /assets/img/uploads/the-sardas-of-darjeeling-the-vahdam-story.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - Marwadi
   - Commodities
+  - Bengal
+  - Post-1991
 author: sidart
 paginate: false
 ---

@@ -8,7 +8,9 @@ image: /assets/img/uploads/why-lululemon-has-three-ls.jpg
 optimized_image: /assets/img/uploads/why-lululemon-has-three-ls.jpg
 category: brands
 tags:
-  - BrandsHistory
+  - FMCG
+  - Global
+  - Post-1991
 author: sidart
 paginate: false
 ---

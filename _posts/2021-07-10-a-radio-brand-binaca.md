@@ -5,7 +5,9 @@ layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625908694/bina1_gsypvm.jpg
 category: brands
 tags:
-- DesiBrand
+  - Publishing & Media
+  - Global
+  - License Raj
 subtitle: Binaca got changed to Cibaca, but still lost.
 description: In the 1970s, Hindi music lovers would tune in every week to listen to
   Binaca Geetmala, a popular countdown show of Hindi film songs.

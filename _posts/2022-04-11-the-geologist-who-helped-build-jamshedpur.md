@@ -6,11 +6,11 @@ subtitle: Pramatha Nath Bose found the ore that drew Tata east. Two rivers, a ra
 description: Pramatha Nath Bose found the ore that drew Tata east. Two rivers, a railway and a series of disputed land deals determined where the steelworks would rise.
 image: /assets/img/uploads/the-geologist-who-helped-build-jamshedpur.jpg
 optimized_image: /assets/img/uploads/the-geologist-who-helped-build-jamshedpur.jpg
-category: madeinindia
+category: clusters
 tags:
-  - OriginStories
-  - Commodities
-  - IndianBusinessHistory
+  - Heavy Engineering
+  - Bengal
+  - Pre-1947
 author: sidart
 paginate: false
 ---

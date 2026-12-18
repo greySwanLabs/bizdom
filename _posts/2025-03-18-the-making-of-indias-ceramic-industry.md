@@ -1,7 +1,7 @@
 ---
 title: The Making of India's Ceramic Industry
 author: sidart
-category: madeinindia
+category: clusters
 date: 2025-03-18 09:00:00
 layout: post
 subtitle: The story of Morbi, the Somany family and how Indian companies built a market for branded tiles.
@@ -9,8 +9,9 @@ image: /assets/img/uploads/making-of-indias-ceramic-industry.jpg
 optimized_image: /assets/img/uploads/making-of-indias-ceramic-industry.jpg
 description: How a roofing-tile factory in Morbi grew into the world's second-largest ceramic tile industry — tracing Somany Ceramics, Cera Sanitaryware, Kajaria, and the economics that now tie Morbi to global gas prices and housing markets.
 tags:
-  - IndianBusinessHistory
-  - Capitalmarket
+  - Heavy Engineering
+  - Gujarat
+  - Post-1991
 ---
 
 In 1926, a businessman from Maharashtra, Parshuram Kanpule, moved to the princely state of Morbi in Gujarat and established a factory for manufacturing roofing tiles. Over the years, his business, Parshuram Potteries, diversified into stoneware pipes, sanitaryware, glazed tiles and refractories.

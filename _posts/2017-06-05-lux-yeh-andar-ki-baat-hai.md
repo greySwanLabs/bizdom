@@ -9,8 +9,9 @@ image: /assets/img/uploads/lux-innerwear.jpg
 optimized_image: /assets/img/uploads/lux-innerwear.jpg
 description: The story of Lux Industries — Girdharilal Todi's Biswanath Hosiery Mills, B.R. Chopra's offhand line 'Yeh toh andar ki baat hai', the 1992 Sunny Deol commercial, and how innerwear went national on satellite TV.
 tags:
-  - DesiBrand
-  - Television
+  - Publishing & Media
+  - Bengal
+  - Post-1991
 ---
 
 In 1957, Girdharilal Todi established Biswanath Hosiery Mills in Calcutta to manufacture innerwear. In its early years, much of the production was outsourced. The Todis would procure yarn and get workers to manufacture vests and briefs according to their specifications. Over the years, the family brought more of the manufacturing process under its own control.

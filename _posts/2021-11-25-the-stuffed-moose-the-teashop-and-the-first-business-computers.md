@@ -6,9 +6,11 @@ subtitle: "From a converted stable in Connecticut to a London bakery's payroll â
 description: "From a converted stable in Connecticut to a London bakery's payroll â€” how the first computers found their first business jobs."
 image: /assets/img/uploads/the-stuffed-moose-the-teashop-and-the-first-business-computers.jpg
 optimized_image: /assets/img/uploads/the-stuffed-moose-the-teashop-and-the-first-business-computers.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Technology
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

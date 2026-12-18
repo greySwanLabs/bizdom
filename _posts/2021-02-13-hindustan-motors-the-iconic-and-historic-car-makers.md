@@ -10,9 +10,9 @@ description: How India's pioneering automobile manufacturing company, that becom
   the most enduring icon of the Licence Raj, is now a part of our history?
 category: brands
 tags:
-- BusinessHouses
-- DesiBrand
-- BrandsHistory
+  - Auto & Mobility
+  - Bengal
+  - License Raj
 ---
 
 ## The Birlas

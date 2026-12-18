@@ -6,9 +6,11 @@ subtitle: John Law persuaded France to pay its bills with paper. Then he used th
 description: John Law persuaded France to pay its bills with paper. Then he used the same paper to support the price of its most sought-after shares.
 image: /assets/img/uploads/the-gambler-who-became-frances-banker.jpg
 optimized_image: /assets/img/uploads/the-gambler-who-became-frances-banker.jpg
-category: economy
+category: markets
 tags:
-  - OriginStories
+  - Finance & Markets
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

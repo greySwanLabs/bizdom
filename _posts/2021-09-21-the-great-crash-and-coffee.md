@@ -1,7 +1,7 @@
 ---
 title: The Great Crash and Coffee
 author: sidart
-category: commodities
+category: markets
 date: 2021-09-21 09:00:00
 layout: post
 subtitle: Black Tuesday, Brazil's mountains of unsold beans, a Swiss chemist who refused to give up — and how the Great Depression brewed Nescafé.
@@ -9,8 +9,9 @@ image: /assets/img/uploads/great-crash-and-coffee.jpg
 optimized_image: /assets/img/uploads/great-crash-and-coffee.jpg
 description: How the Wall Street Crash of 1929 left Brazil with warehouses of unsold coffee, prompting a bank to ask Nestlé for a soluble coffee cube — and how Max Morgenthaler's persistence produced Nescafé in 1938.
 tags:
-  - Commodities
-  - History
+  - Food & Beverage
+  - Global
+  - Pre-1947
 ---
 
 After the horrors of the First World War, a period of economic prosperity and growing consumer demand followed in America. The Roaring Twenties came to an abrupt end in October 1929. On 29 October, a day that came to be known as Black Tuesday, the Dow Jones Industrial Average fell by nearly 12%, deepening an economic downturn that would become the Great Depression.

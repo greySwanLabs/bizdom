@@ -1,7 +1,7 @@
 ---
 title: Salman Khan and Campa Cola
 author: sidart
-category: culture
+category: brands
 date: 2022-03-04 09:00:00
 layout: post
 subtitle: Before Maine Pyar Kiya, there was an underwater swim at Sea Rock Hotel — how a pool trick won Salman Khan his first-ever advertising assignment for Campa Cola.
@@ -9,8 +9,9 @@ image: /assets/img/uploads/salman-khan-and-campa-cola.jpg
 optimized_image: /assets/img/uploads/salman-khan-and-campa-cola.jpg
 description: The story of Salman Khan's first camera appearance — a 1983 underwater Campa Cola commercial shot in the Andaman Islands by Kailash Surendranath, featuring Ayesha Shroff and India's first underwater ad rig.
 tags:
-  - Television
-  - Bollywood
+  - Food & Beverage
+  - Bombay
+  - License Raj
 ---
 
 Long before Sooraj Barjatya cast him in *Maine Pyar Kiya* (1989), Salman Khan faced the camera for an advertisement for Campa Cola.

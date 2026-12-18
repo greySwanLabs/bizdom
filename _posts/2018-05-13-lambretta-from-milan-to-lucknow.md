@@ -6,10 +6,11 @@ subtitle: "The story of India's early scooters, Vijai Super, Allwyn Pushpak and 
 description: "The story of India's early scooters, Vijai Super, Allwyn Pushpak and an Italian factory that found a second home in Uttar Pradesh."
 image: "/assets/img/uploads/lambretta-from-milan-to-lucknow.jpg"
 optimized_image: "/assets/img/uploads/lambretta-from-milan-to-lucknow.jpg"
-category: madeinindia
+category: clusters
 tags:
-  - BrandsHistory
-  - Auto
+  - Auto & Mobility
+  - North India
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -6,9 +6,10 @@ subtitle: "In 1905, Shinobu Ishihara graduated from Tokyo Imperial University, w
 description: "In 1905, Shinobu Ishihara graduated from Tokyo Imperial University, where he had studied medicine on a military scholarship."
 image: /assets/img/uploads/shinobu-ishihara-and-the-colour-blindness-test.jpg
 optimized_image: /assets/img/uploads/shinobu-ishihara-and-the-colour-blindness-test.jpg
-category: curiosity
+category: tech
 tags:
-  - OriginStories
+  - Publishing & Media
+  - Pre-1947
 author: sidart
 paginate: false
 ---

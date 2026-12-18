@@ -6,10 +6,11 @@ subtitle: "How two trading families from Ratangarh acquired control over some of
 description: "How two trading families from Ratangarh acquired control over some of eastern India's largest industrial enterprises."
 image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire.jpg
 optimized_image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire.jpg
-category: business-houses
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Calcutta
+  - Commodities
+  - Bengal
+  - License Raj
 author: sidart
 paginate: false
 ---

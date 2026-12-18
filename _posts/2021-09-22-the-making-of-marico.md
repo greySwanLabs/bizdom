@@ -5,15 +5,16 @@ layout: post
 date: '2021-09-22 21:56:58'
 image: https://pbs.twimg.com/media/E_5Ge9oVQAYAIOr?format=jpg&name=large
 optimized_image: https://pbs.twimg.com/media/E_5Ge9oVQAYAIOr?format=jpg&name=large
-tags:
-- BrandsHistory
-- DesiBrand
-- Bombay
 subtitle: How Harsh Mariwala built one of India's largest packaged consumer product
   company.
 description: Mariwala were once just an oils traders. Today, one of their offshoot
   (Marico) is an FMCG giant.
 category: brands
+category: brands
+tags:
+  - Commodities
+  - Bombay
+  - License Raj
 ---
 
 ## Origin

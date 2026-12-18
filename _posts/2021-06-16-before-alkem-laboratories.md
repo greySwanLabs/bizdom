@@ -8,8 +8,9 @@ image: /assets/img/uploads/before-alkem.jpg
 optimized_image: /assets/img/uploads/before-alkem.jpg
 description: How Samprada Singh went from selling umbrellas in drought-hit Bihar to opening a medical store on Patna's Ashok Rajpath — and, with his brother, built Alkem Laboratories, whose Taxim became India's first ₹100-crore anti-infective brand.
 tags:
-  - Pharma
-  - Personality
+  - Pharma & Healthcare
+  - Bombay
+  - License Raj
 ---
 
 Samprada Singh was the first graduate of his village, Okri, in the Jehanabad district of Bihar. He wanted to become a doctor but ended up studying commerce at Gaya College, graduating in 1950. He initially took to his family's occupation of agriculture, but successive droughts in Bihar forced him to look for alternative sources of income. Among his early commercial ventures was selling umbrellas.

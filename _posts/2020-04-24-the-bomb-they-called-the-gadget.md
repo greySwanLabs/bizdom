@@ -6,10 +6,10 @@ subtitle: "Why the first nuclear device had a name meant to hide what it was, an
 description: "Why the first nuclear device had a name meant to hide what it was, and how long the secrecy lasted after the desert lit up."
 image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 optimized_image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
-category: curiosity
+category: tech
 tags:
-  - OriginStories
-  - Trivia
+  - Publishing & Media
+  - Pre-1947
 author: sidart
 paginate: false
 ---

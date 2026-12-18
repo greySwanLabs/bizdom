@@ -6,9 +6,10 @@ subtitle: "How artificial general intelligence got its name, and how a translati
 description: "How artificial general intelligence got its name, and how a translation experiment gave researchers a new way to pursue it."
 image: /assets/img/uploads/attention-is-all-you-need.jpg
 optimized_image: /assets/img/uploads/attention-is-all-you-need.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Technology
+  - Post-1991
 author: sidart
 paginate: false
 ---

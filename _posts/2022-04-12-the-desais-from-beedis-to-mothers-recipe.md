@@ -8,8 +8,9 @@ image: /assets/img/uploads/the-desais-from-beedis-to-mothers-recipe.jpg
 optimized_image: /assets/img/uploads/the-desais-from-beedis-to-mothers-recipe.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
+  - Commodities
+  - Bombay
+  - Post-1991
 author: sidart
 paginate: false
 ---

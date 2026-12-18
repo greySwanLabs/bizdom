@@ -6,9 +6,10 @@ subtitle: "Given the prohibition on drinking intoxicants in Islam, it is curious
 description: "Given the prohibition on drinking intoxicants in Islam, it is curious that the English word alcohol should have come from Arabic."
 image: /assets/img/uploads/alcohol-from-cosmetics-to-chemistry.jpg
 optimized_image: /assets/img/uploads/alcohol-from-cosmetics-to-chemistry.jpg
-category: curiosity
+category: tech
 tags:
-  - WordOrigin
+  - Food & Beverage
+  - Pre-1947
 author: sidart
 paginate: false
 ---

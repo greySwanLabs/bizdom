@@ -8,12 +8,12 @@ description: How a farmer’s son once became India’s fourth-largest industria
   The Man whose Clan are today's Biggest Maker of Steel In India.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1618507538/JindalSteel_mgreol.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1618507538/JindalSteel_mgreol.png
-category: personality
-author: sidart
+category: founders
 tags:
-- IndianBusinessHistory
-- Commodities
-- Capitalmarket
+  - Heavy Engineering
+  - Gujarat
+  - License Raj
+author: sidart
 ---
 
 Om Prakash Jindal was born on August 7, 1930, in Nalwa village of Hisar district in Haryana. 

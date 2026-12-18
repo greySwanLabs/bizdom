@@ -6,10 +6,11 @@ subtitle: "The medieval wine cask that was a real unit of measurement, the ship 
 description: "The medieval wine cask that was a real unit of measurement, the ship tonnage it gave us, and the slang it probably didn't."
 image: /assets/img/uploads/how-much-is-a-buttload.jpg
 optimized_image: /assets/img/uploads/how-much-is-a-buttload.jpg
-category: curiosity
+category: brands
 tags:
-  - OriginStories
-  - Trivia
+  - Food & Beverage
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

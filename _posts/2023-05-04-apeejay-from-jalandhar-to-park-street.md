@@ -6,10 +6,11 @@ subtitle: "How a 20-year-old's steel unit in Jalandhar became the APJ group — 
 description: "The story of the Apeejay Group: founded by Pyare Lal in Jalandhar in 1910, named after the initials APJ, and shaped by the four Paul brothers — Stya, Jit, Swraj and Surrendra."
 image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
 optimized_image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
-category: business-houses
+category: founders
 tags:
-  - BusinessHouses
-  - IndianBusinessHistory
+  - Food & Beverage
+  - Punjab
+  - License Raj
 author: sidart
 ---
 

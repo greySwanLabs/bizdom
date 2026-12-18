@@ -8,7 +8,9 @@ image: /assets/img/uploads/levi-strauss-and-the-birth-of-blue-jeans.jpg
 optimized_image: /assets/img/uploads/levi-strauss-and-the-birth-of-blue-jeans.jpg
 category: brands
 tags:
-  - BrandsHistory
+  - Textiles
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

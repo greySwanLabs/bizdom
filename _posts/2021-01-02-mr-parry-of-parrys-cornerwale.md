@@ -7,11 +7,11 @@ description: One Man much heritage-From Sugar business (Parry's Coffee Bite) to 
   amazing business Group.
 image: https://pbs.twimg.com/media/Eqtgy5lUcAYGNYf?format=jpg&name=large
 optimized_image: https://pbs.twimg.com/media/Eqtgy5lUcAYGNYf?format=jpg&name=large
+category: founders
 tags:
-- BusinessHouses
-- IndianBusinessHistory
-- Sugar
-category: business-houses
+  - Commodities
+  - Madras
+  - Pre-1947
 date: '2021-01-02 20:08:17'
 subtitle: Thomas Parry goes the honour of founding the first industrial factory (on
   record) in Madras.

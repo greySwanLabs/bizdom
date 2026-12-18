@@ -8,7 +8,9 @@ image: /assets/img/uploads/the-birth-of-maserati.jpg
 optimized_image: /assets/img/uploads/the-birth-of-maserati.jpg
 category: brands
 tags:
-  - BrandsHistory
+  - Auto & Mobility
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

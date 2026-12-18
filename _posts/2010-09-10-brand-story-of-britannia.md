@@ -7,8 +7,9 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britanni
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britannia_pqrudx.png
 category: brands
 tags:
-- IndianBusinessHistory
-- DesiBrand
+  - Food & Beverage
+  - Bengal
+  - License Raj
 author: sidart
 description: Britannia biscuits have a rich heritage of over a century.
 ---

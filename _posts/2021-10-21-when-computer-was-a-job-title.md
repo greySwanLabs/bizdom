@@ -6,9 +6,11 @@ subtitle: "The roomful of women at Los Alamos who did arithmetic desk by desk, a
 description: "The roomful of women at Los Alamos who did arithmetic desk by desk, and how their job title came to name the machine that replaced them."
 image: /assets/img/uploads/when-computer-was-a-job-title.jpg
 optimized_image: /assets/img/uploads/when-computer-was-a-job-title.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Technology
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -1,7 +1,7 @@
 ---
 title: Come September
 author: sidart
-category: curiosity
+category: brands
 date: 2021-09-03 09:00:00
 layout: post
 subtitle: How a Bobby Darin–Sandra Dee Hollywood romance sent a villa, a tune, and a plot travelling from Italy to Kashmir Ki Kali, Anbe Vaa, and Emotional Atyachar.
@@ -9,8 +9,9 @@ image: /assets/img/uploads/come-september.jpg
 optimized_image: /assets/img/uploads/come-september.jpg
 description: The journey of the 1961 film Come September — from Rock Hudson's Italian villa to Shammi Kapoor's Kashmir Ki Kali, MGR's Anbe Vaa, and a tune that kept resurfacing in Hindi film music for four decades.
 tags:
-  - Bollywood
-  - Trivia
+  - Publishing & Media
+  - Global
+  - License Raj
 ---
 
 In 1962, the American singer Bobby Darin, already popular for his numbers *Mack the Knife* and *Beyond the Sea*, won a Golden Globe for his performance in *Come September* (1961). During the shooting of the film in Italy, Darin fell in love with his co-star Sandra Dee, and the two got married even before the film was released.

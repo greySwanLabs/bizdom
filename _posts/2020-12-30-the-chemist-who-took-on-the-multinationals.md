@@ -1,7 +1,7 @@
 ---
 title: The Chemist Who Took on the Multinationals
 author: sidart
-category: personality
+category: founders
 date: 2020-12-30 09:00:00
 layout: post
 subtitle: The story of Keki Gharda, a man who wanted to become a professor but ended up building one of India's leading chemical companies.
@@ -9,8 +9,9 @@ image: /assets/img/uploads/chemist-gharda.jpg
 optimized_image: /assets/img/uploads/chemist-gharda.jpg
 description: How Keki Gharda went from a rented shed in Vakola making 'Gharda Blue' dye to becoming the world's second-largest producer of isoproturon — with Dow itself buying his chlorpyrifos.
 tags:
-  - Personality
-  - agriculture
+  - Heavy Engineering
+  - Bombay
+  - Post-1991
 ---
 
 Sometime in the early 1980s, the Monopolies and Restrictive Trade Practices (MRTP) Commission was conducting a hearing on the grant of a manufacturing licence to a multinational company for isoproturon, a herbicide used primarily in wheat cultivation. A few Indian chemical manufacturers had opposed the application, fearing that they would find it difficult to compete with the multinational.

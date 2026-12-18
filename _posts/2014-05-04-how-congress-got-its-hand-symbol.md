@@ -1,15 +1,15 @@
 ---
 title: How Congress got its hand symbol
 author: sidart
-category: curiosity
+category: brands
 date: 2014-05-04 09:00:00
 layout: post
 image: /assets/img/uploads/congress-hand-symbol.jpg
 optimized_image: /assets/img/uploads/congress-hand-symbol.jpg
 description: From yoked bullocks in 1951 to the cow and calf of 1969 — how a garbled trunk call in which Indira Gandhi confused 'haath' with 'haathi' gave Congress its open-palm symbol in 1978.
 tags:
-  - Polity
-  - Trivia
+  - Auto & Mobility
+  - License Raj
 ---
 
 During India's first general elections in 1951–52, the election symbol of the Indian National Congress was a pair of yoked bullocks. With the country's literacy rate at around 18 per cent, the Election Commission had decided to allot political parties symbols drawn from everyday Indian life, which voters could easily recognise.

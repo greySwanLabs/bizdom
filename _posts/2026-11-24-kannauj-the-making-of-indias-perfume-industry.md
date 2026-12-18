@@ -6,9 +6,11 @@ subtitle: "The story of India's attar merchants, the sandalwood economy, family-
 description: "The story of India's attar merchants, the sandalwood economy, family-owned perfumeries and an industry finding new customers."
 image: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry.jpg
 optimized_image: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry.jpg
-category: madeinindia
+category: clusters
 tags:
-  - Trivia
+  - FMCG
+  - North India
+  - License Raj
 author: sidart
 paginate: false
 ---

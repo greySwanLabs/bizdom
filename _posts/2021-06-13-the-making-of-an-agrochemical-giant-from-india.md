@@ -9,10 +9,11 @@ description: The Shroffs, another story of how "Success stories start with failu
   giant from India.
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623603921/UPL_b6hnhv.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623603921/UPL_b6hnhv.png
-category: madeinindia
+category: clusters
 tags:
-- agriculture
-- capitalmarket
+  - Heavy Engineering
+  - Global
+  - License Raj
 ---
 
 ## Shroffs & Swadeshi movement

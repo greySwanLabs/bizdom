@@ -8,7 +8,8 @@ image: /assets/img/uploads/parle-the-great-indian-fizz.jpg
 optimized_image: /assets/img/uploads/parle-the-great-indian-fizz.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Food & Beverage
+  - License Raj
 author: sidart
 ---
 

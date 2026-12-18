@@ -6,9 +6,11 @@ subtitle: "How Ardeshir Godrej went from failed surgical instruments to safes th
 description: "How Ardeshir Godrej went from failed surgical instruments to safes that held a king's valuables and steel boxes for India's first election."
 image: /assets/img/uploads/the-godrej-brothers-from-locks-to-ballot-boxes.jpg
 optimized_image: /assets/img/uploads/the-godrej-brothers-from-locks-to-ballot-boxes.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
+  - FMCG
+  - Bombay
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -1,6 +1,6 @@
 ---
-title: Markets
+title: "Markets & Institutions"
 layout: category
 slug: markets
-description: Stock markets, investing, market bubbles, corporate battles and the great scams of Indian finance.
+description: "Banks, exchanges, managing agencies, tariffs and crises — the machinery that moved Indian money for two centuries."
 ---

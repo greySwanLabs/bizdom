@@ -6,9 +6,11 @@ subtitle: Why the Swedish Academy cited the photoelectric effect, and how a leaf
 description: Why the Swedish Academy cited the photoelectric effect, and how a leaf puts the same packets of light to work.
 image: /assets/img/uploads/einsteins-nobel-prize-and-the-physics-of-a-leaf.jpg
 optimized_image: /assets/img/uploads/einsteins-nobel-prize-and-the-physics-of-a-leaf.jpg
-category: curiosity
+category: tech
 tags:
-  - Trivia
+  - FMCG
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

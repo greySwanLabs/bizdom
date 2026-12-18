@@ -6,9 +6,11 @@ subtitle: 'Brand Profile: ENO'
 image: https://pbs.twimg.com/media/EvadvRhVIAIo2ED?format=jpg&name=medium
 optimized_image: https://pbs.twimg.com/media/EvadvRhVIAIo2ED?format=jpg&name=medium
 category: brands
-author: sidart
 tags:
-- BrandsHistory
+  - Heavy Engineering
+  - Global
+  - Pre-1947
+author: sidart
 description: The brand ENO began in the 19th century in the port city of Newcastle,
   England, when young pharmacist James Crossley Eno wanted to solve digestive problems.
 ---

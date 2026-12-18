@@ -8,7 +8,9 @@ image: /assets/img/uploads/red-bull-the-thai-origins-of-an-austrian-brand.jpg
 optimized_image: /assets/img/uploads/red-bull-the-thai-origins-of-an-austrian-brand.jpg
 category: brands
 tags:
-  - BrandsHistory
+  - Pharma & Healthcare
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

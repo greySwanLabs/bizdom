@@ -6,10 +6,11 @@ subtitle: "From the Tsar's vodka monopoly and Lincoln's whiskey tax to the Royal
 description: "The curious economics of alcohol and warfare: Russia's 1914 vodka prohibition, France's wine ration, America's wartime whiskey distilleries, Japan's fortified sake and the Royal Navy's Black Tot Day."
 image: /assets/img/uploads/alcohol-and-the-business-of-war.jpg
 optimized_image: /assets/img/uploads/alcohol-and-the-business-of-war.jpg
-category: curiosity
+category: brands
 tags:
-  - Trivia
-  - History
+  - Food & Beverage
+  - Global
+  - Pre-1947
 author: sidart
 ---
 

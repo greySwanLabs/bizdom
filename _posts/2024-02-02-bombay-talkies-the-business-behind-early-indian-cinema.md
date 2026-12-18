@@ -6,9 +6,11 @@ subtitle: "How Himanshu Rai and Devika Rani built one of India's earliest profes
 description: "The story of Bombay Talkies Limited — from its 1934 share subscription and Malad studio to Franz Osten, Saraswati Devi, Ashok Kumar, Dilip Kumar and the Filmistan split."
 image: /assets/img/uploads/bombay-talkies-the-business-behind-early-indian-cinema.jpg
 optimized_image: /assets/img/uploads/bombay-talkies-the-business-behind-early-indian-cinema.jpg
-category: culture
+category: brands
 tags:
-  - Bollywood
+  - Publishing & Media
+  - Bombay
+  - Pre-1947
 author: sidart
 ---
 On 9 August 1934, an advertisement appeared in *The Times of India* and *Bombay Chronicle*, inviting investors to subscribe to the shares of Bombay Talkies Limited. With an authorised capital of Rs 25 lakh, it was among the earliest attempts to organise Indian filmmaking as a professionally managed corporate enterprise.

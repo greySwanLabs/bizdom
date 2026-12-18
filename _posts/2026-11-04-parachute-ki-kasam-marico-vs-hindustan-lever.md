@@ -8,7 +8,9 @@ image: /assets/img/uploads/parachute-ki-kasam-marico-vs-hindustan-lever.jpg
 optimized_image: /assets/img/uploads/parachute-ki-kasam-marico-vs-hindustan-lever.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
+  - FMCG
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

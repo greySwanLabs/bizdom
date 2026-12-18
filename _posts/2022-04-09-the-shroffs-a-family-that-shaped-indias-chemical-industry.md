@@ -6,10 +6,11 @@ subtitle: "The common ancestry of Excel Industries, UPL, Punjab Chemicals, Trans
 description: "The common ancestry of Excel Industries, UPL, Punjab Chemicals, Transpek and several other Indian chemical enterprises."
 image: /assets/img/uploads/the-shroffs-a-family-that-shaped-indias-chemical-industry.jpg
 optimized_image: /assets/img/uploads/the-shroffs-a-family-that-shaped-indias-chemical-industry.jpg
-category: madeinindia
+category: clusters
 tags:
-  - Capitalmarket
-  - agriculture
+  - Pharma & Healthcare
+  - Punjab
+  - License Raj
 author: sidart
 paginate: false
 ---

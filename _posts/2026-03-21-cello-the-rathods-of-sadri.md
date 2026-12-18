@@ -6,10 +6,11 @@ subtitle: "The story of a Rajasthan-origin business family, the making of India'
 description: "From Ghisulal Rathod's Goregaon bangle factory to Cello casseroles, the BIC sale and buyback of Cello Pens, and the Rs 1,900 crore Cello World IPO."
 image: /assets/img/uploads/cello-the-rathods-of-sadri.jpg
 optimized_image: /assets/img/uploads/cello-the-rathods-of-sadri.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
+  - Heavy Engineering
+  - Global
+  - Post-1991
 author: sidart
 ---
 *The story of a Rajasthan-origin business family, the making of India's plastic houseware industry and a pen brand that returned to its original owners after a decade.*

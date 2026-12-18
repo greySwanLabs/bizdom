@@ -6,9 +6,11 @@ subtitle: "A Frenchman, a wooden almirah at Allahabad station and a stowaway in 
 description: "The history of A.H. Wheeler and Higginbotham's: from Emile Moreau's book almirah at Allahabad station and Kipling's Indian Railway Library, to the Mount Road institution that published Anglo-Indian cookery."
 image: /assets/img/uploads/wheeler-higginbotham-railway-booksellers.jpg
 optimized_image: /assets/img/uploads/wheeler-higginbotham-railway-booksellers.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Publishing & Media
+  - India
+  - Pre-1947
 author: sidart
 ---
 

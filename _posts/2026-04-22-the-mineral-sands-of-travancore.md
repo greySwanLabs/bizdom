@@ -6,11 +6,11 @@ subtitle: "How a consignment of coconut fibre led to the discovery of mineral de
 description: "How a consignment of coconut fibre led to the discovery of mineral deposits that would become central to India's atomic energy programme."
 image: "/assets/img/uploads/the-mineral-sands-of-travancore.jpg"
 optimized_image: "/assets/img/uploads/the-mineral-sands-of-travancore.jpg"
-category: madeinindia
+category: clusters
 tags:
-  - OriginStories
-  - IndianBusinessHistory
   - Commodities
+  - Kerala
+  - License Raj
 author: sidart
 paginate: false
 ---

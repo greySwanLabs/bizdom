@@ -5,10 +5,11 @@ layout: post
 date: '2021-06-18 00:00:40'
 subtitle: On a monsoon day, 15 years before Goa was free.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623953286/Goa_History_e1urdh.jpg
-category: culture
+category: brands
 tags:
-- Personality
-- Polity
+  - Commodities
+  - Global
+  - Pre-1947
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623953286/Goa_History_e1urdh.jpg
 description: When a Goan physician called his friend in his home, it sowed an ember
   of HOPE among the people. And, how the narration of the related events on a cinema

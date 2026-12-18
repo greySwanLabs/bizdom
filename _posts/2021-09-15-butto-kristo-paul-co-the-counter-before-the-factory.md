@@ -6,12 +6,11 @@ subtitle: "How a Bengali spice merchant built one of colonial India's largest ph
 description: "From a spice shop in Natunbazar to Edward's Tonic and B.K. Paul Avenue — the story of Butto Krishna Paul's medicine business and its role in the rise of Bengal Chemical."
 image: /assets/img/uploads/butto-kristo-paul-co-the-counter-before-the-factory.jpg
 optimized_image: /assets/img/uploads/butto-kristo-paul-co-the-counter-before-the-factory.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Pharma
-  - Personality
-  - Calcutta
+  - Pharma & Healthcare
+  - Bengal
+  - Pre-1947
 author: sidart
 ---
 *How a Bengali spice merchant built one of colonial India's largest pharmaceutical businesses and helped Prafulla Chandra Ray establish a market for Indian-made medicines.*

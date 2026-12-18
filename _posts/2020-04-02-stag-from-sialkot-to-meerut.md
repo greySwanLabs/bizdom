@@ -9,7 +9,9 @@ image: /assets/img/uploads/stag-sports.jpg
 optimized_image: /assets/img/uploads/stag-sports.jpg
 description: How Lala Arjan Das Kohli's 1922 Sialkot sports goods business became Stag — a family journey through Partition, the 1981 brand named for an animal's agility, and table tennis exports to 152 countries.
 tags:
-  - DesiBrand
+  - Commodities
+  - East Africa
+  - License Raj
 ---
 
 In 1922, Lala Arjan Das Kohli established a sports goods manufacturing business called International Sports in Sialkot, a town already known for its sporting goods industry. The firm initially manufactured footballs, rubber bladders and gut strings used in badminton racquets. Following Partition, the family migrated to India and established a manufacturing facility in Meerut in 1950.

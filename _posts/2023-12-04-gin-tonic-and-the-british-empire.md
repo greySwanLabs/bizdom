@@ -6,10 +6,11 @@ subtitle: For a period in British India, one could purchase an antimalarial medi
 description: For a period in British India, one could purchase an antimalarial medicine at the village post office.
 image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 optimized_image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
-category: culture
+category: brands
 tags:
-  - IndianBusinessHistory
-  - Bombay
+  - Pharma & Healthcare
+  - Bengal
+  - Pre-1947
 author: sidart
 paginate: false
 ---

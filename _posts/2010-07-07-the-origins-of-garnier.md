@@ -8,7 +8,9 @@ image: /assets/img/uploads/origins-of-garnier.jpg
 optimized_image: /assets/img/uploads/origins-of-garnier.jpg
 description: In 1904, Alfred Amour Garnier launched a plant-extract hair lotion in France — a century later, Laboratoires Garnier had grown into a global hair-colouring, skincare and sun-care business under L'Oréal.
 tags:
-  - BrandsHistory
+  - Publishing & Media
+  - Global
+  - License Raj
 ---
 
 In 1904, when washing one's hair with ordinary soap was still a common practice, Alfred Amour Garnier developed a hair lotion using plant extracts. Marketed in France under the name *Lotion Garnier*, the product laid the foundation of Laboratoires Garnier.

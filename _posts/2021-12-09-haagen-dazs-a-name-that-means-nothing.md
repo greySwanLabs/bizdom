@@ -8,7 +8,9 @@ image: /assets/img/uploads/haagen-dazs-a-name-that-means-nothing.jpg
 optimized_image: /assets/img/uploads/haagen-dazs-a-name-that-means-nothing.jpg
 category: brands
 tags:
-  - BrandsHistory
+  - Food & Beverage
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

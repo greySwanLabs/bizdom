@@ -1,7 +1,11 @@
 ---
 title: Before Essar became Essar
 author: sidart
-category: business-houses
+category: founders
+tags:
+  - Heavy Engineering
+  - Bombay
+  - License Raj
 date: '2020-08-18 09:00:00'
 layout: post
 image: /assets/img/uploads/essar-ledgers.jpg
@@ -11,9 +15,6 @@ description: "The Ruias started at a gaddhi in Zaveri Bazaar, built marine
   construction berths at Madras Port, and named their company after themselves:
   S for Shashi, R for Ravi. Fifty years later, Essar's steel was owned by the
   Japanese and its refinery by the Russians."
-tags:
-- IndianBusinessHistory
-- BusinessHouses
 ---
 
 Long before the Ruias became known for their investments in steel, oil and telecommunications, the family belonged to a community of traders from the Shekhawati region of Rajasthan. Like several other Marwari business families of that generation, the Ruias had established themselves in Bombay, where indigenous bankers and commodity merchants operated through a network of family firms.

@@ -6,10 +6,11 @@ subtitle: "How a group of Indian-American entrepreneurs built a business around 
 description: "From Radio Ceylon's Binaca Geetmala to Hungama, Bollywood on Demand, Saavn's streaming service and the $1 billion JioSaavn merger."
 image: /assets/img/uploads/before-jiosaavn-there-was-bodvod.jpg
 optimized_image: /assets/img/uploads/before-jiosaavn-there-was-bodvod.jpg
-category: startups
+category: tech
 tags:
-  - Startups
-  - Bollywood
+  - Publishing & Media
+  - Bombay
+  - Post-1991
 author: sidart
 ---
 *How a group of Indian-American entrepreneurs built a business around Bollywood movies on American cable television, which eventually became JioSaavn.*

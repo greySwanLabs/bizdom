@@ -1,0 +1,60 @@
+# Curated homepage reading collections (see /collections/)
+- slug: architecture-of-indian-capitalism
+  title: "The Architecture of Indian Capitalism"
+  hook: "Managing agencies, oil shocks, stock exchanges and the institutions that quietly financed two centuries of Indian business."
+  stories:
+    - the-business-of-managing-other-peoples-businesses
+    - the-price-of-a-barrel-indias-history-of-oil-shocks
+    - the-story-of-bombay-stock-exchange
+    - the-industrial-children-of-indias-nuclear-programme
+    - when-india-pledged-its-gold
+
+- slug: clusters-that-built-india
+  title: "Clusters That Built India"
+  hook: "Small towns with world-class trades — perfume, textbooks, machine tools, locks and sporting goods."
+  stories:
+    - kannauj-the-making-of-indias-perfume-industry
+    - s-chand-and-the-textbook-publishers-of-delhi
+    - royal-enfield-the-men-from-kallidaikurichi-part-1
+    - rajkot-the-making-of-an-engineering-town
+    - aligarh-the-making-of-indias-lock-industry
+
+- slug: david-vs-goliath
+  title: "David vs Goliath"
+  hook: "The challenger brands and family firms that took on the giants — and changed Indian marketing forever."
+  stories:
+    - parachute-ki-kasam-marico-vs-hindustan-lever
+    - the-making-of-nirma
+    - when-rin-became-its-own-competitor
+    - the-sardas-of-darjeeling-the-vahdam-story
+    - salman-khan-and-campa-cola
+
+- slug: merchants-and-trade-routes
+  title: "Merchants & Trade Routes"
+  hook: "Gujarati dhows, Chettiar bankers and Marwari firms — the networks that moved goods and credit across the Indian Ocean."
+  stories:
+    - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
+    - the-chettiars-bankers-across-the-bay-of-bengal
+    - how-the-marwaris-came-to-calcutta
+    - before-essar-became-essar
+    - tarachand-ghanshyamdas-the-great-marwari-firm
+
+- slug: business-of-print-and-ideas
+  title: "The Business of Print & Ideas"
+  hook: "Publishers, booksellers and newspaper men — how reading became an industry in India."
+  stories:
+    - the-making-of-delhi-press
+    - nawal-kishore-empire-of-books
+    - wheeler-higginbotham-railway-booksellers
+    - the-parsis-and-the-making-of-bombays-newspaper-industry
+    - ram-advani-the-bookseller-of-hazratganj
+
+- slug: origin-stories-and-naming
+  title: "Origin Stories & Naming"
+  hook: "Where names, inventions and everyday words got their start — from vanaspati to vacuum tubes."
+  stories:
+    - indian-brands-firangi-names
+    - before-edison-there-was-swan
+    - why-sneakers-are-called-sneakers
+    - how-dada-became-dalda
+    - the-motel-chain-that-sold-intel-its-name

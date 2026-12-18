@@ -6,9 +6,11 @@ subtitle: Edward Thorp used an IBM mainframe to work out when blackjack favoured
 description: Edward Thorp used an IBM mainframe to work out when blackjack favoured the player. On Wall Street, he used the same habit of testing the numbers to find securities that were mispriced.
 image: /assets/img/uploads/the-mathematician-who-beat-the-casino.jpg
 optimized_image: /assets/img/uploads/the-mathematician-who-beat-the-casino.jpg
-category: technology
+category: tech
 tags:
-  - Capitalmarket
+  - Finance & Markets
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -8,10 +8,11 @@ optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v162320634
 subtitle: Set in the 16th century, Mughal-e-Azam was a monumental film for its time.
 description: The film has exceptional production value and grand sets. But, this post
   is about the incident when it was to be released in Pakistan.
-category: culture
+category: brands
 tags:
-- Bollywood
-- BusinessHouses
+  - Publishing & Media
+  - Bombay
+  - License Raj
 ---
 
 ## Mistry’s

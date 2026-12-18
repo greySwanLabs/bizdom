@@ -1,7 +1,7 @@
 ---
 title: 'Murugappa: From Burma to Madras'
 author: sidart
-category: business-houses
+category: founders
 date: 2023-03-03 09:00:00
 layout: post
 subtitle: A Nattukottai Chettiar banking house in Moulmein, cycles and abrasives in Ambattur, and the 1981 acquisition that carried the family back to Thomas Parry's Dare House.
@@ -9,8 +9,9 @@ image: /assets/img/uploads/murugappa-dare-house.jpg
 optimized_image: /assets/img/uploads/murugappa-dare-house.jpg
 description: The story of the Murugappa Group — from money-lending in colonial Burma and wartime rebuilding to TI Cycles, Carborundum Universal, Cholamandalam, and the 1981 takeover of EID Parry.
 tags:
-  - BusinessHouses
-  - IndianBusinessHistory
+  - Commodities
+  - Madras
+  - License Raj
 ---
 
 At Chennai's bustling Parry's Corner stands Dare House, named after John William Dare, a business partner of Thomas Parry. The latter, a Welshman who arrived in Madras in 1788, laid the foundations of EID Parry, one of India's oldest surviving commercial enterprises (read my earlier post, [Mr. Parry of Parry's Cornerwale](https://www.thebizdom.in/mr-parry-of-parrys-cornerwale/)). Dare House now houses the headquarters of the Murugappa Group.

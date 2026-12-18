@@ -1,7 +1,7 @@
 ---
 title: The Origins of PEP
 author: sidart
-category: curiosity
+category: brands
 date: 2022-03-15 09:00:00
 layout: post
 subtitle: How a Nigerian general's looted billions, a Swiss banking investigation, and Ferdinand Marcos's forgotten accounts gave compliance departments their most watched abbreviation.
@@ -9,9 +9,9 @@ image: /assets/img/uploads/origins-of-pep.jpg
 optimized_image: /assets/img/uploads/origins-of-pep.jpg
 description: The history of the term 'politically exposed person' — from Sani Abacha's billions in Swiss banks and a 2000 regulatory investigation to the FATF's 2003 recommendations that made PEP screening a global compliance standard.
 tags:
-  - WordOrigin
-  - Finance
-  - Trivia
+  - Finance & Markets
+  - Global
+  - Post-1991
 ---
 
 In financial regulation, the term ‘politically exposed person’ (PEP) refers to someone who holds, or has previously held, a prominent public office.

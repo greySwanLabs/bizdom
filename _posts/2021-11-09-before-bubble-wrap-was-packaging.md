@@ -6,9 +6,11 @@ subtitle: "Wallpaper that failed, greenhouse insulation that flopped, and an IBM
 description: "Wallpaper that failed, greenhouse insulation that flopped, and an IBM salesman who found the product its real job."
 image: /assets/img/uploads/before-bubble-wrap-was-packaging.jpg
 optimized_image: /assets/img/uploads/before-bubble-wrap-was-packaging.jpg
-category: curiosity
+category: tech
 tags:
-  - WordOrigin
+  - Publishing & Media
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

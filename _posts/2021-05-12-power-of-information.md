@@ -6,9 +6,11 @@ subtitle: "The story of Waterloo, the Rothschild fortune and the origins of the 
 description: "The story of Waterloo, the Rothschild fortune and the origins of the business of selling financial information."
 image: /assets/img/uploads/power-of-information.jpg
 optimized_image: /assets/img/uploads/power-of-information.jpg
-category: economy
+category: markets
 tags:
-  - Capitalmarket
+  - Commodities
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -6,9 +6,11 @@ subtitle: "The English word calculate has its origins in the Latin verb calcular
 description: "The English word calculate has its origins in the Latin verb calculare, meaning to reckon or count."
 image: /assets/img/uploads/when-calculation-meant-counting-pebbles.jpg
 optimized_image: /assets/img/uploads/when-calculation-meant-counting-pebbles.jpg
-category: curiosity
+category: brands
 tags:
-  - WordOrigin
+  - Pharma & Healthcare
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

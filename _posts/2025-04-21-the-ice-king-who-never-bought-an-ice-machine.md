@@ -6,10 +6,11 @@ subtitle: "From Boston's frozen ponds to Calcutta's ice house, and the machines 
 description: "From Boston's frozen ponds to Calcutta's ice house, and the machines that ended Frederic Tudor's trade a decade after his death."
 image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
 optimized_image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
-category: personality
+category: founders
 tags:
-  - OriginStories
-  - Trivia
+  - Heavy Engineering
+  - Bengal
+  - Pre-1947
 author: sidart
 paginate: false
 ---

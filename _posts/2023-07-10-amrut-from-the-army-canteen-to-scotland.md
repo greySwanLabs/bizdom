@@ -6,10 +6,11 @@ subtitle: "How a Bangalore-based liquor manufacturer created a new category for 
 description: "How a Bangalore-based liquor manufacturer created a new category for Indian whisky."
 image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
 optimized_image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
+  - Food & Beverage
+  - Global
+  - Post-1991
 author: sidart
 paginate: false
 ---

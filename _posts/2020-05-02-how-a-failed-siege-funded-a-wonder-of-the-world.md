@@ -6,9 +6,10 @@ subtitle: "The Colossus of Rhodes was built from the proceeds of selling the sie
 description: "The Colossus of Rhodes was built from the proceeds of selling the siege equipment left behind by a retreating army."
 image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
 optimized_image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
-category: curiosity
+category: brands
 tags:
-  - Trivia
+  - FMCG
+  - Pre-1947
 author: sidart
 paginate: false
 ---

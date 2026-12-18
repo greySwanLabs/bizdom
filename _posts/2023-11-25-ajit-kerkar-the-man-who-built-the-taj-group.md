@@ -6,10 +6,11 @@ subtitle: "The making of India's largest hospitality chain, the Kerkar family's 
 description: "The making of India's largest hospitality chain, the Kerkar family's association with Cox & Kings, and the subsequent troubles of two independent business ventures."
 image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
 optimized_image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
-category: personality
+category: founders
 tags:
-  - Tata
-  - Hospitality
+  - Finance & Markets
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

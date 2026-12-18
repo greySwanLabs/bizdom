@@ -6,11 +6,11 @@ subtitle: "From Thacker's Indian Directory and Tata Press Yellow Pages to Justdi
 description: "From Thacker's Indian Directory and Tata Press Yellow Pages to Justdial and IndiaMART."
 image: "/assets/img/uploads/the-rise-of-indias-business-directories.jpg"
 optimized_image: "/assets/img/uploads/the-rise-of-indias-business-directories.jpg"
-category: technology
+category: tech
 tags:
-  - OriginStories
-  - Tata
-  - Capitalmarket
+  - Technology
+  - Global
+  - Post-1991
 author: sidart
 paginate: false
 ---

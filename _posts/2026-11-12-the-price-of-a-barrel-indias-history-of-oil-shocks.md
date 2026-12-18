@@ -6,10 +6,11 @@ subtitle: "How expensive oil changed Indian business, foreign exchange policy an
 description: "How expensive oil changed Indian business, foreign exchange policy and the economics of factories."
 image: /assets/img/uploads/the-price-of-a-barrel-cover.jpg
 optimized_image: /assets/img/uploads/the-price-of-a-barrel-cover.jpg
-category: economy
+category: markets
 tags:
-  - Capitalmarket
-  - Commodities
+  - Energy
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

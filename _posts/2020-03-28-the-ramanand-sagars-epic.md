@@ -1,12 +1,13 @@
 ---
 title: The Ramanand Sagar's EPIC
 layout: post
-tags:
-- IndianBusinessHistory
-- Television
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594824971/Ramayan_gecsfp.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594824971/Ramayan_gecsfp.png
-category: culture
+category: brands
+tags:
+  - Publishing & Media
+  - Bombay
+  - License Raj
 date: '2020-03-28 23:16:42'
 subtitle: 'The Making of Ramayan: The Television revolution'
 author: sidart

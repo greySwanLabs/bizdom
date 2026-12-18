@@ -8,7 +8,9 @@ image: /assets/img/uploads/konica-and-the-cherry-blossom.jpg
 optimized_image: /assets/img/uploads/konica-and-the-cherry-blossom.jpg
 category: brands
 tags:
-  - BrandsHistory
+  - Publishing & Media
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

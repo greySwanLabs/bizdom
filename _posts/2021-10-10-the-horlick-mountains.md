@@ -3,13 +3,14 @@ title: The Horlick Mountains
 author: sidart
 layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633858405/Black_White_Dark_Simple_Presentation_jc5b70.png
-category: curiosity
+category: brands
+tags:
+  - Food & Beverage
+  - Pre-1947
 subtitle: Horlicks is a sweet malted milk hot drink powder developed by founders James
   and William Horlick.
 description: Horlicks is a nutritional drink made from wheat, malted barley and milk.
   It is a famous global malt beverage fortified with iron and essential vitamins.
-tags:
-- Trivia
 date: '2021-10-07 15:14:33'
 ---
 

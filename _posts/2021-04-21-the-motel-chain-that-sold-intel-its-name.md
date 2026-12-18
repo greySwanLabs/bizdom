@@ -6,9 +6,11 @@ subtitle: "Moore-Noyce sounded like 'more noise', Intelco was a motel chain, and
 description: "Moore-Noyce sounded like 'more noise', Intelco was a motel chain, and six other naming stories from Silicon Valley."
 image: /assets/img/uploads/the-motel-chain-that-sold-intel-its-name.jpg
 optimized_image: /assets/img/uploads/the-motel-chain-that-sold-intel-its-name.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Technology
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

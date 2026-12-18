@@ -6,10 +6,11 @@ subtitle: "The story of Framji Cowasji Banaji, his ships, mangoes and the instit
 description: "The story of Framji Cowasji Banaji, his ships, mangoes and the institutions he helped build in Bombay."
 image: /assets/img/uploads/the-parsi-merchant-who-owned-powai.jpg
 optimized_image: /assets/img/uploads/the-parsi-merchant-who-owned-powai.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Parsi
+  - Finance & Markets
+  - Bombay
+  - Pre-1947
 author: sidart
 paginate: false
 ---

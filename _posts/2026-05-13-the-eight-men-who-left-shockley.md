@@ -6,9 +6,11 @@ subtitle: "Fairchild began with a loan from a camera company and an order for 10
 description: "Fairchild began with a loan from a camera company and an order for 100 transistors. Its alumni went on to build Intel, AMD and some of the firms that financed Silicon Valley."
 image: "/assets/img/uploads/the-eight-men-who-left-shockley.jpg"
 optimized_image: "/assets/img/uploads/the-eight-men-who-left-shockley.jpg"
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Technology
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

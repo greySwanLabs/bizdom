@@ -6,10 +6,11 @@ subtitle: One of London's most expensive residential neighbourhoods, Mayfair, de
 description: One of London's most expensive residential neighbourhoods, Mayfair, derives its name from an annual fair held during the month of May.
 image: /assets/img/uploads/a-tale-of-two-mayfairs.jpg
 optimized_image: /assets/img/uploads/a-tale-of-two-mayfairs.jpg
-category: curiosity
+category: brands
 tags:
-  - Trivia
-  - Lucknow
+  - Publishing & Media
+  - North India
+  - License Raj
 author: sidart
 paginate: false
 ---

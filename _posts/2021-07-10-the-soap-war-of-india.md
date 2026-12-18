@@ -3,11 +3,11 @@ title: The Soap War of India
 date: '2021-07-10 00:19:37'
 author: sidart
 layout: post
-tags:
-- DesiBrand
-- Kanpur
-- Tatas
 category: brands
+tags:
+  - FMCG
+  - Gujarat
+  - License Raj
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
 subtitle: From Sarabhai to Karsanbhai to finally a Surfactant maker.

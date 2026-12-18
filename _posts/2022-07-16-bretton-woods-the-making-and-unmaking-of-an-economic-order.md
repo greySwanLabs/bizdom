@@ -6,10 +6,11 @@ subtitle: "From Keynes's Bancor and the Raisman delegation to the Nixon Shock an
 description: "The story of the Bretton Woods system — the 1944 conference at the Mount Washington Hotel, India's role, the Triffin dilemma and how the gold window closed in 1971."
 image: /assets/img/uploads/bretton-woods-the-making-and-unmaking-of-an-economic-order.jpg
 optimized_image: /assets/img/uploads/bretton-woods-the-making-and-unmaking-of-an-economic-order.jpg
-category: economy
+category: markets
 tags:
-  - economy
-  - trivia
+  - Finance & Markets
+  - Global
+  - License Raj
 author: sidart
 ---
 On 1 July 1944, while the Second World War was still raging, 730 delegates from 44 countries assembled at the Mount Washington Hotel in Bretton Woods, New Hampshire. The intention was to avoid a recurrence of the competitive currency devaluations and trade restrictions that had characterised the years between the two world wars.

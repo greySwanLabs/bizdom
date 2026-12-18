@@ -6,10 +6,11 @@ subtitle: "From the merchants of Agroha to the industrial houses of independent 
 description: "From the merchants of Agroha to the industrial houses of independent India."
 image: /assets/img/uploads/of-banias-agarwals-and-marwaris.jpg
 optimized_image: /assets/img/uploads/of-banias-agarwals-and-marwaris.jpg
-category: business-houses
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Marwadi
+  - Commodities
+  - Gujarat
+  - Pre-1947
 author: sidart
 paginate: false
 ---

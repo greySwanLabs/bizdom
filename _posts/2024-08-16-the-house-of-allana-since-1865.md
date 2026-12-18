@@ -6,12 +6,11 @@ subtitle: "The history of Muslim entrepreneurship in independent India, and the 
 description: "From Abdulla Allana's 1865 commodity trading shop to Allanasons, halal buffalo meat exports, London Dairy and Beyond Meat — the House of Allana and India's Muslim business houses."
 image: /assets/img/uploads/the-house-of-allana-since-1865.jpg
 optimized_image: /assets/img/uploads/the-house-of-allana-since-1865.jpg
-category: business-houses
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Memon
+  - Food & Beverage
   - Bombay
-  - DesiBrand
+  - License Raj
 author: sidart
 ---
 *The history of Muslim entrepreneurship in independent India, and the Bombay trading family that built one of India's largest food export businesses.*

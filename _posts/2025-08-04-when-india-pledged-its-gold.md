@@ -6,9 +6,11 @@ subtitle: Two gold deals raised about $605 million in 1991. One began with bulli
 description: Two gold deals raised about $605 million in 1991. One began with bullion seized from smugglers. The other sent the Reserve Bank's own bars to London.
 image: /assets/img/uploads/when-india-pledged-its-gold.jpg
 optimized_image: /assets/img/uploads/when-india-pledged-its-gold.jpg
-category: economy
+category: markets
 tags:
-  - IndianBusinessHistory
+  - Finance & Markets
+  - Delhi
+  - License Raj
 author: sidart
 paginate: false
 ---

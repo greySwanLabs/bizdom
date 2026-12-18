@@ -6,9 +6,11 @@ subtitle: "How a painter's insult became one of the world's most recognisable br
 description: "How a painter's insult became one of the world's most recognisable brand names."
 image: /assets/img/uploads/why-scotch-tape-is-called-scotch.jpg
 optimized_image: /assets/img/uploads/why-scotch-tape-is-called-scotch.jpg
-category: curiosity
+category: brands
 tags:
-  - WordOrigin
+  - Auto & Mobility
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -8,7 +8,9 @@ image: /assets/img/uploads/double-horse-from-the-rice-bazaars-of-thrissur.jpg
 optimized_image: /assets/img/uploads/double-horse-from-the-rice-bazaars-of-thrissur.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Commodities
+  - Kerala
+  - License Raj
 author: sidart
 paginate: false
 ---

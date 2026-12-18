@@ -6,10 +6,11 @@ subtitle: "How London's weekly burial lists gave insurers a way to put a price o
 description: "How London's weekly burial lists gave insurers a way to put a price on age."
 image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
 optimized_image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
-category: curiosity
+category: brands
 tags:
-  - OriginStories
-  - Pharma
+  - Consumer & Retail
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -6,9 +6,11 @@ subtitle: An expression that originated in commercial deception had found its wa
 description: An expression that originated in commercial deception had found its way into advertising, economic theory and consumer protection legislation.
 image: /assets/img/uploads/of-lemons-automobiles-and-consumer-rights.jpg
 optimized_image: /assets/img/uploads/of-lemons-automobiles-and-consumer-rights.jpg
-category: economy
+category: markets
 tags:
-  - WordOrigin
+  - Consumer & Retail
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

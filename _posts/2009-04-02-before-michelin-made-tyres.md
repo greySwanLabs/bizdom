@@ -8,7 +8,9 @@ image: /assets/img/uploads/before-michelin.jpg
 optimized_image: /assets/img/uploads/before-michelin.jpg
 description: From rubber balls in Clermont-Ferrand and a Scottish waterproof-coat connection to the detachable pneumatic tyre and Bibendum — the unlikely prehistory of Michelin, before it made tyres.
 tags:
-  - BrandsHistory
+  - Commodities
+  - Global
+  - Pre-1947
 ---
 
 In 1829, Édouard Daubrée married Elizabeth Pugh Barker, a Scottish woman believed to have been the niece of Charles Macintosh, the chemist whose experiments with rubber gave us the waterproof coat popularly known as the mackintosh.

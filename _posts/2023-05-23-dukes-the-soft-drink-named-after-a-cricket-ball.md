@@ -8,9 +8,9 @@ image: /assets/img/uploads/dukes-the-soft-drink-named-after-a-cricket-ball.jpg
 optimized_image: /assets/img/uploads/dukes-the-soft-drink-named-after-a-cricket-ball.jpg
 category: brands
 tags:
-  - OriginStories
-  - DesiBrand
-  - BrandsHistory
+  - Food & Beverage
+  - Bombay
+  - License Raj
 author: sidart
 paginate: false
 ---

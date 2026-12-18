@@ -4,13 +4,13 @@ author: sidart
 layout: post
 date: '2020-12-12 08:15:46'
 category: markets
+tags:
+  - Finance & Markets
+  - North India
+  - Pre-1947
 image: https://pbs.twimg.com/media/EpC_TxMVoAAxydg?format=jpg&name=small
 description: Once an Iconic company from Kanpur, how this company got involved with
   post-independence first scam.
-tags:
-- Scams
-- IndianBusinessHistory
-- Kanpur
 subtitle: After the Raj
 ---
 

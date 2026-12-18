@@ -8,7 +8,9 @@ image: /assets/img/uploads/hokey-pokey-the-origins-of-epigamia.jpg
 optimized_image: /assets/img/uploads/hokey-pokey-the-origins-of-epigamia.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Food & Beverage
+  - Global
+  - Post-1991
 author: sidart
 ---
 In 2008, childhood friends opened their first Hokey Pokey ice cream parlour in Bandra, Mumbai, with chef Ganesh Krishnamoorthy, who specialised in Italian gelato. Their earlier business idea, incidentally, involved recycling IT equipment.

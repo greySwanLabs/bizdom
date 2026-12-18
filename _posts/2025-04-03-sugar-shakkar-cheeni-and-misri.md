@@ -6,10 +6,11 @@ subtitle: "What the many Indian names for sugar reveal about our trade with Chin
 description: "The etymology of sugar — from Sanskrit Sharkara to candy, cheeni and misri — and the story of Tong Atchew, the Chinese sugar mill at Achipur and the Chinese of Calcutta."
 image: /assets/img/uploads/sugar-shakkar-cheeni-and-misri.jpg
 optimized_image: /assets/img/uploads/sugar-shakkar-cheeni-and-misri.jpg
-category: commodities
+category: markets
 tags:
   - Commodities
-  - WordOrigin
+  - Bengal
+  - Pre-1947
 author: sidart
 ---
 The English words sugar, candy and jaggery all have linguistic connections with the Indian subcontinent. However, the names by which we identify different varieties of sugar in India also tell us something about our historical trade with China, Persia and Egypt.

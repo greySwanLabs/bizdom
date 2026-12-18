@@ -6,9 +6,11 @@ subtitle: "How a group of chemical engineers helped Indian manufacturers extract
 description: "How a group of chemical engineers helped Indian manufacturers extract greater value from their existing factories."
 image: /assets/img/uploads/more-from-less-the-chemistry-of-indian-industry.jpg
 optimized_image: /assets/img/uploads/more-from-less-the-chemistry-of-indian-industry.jpg
-category: personality
+category: founders
 tags:
-  - Bombay
+  - Textiles
+  - Global
+  - Post-1991
 author: sidart
 paginate: false
 ---

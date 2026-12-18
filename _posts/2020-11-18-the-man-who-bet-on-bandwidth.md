@@ -1,7 +1,7 @@
 ---
 title: The man who bet on bandwidth
 author: sidart
-category: technology
+category: tech
 date: 2020-11-18 09:00:00
 layout: post
 image: /assets/img/uploads/desh-bandwidth.jpg
@@ -9,8 +9,9 @@ optimized_image: /assets/img/uploads/desh-bandwidth.jpg
 subtitle: The entrepreneurial journey of Gururaj ‘Desh’ Deshpande.
 description: From a ₹500-a-month job offer at TELCO to co-founding Sycamore Networks, which touched a $55 billion market capitalisation on Nasdaq — the story of Gururaj ‘Desh’ Deshpande, the optical networking pioneer who kept betting on bandwidth.
 tags:
-  - Personality
-  - technology
+  - Technology
+  - Global
+  - Post-1991
 ---
 
 In October 1999, a relatively young telecommunications equipment company called Sycamore Networks made its debut on Nasdaq. Within a few months, its market capitalisation touched $55 billion, making its co-founder, Gururaj Deshpande, popularly known as Desh, one of the wealthiest Indians in America.

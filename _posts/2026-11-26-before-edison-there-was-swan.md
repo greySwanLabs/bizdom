@@ -6,9 +6,11 @@ subtitle: Joseph Swan lit a theatre with incandescent bulbs. Thomas Edison worke
 description: Joseph Swan lit a theatre with incandescent bulbs. Thomas Edison worked out how to supply a neighbourhood and send each customer a bill.
 image: /assets/img/uploads/before-edison-there-was-swan.jpg
 optimized_image: /assets/img/uploads/before-edison-there-was-swan.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Technology
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

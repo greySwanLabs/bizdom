@@ -6,10 +6,11 @@ subtitle: "The crash that led an aviator to reinvent the hospital bed with 30 el
 description: "The crash that led an aviator to reinvent the hospital bed with 30 electric motors, and the flight he made before he could ever use it."
 image: /assets/img/uploads/howard-hughes-and-the-hospital-bed.jpg
 optimized_image: /assets/img/uploads/howard-hughes-and-the-hospital-bed.jpg
-category: personality
+category: founders
 tags:
-  - OriginStories
-  - Trivia
+  - Auto & Mobility
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

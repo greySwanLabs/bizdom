@@ -8,8 +8,9 @@ image: /assets/img/uploads/who-financed-indias-early-cinema.jpg
 optimized_image: /assets/img/uploads/who-financed-indias-early-cinema.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
+  - Publishing & Media
   - Bombay
+  - Pre-1947
 author: sidart
 paginate: false
 ---

@@ -1,7 +1,11 @@
 ---
 title: The Making of Delhi Press
 author: sidart
-category: madeinindia
+category: clusters
+tags:
+  - Publishing & Media
+  - Delhi
+  - License Raj
 date: '2026-11-25 09:00:00'
 layout: post
 image: /assets/img/uploads/delhi-press.jpg
@@ -11,10 +15,6 @@ description: "In 1945, Vishwa Nath launched Sarita, a one-rupee Hindi monthly th
   became the backbone of Delhi Press and helped build a market for Hindi reading in
   Independent India. From Champak to The Caravan, the story of the one-rupee
   publishing industry."
-tags:
-- IndianBusinessHistory
-- Publishing
-- Media
 ---
 
 In January 1950, Babulal Ahir, a resident of Bombay, wrote to the editor of *Sarita* with a rather unusual domestic problem. He and his sister-in-law would quarrel over who would get to read the magazine first. His mother, tired of their arguments, had asked them to stop bringing home books and magazines that caused such trouble. Babulal wanted to know if the family should start buying two copies of *Sarita*.

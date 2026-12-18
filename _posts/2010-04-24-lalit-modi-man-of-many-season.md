@@ -4,11 +4,11 @@ date: '2010-04-24 00:00:00'
 layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Modi_rzk9rf.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Modi_rzk9rf.png
-category: personality
+category: founders
 tags:
-- Personality
-- BusinessHouses
-- Modi
+  - Commodities
+  - Global
+  - Post-1991
 author: sidart
 ---
 

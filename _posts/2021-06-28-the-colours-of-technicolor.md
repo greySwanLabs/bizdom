@@ -1,15 +1,16 @@
 ---
 title: The colours of Technicolor
 author: sidart
-category: curiosity
+category: brands
 date: 2021-06-28 09:00:00
 layout: post
 image: /assets/img/uploads/colours-of-technicolor.jpg
 optimized_image: /assets/img/uploads/colours-of-technicolor.jpg
 description: From Kinemacolor's red-green filters to the three-strip process behind The Wizard of Oz and Gone with the Wind — how Technicolor, named as a tribute to MIT, came to dominate Hollywood colour film production.
 tags:
-  - Trivia
-  - Bollywood
+  - Publishing & Media
+  - Global
+  - Pre-1947
 ---
 
 What is common to films such as *The Wizard of Oz*, *Down Argentine Way*, *The Adventures of Robin Hood*, *Gone with the Wind* and the 1949 British film *The Blue Lagoon*? All of them were filmed using Technicolor, a process that dominated Hollywood’s colour film production for much of the first half of the twentieth century.

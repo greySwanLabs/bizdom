@@ -6,10 +6,11 @@ description: Long before Ottoman and Arab did their Islamization, followed by We
   (before Pallavas) was the epicenter of this.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593883255/Orissa_vcrtg5.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593883255/Orissa_mini_w6nio1.png
+category: clusters
 tags:
-- IndianBusinessHistory
-- SeaportsofIndia
-category: locations
+  - Commodities
+  - Global
+  - Pre-1947
 date: '2020-06-20 23:11:01'
 author: sidart
 ---

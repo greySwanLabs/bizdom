@@ -11,7 +11,8 @@ optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v162308351
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623083515/Baap_dhxd16.png
 category: markets
 tags:
-- Capitalmarket
+  - Finance & Markets
+  - License Raj
 ---
 
 After the 1969-70 bear market in US, the conventional wisdom was formed that no one was smart enough to time the market. Hence, the "Great" companies were to be owned forever. Thus was born: NIFTY FIFTY

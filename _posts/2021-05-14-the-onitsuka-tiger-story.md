@@ -8,7 +8,9 @@ image: /assets/img/uploads/the-onitsuka-tiger-story.jpg
 optimized_image: /assets/img/uploads/the-onitsuka-tiger-story.jpg
 category: brands
 tags:
-  - BrandsHistory
+  - Auto & Mobility
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -6,9 +6,11 @@ subtitle: "How an Ayurvedic herb became a commercial product for India's examina
 description: "How an Ayurvedic herb became a commercial product for India's examination-conscious households."
 image: /assets/img/uploads/the-business-of-remembering.jpg
 optimized_image: /assets/img/uploads/the-business-of-remembering.jpg
-category: madeinindia
+category: clusters
 tags:
-  - Trivia
+  - Pharma & Healthcare
+  - Gujarat
+  - Post-1991
 author: sidart
 paginate: false
 ---

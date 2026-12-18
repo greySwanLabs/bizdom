@@ -8,7 +8,9 @@ image: /assets/img/uploads/lata-mangeshkars-only-commercial.jpg
 optimized_image: /assets/img/uploads/lata-mangeshkars-only-commercial.jpg
 category: brands
 tags:
-  - Desibrands
+  - Publishing & Media
+  - Gujarat
+  - License Raj
 author: sidart
 paginate: false
 ---

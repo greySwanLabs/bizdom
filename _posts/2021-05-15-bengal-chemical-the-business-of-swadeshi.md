@@ -6,11 +6,11 @@ subtitle: "How a chemistry professor built an Indian pharmaceutical company thro
 description: "Prafulla Chandra Ray's journey from a rented house on Upper Circular Road to Bengal Chemical & Pharmaceutical Works — the Swadeshi-era company behind Cantharidine Hair Oil and Lamp Brand Phenol."
 image: /assets/img/uploads/bengal-chemical-the-business-of-swadeshi.jpg
 optimized_image: /assets/img/uploads/bengal-chemical-the-business-of-swadeshi.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Pharma
-  - Personality
+  - Pharma & Healthcare
+  - Bengal
+  - Pre-1947
 author: sidart
 ---
 *How a chemistry professor built an Indian pharmaceutical company through two World Wars, economic nationalism and the struggle for tariff protection.*

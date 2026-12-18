@@ -1,14 +1,15 @@
 ---
 title: Bad luck to any man
-category: culture
+category: brands
+tags:
+  - Finance & Markets
+  - Bombay
+  - Pre-1947
 date: '2021-02-07 18:21:22'
 author: sidart
 layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2ti1.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2ti1.png
-tags:
-- History
-- EastIndiaCompany
 description: Four nations have all claimed rightful ownership of it, while it in another
   country now. The story of its movement.
 ---

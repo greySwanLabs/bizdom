@@ -8,7 +8,11 @@ description: Galileo to Sir Issac Newton tried hard to get the answer for the Lo
   that would keep precise time at sea.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596910632/Longitude_xkvmpg.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596910632/Longitude_xkvmpg.png
-category: technology
+category: tech
+tags:
+  - Heavy Engineering
+  - Global
+  - Pre-1947
 author: sidart
 ---
 

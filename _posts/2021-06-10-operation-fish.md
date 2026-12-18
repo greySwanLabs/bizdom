@@ -1,14 +1,16 @@
 ---
 title: "Operation Fish: When Britain's gold went to Canada"
 author: sidart
-category: curiosity
+category: brands
 date: 2021-06-10 09:00:00
 layout: post
 image: /assets/img/uploads/operation-fish.jpg
 optimized_image: /assets/img/uploads/operation-fish.jpg
 description: In 1940, over 1,500 tonnes of British gold crossed the U-boat-infested Atlantic to Ottawa's vaults under the secret mission codenamed Operation Fish — not a single gold-carrying vessel was lost.
 tags:
-  - Trivia
+  - Finance & Markets
+  - Global
+  - Pre-1947
 ---
 
 In the summer of 1940, following the advance of German forces across Western Europe, Winston Churchill began making contingency plans to continue the British war effort from Canada, should Britain fall to Germany. The Bank of England, meanwhile, was preparing to operate an alternative headquarters in Ottawa.

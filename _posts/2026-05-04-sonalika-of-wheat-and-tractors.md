@@ -9,7 +9,9 @@ image: /assets/img/uploads/sonalika-tractors.jpg
 optimized_image: /assets/img/uploads/sonalika-tractors.jpg
 description: The story of Sonalika — from the RR-21 wheat variety that fed India's Green Revolution to the Mittal family's threshers, and an LIC officer's second act building International Tractors in Hoshiarpur.
 tags:
-  - DesiBrand
+  - Commodities
+  - Punjab
+  - License Raj
 ---
 
 The Sonalika tractor derives its name from a variety of wheat that contributed to the success of India's Green Revolution. Developed using Mexican wheat breeding material, Sonalika (RR-21) was released for cultivation in 1968. Along with Kalyan Sona, it became one of India's most widely cultivated wheat varieties. Its amber-coloured grains were particularly suited for making chapatis.

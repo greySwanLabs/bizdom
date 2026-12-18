@@ -6,9 +6,11 @@ subtitle: Before punched cards told a machine how to calculate, cylinders and ca
 description: Before punched cards told a machine how to calculate, cylinders and cards told other machines which note to play and which thread to lift.
 image: /assets/img/uploads/the-musical-origins-of-computing.jpg
 optimized_image: /assets/img/uploads/the-musical-origins-of-computing.jpg
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Textiles
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

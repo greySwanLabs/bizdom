@@ -8,8 +8,9 @@ image: /assets/img/uploads/bpl-rise.jpg
 optimized_image: /assets/img/uploads/bpl-rise.jpg
 description: How T.P. Gopalan Nambiar’s British Physical Laboratories, founded in 1963 to make precision panel meters for India’s defence forces, became one of the country’s leading consumer electronics brands after the 1982 Asian Games.
 tags:
-  - DesiBrand
-  - Television
+  - Consumer & Retail
+  - Kerala
+  - License Raj
 ---
 
 In 1963, T.P. Gopalan Nambiar established British Physical Laboratories (BPL) at Palakkad in Kerala to manufacture precision panel meters for the Indian defence forces. The company subsequently diversified into medical electronics, manufacturing instruments such as electrocardiographs, and moved its corporate headquarters to Dynamic House on Bangalore’s Church Street.

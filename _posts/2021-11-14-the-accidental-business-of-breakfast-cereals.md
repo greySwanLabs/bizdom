@@ -8,7 +8,8 @@ image: /assets/img/uploads/the-accidental-business-of-breakfast-cereals.jpg
 optimized_image: /assets/img/uploads/the-accidental-business-of-breakfast-cereals.jpg
 category: brands
 tags:
-  - Brands
+  - Food & Beverage
+  - License Raj
 author: sidart
 paginate: false
 ---

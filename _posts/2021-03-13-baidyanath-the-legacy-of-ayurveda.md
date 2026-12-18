@@ -7,11 +7,11 @@ description: About a Century-old company, their origin (role of SHIVA in that), 
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda_se52uv.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda_se52uv.png
 category: brands
-author: sidart
 tags:
-- IndianBusinessHistory
-- BrandsHistory
-- DesiBrand
+  - Pharma & Healthcare
+  - Bengal
+  - License Raj
+author: sidart
 ---
 
 ## The Name Baidyanath

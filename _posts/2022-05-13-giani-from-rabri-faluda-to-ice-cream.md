@@ -8,7 +8,9 @@ image: /assets/img/uploads/giani-from-rabri-faluda-to-ice-cream.jpg
 optimized_image: /assets/img/uploads/giani-from-rabri-faluda-to-ice-cream.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Food & Beverage
+  - Delhi
+  - License Raj
 author: sidart
 ---
 

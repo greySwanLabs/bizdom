@@ -1,14 +1,16 @@
 ---
 title: The origins of ICICI
 author: sidart
-category: economy
+category: markets
 date: 2021-12-17 09:00:00
 layout: post
 image: /assets/img/uploads/icici-origins.jpg
 optimized_image: /assets/img/uploads/icici-origins.jpg
 description: How a 1953 Reserve Bank committee under Ardeshir Darabshaw Shroff led to the establishment of ICICI in 1955 — and how the name of an industrial financing institution survived as that of a commercial bank.
 tags:
-  - Finance
+  - Finance & Markets
+  - Bombay
+  - License Raj
 ---
 
 In October 1953, the Reserve Bank of India constituted a committee under Ardeshir Darabshaw Shroff, a prominent Bombay financier, to examine the availability of bank credit to private industry. Shroff had earlier been associated with the preparation of the Bombay Plan of 1944, which outlined a programme for India's economic development.

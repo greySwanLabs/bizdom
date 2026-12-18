@@ -6,9 +6,11 @@ subtitle: "How a Bombay Bhatia textile family built one of India's earliest chem
 description: "The story of the Dharamsi Morarji Chemical Company — from the Morarjee Goculdas mills and the SS Loyalty to Ship brand fertilisers, Borax Morarji and a famous IIM Ahmedabad boardroom dispute."
 image: /assets/img/uploads/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry.jpg
 optimized_image: /assets/img/uploads/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Textiles
+  - Bombay
+  - Pre-1947
 author: sidart
 ---
 Among the earliest Bhatias to settle in Bombay was Jivraj Balu, who, according to the community's oral history, arrived from Kutch in 1784 aboard a vessel carrying cotton. Having initially worked at the docks, he accumulated enough wealth to become a financier. By the second half of the nineteenth century, several Bhatia merchant families had ventured into textile manufacturing, including the Khataus, Thackerseys and Morarjis.

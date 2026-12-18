@@ -9,8 +9,9 @@ image: /assets/img/uploads/early-days-indian-stock-market.jpg
 optimized_image: /assets/img/uploads/early-days-indian-stock-market.jpg
 description: How India's stock market grew out of Bombay's cotton trade — the Native Share and Stock Brokers' Association of 1875, family broking houses, jobbers and badla, and the screen-based revolution of the mid-1990s.
 tags:
-  - BombayStockExchange
-  - Finance
+  - Finance & Markets
+  - Bombay
+  - Pre-1947
 ---
 
 Much of the early stockbroking business in Bombay was an extension of the city's mercantile activities. Shares of banks and cotton presses were among the earliest securities to be traded. The American Civil War (1861–65), which disrupted the supply of American cotton to Europe, brought considerable wealth to Bombay's cotton merchants. Some of this money found its way into the stock market, resulting in one of India's earliest speculative bubbles.

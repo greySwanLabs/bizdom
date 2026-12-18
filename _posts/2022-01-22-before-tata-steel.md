@@ -6,12 +6,11 @@ subtitle: "Josiah Marshall Heath, the ironworks of Porto Novo and the industrial
 description: "Josiah Marshall Heath, the ironworks of Porto Novo and the industrial experiments that preceded Jamshedpur."
 image: "/assets/img/uploads/before-tata-steel.jpg"
 optimized_image: "/assets/img/uploads/before-tata-steel.jpg"
-category: madeinindia
+category: clusters
 tags:
-  - OriginStories
-  - Tata
-  - IndianBusinessHistory
-  - Commodities
+  - Heavy Engineering
+  - Madras
+  - Pre-1947
 author: sidart
 paginate: false
 ---

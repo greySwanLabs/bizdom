@@ -8,7 +8,9 @@ image: /assets/img/uploads/double-seven-cola.jpg
 optimized_image: /assets/img/uploads/double-seven-cola.jpg
 description: When Coca-Cola left India in 1977, CFTRI Mysore brewed a sarkari cola named after the year the Emergency ended — Double Seven lost out to Campa Cola and Thums Up, but its story runs from FERA to Rushdie's New Yorker essay.
 tags:
-  - DesiBrand
+  - Food & Beverage
+  - Punjab
+  - License Raj
 ---
 
 Hari Vishnu Kamath (1907–1982), a former civil servant, freedom fighter and member of Parliament from the Janata Party, once won a cash prize for suggesting the name of a soft drink. The year was 1977, and India was looking for an indigenous alternative to Coca-Cola.

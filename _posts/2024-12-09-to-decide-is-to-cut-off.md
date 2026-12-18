@@ -6,9 +6,10 @@ subtitle: The Latin root of decide means to cut — and the old image still fits
 description: The Latin root of decide means to cut — and the old image still fits the choices we make.
 image: /assets/img/uploads/to-decide-is-to-cut-off.jpg
 optimized_image: /assets/img/uploads/to-decide-is-to-cut-off.jpg
-category: curiosity
+category: brands
 tags:
-  - WordOrigin
+  - FMCG
+  - Pre-1947
 author: sidart
 paginate: false
 ---

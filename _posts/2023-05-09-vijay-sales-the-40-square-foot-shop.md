@@ -8,7 +8,9 @@ image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
 optimized_image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
+  - Publishing & Media
+  - South India
+  - License Raj
 author: sidart
 ---
 

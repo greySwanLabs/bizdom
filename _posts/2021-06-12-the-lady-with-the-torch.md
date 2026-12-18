@@ -1,14 +1,16 @@
 ---
 title: The lady with the torch
 author: sidart
-category: curiosity
+category: brands
 date: 2021-06-12 09:00:00
 layout: post
 image: /assets/img/uploads/lady-with-the-torch.jpg
 optimized_image: /assets/img/uploads/lady-with-the-torch.jpg
 description: How a New Orleans newspaper graphic artist named Jenny Joseph, posing with a makeshift drape and a small lamp, became the Columbia Pictures Torch Lady — one of Hollywood's most recognisable studio logos.
 tags:
-  - Trivia
+  - Publishing & Media
+  - Global
+  - Pre-1947
 ---
 
 In 1918, brothers Harry and Jack Cohn, along with Joe Brandt, established a film production business in America called the Cohn-Brandt-Cohn Film Sales Corporation. Initially associated with low-budget films, the company was renamed Columbia Pictures in 1924.

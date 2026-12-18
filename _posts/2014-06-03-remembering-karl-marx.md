@@ -9,10 +9,11 @@ description: His theories on dialectical materialism and historical materialism 
   and revolutions and social changes.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon7dv.jpg
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon7dv.jpg
-category: personality
+category: founders
 tags:
-- Personality
-- Economics
+  - Commodities
+  - Global
+  - Pre-1947
 author: sidart
 ---
 

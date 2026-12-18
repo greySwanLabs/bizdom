@@ -6,7 +6,9 @@ date: '2021-10-12 13:19:17'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1634284466/The_making_of_lakme_from_Tata_vybmxf.png
 category: brands
 tags:
-- DesiBrand
+  - Finance & Markets
+  - Global
+  - Post-1991
 description: Just when the Nehru government was getting ready to take away one of
   the favorite baby of JRD. Tata, they also wanted his help!
 subtitle: The discussion between M.O.Matthai, the secretary to Pt.Nehru, and K.A.D.Naoroji

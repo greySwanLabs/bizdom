@@ -6,11 +6,11 @@ subtitle: "What India was manufacturing before the mills, and what happened to i
 description: "From Dhaka's muslin and Kasimbazar's silk to Ludhiana's woollen hosiery — India's first industrial geography, and the traditional manufacturing towns that survived or faded."
 image: /assets/img/uploads/the-map-underneath.jpg
 optimized_image: /assets/img/uploads/the-map-underneath.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
-  - Ludhiana
-  - Bombay
+  - Commodities
+  - Punjab
+  - Pre-1947
 author: sidart
 ---
 *What India was manufacturing before the mills, and what happened to its old industrial towns.*

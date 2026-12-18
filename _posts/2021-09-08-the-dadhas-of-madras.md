@@ -1,16 +1,16 @@
 ---
 title: The Dadhas of Madras
 author: sidart
-category: business-houses
+category: founders
 date: 2021-09-08 09:00:00
 layout: post
 image: /assets/img/uploads/dadhas-of-madras.jpg
 optimized_image: /assets/img/uploads/dadhas-of-madras.jpg
 description: From a 1750 haveli in Phalodi to pharmaceutical distribution in Madras — how the Dadha family built Tamil Nadu Dadha Pharmaceuticals, sold it to Sun Pharma, and then saw their Netmeds online pharmacy acquired by Reliance Retail.
 tags:
-  - IndianBusinessHistory
-  - Pharma
-  - Marwadi
+  - Pharma & Healthcare
+  - Madras
+  - Post-1991
 ---
 
 In Phalodi, a trading town in the Marwar region of Rajasthan, stands the ancestral haveli of the Dadha family, built in 1750. The Dadhas belonged to the Oswal community and had long-standing associations with the royal house of Jodhpur. Like several other mercantile families of Rajasthan, they eventually established business interests in southern India.

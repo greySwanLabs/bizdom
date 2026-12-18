@@ -8,8 +8,9 @@ image: /assets/img/uploads/01-royal-enfield-cover.jpg
 optimized_image: /assets/img/uploads/01-royal-enfield-cover.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - Auto
+  - Auto & Mobility
+  - Madras
+  - License Raj
 author: sidart
 paginate: false
 ---

@@ -1,0 +1,37 @@
+---
+layout: page
+title: "Reading Collections"
+description: "Hand-picked trails through TheBizdom archive — curated reading collections on Indian business history."
+---
+
+<style>
+.bd-coll { max-width: 860px; margin: 0 auto; }
+.bd-coll-block { margin: 2.6rem 0; }
+.bd-coll-block h2 { margin: 0 0 .4rem; font-size: 1.4rem; }
+.bd-coll-block .bd-hook { opacity: .75; font-size: .95rem; margin: 0 0 1rem; }
+.bd-coll-block ol { margin: 0; padding-left: 1.3rem; }
+.bd-coll-block li { margin: .55rem 0; font-size: 1rem; }
+.bd-coll-block li time { opacity: .55; font-size: .82rem; margin-left: .5rem; }
+.bd-coll-top { font-size: .82rem; opacity: .6; }
+</style>
+
+<p class="bd-coll-top">Six trails through {{ site.posts.size }} stories. Each one is a self-contained tour — read top to bottom, or dip in anywhere.</p>
+
+<div class="bd-coll">
+{% for c in site.data.collections %}
+    <div class="bd-coll-block" id="{{ c.slug }}">
+        <h2>{{ c.title }}</h2>
+        <p class="bd-hook">{{ c.hook }}</p>
+        <ol>
+            {% for s in c.stories %}
+                {% for p in site.posts %}
+                    {% assign tail = p.url | split: '/' | last %}
+                    {% if tail == s %}
+                        <li><a href="{{ p.url | prepend: site.baseurl }}">{{ p.title }}</a><time datetime="{{ p.date | date_to_xmlschema }}">{% include date.html date=p.date %}</time></li>
+                    {% endif %}
+                {% endfor %}
+            {% endfor %}
+        </ol>
+    </div>
+{% endfor %}
+</div>

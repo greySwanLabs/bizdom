@@ -1,7 +1,7 @@
 ---
 title: The Steel Company Gandhi Helped Save
 author: sidart
-category: business-houses
+category: founders
 date: 2020-09-09 09:00:00
 layout: post
 subtitle: The story of Mukand and a business partnership between the Bajaj and Shah families that has lasted for over eight decades.
@@ -9,8 +9,9 @@ image: /assets/img/uploads/steel-company-gandhi.jpg
 optimized_image: /assets/img/uploads/steel-company-gandhi.jpg
 description: How Gandhi persuaded Jamnalal Bajaj and Jeewanlal Shah to buy Mukand Iron & Steel Works in 1939 with little due diligence — and how the company survived losing its Lahore factory to Partition to become a speciality-steel maker.
 tags:
-  - IndianBusinessHistory
-  - Commodities
+  - Heavy Engineering
+  - Bombay
+  - Pre-1947
 ---
 
 In 1939, a businessman from Lahore, Lala Mukand Lal, approached Mahatma Gandhi with a business problem. His company, Mukand Iron & Steel Works, which had manufacturing facilities in Lahore and Bombay, was in financial difficulty, and he wanted to sell the business.

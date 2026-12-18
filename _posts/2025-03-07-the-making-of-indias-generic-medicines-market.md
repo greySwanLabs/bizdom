@@ -6,10 +6,11 @@ subtitle: "How India learned to make the same medicine several ways, and why the
 description: "How India learned to make the same medicine several ways, and why the price still depended on whose name appeared on the strip."
 image: "/assets/img/uploads/the-making-of-indias-generic-medicines-market.jpg"
 optimized_image: "/assets/img/uploads/the-making-of-indias-generic-medicines-market.jpg"
-category: economy
+category: markets
 tags:
-  - OriginStories
-  - Pharma
+  - Pharma & Healthcare
+  - Punjab
+  - Post-1991
 author: sidart
 paginate: false
 ---

@@ -5,9 +5,11 @@ author: sidart
 layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_mm5xws.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_mm5xws.png
-category: technology
+category: tech
 tags:
-- technology
+  - Technology
+  - Global
+  - License Raj
 description: 'Today CT Scan is a very important Medical test. But, #DoYouKnow Beatles’
   contribution in its origin.'
 ---

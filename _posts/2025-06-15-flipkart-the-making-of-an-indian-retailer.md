@@ -6,9 +6,11 @@ subtitle: From the bookshops of Bangalore to Walmart's largest acquisition in In
 description: From the bookshops of Bangalore to Walmart's largest acquisition in India.
 image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer.jpg
 optimized_image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer.jpg
-category: startups
+category: tech
 tags:
-  - Technology
+  - Consumer & Retail
+  - South India
+  - Post-1991
 author: sidart
 paginate: false
 ---

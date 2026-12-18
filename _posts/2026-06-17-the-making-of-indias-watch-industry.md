@@ -6,11 +6,11 @@ subtitle: "HMT learned watchmaking from Citizen. Hyderabad Allwyn put Seiko tech
 description: "HMT learned watchmaking from Citizen. Hyderabad Allwyn put Seiko technology behind a dial bearing the Charminar. Titan went to France for a quartz movement that could still drive a pair of hands."
 image: "/assets/img/uploads/the-making-of-indias-watch-industry.jpg"
 optimized_image: "/assets/img/uploads/the-making-of-indias-watch-industry.jpg"
-category: madeinindia
+category: clusters
 tags:
-  - OriginStories
-  - Tata
-  - DesiBrand
+  - Heavy Engineering
+  - South India
+  - License Raj
 author: sidart
 paginate: false
 ---

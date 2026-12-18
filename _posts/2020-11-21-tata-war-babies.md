@@ -3,16 +3,16 @@ title: Tata War Babies
 author: sidart
 date: '2020-11-21 03:24:26'
 layout: post
-category: business-houses
+category: founders
+tags:
+  - Finance & Markets
+  - Global
+  - Pre-1947
 image: https://pbs.twimg.com/media/EnU9_LqWEAIlDdg?format=jpg&name=small
 subtitle: Businesses are the babies of the promoter, raised with their blood and sweat.
 description: Post WW1, Tata’s launched many companies, including a Bank. Given their
   reputation, and brief post-war economic boom, investors fought to subscribe to these
   new issues.
-tags:
-- Tatas
-- IndianBusinessHistory
-- BusinessHouses
 ---
 
 The years of World War I was highly successful for Tata Steel. Wartime economies are rapacious entities. And it is a commonplace of economic and military history that, as valuable as steel is in peace, it is vital during the war.

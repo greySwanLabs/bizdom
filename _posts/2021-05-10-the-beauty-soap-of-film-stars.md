@@ -7,7 +7,9 @@ subtitle: The first pictures of stylish, glamorous film stars appeared in the ci
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631969242/Lux_soorlm.png
 category: brands
 tags:
-- BrandsHistory
+  - FMCG
+  - Global
+  - Pre-1947
 author: sidart
 description: In the 1920's, the makers of Lux started a campaign for their soap in
   India. They sought to position it as 'The Beauty Soap of Filmstars' .

@@ -6,9 +6,11 @@ subtitle: "How one-paisa contributions from villages financed one of India's ear
 description: "How one-paisa contributions from villages financed one of India's earliest indigenous glass factories."
 image: /assets/img/uploads/the-paisa-fund-crowdfunding-indias-industrialisation.jpg
 optimized_image: /assets/img/uploads/the-paisa-fund-crowdfunding-indias-industrialisation.jpg
-category: personality
+category: founders
 tags:
-  - IndianBusinessHistory
+  - Finance & Markets
+  - Bombay
+  - Pre-1947
 author: sidart
 paginate: false
 ---

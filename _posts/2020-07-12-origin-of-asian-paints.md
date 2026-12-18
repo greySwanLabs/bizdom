@@ -1,12 +1,13 @@
 ---
 title: Origin of Asian Paints
 layout: post
-tags:
-- IndianBusinessHistory
-- DesiBrand
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPaint_myd0vp.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPaint_myd0vp.png
 category: brands
+tags:
+  - FMCG
+  - Bombay
+  - Post-1991
 date: '2020-03-05 23:16:42'
 subtitle: Asian Paints was started in the year 1942, when four youthful men started
   manufacturing paints in their garage.

@@ -6,9 +6,11 @@ subtitle: "The Baroda textile mill registered in 1919 that went into judicial li
 description: "The forgotten origins of Sintex: from the Kalol Kapadia Spinning and Weaving Mills of Baroda state (1919), through Bharat Vijay Mills, to the polyethylene water tanks on every Indian rooftop."
 image: /assets/img/uploads/kalol-kapadia-mills-the-forgotten-origins-of-sintex.jpg
 optimized_image: /assets/img/uploads/kalol-kapadia-mills-the-forgotten-origins-of-sintex.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Textiles
+  - Gujarat
+  - Pre-1947
 author: sidart
 ---
 

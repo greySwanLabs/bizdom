@@ -6,10 +6,11 @@ subtitle: "How the shipping container sent cargo downriver, and why the offices 
 description: "How the shipping container sent cargo downriver, and why the offices that replaced it needed a railway of their own."
 image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
 optimized_image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
-category: economy
+category: markets
 tags:
-  - OriginStories
   - Commodities
+  - Global
+  - License Raj
 author: sidart
 paginate: false
 ---

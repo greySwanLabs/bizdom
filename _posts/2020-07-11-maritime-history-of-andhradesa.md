@@ -7,10 +7,11 @@ description: An interlinked story of their past, their Roman connects, Kalamkari
   of Buddhism. All related to their maritime history.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594475176/Andhra_r1a52e.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594475176/Andhra_r1a52e.png
+category: clusters
 tags:
-- SeaportsofIndia
-- IndianBusinessHistory
-category: locations
+  - Commodities
+  - South India
+  - Pre-1947
 date: '2020-07-11 19:52:47'
 subtitle: The present-day Andhra Pradesh has about 600 km long coastline and it would
   be very hard to ignore their maritime history.

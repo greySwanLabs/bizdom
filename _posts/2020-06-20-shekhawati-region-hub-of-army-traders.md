@@ -3,9 +3,11 @@ title: 'Shekhawati region: Hub of Army & Traders'
 date: '2020-06-20 00:23:05'
 author: sidart
 layout: post
+category: clusters
 tags:
-- IndianBusinessHistory
-category: locations
+  - Commodities
+  - Gujarat
+  - License Raj
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595097377/Shekhwati_hyzihk.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595097377/Shekhwati_hyzihk.png
 subtitle: Army, Marwaris and their Colourful Havelis

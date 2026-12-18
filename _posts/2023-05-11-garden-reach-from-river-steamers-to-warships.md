@@ -8,7 +8,9 @@ image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
 optimized_image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Food & Beverage
+  - Bengal
+  - License Raj
 author: sidart
 ---
 On 15 July 2022, Dunagiri, the fourth frigate under the Indian Navy's Project 17A, was launched into the Hooghly at Kolkata. It was the second of three frigates being built by Garden Reach Shipbuilders & Engineers (GRSE) under a contract worth over Rs 19,200 crore.

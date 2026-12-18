@@ -7,8 +7,9 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram_lkahzg.png
 category: brands
 tags:
-- IndianBusinessHistory
-- DesiBrand
+  - Publishing & Media
+  - Bengal
+  - License Raj
 author: sidart
 description: Unknowingly, Mr. Haldiram started the Indian snack food industry into
   the world of branding. Read this Story and know more about the Male and most Female

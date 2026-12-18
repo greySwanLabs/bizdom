@@ -8,8 +8,9 @@ image: /assets/img/uploads/cipla-german-connection.jpg
 optimized_image: /assets/img/uploads/cipla-german-connection.jpg
 description: How Khwaja Abdul Hamied swapped ships for Germany, returned to Bombay with a doctorate and Gandhi's ideals, and founded Cipla in 1935 — the company that would later supply HIV/AIDS medicines at $350 a patient per year.
 tags:
-  - Personality
-  - Pharma
+  - Pharma & Healthcare
+  - Global
+  - Pre-1947
 ---
 
 In 1924, when the family of Khwaja Abdul Hamied raised money to send him to England to pursue higher studies in chemistry, he had other plans. Hamied changed ships and headed for Germany, which had emerged as one of the world's leading centres of chemical research and manufacturing.

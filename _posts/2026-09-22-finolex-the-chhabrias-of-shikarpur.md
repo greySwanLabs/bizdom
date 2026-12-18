@@ -6,9 +6,11 @@ subtitle: "The story of two brothers from Sindh, the German origins of PVC, Indi
 description: "From Pralhad Chhabria's arrival in Pune in 1945 to Finolex Cables, jelly-filled telephone wires, PVC pipes, drip irrigation joint ventures and the family's cross-shareholding disputes."
 image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
 optimized_image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
+  - Textiles
+  - Gujarat
+  - License Raj
 author: sidart
 ---
 *The story of two brothers from Sindh, the German origins of PVC, India's telephone cables and the business of taking water to Indian farms.*

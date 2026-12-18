@@ -9,10 +9,11 @@ description: Cotton was once located at the intersection of industrial, financia
   people to each other through routes that span agriculture, trade, & textile manufacturing.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593948112/cotton_yjondb.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593948111/cotton_mini_hve4fu.png
-category: commodities
+category: markets
 tags:
-- Economics
-- Commodities
+  - Commodities
+  - Global
+  - Pre-1947
 author: sidart
 ---
 

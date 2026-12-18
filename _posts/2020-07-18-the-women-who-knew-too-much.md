@@ -7,8 +7,11 @@ description: Shakuntala Devi was India’s prodigy, she never attended school in
   younger days, but grew up to become one of the greatest mathematicians.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595029463/SDevi_uhdhqp.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595029463/SDevi_uhdhqp.png
-category: personality
-tags: []
+category: founders
+tags:
+  - Technology
+  - South India
+  - License Raj
 author: sidart
 ---
 

@@ -8,9 +8,9 @@ image: /assets/img/uploads/when-rin-became-its-own-competitor.jpg
 optimized_image: /assets/img/uploads/when-rin-became-its-own-competitor.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
-  - BrandsHistory
+  - FMCG
+  - Delhi
+  - License Raj
 author: sidart
 paginate: false
 ---

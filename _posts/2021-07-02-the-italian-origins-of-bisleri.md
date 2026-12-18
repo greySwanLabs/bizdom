@@ -9,7 +9,9 @@ image: /assets/img/uploads/italian-origins-of-bisleri.jpg
 optimized_image: /assets/img/uploads/italian-origins-of-bisleri.jpg
 description: The story of Felice Bisleri — a teenage Garibaldi volunteer who built an Italian tonic empire before the brand sailed to Bombay in 1965 and became synonymous with bottled water in India.
 tags:
-  - DesiBrand
+  - Food & Beverage
+  - Global
+  - Pre-1947
 ---
 
 On 21 July 1866, a young Italian named Felice Bisleri, not yet 15, was wounded in the shoulder while fighting alongside Giuseppe Garibaldi's troops at the Battle of Bezzecca during Italy's Third War of Independence. He continued fighting and was subsequently awarded a silver medal for military valour.

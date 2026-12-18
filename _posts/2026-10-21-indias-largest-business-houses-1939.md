@@ -6,12 +6,11 @@ subtitle: "The industrial and commercial empires that dominated India before Ind
 description: "The industrial and commercial empires that dominated India before Independence, and what became of them."
 image: /assets/img/uploads/indias-largest-business-houses-1939-cover.jpg
 optimized_image: /assets/img/uploads/indias-largest-business-houses-1939-cover.jpg
-category: madeinindia
+category: clusters
 tags:
-  - IndianBusinessHistory
-  - Capitalmarket
-  - Bombay
-  - Calcutta
+  - Commodities
+  - Bengal
+  - Pre-1947
 author: sidart
 paginate: false
 ---

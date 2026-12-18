@@ -3,15 +3,17 @@ title: The Story of Zomato
 author: sidart
 date: '2021-07-14 23:29:25'
 layout: post
-tags:
-- Startups
-- Delhi
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626285415/Tasty_Food_by_Slidesgo_tswvjs.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626285415/Tasty_Food_by_Slidesgo_tswvjs.png
 subtitle: Conceptualised in the cafeteria of Bain & Company, Zomato started as “Foodiebay”.
 description: Burrp was the first food tech company in India followed by Zomato; both
   tried to bring technology to the restaurant search and discovery space.
-category: startups
+category: tech
+category: tech
+tags:
+  - Finance & Markets
+  - Delhi
+  - Post-1991
 ---
 
 ### The Brain at Bain

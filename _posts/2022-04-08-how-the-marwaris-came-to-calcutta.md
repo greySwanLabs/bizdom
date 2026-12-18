@@ -6,10 +6,11 @@ subtitle: "From Mughal military campaigns to the banking houses of Murshidabad a
 description: "From Mughal military campaigns to the banking houses of Murshidabad and the bylanes of Burrabazar."
 image: /assets/img/uploads/how-the-marwaris-came-to-calcutta.jpg
 optimized_image: /assets/img/uploads/how-the-marwaris-came-to-calcutta.jpg
-category: business-houses
+category: founders
 tags:
-  - IndianBusinessHistory
-  - Marwadi
+  - Commodities
+  - Bengal
+  - Pre-1947
 author: sidart
 paginate: false
 ---

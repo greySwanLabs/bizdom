@@ -6,9 +6,11 @@ subtitle: "How a Latin word for a small paintbrush gave its name to both a writi
 description: "How a Latin word for a small paintbrush gave its name to both a writing instrument and the world's first antibiotic."
 image: /assets/img/uploads/the-pencil-and-penicillin.jpg
 optimized_image: /assets/img/uploads/the-pencil-and-penicillin.jpg
-category: curiosity
+category: tech
 tags:
-  - WordOrigin
+  - Finance & Markets
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---

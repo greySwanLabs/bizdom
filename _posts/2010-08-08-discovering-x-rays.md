@@ -1,14 +1,15 @@
 ---
 title: Discovering X-rays
 author: sidart
-category: curiosity
+category: tech
 date: 2010-08-08 09:00:00
 layout: post
 image: /assets/img/uploads/discovering-x-rays.jpg
 optimized_image: /assets/img/uploads/discovering-x-rays.jpg
 description: On 8 November 1895, Wilhelm Röntgen noticed a glowing screen near his covered discharge tube — within months hospitals were using his unpattented X-rays to find bullets, and in 1901 he won the first Nobel Prize in Physics.
 tags:
-  - Trivia
+  - FMCG
+  - Pre-1947
 ---
 
 During the latter half of the nineteenth century, British physicist William Crookes experimented with the passage of electricity through glass tubes containing gases at very low pressure. The apparatus, subsequently known as the Crookes tube, became an important instrument in the study of cathode rays. Crookes also noticed that photographic plates kept near his experimental apparatus sometimes became fogged, although he did not establish the cause.

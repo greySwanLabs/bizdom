@@ -9,7 +9,9 @@ image: /assets/img/uploads/mysore-sandal-soap.jpg
 optimized_image: /assets/img/uploads/mysore-sandal-soap.jpg
 description: The story of how Mysore's stranded sandalwood stocks became Mysore Sandal Soap — the oval bar, the Sharabha emblem, and KSDL's later bid to woo younger buyers with MS Dhoni.
 tags:
-  - DesiBrand
+  - FMCG
+  - South India
+  - Post-1991
 ---
 
 The outbreak of the First World War disrupted sandalwood exports to Europe, leaving the princely state of Mysore with large stocks of the aromatic wood. Maharaja Krishnaraja Wadiyar IV and his Diwan, Sir M. Visvesvaraya, decided to explore its industrial applications.

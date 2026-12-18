@@ -8,7 +8,9 @@ image: /assets/img/uploads/nivia-the-football-from-jalandhar.jpg
 optimized_image: /assets/img/uploads/nivia-the-football-from-jalandhar.jpg
 category: brands
 tags:
-  - DesiBrand
+  - Commodities
+  - Punjab
+  - License Raj
 author: sidart
 ---
 

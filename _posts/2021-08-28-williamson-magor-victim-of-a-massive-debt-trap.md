@@ -3,16 +3,18 @@ title: 'Williamson Magor: Victim of a massive debt trap'
 author: sidart
 date: '2021-08-28 02:04:19'
 layout: post
-tags:
-- BusinessHouses
-- Commodities
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1630097369/Teagarden_dva0i4.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1630097369/Teagarden_dva0i4.png
 subtitle: How two successes were undone by one mistake.
 description: Entrepreneurship is both admirable and dangerous. At times “high risk,
   high reward” bets bring the thrill. But then, not all stories prove to be happy
   ones.
-category: business-houses
+category: founders
+category: brands
+tags:
+  - Food & Beverage
+  - Bengal
+  - Post-1991
 ---
 
 ## Tea

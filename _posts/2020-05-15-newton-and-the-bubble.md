@@ -9,8 +9,9 @@ description: 'Isaac Newton was a genius of his age, and we all know this. But he
   bodies, but not the madness of people”'
 category: markets
 tags:
-- Personality
-- Capitalmarket
+  - Finance & Markets
+  - Global
+  - Pre-1947
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626290991/Newton_uxtq1t.png
 ---
 

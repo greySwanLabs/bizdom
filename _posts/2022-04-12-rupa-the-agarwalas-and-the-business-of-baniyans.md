@@ -8,9 +8,9 @@ image: /assets/img/uploads/rupa-the-agarwalas-and-the-business-of-baniyans.jpg
 optimized_image: /assets/img/uploads/rupa-the-agarwalas-and-the-business-of-baniyans.jpg
 category: brands
 tags:
-  - IndianBusinessHistory
-  - DesiBrand
-  - Calcutta
+  - Publishing & Media
+  - Bengal
+  - Post-1991
 author: sidart
 paginate: false
 ---

@@ -6,10 +6,11 @@ subtitle: "How Saurashtra's demand for irrigation pumps created an industrial ec
 description: "How Saurashtra's demand for irrigation pumps created an industrial economy of foundries, automobile components, machine tools and precision engineering."
 image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town.jpg
 optimized_image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town.jpg
-category: technology
+category: clusters
 tags:
-  - IndianBusinessHistory
-  - Capitalmarket
+  - Heavy Engineering
+  - Gujarat
+  - License Raj
 author: sidart
 paginate: false
 ---

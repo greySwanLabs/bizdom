@@ -6,9 +6,11 @@ subtitle: "The idea of BookMyShow came from a radio advertisement for rugby tick
 description: "The idea of BookMyShow came from a radio advertisement for rugby tickets in South Africa."
 image: "/assets/img/uploads/bookmyshow-from-rugby-tickets-to-bollywood.jpg"
 optimized_image: "/assets/img/uploads/bookmyshow-from-rugby-tickets-to-bollywood.jpg"
-category: technology
+category: tech
 tags:
-  - OriginStories
+  - Publishing & Media
+  - Delhi
+  - Post-1991
 author: sidart
 paginate: false
 ---

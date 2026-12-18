@@ -6,10 +6,10 @@ subtitle: "Maslow never drew a pyramid — the famous five-tier diagram was inve
 description: "The surprising history of Maslow's hierarchy — Charles McDermid's 1960 pyramid, Keith Davis's staircase, the Wahba-Bridwell critique and self-transcendence."
 image: /assets/img/uploads/the-pyramid-maslow-never-built.jpg
 optimized_image: /assets/img/uploads/the-pyramid-maslow-never-built.jpg
-category: economy
+category: markets
 tags:
-  - economy
-  - trivia
+  - Publishing & Media
+  - License Raj
 author: sidart
 ---
 In 1960, Charles McDermid, a consulting psychologist working with Humber, Mundie and McClary, published an article titled *How Money Motivates Men* in the management journal Business Horizons. On page 94 appeared a five-tier pyramid representing human needs. McDermid proposed using it to design employee compensation packages, with the objective of achieving "maximum motivation at lowest cost".

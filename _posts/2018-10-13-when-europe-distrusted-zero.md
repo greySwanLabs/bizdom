@@ -6,9 +6,11 @@ subtitle: "In 1299, the money changers' guild of Florence prohibited its members
 description: "In 1299, the money changers' guild of Florence prohibited its members from using Hindu-Arabic numerals in their account books, insisting instead on Roman numerals."
 image: "/assets/img/uploads/when-europe-distrusted-zero.jpg"
 optimized_image: "/assets/img/uploads/when-europe-distrusted-zero.jpg"
-category: curiosity
+category: tech
 tags:
-  - OriginStories
+  - Publishing & Media
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
 ---
