@@ -17,11 +17,12 @@ layout: null
   </url>
 {% endfor %}
 {% for page in site.pages %}
-  {% if page.url == '/about/' or page.url == '/newsletter/' or page.url == '/tags/' or page.url == '/staff/' %}
+  {% if page.url == '/about/' or page.url == '/newsletter/' or page.url == '/tags/' or page.url == '/staff/' or page.url == '/collections/' or page.layout == 'category' %}
   <url>
     <loc>{{ site.url }}{{ page.url }}</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    {% if page.date %}<lastmod>{{ page.date | date_to_xmlschema }}</lastmod>{% endif %}
+    <changefreq>weekly</changefreq>
+    <priority>{% if page.url == '/collections/' %}0.9{% else %}0.6{% endif %}</priority>
   </url>
   {% endif %}
 {% endfor %}

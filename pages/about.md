@@ -1,7 +1,7 @@
 ---
 title: About
 layout: page
-description: The Bizdom Folks
+description: "What TheBizdom is: an independent archive of Indian business history, who writes it, and how each story is researched."
 permalink: "/about/"
 ---
 

@@ -82,6 +82,31 @@
     </script>
     {% endif %}
 
+    {% if page.url == '/' or page.url == '/index.html' %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": {{ site.name | jsonify }},
+      "alternateName": "TheBizdom",
+      "url": "{{ site.url }}/",
+      "description": {{ site.description | jsonify }},
+      "publisher": {
+        "@type": "Organization",
+        "name": {{ site.name | jsonify }},
+        "url": "{{ site.url }}/",
+        "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/img/icons/mediumtile.png" },
+        "sameAs": [
+          "https://thecuriosity.substack.com/",
+          "https://thegreyswan.substack.com/",
+          "https://fw.greyswanlabs.com/",
+          "https://github.com/sidart/bizdom"
+        ]
+      }
+    }
+    </script>
+    {% endif %}
+
     <!-- Favicon -->
     <link rel="shortcut icon" href="{{ site.baseurl }}/favicon.ico" type="image/x-icon" />
     
