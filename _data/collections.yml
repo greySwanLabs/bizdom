@@ -11,7 +11,7 @@
 
 - slug: clusters-that-built-india
   title: "Clusters That Built India"
-  hook: "Small towns with world-class trades — perfume, textbooks, machine tools, locks and sporting goods."
+  hook: "Small towns with world-class trades: perfume, textbooks, machine tools, locks and sporting goods."
   stories:
     - kannauj-the-making-of-indias-perfume-industry
     - s-chand-and-the-textbook-publishers-of-delhi
@@ -21,7 +21,7 @@
 
 - slug: david-vs-goliath
   title: "David vs Goliath"
-  hook: "The challenger brands and family firms that took on the giants — and changed Indian marketing forever."
+  hook: "The challenger brands and family firms that took on the giants and changed Indian marketing forever."
   stories:
     - parachute-ki-kasam-marico-vs-hindustan-lever
     - the-making-of-nirma
@@ -31,7 +31,7 @@
 
 - slug: merchants-and-trade-routes
   title: "Merchants & Trade Routes"
-  hook: "Gujarati dhows, Chettiar bankers and Marwari firms — the networks that moved goods and credit across the Indian Ocean."
+  hook: "Gujarati dhows, Chettiar bankers and Marwari firms: the networks that moved goods and credit across the Indian Ocean."
   stories:
     - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
     - the-chettiars-bankers-across-the-bay-of-bengal
@@ -41,7 +41,7 @@
 
 - slug: business-of-print-and-ideas
   title: "The Business of Print & Ideas"
-  hook: "Publishers, booksellers and newspaper men — how reading became an industry in India."
+  hook: "Publishers, booksellers and newspaper men: how reading became an industry in India."
   stories:
     - the-making-of-delhi-press
     - nawal-kishore-empire-of-books
@@ -51,7 +51,7 @@
 
 - slug: origin-stories-and-naming
   title: "Origin Stories & Naming"
-  hook: "Where names, inventions and everyday words got their start — from vanaspati to vacuum tubes."
+  hook: "Where names, inventions and everyday words got their start, from vanaspati to vacuum tubes."
   stories:
     - indian-brands-firangi-names
     - before-edison-there-was-swan
