@@ -14,9 +14,13 @@ Rules:
 ARTICLE KNOWLEDGE (most relevant first):
 `;
 
+// Primary: DeepSeek V4.1 Flash (552B MoE) — far better grounded answers
+// than llama-3.3-70b at similar cost. Reasoning on "low" keeps latency
+// snappy for sub-150-word answers; fallbacks keep the assistant alive.
 const MODELS = [
-  "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-  "@cf/meta/llama-3.1-8b-instruct",
+  { id: "@cf/deepseek-ai/deepseek-v4.1-flash-1214", opts: { temperature: 0.3, max_completion_tokens: 600, reasoning_effort: "low" } },
+  { id: "@cf/meta/llama-3.3-70b-instruct-fp8-fast", opts: { temperature: 0.3, max_completion_tokens: 600 } },
+  { id: "@cf/meta/llama-3.1-8b-instruct", opts: { temperature: 0.3 } },
 ];
 
 // Stop-words excluded from retrieval scoring
@@ -52,11 +56,17 @@ function buildIdf(knowledge) {
   return idf;
 }
 
-function retrieve(knowledge, idf, question, k = 3) {
+function retrieve(knowledge, idf, question, k = 4) {
   // match both plural and singular forms (reddys/reddy, founders/founder)
   const qTokens = [...new Set(tokenize(question).flatMap(t =>
     t.length > 3 && t.endsWith("s") ? [t, t.slice(0, -1)] : [t]
   ))];
+  // consecutive word pairs ("steel plant", "1991 crisis") for phrase bonus
+  const words = question.toLowerCase().match(/[a-z0-9]{2,}/g) || [];
+  const bigrams = [];
+  for (let i = 0; i + 1 < words.length; i++) {
+    if (!STOP.has(words[i]) && !STOP.has(words[i + 1])) bigrams.push(words[i] + " " + words[i + 1]);
+  }
   if (qTokens.length === 0) return [];
   return knowledge
     .map(p => {
@@ -68,6 +78,11 @@ function retrieve(knowledge, idf, question, k = 3) {
         if (!w) continue;
         const hit = headHay.includes(t) ? w + 1 : textHay.includes(t) ? w : 0; // small title/tag bonus
         if (hit) { score += hit; if (hit > best) best = hit; }
+      }
+      // exact two-word phrase hits are strong evidence of relevance
+      for (const b of bigrams) {
+        if (headHay.includes(b)) { score += 4; best += 2; }
+        else if (textHay.includes(b)) { score += 2; best += 1; }
       }
       return { ...p, score, best };
     })
@@ -124,9 +139,11 @@ export async function onRequestPost(context) {
   let lastErr = null;
   for (const model of MODELS) {
     try {
-      const result = await env.AI.run(model, { messages });
-      reply = result && (result.response || (result.result && result.result.response));
-      if (reply) break;
+      const result = await env.AI.run(model.id, { messages, ...model.opts });
+      let text = result && (result.response || (result.result && result.result.response));
+      // reasoning models may leak think blocks; never show them
+      if (text) text = text.replace(/<think[\s\S]*?<\/think>/g, "").trim();
+      if (text) { reply = text; break; }
     } catch (e) {
       lastErr = e;
     }
