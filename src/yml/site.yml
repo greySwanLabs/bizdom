@@ -1,8 +1,8 @@
 name: TheBizdom
 title: TheBizdom | BIZ of the wisDOM
-description: Stories from Indian business history — the brands, business houses,
+description: "Stories from Indian business history: the brands, business houses,
   markets, and people that shaped modern India. We are in the BIZness of spreading
-  wisDOM.
+  wisDOM."
 tags:
   - Indian Business History
   - Modern India
@@ -16,6 +16,20 @@ menu:
     url: /
   - title: Newsletter
     url: /newsletter
+  - title: Brands & Battles
+    url: /category/brands/
+  - title: Founders & Houses
+    url: /category/founders/
+  - title: Clusters
+    url: /category/clusters/
+  - title: Markets
+    url: /category/markets/
+  - title: Tech
+    url: /category/tech/
+  - title: Collections
+    url: /collections/
+  - title: About
+    url: /about
   - title: DataLab
     url: https://datalab.affluenceq.com/
   - title: GetIntel

@@ -1,7 +1,7 @@
 # Site Settings
 name: TheBizdom
 title: TheBizdom | BIZ of the wisDOM
-description: "BBBmarker Stories from Indian business history: the brands, business houses,
+description: "Stories from Indian business history: the brands, business houses,
   markets, and people that shaped modern India. We are in the BIZness of spreading
   wisDOM."
 tags:
@@ -15,6 +15,8 @@ paginate: 12
 menu:
   - title: Home
     url: /
+  - title: Newsletter
+    url: /newsletter
   - title: Brands & Battles
     url: /category/brands/
   - title: Founders & Houses
@@ -29,23 +31,24 @@ menu:
     url: /collections/
   - title: About
     url: /about
-  - title: Newsletter
-    url: /newsletter
-
-
+  - title: DataLab
+    url: https://datalab.affluenceq.com/
+  - title: GetIntel
+    url: https://www.getintel.in/
+  - title: Frameworks
+    url: https://fw.greyswanlabs.com/
 
 # Social Media Settings
 # Remove the item if you don't need it
+# Social Media Settings
+# Remove the item if you don't need it
 # (all social links removed; see footer.html for project links instead)
-
-
 
 # Posts Settings
 show_time_bar: true
 show_modal_on_exit: false
 show_modal_on_finish_post: false
 two_columns_layout: true
-
 
 # Advanced Settings
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -56,7 +59,6 @@ google_analytics: "G-VLDC5J7T75"
 language: "en"
 categories_folder: category
 sent_message_url: "/contact/message-sent/"
-
 
 # Build settings
 markdown: kramdown
@@ -113,3 +115,4 @@ exclude: [
 
 # Theme
 version: v3.2.0
+future: true
