@@ -5,6 +5,7 @@ gem "jekyll"
 gem "jekyll-admin"
 gem "jekyll-paginate"
 gem "jekyll-paginate-content"
+gem "jekyll-redirect-from"
 gem 'jekyll-seo-tag'
 gem "json"
 gem "kramdown-parser-gfm"
