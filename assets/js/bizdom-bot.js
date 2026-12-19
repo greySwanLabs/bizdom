@@ -63,11 +63,7 @@
     '<div id="bd-panel" role="dialog" aria-label="Bizdom Assistant">' +
     '<div id="bd-head"><strong>Bizdom Assistant</strong><span>Ask the Indian business history archive</span></div>' +
     '<div id="bd-msgs"></div>' +
-    '<div id="bd-chips">' +
-    '<button class="bd-chip">How did Fevicol become iconic?</button>' +
-    '<button class="bd-chip">Story of the Bombay Stock Exchange</button>' +
-    '<button class="bd-chip">How did Essar begin?</button>' +
-    "</div>" +
+    '<div id="bd-chips"></div>' +
     '<form id="bd-form"><input id="bd-input" type="text" maxlength="1000" placeholder="Ask about Indian business history…" autocomplete="off"><button id="bd-send" type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button></form>' +
     "</div>";
   document.body.appendChild(root);
@@ -144,6 +140,56 @@
     input.focus();
   }
 
+  /* ---------- rotating suggestion chips ----------
+     Fresh questions built from the newest archive posts. Rotates daily
+     so regular visitors see new prompts; falls back to classics if the
+     knowledge file can't be loaded. */
+  var FALLBACK_CHIPS = [
+    "How did Fevicol become iconic?",
+    "Story of the Bombay Stock Exchange",
+    "How did Essar begin?",
+  ];
+
+  function buildChips() {
+    var box = root.querySelector("#bd-chips");
+    function fill(labels) {
+      box.innerHTML = "";
+      labels.slice(0, 3).forEach(function (label) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "bd-chip";
+        b.textContent = label;
+        b.addEventListener("click", function () { ask(label); });
+        box.appendChild(b);
+      });
+    }
+    fill(FALLBACK_CHIPS);
+    fetch("/assets/js/bizdom-knowledge.json", { cache: "force-cache" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (kb) {
+        if (!Array.isArray(kb) || !kb.length) return;
+        var sorted = kb.slice().sort(function (a, b) {
+          return String(b.date || "").localeCompare(String(a.date || ""));
+        });
+        var pool = sorted.slice(0, 12).map(function (p) {
+          // main title before any subtitle colon: "The Banking Coast: How…" -> "The Banking Coast";
+          // keep the full title when the head is too short ("1982: The Year…")
+          var title = String(p.title || "").trim();
+          var head = title.split(":")[0].trim();
+          return head.length >= 12 ? head : title;
+        }).filter(function (t) { return t.length > 3 && t.length < 60; });
+        if (pool.length < 3) return;
+        // daily offset so the trio changes every day, same for all visitors
+        var day = Math.floor(Date.now() / 864e5);
+        var start = day % Math.max(pool.length - 2, 1);
+        var picks = pool.slice(start, start + 3);
+        while (picks.length < 3) picks.push(pool[picks.length % pool.length]);
+        fill(picks.map(function (t) { return "Tell me about " + t; }));
+      })
+      .catch(function () { /* fallback chips already in place */ });
+  }
+  buildChips();
+
   /* ---------- wiring ---------- */
   root.querySelector("#bd-fab").addEventListener("click", function () {
     root.classList.toggle("open");
@@ -161,9 +207,6 @@
   root.querySelector("#bd-form").addEventListener("submit", function (e) {
     e.preventDefault();
     ask(input.value);
-  });
-  Array.prototype.forEach.call(root.querySelectorAll(".bd-chip"), function (chip) {
-    chip.addEventListener("click", function () { ask(chip.textContent); });
   });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && root.classList.contains("open")) root.classList.remove("open");
