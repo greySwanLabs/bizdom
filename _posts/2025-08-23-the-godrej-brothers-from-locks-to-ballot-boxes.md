@@ -8,11 +8,12 @@ image: /assets/img/uploads/the-godrej-brothers-from-locks-to-ballot-boxes.jpg
 optimized_image: /assets/img/uploads/the-godrej-brothers-from-locks-to-ballot-boxes.jpg
 category: founders
 tags:
-  - FMCG
+  - Heavy Engineering
   - Bombay
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1895, a young Parsi lawyer named Ardeshir Burjorji Godrej (1868–1936) approached Bombay businessman Merwanji Muncherji Cama for a loan of ₹3,000 to manufacture surgical instruments. Ardeshir had previously gone to Zanzibar to practise law, before abandoning the profession and returning to Bombay, where he worked as an assistant in a pharmacy.

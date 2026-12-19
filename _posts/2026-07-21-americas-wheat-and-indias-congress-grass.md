@@ -10,9 +10,10 @@ category: markets
 tags:
   - Commodities
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 On July 10, 1954, US President Dwight D. Eisenhower signed the Agricultural Trade Development and Assistance Act, popularly known as Public Law 480 (PL-480). American agricultural productivity had increased substantially in the years following the Second World War, leaving the country with large stocks of surplus grain.

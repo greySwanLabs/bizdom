@@ -10,11 +10,11 @@ subtitle: How Harsh Mariwala built one of India's largest packaged consumer prod
 description: Mariwala were once just an oils traders. Today, one of their offshoot
   (Marico) is an FMCG giant.
 category: brands
-category: brands
 tags:
-  - Commodities
+  - FMCG
   - Bombay
-  - License Raj
+  - Licence Raj
+---
 ---
 
 ## Origin

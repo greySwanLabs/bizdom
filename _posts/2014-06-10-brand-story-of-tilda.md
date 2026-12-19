@@ -9,8 +9,9 @@ category: brands
 tags:
   - Commodities
   - East Africa
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 
 Tilda, was the brand of United Riceland, which was founded by Narsi Bhai Thakrar. Narsi Bhai went from Porbandar in western Gujarat to East Africa to work as a labourer. By 1972 he was an established trader in salt and steel in Uganda until Idi Amin, the tyrannical leader of Uganda threw him out along with many other Indian.

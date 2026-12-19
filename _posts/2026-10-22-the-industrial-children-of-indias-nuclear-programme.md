@@ -10,9 +10,10 @@ category: tech
 tags:
   - Heavy Engineering
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In December 1993, writing in *Business India*, Shivanand Kanavi spoke to M.S. Krishnamurthy, a senior executive at Larsen & Toubro who had been associated with India's nuclear power programme for over 25 years.

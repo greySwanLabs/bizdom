@@ -9,10 +9,11 @@ optimized_image: "/assets/img/uploads/the-millennium-bug-that-built-an-industry.
 category: tech
 tags:
   - Technology
-  - Global
-  - Post-1991
+  - India
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 In the early days of commercial computing, data storage was expensive. Programmers economised on memory by representing the year using two digits instead of four. The year 1965 was stored as 65, 1975 as 75, and so on.

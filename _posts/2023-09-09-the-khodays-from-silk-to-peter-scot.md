@@ -6,13 +6,14 @@ subtitle: "The Bangalore business house that fought two rather interesting trade
 description: "The Bangalore business house that fought two rather interesting trademark battles."
 image: /assets/img/uploads/the-khodays-from-silk-to-peter-scot.jpg
 optimized_image: /assets/img/uploads/the-khodays-from-silk-to-peter-scot.jpg
-category: clusters
+category: founders
 tags:
   - Food & Beverage
   - South India
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1906, Khoday Eshwarsa established a silk manufacturing business in Bangalore. His sons, Khoday Venkusa, Khoday Lakshmansa and Khoday Krishnasa, inherited the business, with the former two subsequently diversifying into stationery and liquor.

@@ -9,8 +9,9 @@ optimized_image: /assets/img/uploads/one-rupee-note-history.jpg
 description: From a 1917 King George V note born of a silver shortage to the 2020 pink-and-green design bearing grains and the Sagar Samrat rig — why India's one-rupee note carries the Finance Secretary's signature, not the RBI Governor's.
 tags:
   - Finance & Markets
-  - Bombay
-  - License Raj
+  - India
+  - Pre-1947
+---
 ---
 
 On 30 November 1917, the British Indian government introduced the one-rupee currency note carrying the portrait of King George V. The First World War had disrupted the supply of silver, making the production of silver rupee coins increasingly difficult. The government also introduced another rather unusual denomination, a note valued at two rupees and eight annas.

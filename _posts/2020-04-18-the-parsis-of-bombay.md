@@ -10,11 +10,11 @@ description: How Parsis laid the foundation of the modern Bombay. Earliest to en
   Trade & modern industries, and able to maintain their lead-in until the end of World
   War I.
 category: founders
-category: brands
 tags:
-  - Commodities
+  - Finance & Markets
   - Bombay
   - Pre-1947
+---
 ---
 
 ## Bombay Before Bombay

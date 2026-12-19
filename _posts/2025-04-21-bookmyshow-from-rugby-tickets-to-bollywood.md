@@ -9,10 +9,11 @@ optimized_image: "/assets/img/uploads/bookmyshow-from-rugby-tickets-to-bollywood
 category: tech
 tags:
   - Publishing & Media
-  - Delhi
-  - Post-1991
+  - Bombay
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 The idea of BookMyShow came from a radio advertisement for rugby tickets in South Africa. In 1999, Ashish Hemrajani, then a 24-year-old advertising executive with J. Walter Thompson (JWT), was backpacking across the country when he heard about tickets being sold online.

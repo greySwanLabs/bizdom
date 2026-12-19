@@ -8,11 +8,12 @@ image: /assets/img/uploads/einsteins-nobel-prize-and-the-physics-of-a-leaf.jpg
 optimized_image: /assets/img/uploads/einsteins-nobel-prize-and-the-physics-of-a-leaf.jpg
 category: tech
 tags:
-  - FMCG
+  - Technology
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 On 11 July 1923, Albert Einstein spoke in Gothenburg in the presence of the King of Sweden. The Nobel Foundation lists the talk as his Nobel lecture. Its subject was relativity, which the Swedish Academy had deliberately left off his diploma.

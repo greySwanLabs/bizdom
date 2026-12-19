@@ -12,8 +12,9 @@ category: founders
 tags:
   - Heavy Engineering
   - Gujarat
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 
 Om Prakash Jindal was born on August 7, 1930, in Nalwa village of Hisar district in Haryana. 

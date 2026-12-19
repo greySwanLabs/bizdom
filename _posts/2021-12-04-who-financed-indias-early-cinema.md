@@ -6,13 +6,14 @@ subtitle: The cotton merchants, bullion traders and theatre owners behind Bombay
 description: The cotton merchants, bullion traders and theatre owners behind Bombay's silent film industry.
 image: /assets/img/uploads/who-financed-indias-early-cinema.jpg
 optimized_image: /assets/img/uploads/who-financed-indias-early-cinema.jpg
-category: brands
+category: markets
 tags:
   - Publishing & Media
   - Bombay
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In May 1929, Sharda Film Company approached the capital market with a prospectus that put the estimated value of its business at Rs 15 lakh. Its existing financial backer was willing to put in Rs 50,000 initially and another Rs 50,000 subsequently. Despite having one of the biggest stars of Indian cinema on its payroll, Sharda failed to attract investors.

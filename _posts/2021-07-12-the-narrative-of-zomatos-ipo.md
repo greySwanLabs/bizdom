@@ -10,11 +10,12 @@ description: Everyone loves a delightful story. We love to read them and think a
   their meanings, actions, and implications. What constitutes a great story? The answer
   lies in how well your story is crafted and how far you take them. So, let’s see
   how good this Zomato’s story is.
-category: tech
+category: markets
 tags:
   - Finance & Markets
-  - Bombay
-  - Post-1991
+  - India
+  - Current era
+---
 ---
 
 Like always, let's start with a little bit of History!

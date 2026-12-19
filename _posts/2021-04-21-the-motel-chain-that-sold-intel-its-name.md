@@ -10,9 +10,10 @@ category: tech
 tags:
   - Technology
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1968, two men who made silicon chips paid a motel chain $15,000 for the right to call their company Intel. Robert Noyce and Gordon Moore had already tried putting their own surnames together. It had worked for two other engineers in California, Bill Hewlett and Dave Packard. But say *Moore-Noyce* aloud and you get "more noise," exactly what a chipmaker wants to get rid of.

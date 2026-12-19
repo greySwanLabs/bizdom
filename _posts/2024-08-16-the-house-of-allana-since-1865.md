@@ -10,8 +10,9 @@ category: founders
 tags:
   - Food & Beverage
   - Bombay
-  - License Raj
+  - Pre-1947
 author: sidart
+---
 ---
 *The history of Muslim entrepreneurship in independent India, and the Bombay trading family that built one of India's largest food export businesses.*
 

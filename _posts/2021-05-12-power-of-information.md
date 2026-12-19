@@ -8,11 +8,12 @@ image: /assets/img/uploads/power-of-information.jpg
 optimized_image: /assets/img/uploads/power-of-information.jpg
 category: markets
 tags:
-  - Commodities
+  - Finance & Markets
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 On 18 June 1815, the armies of Napoleon Bonaparte were defeated at Waterloo by the allied forces led by the Duke of Wellington and Prussia's Field Marshal Blücher. For investors in London, the outcome had considerable implications for government securities, European commerce and Britain's overseas trading interests.

@@ -8,11 +8,12 @@ image: /assets/img/uploads/before-bubble-wrap-was-packaging.jpg
 optimized_image: /assets/img/uploads/before-bubble-wrap-was-packaging.jpg
 category: tech
 tags:
-  - Publishing & Media
+  - Consumer & Retail
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1957, Alfred Fielding and Marc Chavannes tried to make textured wallpaper in a garage in Hawthorne, New Jersey. They ran two pieces of plastic shower curtain through a heat-sealing machine and ended up with a sheet full of trapped air bubbles. The wallpaper idea went nowhere. They tried the material as greenhouse insulation, with little success.

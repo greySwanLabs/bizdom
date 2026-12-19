@@ -10,9 +10,10 @@ category: brands
 tags:
   - Publishing & Media
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1889, Patty Smith Hill, a kindergarten educator in Louisville, Kentucky, and her elder sister Mildred, a pianist and musicologist, began composing songs for young children. The idea was to develop songs with simple words and tunes that children could easily remember.

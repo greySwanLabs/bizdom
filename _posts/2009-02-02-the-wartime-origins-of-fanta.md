@@ -10,7 +10,8 @@ description: Cut off from Coca-Cola concentrate by wartime trade restrictions, M
 tags:
   - Food & Beverage
   - Global
-  - License Raj
+  - Pre-1947
+---
 ---
 
 In 1940, Max Keith, who headed Coca-Cola's operations in Germany, faced a peculiar problem. Wartime trade restrictions disrupted the supply of Coca-Cola concentrate from the United States, threatening the operations of its German bottling plants.

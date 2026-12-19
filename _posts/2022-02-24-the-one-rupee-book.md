@@ -1,7 +1,7 @@
 ---
 title: The One-Rupee Book
 author: sidart
-category: clusters
+category: brands
 date: 2022-02-24 09:00:00
 layout: post
 subtitle: How Dina Nath Malhotra met Allen Lane, built Hind Pocket Books on five-paise margins, and sold paperbacks at railway stalls, barbershops, and finally to Penguin itself.
@@ -9,9 +9,10 @@ image: /assets/img/uploads/one-rupee-book.jpg
 optimized_image: /assets/img/uploads/one-rupee-book.jpg
 description: The story of Hind Pocket Books — Dina Nath Malhotra's one-rupee Hindi paperbacks, the Gharelu Library Yojana, Gulshan Nanda's five-lakh print runs, and the 2018 acquisition by Penguin Random House India.
 tags:
-  - Finance & Markets
-  - Global
-  - License Raj
+  - Publishing & Media
+  - Delhi
+  - Licence Raj
+---
 ---
 
 In 1956, Dina Nath Malhotra met Sir Allen Lane, the founder of Penguin Books, in England. Two years later, Malhotra established Hind Pocket Books in India, adopting Penguin's business model of publishing inexpensive paperbacks for the mass market.

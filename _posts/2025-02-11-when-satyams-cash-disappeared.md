@@ -8,11 +8,12 @@ image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
 optimized_image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Bombay
-  - Post-1991
+  - Technology
+  - South India
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 On 7 January 2009, B. Ramalinga Raju told Satyam Computer Services' board that **₹5,040 crore of the ₹5,361 crore shown as cash and bank balances did not exist**. The company had also booked ₹376 crore in fictitious interest. It had earned interest, on paper, on money it had never had.

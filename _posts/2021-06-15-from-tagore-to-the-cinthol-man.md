@@ -8,9 +8,10 @@ image: /assets/img/uploads/tagore-to-cinthol.jpg
 optimized_image: /assets/img/uploads/tagore-to-cinthol.jpg
 description: How Godrej's celebrity endorsements evolved from Rabindranath Tagore's testimonial for its vegetable soaps to Vinod Khanna on horseback and Imran Khan as the 'Cinthol Man' — a brand ambassador who became Pakistan's Prime Minister.
 tags:
-  - Publishing & Media
-  - Global
-  - License Raj
+  - FMCG
+  - Bombay
+  - Licence Raj
+---
 ---
 
 The Godrej group's association with celebrity endorsements goes back to the years of the Swadeshi movement. In the early twentieth century, when Godrej introduced soaps made from vegetable oils instead of animal fat, among those who endorsed its products were Rabindranath Tagore, Annie Besant and C. Rajagopalachari. An old advertisement for Godrej's vegetable toilet soap carried a testimonial from Tagore, comparing its quality favourably with that of imported soaps.

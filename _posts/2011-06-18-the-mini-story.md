@@ -8,9 +8,10 @@ image: /assets/img/uploads/the-mini-story.jpg
 optimized_image: /assets/img/uploads/the-mini-story.jpg
 description: How Mary Quant's boutique on Chelsea's King's Road gave the world the miniskirt — named, she believed, after her favourite car, the British Mini — and a new market for coloured tights.
 tags:
-  - Auto & Mobility
+  - Textiles
   - Global
-  - License Raj
+  - Licence Raj
+---
 ---
 
 In 1955, Mary Quant, along with Alexander Plunket Greene, whom she would later marry, and businessman Archie McNair, opened a boutique called Bazaar on King's Road in Chelsea, London. Quant was dissatisfied with the clothes available from wholesalers and eventually began designing garments for her own shop.

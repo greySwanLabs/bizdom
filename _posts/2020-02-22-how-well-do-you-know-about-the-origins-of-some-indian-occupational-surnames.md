@@ -9,11 +9,12 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_fgezuh.png
 category: founders
 tags:
-  - Textiles
-  - Gujarat
+  - Culture & History
+  - India
   - Pre-1947
 date: '2020-02-22 21:46:16'
 subtitle: Know more about the Origin of some famous Indian Mercantile Surname.
+---
 ---
 
 “Occupational surnames” reflect the activities or jobs associated with our ancestors. These surnames and their frequency vary by region, language and social group within India. It all got started with the formation of the Kayastha caste in early medieval times wherein the professionals were drawn from different varnas/castes and crystallized into a caste of scribes. Soon these occupational specialization converted into hereditary and thus as the surnames.

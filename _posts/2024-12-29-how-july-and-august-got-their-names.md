@@ -6,12 +6,14 @@ subtitle: Two months named after Caesars, and the stories about the days they su
 description: Two months named after Caesars, and the stories about the days they supposedly stole.
 image: /assets/img/uploads/how-july-and-august-got-their-names.jpg
 optimized_image: /assets/img/uploads/how-july-and-august-got-their-names.jpg
-category: brands
+category: markets
 tags:
-  - FMCG
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 44 BC, Julius Caesar's will made his great-nephew both his son and his principal heir. The young man's mother, Atia, was the daughter of Caesar's sister Julia. He had been born Gaius Octavius. After accepting the adoption, he took the name Gaius Julius Caesar. Historians usually call him Octavian for this part of his life, though he is not known to have used that name himself.

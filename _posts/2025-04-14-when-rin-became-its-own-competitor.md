@@ -9,10 +9,11 @@ optimized_image: /assets/img/uploads/when-rin-became-its-own-competitor.jpg
 category: brands
 tags:
   - FMCG
-  - Delhi
-  - License Raj
+  - Bombay
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1959, Hindustan Lever launched Surf, a non-soapy detergent (NSD) powder made using petrochemical derivatives. Indian households were accustomed to washing clothes by directly applying laundry soaps such as Sunlight, made from vegetable oils.

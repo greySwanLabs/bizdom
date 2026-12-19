@@ -6,13 +6,14 @@ subtitle: How a bank collapse stranded Rudyard Kipling in the snow-covered hills
 description: How a bank collapse stranded Rudyard Kipling in the snow-covered hills of Vermont, where he wrote the adventures of Mowgli.
 image: /assets/img/uploads/the-indian-jungle-book-written-in-vermont.jpg
 optimized_image: /assets/img/uploads/the-indian-jungle-book-written-in-vermont.jpg
-category: brands
+category: markets
 tags:
-  - Finance & Markets
+  - Publishing & Media
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1892, Rudyard Kipling married Caroline Balestier, an American, and embarked on a round-the-world honeymoon. While the couple were in Japan, the London-based New Oriental Bank Corporation collapsed, leaving Kipling without access to nearly £2,000 of his savings. Cutting short their travels, they returned to America and settled near Brattleboro, Vermont, Caroline's hometown.

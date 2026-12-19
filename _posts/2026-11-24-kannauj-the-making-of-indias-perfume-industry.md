@@ -10,9 +10,10 @@ category: clusters
 tags:
   - FMCG
   - North India
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1818, according to the family history of Makhulal Ayodhya Prasad, a fragrance merchant named Ayodhya Prasad began trading between Kannauj and Calcutta. Sandalwood was among the commodities he transported along the Ganga. Seven generations later, two members of the same family, Shubham and Divy Gupta, are selling perfumes under the name Raahi Parfums.

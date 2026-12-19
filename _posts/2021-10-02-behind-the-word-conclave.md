@@ -1,7 +1,7 @@
 ---
 title: 'Behind the Word: Conclave'
 author: sidart
-category: brands
+category: markets
 date: 2021-10-02 09:00:00
 layout: post
 subtitle: How locked-in cardinals, a partly removed roof, and three years of deadlock in Viterbo gave the English language a word that now decorates corporate boardrooms.
@@ -9,8 +9,10 @@ image: /assets/img/uploads/behind-the-word-conclave.jpg
 optimized_image: /assets/img/uploads/behind-the-word-conclave.jpg
 description: The origin of the word conclave — from the Latin for a room that could be locked to the cardinals of Viterbo sealed in for nearly three years, and how it travelled from papal elections to banking and leadership conclaves.
 tags:
-  - FMCG
+  - Culture & History
+  - Global
   - Pre-1947
+---
 ---
 
 In November 1268, following the death of Pope Clement IV, the cardinals of the Roman Catholic Church assembled in the Italian town of Viterbo to elect his successor. Political differences amongst the cardinals prolonged the election for nearly three years.

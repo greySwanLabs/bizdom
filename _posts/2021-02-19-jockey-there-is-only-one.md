@@ -11,11 +11,11 @@ description: In the Indian Investment circle, an often told JOKE is, "If you hav
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623324336/Jockey_uzwge7.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623324336/Jockey_uzwge7.png
 category: brands
-category: brands
 tags:
-  - Finance & Markets
-  - Bengal
-  - License Raj
+  - Textiles
+  - South India
+  - LPG era
+---
 ---
 
 ## Early Days

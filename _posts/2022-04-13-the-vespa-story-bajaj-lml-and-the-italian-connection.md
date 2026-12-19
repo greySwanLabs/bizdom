@@ -10,9 +10,10 @@ category: clusters
 tags:
   - Auto & Mobility
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 During the Second World War, Italy's Piaggio was engaged in manufacturing aircraft and aircraft engines. With its factory at Pontedera severely damaged by Allied bombing, the company shifted some of its manufacturing operations to Biella in northern Italy.

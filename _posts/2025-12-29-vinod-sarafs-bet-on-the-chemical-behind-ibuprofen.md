@@ -8,11 +8,12 @@ image: /assets/img/uploads/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen.jpg
 optimized_image: /assets/img/uploads/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Gujarat
-  - Post-1991
+  - Pharma & Healthcare
+  - Bombay
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 In the late 1980s, Indian drugmakers were already making ibuprofen. They imported the chemical they needed to make it, isobutyl benzene, or IBB, which attracted a customs duty of 110 per cent. Vinod Saraf recalled that a kilo cost about $3 before it landed in India at about $6. A factory in Maharashtra could sell it for a third less than the landed price and still make money.

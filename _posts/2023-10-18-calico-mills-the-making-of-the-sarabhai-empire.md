@@ -6,12 +6,13 @@ subtitle: "From opium and silk trading to Ahmedabad's first motorcar, Gandhi's a
 description: "The history of the Sarabhai family and Calico Mills: Ambalal Sarabhai, the Ahmedabad Manufacturing and Calico Printing Company, the Textile Labour Association, Sarabhai Chemicals, and the Calico Museum of Textiles."
 image: /assets/img/uploads/calico-mills-the-making-of-the-sarabhai-empire.jpg
 optimized_image: /assets/img/uploads/calico-mills-the-making-of-the-sarabhai-empire.jpg
-category: clusters
+category: founders
 tags:
   - Textiles
   - Gujarat
   - Pre-1947
 author: sidart
+---
 ---
 
 The industrial fortune of the Sarabhai family had its origins in the nineteenth-century trade in opium and silk between India and China. Maganbhai Karamchand, a wealthy Jain merchant and banker from Ahmedabad, had no sons of his own. He adopted two boys from his extended family, one of whom, Sarabhai Maganbhai, would become the father of Ambalal Sarabhai.

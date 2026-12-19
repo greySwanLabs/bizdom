@@ -11,7 +11,8 @@ description: The story of how Mysore's stranded sandalwood stocks became Mysore 
 tags:
   - FMCG
   - South India
-  - Post-1991
+  - Pre-1947
+---
 ---
 
 The outbreak of the First World War disrupted sandalwood exports to Europe, leaving the princely state of Mysore with large stocks of the aromatic wood. Maharaja Krishnaraja Wadiyar IV and his Diwan, Sir M. Visvesvaraya, decided to explore its industrial applications.

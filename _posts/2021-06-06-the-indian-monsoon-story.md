@@ -12,8 +12,9 @@ category: markets
 tags:
   - Commodities
   - Indian Ocean
-  - Post-1991
+  - LPG era
 author: sidart
+---
 ---
 
 The monsoons are a door to the past, present and future of India. It carries the convergence of culture, ideas, movements, and concepts that made up a historic era, and was also a channel for cultural exchange with other parts of the world.

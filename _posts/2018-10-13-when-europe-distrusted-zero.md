@@ -8,11 +8,12 @@ image: "/assets/img/uploads/when-europe-distrusted-zero.jpg"
 optimized_image: "/assets/img/uploads/when-europe-distrusted-zero.jpg"
 category: tech
 tags:
-  - Publishing & Media
+  - Finance & Markets
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1299, the money changers' guild of Florence prohibited its members from using Hindu-Arabic numerals in their account books, insisting instead on Roman numerals.

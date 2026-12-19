@@ -9,9 +9,10 @@ category: markets
 tags:
   - Finance & Markets
   - Gujarat
-  - License Raj
+  - Licence Raj
 description: Dhirubhai Ambani floated Reliance Industries on the stock market in 1977,
   becoming an icon to India’s first generation of retail investors.
+---
 ---
 
 ## The Janta Govterment

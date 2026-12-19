@@ -5,14 +5,15 @@ date: '2021-07-28 11:08:48'
 author: sidart
 category: brands
 tags:
-  - Heavy Engineering
-  - Global
+  - Consumer & Retail
+  - Bombay
   - Pre-1947
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631943457/Stag_iqslxb.png
 subtitle: India's pioneering umbrella maker, Stag.
 description: This is the story of how India’s first umbrella brand came to be. The
   journey started when the Mumbai-based Ebrahim Currim who chose to make a living
   from repairing umbrellas in 1860.
+---
 ---
 
 ### Origin of the umbrella

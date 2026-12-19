@@ -6,12 +6,14 @@ subtitle: The Latin root of decide means to cut — and the old image still fits
 description: The Latin root of decide means to cut — and the old image still fits the choices we make.
 image: /assets/img/uploads/to-decide-is-to-cut-off.jpg
 optimized_image: /assets/img/uploads/to-decide-is-to-cut-off.jpg
-category: brands
+category: markets
 tags:
-  - FMCG
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 When decide entered English in the late fourteenth century, one of its earliest uses was to settle a dispute. It came through French from the Latin dēcīdere, a verb formed from dē, meaning 'off', and caedere, meaning 'to cut'. The Latin word could mean either cutting something off or bringing a dispute to a close. A judge who 'decides the matter' is using one of the oldest senses of the word.

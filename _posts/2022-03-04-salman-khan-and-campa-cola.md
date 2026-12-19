@@ -11,7 +11,8 @@ description: The story of Salman Khan's first camera appearance — a 1983 under
 tags:
   - Food & Beverage
   - Bombay
-  - License Raj
+  - Licence Raj
+---
 ---
 
 Long before Sooraj Barjatya cast him in *Maine Pyar Kiya* (1989), Salman Khan faced the camera for an advertisement for Campa Cola.

@@ -11,11 +11,11 @@ description: 'How Glass changed our world with it''s Hummingbird effect: An inno
   or cluster of innovations, in one field ends up triggering changes that seem to
   belong to a different domain altogether.'
 category: tech
-category: tech
 tags:
-  - Food & Beverage
+  - Heavy Engineering
   - Global
   - Pre-1947
+---
 ---
 
 Once you realize that the modern world has been shaped by a simple object that has been around for more than 2000 years, you can't help but marvel at it.  Glass is one of the most ancient human inventions, and important invention. It predates writing, pottery, and maybe the wheel. 

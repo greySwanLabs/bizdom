@@ -9,9 +9,11 @@ optimized_image: /assets/img/uploads/attention-is-all-you-need.jpg
 category: tech
 tags:
   - Technology
-  - Post-1991
+  - Global
+  - Current era
 author: sidart
 paginate: false
+---
 ---
 
 In 1997, a University of Maryland graduate student named Mark Gubrud wrote a paper for a conference on molecular nanotechnology. He was trying to work out what might happen to international security if machines could take over much of the intellectual work involved in running factories and military operations. His paper contains one of the earliest documented uses of the phrase *artificial general intelligence*. Gubrud meant a machine that could acquire knowledge, reason with it and put it to work across jobs that ordinarily required a person. Its software, he observed, could be copied far faster than a person could be educated.

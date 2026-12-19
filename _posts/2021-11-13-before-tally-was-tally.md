@@ -9,8 +9,9 @@ optimized_image: /assets/img/uploads/before-tally.jpg
 description: How Shyam Sundar Goenka’s search for simple accounting software led his son Bharat to build The Accountant at Peutronics in 1986 — the company that became Tally Solutions and, decades later, applied for a small finance bank licence.
 tags:
   - Technology
-  - Bengal
-  - Post-1991
+  - South India
+  - Licence Raj
+---
 ---
 
 Shyam Sundar Goenka moved from Calcutta to Bangalore to establish a business supplying machinery and raw materials to textile manufacturers. As the business grew, maintaining accounts manually became increasingly difficult. Goenka looked for an accounting software package but could not find one that was simple enough for his requirements.

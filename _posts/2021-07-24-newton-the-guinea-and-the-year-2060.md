@@ -6,13 +6,14 @@ subtitle: "The Master of the Mint who fixed Britain's coins, lost his savings in
 description: "The Master of the Mint who fixed Britain's coins, lost his savings in a bubble, and privately calculated the end of the age."
 image: /assets/img/uploads/newton-the-guinea-and-the-year-2060.jpg
 optimized_image: /assets/img/uploads/newton-the-guinea-and-the-year-2060.jpg
-category: brands
+category: markets
 tags:
   - Finance & Markets
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1717, Isaac Newton drew the Treasury's attention to the ships loading for the East Indies. When merchants needed silver for those voyages, its price rose. A silver coin could fetch more as metal than it was worth as money. As Master of the Royal Mint, Newton had to find a way to keep those coins in circulation.

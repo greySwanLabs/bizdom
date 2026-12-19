@@ -8,11 +8,12 @@ image: /assets/img/uploads/the-malhotras-and-the-making-of-topaz.jpg
 optimized_image: /assets/img/uploads/the-malhotras-and-the-making-of-topaz.jpg
 category: founders
 tags:
-  - Heavy Engineering
+  - FMCG
   - Bengal
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1967, American novelist Leon Uris published *Topaz*, a Cold War espionage thriller that Alfred Hitchcock subsequently adapted into a film. Among those who read the novel was Suman Malhotra, wife of S.N. Malhotra, who suggested using its name for a new shaving blade being developed by her family's business.

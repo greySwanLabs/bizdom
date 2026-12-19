@@ -6,12 +6,13 @@ subtitle: "The story of two banking families from southern India, the origins of
 description: "From Sankaralinga Iyer's 1946 cement venture in Tirunelveli to the Raasi takeover, Chennai Super Kings and UltraTech's Rs 3,954 crore acquisition — the story of India Cements."
 image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
 optimized_image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
-category: clusters
+category: founders
 tags:
   - Heavy Engineering
   - Madras
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 *The story of two banking families from southern India, the origins of the Sanmar Group, the business of cricket and the eventual acquisition of India Cements by the Birlas.*
 

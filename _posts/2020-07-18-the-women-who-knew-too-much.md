@@ -11,8 +11,9 @@ category: founders
 tags:
   - Technology
   - South India
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 
 ### The Beginning 

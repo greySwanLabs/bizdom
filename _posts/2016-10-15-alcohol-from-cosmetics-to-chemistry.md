@@ -8,10 +8,12 @@ image: /assets/img/uploads/alcohol-from-cosmetics-to-chemistry.jpg
 optimized_image: /assets/img/uploads/alcohol-from-cosmetics-to-chemistry.jpg
 category: tech
 tags:
-  - Food & Beverage
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 Given the prohibition on drinking intoxicants in Islam, it is curious that the English word alcohol should have come from Arabic. In its original usage, however, the word belonged to the world of cosmetics.

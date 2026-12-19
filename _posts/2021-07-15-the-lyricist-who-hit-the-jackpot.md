@@ -1,7 +1,7 @@
 ---
 title: The lyricist who hit the jackpot
 author: sidart
-category: brands
+category: markets
 date: 2021-07-15 09:00:00
 layout: post
 image: /assets/img/uploads/rajendra-krishan-jackpot.jpg
@@ -10,7 +10,8 @@ description: How Rajendra Krishan, one of Hindi cinema's most prolific lyricists
 tags:
   - Publishing & Media
   - Bombay
-  - License Raj
+  - Licence Raj
+---
 ---
 
 Rajendra Krishan was among the most prolific lyricists of Hindi cinema. His repertoire included popular songs such as *Chup Chup Khade Ho*, *Mere Piya Gaye Rangoon*, *Eena Meena Deeka* and *Govinda Ala Re*. Apart from writing lyrics, he also wrote dialogues and screenplays for several Hindi films.

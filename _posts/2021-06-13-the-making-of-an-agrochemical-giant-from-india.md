@@ -9,11 +9,12 @@ description: The Shroffs, another story of how "Success stories start with failu
   giant from India.
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623603921/UPL_b6hnhv.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623603921/UPL_b6hnhv.png
-category: clusters
+category: founders
 tags:
-  - Heavy Engineering
-  - Global
-  - License Raj
+  - Commodities
+  - Bombay
+  - Licence Raj
+---
 ---
 
 ## Shroffs & Swadeshi movement

@@ -8,9 +8,10 @@ image: /assets/img/uploads/post-it-notes-story.jpg
 optimized_image: /assets/img/uploads/post-it-notes-story.jpg
 description: How Spencer Silver's 'failed' low-tack adhesive at 3M became Arthur Fry's reusable hymn-book bookmark, survived the disappointing Press 'n Peel launch, and turned yellow by accident on its way to becoming Post-it Notes.
 tags:
-  - FMCG
+  - Consumer & Retail
   - Global
-  - License Raj
+  - Licence Raj
+---
 ---
 
 In 1968, Spencer Silver, a scientist working at the American manufacturing company 3M, developed an unusual adhesive. Unlike conventional adhesives, it allowed objects to be attached to a surface and subsequently removed without leaving much residue. However, for several years, Silver struggled to find a commercial application for his invention.

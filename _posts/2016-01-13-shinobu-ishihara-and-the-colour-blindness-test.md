@@ -8,10 +8,12 @@ image: /assets/img/uploads/shinobu-ishihara-and-the-colour-blindness-test.jpg
 optimized_image: /assets/img/uploads/shinobu-ishihara-and-the-colour-blindness-test.jpg
 category: tech
 tags:
-  - Publishing & Media
+  - Pharma & Healthcare
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1905, Shinobu Ishihara graduated from Tokyo Imperial University, where he had studied medicine on a military scholarship. He joined the Japanese army as a surgeon, subsequently specialising in ophthalmology. By 1910, he was teaching at the Army Medical College, where part of his research concerned the eyesight of soldiers and the medical examination of recruits.

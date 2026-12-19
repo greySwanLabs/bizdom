@@ -10,9 +10,10 @@ category: brands
 tags:
   - FMCG
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1920, Gahagan Paints & Varnish Company Limited was incorporated in Bombay, taking over an existing business belonging to A.T. Mirza, who operated under the name American Paint and Varnish Company.

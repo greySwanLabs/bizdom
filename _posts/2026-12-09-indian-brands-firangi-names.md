@@ -8,11 +8,12 @@ image: /assets/img/uploads/indian-brands-firangi-names.jpg
 optimized_image: /assets/img/uploads/indian-brands-firangi-names.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Global
-  - License Raj
+  - Consumer & Retail
+  - India
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In the early years of Nivia, some dealers suggested to the Kharbanda family that they should mark their sporting goods as 'Made in Calcutta' instead of Jalandhar. The perception was that products manufactured in Calcutta were of superior quality.

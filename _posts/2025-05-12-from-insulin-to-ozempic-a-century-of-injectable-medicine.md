@@ -10,9 +10,10 @@ category: tech
 tags:
   - Pharma & Healthcare
   - Global
-  - License Raj
+  - Current era
 author: sidart
 paginate: false
+---
 ---
 
 On 11 January 1922, Leonard Thompson, a 14-year-old boy weighing barely 29 kilograms, received an injection of a pancreatic extract at Toronto General Hospital. The first injection produced disappointing results. Twelve days later, he received a more purified preparation developed by Canadian biochemist James Collip.

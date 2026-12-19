@@ -11,7 +11,8 @@ description: The story of the Murugappa Group — from money-lending in colonial
 tags:
   - Commodities
   - Madras
-  - License Raj
+  - Licence Raj
+---
 ---
 
 At Chennai's bustling Parry's Corner stands Dare House, named after John William Dare, a business partner of Thomas Parry. The latter, a Welshman who arrived in Madras in 1788, laid the foundations of EID Parry, one of India's oldest surviving commercial enterprises (read my earlier post, [Mr. Parry of Parry's Cornerwale](https://www.thebizdom.in/mr-parry-of-parrys-cornerwale/)). Dare House now houses the headquarters of the Murugappa Group.

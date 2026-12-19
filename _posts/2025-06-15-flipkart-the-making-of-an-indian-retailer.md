@@ -10,9 +10,10 @@ category: tech
 tags:
   - Consumer & Retail
   - South India
-  - Post-1991
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 In October 2007, V.V.K. Chandra, a freelance web consultant based in Mahbubnagar (then in Andhra Pradesh), was looking for a copy of John Wood's *Leaving Microsoft to Change the World*. Chandra frequently travelled to Hyderabad to buy books that were unavailable in his hometown.

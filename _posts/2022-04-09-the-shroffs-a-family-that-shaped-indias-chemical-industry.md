@@ -6,13 +6,14 @@ subtitle: "The common ancestry of Excel Industries, UPL, Punjab Chemicals, Trans
 description: "The common ancestry of Excel Industries, UPL, Punjab Chemicals, Transpek and several other Indian chemical enterprises."
 image: /assets/img/uploads/the-shroffs-a-family-that-shaped-indias-chemical-industry.jpg
 optimized_image: /assets/img/uploads/the-shroffs-a-family-that-shaped-indias-chemical-industry.jpg
-category: clusters
+category: founders
 tags:
-  - Pharma & Healthcare
-  - Punjab
-  - License Raj
+  - Heavy Engineering
+  - Bombay
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 On 27 August 1960, four members of the Shroff family subscribed to the memorandum of association of Excel Industries Limited. Champraj Chaturbhuj Shroff, Govindji Chaturbhuj Shroff, Kantisen Chaturbhuj Shroff and Shashikumar Devidas Shroff each subscribed to 50 shares of Rs 100.

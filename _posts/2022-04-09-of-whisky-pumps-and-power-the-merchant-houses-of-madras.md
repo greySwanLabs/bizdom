@@ -6,13 +6,14 @@ subtitle: "The interconnected histories of McDowell's, Best & Crompton, United B
 description: "The interconnected histories of McDowell's, Best & Crompton, United Breweries and Crompton Greaves, and the industrial families that inherited them."
 image: /assets/img/uploads/of-whisky-pumps-and-power-the-merchant-houses-of-madras.jpg
 optimized_image: /assets/img/uploads/of-whisky-pumps-and-power-the-merchant-houses-of-madras.jpg
-category: clusters
+category: founders
 tags:
-  - Food & Beverage
+  - Finance & Markets
   - Madras
-  - License Raj
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1901, Best & Co., a British merchant house operating in Madras, purchased a building from the National Bank for Rs 1 lakh. Situated opposite what is now the Chennai Beach railway station, the building extended all the way to Second Line Beach, from where its subsidiary, Crompton Engineering, conducted its business.

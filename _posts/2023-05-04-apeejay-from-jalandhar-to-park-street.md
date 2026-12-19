@@ -8,10 +8,11 @@ image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
 optimized_image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
 category: founders
 tags:
-  - Food & Beverage
-  - Punjab
-  - License Raj
+  - Heavy Engineering
+  - Bengal
+  - Licence Raj
 author: sidart
+---
 ---
 
 In 1910, a 20-year-old Pyare Lal set up a small unit in Jalandhar to manufacture steel goods for the agricultural market. The firm was named Amin Chand Pyare Lal, after his father and himself. The Second World War brought considerable demand for steel goods, and by 1947, the business employed 250 people.

@@ -6,12 +6,14 @@ subtitle: "The word humour comes from the Latin humor, meaning liquid or moistur
 description: "The word humour comes from the Latin humor, meaning liquid or moisture."
 image: /assets/img/uploads/the-origin-of-humour.jpg
 optimized_image: /assets/img/uploads/the-origin-of-humour.jpg
-category: brands
+category: markets
 tags:
-  - Pharma & Healthcare
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The word humour comes from the Latin *humor*, meaning liquid or moisture. When the word entered English, it was largely used in a medical sense, referring to the four bodily fluids believed to govern a person's health and temperament.

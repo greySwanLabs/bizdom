@@ -9,8 +9,10 @@ optimized_image: /assets/img/uploads/parle-the-great-indian-fizz.jpg
 category: brands
 tags:
   - Food & Beverage
-  - License Raj
+  - Bombay
+  - Licence Raj
 author: sidart
+---
 ---
 
 In 1939, the Chauhans' one-oven biscuit factory at Vile Parle began making Gluco biscuits. Six months later came Monaco, named after the European principality by Maneklal Chauhan, whom the family called ‘Mr Englishman’. In 1949, his brother Jayantilal ventured into soft drinks.

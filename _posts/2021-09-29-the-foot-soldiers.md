@@ -2,9 +2,9 @@
 title: The foot soldiers
 layout: post
 date: '2021-09-29 11:30:00'
-category: tech
+category: markets
 tags:
-  - FMCG
+  - Culture & History
   - Madras
   - Pre-1947
 author: sidart
@@ -12,6 +12,7 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633024794/Cigarett
 subtitle: One who goes before to prepare or open up the way for others to follow.
 description: In the advance guard of every reform movement are enthusiasts who work
   with untiring zeal. And they are known as 'The Pioneer'.
+---
 ---
 
 Today, the word ‘pioneer’ refers to those who break new ground with innovative ideas, innovative thinkers, and entrepreneurs. The origin of the word is in the military. It stems from Old French peonier which means foot soldier. 

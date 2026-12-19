@@ -11,7 +11,8 @@ description: The story of Navneet Publications — Dhanjibhai Gala's Dhanlal Bro
 tags:
   - Publishing & Media
   - Gujarat
-  - License Raj
+  - Licence Raj
+---
 ---
 
 The origins of Navneet lie in the entrepreneurial journey of the Gala family, which migrated from Kutch to Bombay. Dhanjibhai Gala's interest in literature led him and his brother Laljibhai to set up a bookshop called Dhanlal Brothers. While dealing in books, the family discovered that there was a ready market for educational books, particularly those that helped students prepare for examinations.

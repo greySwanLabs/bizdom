@@ -6,12 +6,14 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633858405/Black_Wh
 category: brands
 tags:
   - Food & Beverage
+  - Global
   - Pre-1947
 subtitle: Horlicks is a sweet malted milk hot drink powder developed by founders James
   and William Horlick.
 description: Horlicks is a nutritional drink made from wheat, malted barley and milk.
   It is a famous global malt beverage fortified with iron and essential vitamins.
 date: '2021-10-07 15:14:33'
+---
 ---
 
 Horlicks was founded in 1873 by two brothers James and William Horlick in their family run business. Based on its major product Horlicks, the company diversified into several other food businesses. Throughout the first half of the 20th century, Horlick's was soon known as "the healthy drink for growing boys". 

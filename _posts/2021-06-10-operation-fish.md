@@ -1,7 +1,7 @@
 ---
 title: "Operation Fish: When Britain's gold went to Canada"
 author: sidart
-category: brands
+category: markets
 date: 2021-06-10 09:00:00
 layout: post
 image: /assets/img/uploads/operation-fish.jpg
@@ -11,6 +11,7 @@ tags:
   - Finance & Markets
   - Global
   - Pre-1947
+---
 ---
 
 In the summer of 1940, following the advance of German forces across Western Europe, Winston Churchill began making contingency plans to continue the British war effort from Canada, should Britain fall to Germany. The Bank of England, meanwhile, was preparing to operate an alternative headquarters in Ottawa.

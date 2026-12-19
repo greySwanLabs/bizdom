@@ -7,11 +7,12 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_m
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_mm5xws.png
 category: tech
 tags:
-  - Technology
+  - Pharma & Healthcare
   - Global
-  - License Raj
+  - Licence Raj
 description: 'Today CT Scan is a very important Medical test. But, #DoYouKnow Beatles’
   contribution in its origin.'
+---
 ---
 
 Godfrey Hounsfield, just before World War II, joined the Royal Air Force. And, post-war, joined 1949, joined EMI, where he started his research in the guided weapon systems and radar technologies. Soon, he became interested in computers.

@@ -10,7 +10,8 @@ description: How Colonel Sanders, the founder of KFC, escaped the fast-food coun
 tags:
   - Publishing & Media
   - Global
-  - Post-1991
+  - LPG era
+---
 ---
 
 Haruki Murakami’s novel *Kafka on the Shore*, the Oscar-winning French animated film *Logorama*, a romance novella titled *Tender Wings of Desire* and a series of DC Comics have one character in common: Colonel Sanders, the founder of Kentucky Fried Chicken (KFC).

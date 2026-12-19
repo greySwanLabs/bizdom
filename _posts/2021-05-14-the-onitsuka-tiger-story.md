@@ -8,11 +8,12 @@ image: /assets/img/uploads/the-onitsuka-tiger-story.jpg
 optimized_image: /assets/img/uploads/the-onitsuka-tiger-story.jpg
 category: brands
 tags:
-  - Auto & Mobility
+  - Consumer & Retail
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1949, Kihachiro Onitsuka, a former Japanese military officer, established a shoe business in Kobe with two employees and a capital of 300,000 yen. Onitsuka believed that participation in sports could help rebuild the confidence of Japan's youth following the Second World War.

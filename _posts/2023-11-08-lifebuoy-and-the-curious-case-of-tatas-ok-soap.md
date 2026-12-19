@@ -9,10 +9,11 @@ optimized_image: /assets/img/uploads/lifebuoy-and-the-curious-case-of-tatas-ok-s
 category: brands
 tags:
   - FMCG
-  - Global
-  - License Raj
+  - Bombay
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1888, Lever Brothers began exporting Sunlight soap to India from England. Seven years later came Lifebuoy, which William Hesketh Lever had introduced in Britain in 1894 under the name *Royal Disinfectant Soap*. Its distinctive smell came from carbolic acid, a substance that had gained prominence through Joseph Lister's work on antiseptic surgery.

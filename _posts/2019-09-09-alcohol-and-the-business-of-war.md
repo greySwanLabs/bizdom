@@ -6,12 +6,13 @@ subtitle: "From the Tsar's vodka monopoly and Lincoln's whiskey tax to the Royal
 description: "The curious economics of alcohol and warfare: Russia's 1914 vodka prohibition, France's wine ration, America's wartime whiskey distilleries, Japan's fortified sake and the Royal Navy's Black Tot Day."
 image: /assets/img/uploads/alcohol-and-the-business-of-war.jpg
 optimized_image: /assets/img/uploads/alcohol-and-the-business-of-war.jpg
-category: brands
+category: markets
 tags:
   - Food & Beverage
   - Global
   - Pre-1947
 author: sidart
+---
 ---
 
 In August 1914, as Russia entered the First World War, Tsar Nicholas II prohibited the sale of vodka, believing that drunkenness had contributed to Russia's defeat in the Russo-Japanese War. The decision came at a considerable financial cost: the state-controlled vodka monopoly accounted for nearly 28% of government revenue.

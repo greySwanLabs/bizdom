@@ -6,12 +6,14 @@ subtitle: "The Colossus of Rhodes was built from the proceeds of selling the sie
 description: "The Colossus of Rhodes was built from the proceeds of selling the siege equipment left behind by a retreating army."
 image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
 optimized_image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
-category: brands
+category: markets
 tags:
-  - FMCG
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 408 BC, three Greek city-states on the island of Rhodes, Ialysos, Kamiros and Lindos, came together to establish a common capital. Situated along the maritime trade routes of the eastern Mediterranean, Rhodes developed into a prosperous commercial centre, with strong trading relations with Egypt.

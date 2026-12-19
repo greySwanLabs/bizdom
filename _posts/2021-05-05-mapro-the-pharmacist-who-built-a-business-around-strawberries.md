@@ -10,8 +10,9 @@ category: brands
 tags:
   - Food & Beverage
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 *How Mahabaleshwar and Panchgani acquired a commercial identity beyond being hill stations.*
 

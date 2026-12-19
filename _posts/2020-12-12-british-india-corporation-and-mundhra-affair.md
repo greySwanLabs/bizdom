@@ -7,11 +7,12 @@ category: markets
 tags:
   - Finance & Markets
   - North India
-  - Pre-1947
+  - Licence Raj
 image: https://pbs.twimg.com/media/EpC_TxMVoAAxydg?format=jpg&name=small
 description: Once an Iconic company from Kanpur, how this company got involved with
   post-independence first scam.
 subtitle: After the Raj
+---
 ---
 
 Cawnpore as it was known at that time , was the supply base for the British Army in India. Elgin Mill was founded in 1864, for making khaki uniforms for the Army and police, they were also making tents and blankets. Nearby was Cooper Allen, where leather was fashioned into army boots and saddlery. All this lead to the name of Manchester of the East.

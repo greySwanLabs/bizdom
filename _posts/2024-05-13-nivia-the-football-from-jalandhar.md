@@ -8,10 +8,11 @@ image: /assets/img/uploads/nivia-the-football-from-jalandhar.jpg
 optimized_image: /assets/img/uploads/nivia-the-football-from-jalandhar.jpg
 category: brands
 tags:
-  - Commodities
+  - Consumer & Retail
   - Punjab
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 
 On 2 September 2011, when Lionel Messi led Argentina against Venezuela at Kolkata's Salt Lake Stadium, the football being used was manufactured by a Jalandhar-based company, Freewill Sports. Its FIFA-approved Nivia Simbolo had already been used in domestic competitions such as the Santosh Trophy.

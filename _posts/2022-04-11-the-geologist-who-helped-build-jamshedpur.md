@@ -6,13 +6,14 @@ subtitle: Pramatha Nath Bose found the ore that drew Tata east. Two rivers, a ra
 description: Pramatha Nath Bose found the ore that drew Tata east. Two rivers, a railway and a series of disputed land deals determined where the steelworks would rise.
 image: /assets/img/uploads/the-geologist-who-helped-build-jamshedpur.jpg
 optimized_image: /assets/img/uploads/the-geologist-who-helped-build-jamshedpur.jpg
-category: clusters
+category: founders
 tags:
   - Heavy Engineering
   - Bengal
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 On 24 February 1904, Pramatha Nath Bose wrote to Jamsetji Tata about something he had read in the newspaper. Tata was reportedly considering an ironworks near Barakar, where the furnaces at Kulti had already shown what could be done with Raniganj coal. Bose, the state geologist of Mayurbhanj, wanted him to look at another set of hills before he made up his mind. It was a new turn in a story that had begun decades earlier at the furnaces described in [Before Tata Steel](https://www.thebizdom.in/before-tata-steel/).

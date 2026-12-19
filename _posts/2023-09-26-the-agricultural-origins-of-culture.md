@@ -6,12 +6,14 @@ subtitle: The word culture is derived from the Latin cultura, which in turn come
 description: The word culture is derived from the Latin cultura, which in turn comes from colere, meaning to till, cultivate, tend or care for something.
 image: /assets/img/uploads/the-agricultural-origins-of-culture.jpg
 optimized_image: /assets/img/uploads/the-agricultural-origins-of-culture.jpg
-category: brands
+category: markets
 tags:
-  - FMCG
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The word *culture* is derived from the Latin *cultura*, which in turn comes from *colere*, meaning to till, cultivate, tend or care for something. When the word entered the English language in the fifteenth century, it primarily referred to the preparation of land for growing crops.

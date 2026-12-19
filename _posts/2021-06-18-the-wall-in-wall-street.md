@@ -1,7 +1,7 @@
 ---
 title: The wall in Wall Street
 author: sidart
-category: brands
+category: markets
 date: 2021-06-18 09:00:00
 layout: post
 image: /assets/img/uploads/wall-in-wall-street.jpg
@@ -11,6 +11,7 @@ tags:
   - Finance & Markets
   - Global
   - Pre-1947
+---
 ---
 
 The Dutch began establishing settlements in what is now New York in 1624. The southern tip of Manhattan subsequently developed into a trading settlement called New Amsterdam, administered by the Dutch West India Company.

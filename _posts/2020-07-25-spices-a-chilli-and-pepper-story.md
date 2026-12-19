@@ -7,11 +7,14 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595627412/Spices_v
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595627412/Spices_vmr8zf.png
 category: markets
 tags:
-- Commodities
+  - Commodities
+  - Global
+  - Pre-1947
 author: sidart
 description: Tea and Coffee laid the foundation of today’s consumerism, Cotton made
   Capitalism and changed many things, as we live in. But, what predated all these
   commodities in its global impact?
+---
 ---
 
 The words species and spices come from the same roots in Latin,  which referred to kinds, forms, or appearances of items within a larger assortment. 

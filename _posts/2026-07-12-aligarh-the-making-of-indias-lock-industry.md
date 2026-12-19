@@ -10,9 +10,10 @@ category: clusters
 tags:
   - Heavy Engineering
   - North India
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 Among the objects preserved by Britain's Science Museum Group is a set of padlocks manufactured by J.H. Johnson & Co. of Aligarh between 1895 and 1926.

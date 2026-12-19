@@ -8,11 +8,12 @@ image: "/assets/img/uploads/sumati-morarjee-the-lioness-of-indian-shipping.jpg"
 optimized_image: "/assets/img/uploads/sumati-morarjee-the-lioness-of-indian-shipping.jpg"
 category: founders
 tags:
-  - Consumer & Retail
+  - Heavy Engineering
   - Bombay
-  - License Raj
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 Sumati Morarjee (1909–1998), a freedom fighter, industrialist and Padma Vibhushan awardee, was once described as "one of the richest working women in the world".

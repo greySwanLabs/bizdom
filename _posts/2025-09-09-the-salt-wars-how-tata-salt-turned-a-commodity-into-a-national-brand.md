@@ -10,9 +10,10 @@ category: brands
 tags:
   - FMCG
   - Gujarat
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 The origins of Tata Salt lie in a problem that had little to do with the Indian kitchen. Tata Chemicals needed fresh water to run its boilers at Mithapur in Gujarat.

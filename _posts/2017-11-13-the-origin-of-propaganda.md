@@ -6,12 +6,14 @@ subtitle: "The word propaganda has its origins in gardening and religious missio
 description: "The word propaganda has its origins in gardening and religious missionary work."
 image: /assets/img/uploads/the-origin-of-propaganda.jpg
 optimized_image: /assets/img/uploads/the-origin-of-propaganda.jpg
-category: brands
+category: markets
 tags:
-  - Publishing & Media
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The word propaganda has its origins in gardening and religious missionary work. It comes from the Latin verb *propagare*, itself derived from *propago*, meaning a cutting or a shoot of a plant. The verb was originally used in the context of multiplying plants and is also the source of the English word propagate.

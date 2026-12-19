@@ -8,11 +8,12 @@ image: /assets/img/uploads/of-banias-agarwals-and-marwaris.jpg
 optimized_image: /assets/img/uploads/of-banias-agarwals-and-marwaris.jpg
 category: founders
 tags:
-  - Commodities
-  - Gujarat
+  - Finance & Markets
+  - North India
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1938–39, H.L. Srivastava of the Archaeological Survey of India undertook excavations at Agroha, near Hisar in present-day Haryana. Among the discoveries were 51 coins associated with the ancient Agrodaka settlement, besides coins of Indo-Greek rulers.

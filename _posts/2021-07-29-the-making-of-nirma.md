@@ -10,7 +10,8 @@ description: How Karsanbhai Patel, a government chemist in Ahmedabad, cycled doo
 tags:
   - FMCG
   - Gujarat
-  - License Raj
+  - Licence Raj
+---
 ---
 
 In 1966, while awaiting his final-year college results, Karsanbhai Patel received an offer from New Cotton Mills in Ahmedabad to work as a chemist in its laboratory. Three years later, he joined the Gujarat government's Department of Geology and Mining as a senior chemist.

@@ -6,12 +6,13 @@ subtitle: "The story of Shyam Lal Gupta, Sultan Chand, the publishing houses of 
 description: "From a Chandni Chowk bookshop in 1939 to a Rs 729 crore IPO and AI content licensing — S. Chand, Sultan Chand & Sons, and Delhi's textbook publishing belt."
 image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi.jpg
 optimized_image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi.jpg
-category: founders
+category: clusters
 tags:
   - Publishing & Media
   - Delhi
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 *The story of Shyam Lal Gupta, Sultan Chand, the publishing houses of Daryaganj and the business of educating generations of Indians.*
 

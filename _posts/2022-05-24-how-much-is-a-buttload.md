@@ -6,13 +6,14 @@ subtitle: "The medieval wine cask that was a real unit of measurement, the ship 
 description: "The medieval wine cask that was a real unit of measurement, the ship tonnage it gave us, and the slang it probably didn't."
 image: /assets/img/uploads/how-much-is-a-buttload.jpg
 optimized_image: /assets/img/uploads/how-much-is-a-buttload.jpg
-category: brands
+category: markets
 tags:
-  - Food & Beverage
+  - Culture & History
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In medieval England, a butt was an actual unit of measurement used by wine merchants. It also referred to the large wooden cask in which wine was stored and transported.

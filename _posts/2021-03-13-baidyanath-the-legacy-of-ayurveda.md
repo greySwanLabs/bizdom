@@ -9,9 +9,10 @@ optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v162316042
 category: brands
 tags:
   - Pharma & Healthcare
-  - Bengal
-  - License Raj
+  - North India
+  - Pre-1947
 author: sidart
+---
 ---
 
 ## The Name Baidyanath

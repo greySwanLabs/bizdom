@@ -9,10 +9,11 @@ optimized_image: /assets/img/uploads/the-couple-who-changed-supermarket-shopping
 category: tech
 tags:
   - Consumer & Retail
-  - Delhi
-  - Post-1991
+  - Global
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 When Tesco launched Clubcard in February 1995, Sainsbury's dismissed it as "electronic Green Shield stamps". Tesco knew the old scheme well. For 14 years it had handed out stamps that shoppers pasted into books and exchanged for gifts. In 1977 it dropped them to fund price cuts. The plastic card brought back a reason to collect points. At the till, it also gave Tesco a way to link this week's shopping to last week's.

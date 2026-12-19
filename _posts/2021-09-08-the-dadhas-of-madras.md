@@ -10,7 +10,8 @@ description: From a 1750 haveli in Phalodi to pharmaceutical distribution in Mad
 tags:
   - Pharma & Healthcare
   - Madras
-  - Post-1991
+  - LPG era
+---
 ---
 
 In Phalodi, a trading town in the Marwar region of Rajasthan, stands the ancestral haveli of the Dadha family, built in 1750. The Dadhas belonged to the Oswal community and had long-standing associations with the royal house of Jodhpur. Like several other mercantile families of Rajasthan, they eventually established business interests in southern India.

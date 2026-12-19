@@ -7,11 +7,12 @@ subtitle: Gama is very much synonymous with strength.
 description: How the Great Gama is related to the rise of Yoga in India (accidentally
   and through his brother).
 image: https://pbs.twimg.com/media/Eqy--OzU0AEBmp4?format=png&name=small
-category: brands
+category: markets
 tags:
-  - Publishing & Media
-  - Global
+  - Culture & History
+  - India
   - Pre-1947
+---
 ---
 
 ## The Great Gama

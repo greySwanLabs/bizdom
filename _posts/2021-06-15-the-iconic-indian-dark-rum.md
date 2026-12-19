@@ -8,10 +8,11 @@ description: How we define an iconic brand? One which outlives their creators. A
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623771189/oldMonk_ck78zi.png
 category: brands
 tags:
-  - Auto & Mobility
+  - Food & Beverage
   - North India
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 
 ## Mohan's

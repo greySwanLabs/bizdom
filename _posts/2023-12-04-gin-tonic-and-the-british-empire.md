@@ -8,11 +8,12 @@ image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 optimized_image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 category: brands
 tags:
-  - Pharma & Healthcare
-  - Bengal
+  - Food & Beverage
+  - India
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1820, two French chemists, Pierre-Joseph Pelletier and Joseph Bienaimé Caventou, isolated quinine from the bark of the cinchona tree, native to the Andes in South America.

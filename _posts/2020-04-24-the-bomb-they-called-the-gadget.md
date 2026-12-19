@@ -8,10 +8,12 @@ image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 optimized_image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 category: tech
 tags:
-  - Publishing & Media
+  - Heavy Engineering
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In April 1943, physicist Robert Serber was explaining to new recruits at Los Alamos what they had come to build. A few minutes into his lecture, he recalled, J. Robert Oppenheimer sent physicist John Manley up with a request. There were workmen within earshot. Could Serber say "gadget" instead of "bomb"?

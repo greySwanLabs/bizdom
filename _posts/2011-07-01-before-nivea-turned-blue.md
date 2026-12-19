@@ -8,9 +8,10 @@ image: /assets/img/uploads/before-nivea-blue.jpg
 optimized_image: /assets/img/uploads/before-nivea-blue.jpg
 description: How Oscar Troplowitz turned a Hamburg plaster business into Beiersdorf, launched a snow-white cream named Nivea in 1911, and swapped its Art Nouveau yellow tin for the now-iconic blue in 1925.
 tags:
-  - Publishing & Media
+  - FMCG
   - Global
   - Pre-1947
+---
 ---
 
 In 1890, Oscar Troplowitz, a pharmacist, acquired the Hamburg-based business of Paul C. Beiersdorf. The company manufactured medicinal plasters and adhesive products, some of which would subsequently become the basis of two other well-known German brands, Hansaplast and tesa.

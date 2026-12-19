@@ -9,9 +9,11 @@ optimized_image: /assets/img/uploads/when-wheel-detergent-became-a-political-pro
 category: brands
 tags:
   - FMCG
-  - License Raj
+  - India
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1988, Hindustan Lever (HLL) introduced Wheel detergent powder to compete with Karsanbhai Patel's Nirma. The Wheel brand name had actually been used earlier by HLL for a detergent bar, which had enjoyed limited commercial success.

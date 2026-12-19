@@ -10,9 +10,10 @@ category: brands
 tags:
   - Pharma & Healthcare
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 The commercialisation of Ayurveda in India had begun well before independence, with companies such as Dabur, [Baidyanath](https://www.thebizdom.in/baidyanath-the-legacy-of-ayurveda/) and Himalaya manufacturing branded medicinal preparations.

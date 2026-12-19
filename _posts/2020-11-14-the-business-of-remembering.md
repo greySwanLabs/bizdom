@@ -10,9 +10,10 @@ category: clusters
 tags:
   - Pharma & Healthcare
   - Gujarat
-  - Post-1991
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 In 1996, Madras-based Velvette International Pharma Products introduced Memory Plus, with chess grandmaster Viswanathan Anand endorsing the product in television advertisements.

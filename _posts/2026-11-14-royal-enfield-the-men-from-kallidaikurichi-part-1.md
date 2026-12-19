@@ -6,13 +6,14 @@ subtitle: "Part I: The story of two bicycle merchants from southern India, their
 description: "Part I: The story of two bicycle merchants from southern India, their association with a British motorcycle manufacturer, and the industrial enterprise they built in Madras between the 1930s and 1970."
 image: /assets/img/uploads/01-royal-enfield-cover.jpg
 optimized_image: /assets/img/uploads/01-royal-enfield-cover.jpg
-category: brands
+category: founders
 tags:
   - Auto & Mobility
   - Madras
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In July 1950, S. Sankaran, managing director of Madras Motors, sent a fifty-page photograph album to Major F.W. Smith, managing director of the Enfield Cycle Company in England. The album, bound in crocodile skin, contained photographs of Madras, its surroundings, motorcycle dealers and activities organised by Madras Motors.

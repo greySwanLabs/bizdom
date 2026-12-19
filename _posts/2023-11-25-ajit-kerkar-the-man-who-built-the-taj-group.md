@@ -8,11 +8,12 @@ image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
 optimized_image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
 category: founders
 tags:
-  - Finance & Markets
+  - Consumer & Retail
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 On 16 December 1903, Jamsetji Nusserwanji Tata's Taj Mahal Hotel opened its doors to guests at Apollo Bunder in Bombay. The following year, Indian Hotels Company Limited (IHCL) acquired the neighbouring Green's Hotel.

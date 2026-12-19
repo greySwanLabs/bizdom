@@ -6,13 +6,14 @@ subtitle: "How India's first IIT started life inside a colonial detention camp a
 description: "How India's first IIT started life inside a colonial detention camp at Hijli."
 image: /assets/img/uploads/the-iit-that-began-in-a-prison.jpg
 optimized_image: /assets/img/uploads/the-iit-that-began-in-a-prison.jpg
-category: brands
+category: markets
 tags:
-  - FMCG
+  - Culture & History
   - Bengal
-  - Pre-1947
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1930, the British government established the Hijli Detention Camp in Bengal's Midnapore district to accommodate political prisoners who could no longer be housed in existing jails.

@@ -1,10 +1,10 @@
 ---
 title: How a self-taught CA developed popular investing platforms?
-category: markets
+category: founders
 tags:
   - Finance & Markets
   - North India
-  - Post-1991
+  - LPG era
 layout: post
 date: '2021-03-26 16:41:31'
 author: sidart
@@ -15,6 +15,7 @@ description: Stock trading has become more complicated and overwhelming than eve
   make sense of it all can be a daunting task.
 subtitle: Today, thousands of investors use Screener. But do you know who the folks
   are, running this for people like us?
+---
 ---
 
 ## Back Story

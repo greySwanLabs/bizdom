@@ -8,11 +8,12 @@ image: /assets/img/uploads/rupa-the-agarwalas-and-the-business-of-baniyans.jpg
 optimized_image: /assets/img/uploads/rupa-the-agarwalas-and-the-business-of-baniyans.jpg
 category: brands
 tags:
-  - Publishing & Media
+  - Textiles
   - Bengal
-  - Post-1991
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In the 1950s, Baijnath Agarwala operated a hosiery shop called Prahlad Rai Ramavtar on Harrison Road (now Mahatma Gandhi Road) in Calcutta's Burrabazar area.

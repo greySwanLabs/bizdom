@@ -6,13 +6,14 @@ subtitle: "How a Bangalore-based liquor manufacturer created a new category for 
 description: "How a Bangalore-based liquor manufacturer created a new category for Indian whisky."
 image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
 optimized_image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
-category: founders
+category: brands
 tags:
   - Food & Beverage
-  - Global
-  - Post-1991
+  - South India
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 The origins of Amrut Distilleries can be traced to Associated Drugs Co. Ltd., established in Bangalore in 1939. Its founder, J.N. Radhakrishna Rao Jagdale, popularly known as J.N.R., was a chemist whose business interests included pharmaceutical products, particularly cough syrups.

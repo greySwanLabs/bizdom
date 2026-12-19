@@ -6,13 +6,14 @@ subtitle: "An archaeologist's printing problem, a struggling Tata company and th
 description: "An archaeologist's printing problem, a struggling Tata company and the making of India's largest watchmaker."
 image: "/assets/img/uploads/how-the-indus-valley-script-led-to-titan.jpg"
 optimized_image: "/assets/img/uploads/how-the-indus-valley-script-led-to-titan.jpg"
-category: clusters
+category: brands
 tags:
-  - Publishing & Media
+  - Consumer & Retail
   - South India
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In January 1977, Iravatham Mahadevan, an IAS officer and a scholar of ancient Indian inscriptions, completed the preface to his book, *The Indus Script: Texts, Concordance and Tables*, published by the Archaeological Survey of India.

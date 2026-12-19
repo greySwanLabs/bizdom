@@ -6,12 +6,13 @@ subtitle: "The story of Bengal's private steel manufacturers and how the humble 
 description: "From Shriram Beriwala's 1953 Howrah factory to branded TMT bars — the Beriwala family, Bengal's steel belt, and the marketing of sariya to India's house builders."
 image: /assets/img/uploads/shyam-steel-the-beriwalas-of-howrah.jpg
 optimized_image: /assets/img/uploads/shyam-steel-the-beriwalas-of-howrah.jpg
-category: clusters
+category: founders
 tags:
   - Heavy Engineering
   - Bengal
-  - Post-1991
+  - Licence Raj
 author: sidart
+---
 ---
 *The story of Bengal's private steel manufacturers and how the humble Indian sariya became a consumer brand.*
 

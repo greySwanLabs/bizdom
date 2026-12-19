@@ -10,8 +10,9 @@ category: tech
 tags:
   - Technology
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 *The story of an Indian family that supplied floppy disk drives to IBM, the electronics factories of Santacruz and Madras, and an unexpected connection with FreeCharge and CRED.*
 

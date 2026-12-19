@@ -6,13 +6,14 @@ subtitle: Incidentally, VAHDAM is MADHAV spelt backwards, named after his father
 description: Incidentally, VAHDAM is MADHAV spelt backwards, named after his father.
 image: /assets/img/uploads/the-sardas-of-darjeeling-the-vahdam-story.jpg
 optimized_image: /assets/img/uploads/the-sardas-of-darjeeling-the-vahdam-story.jpg
-category: brands
+category: founders
 tags:
-  - Commodities
+  - Food & Beverage
   - Bengal
-  - Post-1991
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 In the early years of the 20th century, Nathmull Sarda, a Marwari trader from Taranagar in the Churu district of Rajasthan, moved to Darjeeling. In 1931, he established a business dealing in tea and other commodities.

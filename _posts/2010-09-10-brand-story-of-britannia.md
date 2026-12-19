@@ -9,9 +9,10 @@ category: brands
 tags:
   - Food & Beverage
   - Bengal
-  - License Raj
+  - Pre-1947
 author: sidart
 description: Britannia biscuits have a rich heritage of over a century.
+---
 ---
 
 The original business was started way back in 1892 with an investment of Rs. 295 by few British individuals. These biscuits were manufactured in a small house in central Kolkata. 

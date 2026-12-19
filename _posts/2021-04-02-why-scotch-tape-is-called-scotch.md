@@ -8,11 +8,12 @@ image: /assets/img/uploads/why-scotch-tape-is-called-scotch.jpg
 optimized_image: /assets/img/uploads/why-scotch-tape-is-called-scotch.jpg
 category: brands
 tags:
-  - Auto & Mobility
+  - Consumer & Retail
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In the 1920s, two-tone cars were quite popular in America. Automobile painters, however, had difficulty separating the two colours while painting the cars.

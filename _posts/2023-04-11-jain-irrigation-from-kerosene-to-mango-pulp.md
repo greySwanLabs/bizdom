@@ -6,12 +6,13 @@ subtitle: "How Bhavarlal Jain turned Rs 7,000 of family savings into the world's
 description: "The story of Jain Irrigation — from an Esso kerosene pushcart in 1963 to papain exports, drip irrigation and a Rs 751-crore mango pulp contract with Coca-Cola."
 image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
 optimized_image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
-category: brands
+category: founders
 tags:
-  - Energy
-  - Global
-  - Post-1991
+  - Commodities
+  - Bombay
+  - LPG era
 author: sidart
+---
 ---
 In 1887, the ancestors of Bhavarlal Hiralal Jain migrated from Rajasthan to Wakod, a small village near the Ajanta Caves in Maharashtra, where they took up farming. Having graduated in commerce and law from Bombay University, Bhavarlal qualified for the Maharashtra state civil services. However, persuaded by his mother, Gaurabai, he decided to enter business.
 

@@ -10,9 +10,10 @@ category: markets
 tags:
   - Consumer & Retail
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 By 1906, the expression 'to hand someone a lemon' had entered British slang, referring to the practice of passing off an inferior product as a good one. By 1909, Americans were using the word lemon to describe something worthless or disappointing. Its specific association with defective second-hand cars can be traced to at least 1931.

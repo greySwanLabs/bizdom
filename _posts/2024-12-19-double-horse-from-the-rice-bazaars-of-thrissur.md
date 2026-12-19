@@ -8,11 +8,12 @@ image: /assets/img/uploads/double-horse-from-the-rice-bazaars-of-thrissur.jpg
 optimized_image: /assets/img/uploads/double-horse-from-the-rice-bazaars-of-thrissur.jpg
 category: brands
 tags:
-  - Commodities
+  - Food & Beverage
   - Kerala
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1959, M.O. John established Manjilas, a rice milling business in Thrissur, Kerala, which would eventually become known for its Double Horse brand.

@@ -6,13 +6,14 @@ subtitle: A concert pianist who became a bestselling biographer and a war corres
 description: A concert pianist who became a bestselling biographer and a war correspondent, and the only member of the Curie family without a Nobel Prize of her own.
 image: /assets/img/uploads/eve-curie-the-writer-in-a-family-of-scientists.jpg
 optimized_image: /assets/img/uploads/eve-curie-the-writer-in-a-family-of-scientists.jpg
-category: tech
+category: founders
 tags:
-  - FMCG
+  - Culture & History
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In March 1942, Ève Curie asked Mahatma Gandhi what he made of Sir Stafford Cripps's efforts to reach a settlement with Indian leaders. She was reporting for the *New York Herald Tribune* and British newspapers. Her wartime travels also took her to the Soviet Union and China and became the basis for her 1943 book, *Journey Among Warriors*.

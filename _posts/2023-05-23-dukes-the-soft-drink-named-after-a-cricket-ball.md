@@ -10,9 +10,10 @@ category: brands
 tags:
   - Food & Beverage
   - Bombay
-  - License Raj
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1888, Dinshawji Cooverji Pandole, a Parsi schoolteacher and cricket enthusiast from Bombay, travelled to England as part of a touring Parsi cricket team. This was the second such expedition. The earlier team, which toured England in 1886, had managed just one victory in 28 matches, losing 19.

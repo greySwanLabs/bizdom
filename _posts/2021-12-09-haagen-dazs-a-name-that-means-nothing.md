@@ -10,9 +10,10 @@ category: brands
 tags:
   - Food & Beverage
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 Despite its distinctly Scandinavian-sounding name, Häagen-Dazs has its origins in the Bronx, New York.

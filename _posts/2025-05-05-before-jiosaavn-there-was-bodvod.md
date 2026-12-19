@@ -10,8 +10,9 @@ category: tech
 tags:
   - Publishing & Media
   - Bombay
-  - Post-1991
+  - LPG era
 author: sidart
+---
 ---
 *How a group of Indian-American entrepreneurs built a business around Bollywood movies on American cable television, which eventually became JioSaavn.*
 

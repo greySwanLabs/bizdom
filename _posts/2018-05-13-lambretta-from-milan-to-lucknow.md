@@ -10,9 +10,10 @@ category: clusters
 tags:
   - Auto & Mobility
   - North India
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 When India won the cricket World Cup in 1983, the government reportedly presented each member of Kapil Dev's winning squad with a Vijai Super scooter. Manufactured by a public-sector enterprise in Lucknow, the scooter's name is said to have commemorated another Indian victory, the war of 1971.

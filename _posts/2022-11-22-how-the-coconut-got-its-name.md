@@ -6,13 +6,14 @@ subtitle: In Portuguese and Spanish, the word coco was associated with a grimaci
 description: In Portuguese and Spanish, the word coco was associated with a grimacing face or a frightening imaginary creature.
 image: /assets/img/uploads/how-the-coconut-got-its-name.jpg
 optimized_image: /assets/img/uploads/how-the-coconut-got-its-name.jpg
-category: brands
+category: markets
 tags:
-  - FMCG
-  - Kerala
-  - Post-1991
+  - Culture & History
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In the account of Vasco da Gama's voyage to India in 1497–99, coconuts were referred to as *coquos*, an early Portuguese spelling of the word *coco*.

@@ -10,9 +10,10 @@ category: brands
 tags:
   - Publishing & Media
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 A decorated elephant carried the film reels to Bombay's Maratha Mandir on Friday, 5 August 1960. The theatre had been dressed as a Mughal court. K. Asif had taken out full-page newspaper advertisements for *Mughal-e-Azam*. In Calcutta, the ads carried a large photograph of the director and a statement from him, without naming the stars. The film opened simultaneously in some 150 cinemas across India.

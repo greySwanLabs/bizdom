@@ -7,12 +7,13 @@ category: brands
 tags:
   - Publishing & Media
   - Bombay
-  - License Raj
+  - Licence Raj
 date: '2020-03-28 23:16:42'
 subtitle: 'The Making of Ramayan: The Television revolution'
 author: sidart
 description: It is interesting to know how Ramanand Sagar's success presented Ramayan
   through Television when TVs had a very limited presence in India.
+---
 ---
 
 ## Master and his beginning  

@@ -9,10 +9,11 @@ optimized_image: "/assets/img/uploads/the-making-of-indias-generic-medicines-mar
 category: markets
 tags:
   - Pharma & Healthcare
-  - Punjab
-  - Post-1991
+  - India
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In February 2001, Yusuf Hamied of [Cipla](https://www.thebizdom.in/the-german-connection-of-cipla/) offered Médecins Sans Frontières a year's supply of three HIV medicines for $350 per patient. There was one condition. MSF could buy the drugs at that price if it gave them to patients free of charge. Much of the world remembered the arithmetic, a little under a dollar a day. The condition deserves equal attention. Hamied had specified both what the buyer would pay and what the patient would pay. In most of the pharmaceutical trade, those are two quite different negotiations.

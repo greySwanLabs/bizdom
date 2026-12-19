@@ -10,9 +10,10 @@ category: clusters
 tags:
   - Heavy Engineering
   - South India
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In November 1960, the Employers' Association made a rather precise suggestion about Indian living standards. By 1971, it reckoned, one Indian in ten ought to own a watch. That would put five crore watches on Indian wrists. The proposal appeared in *Yojana* before Hindustan Machine Tools had built its watch factory.

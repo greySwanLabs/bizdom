@@ -6,12 +6,13 @@ subtitle: "From Angus McDowell's Madras trading house to Vittal Mallya's United 
 description: "The story of McDowell & Co — from 1826 Madras and Castle Brewery to McDowell's No. 1, the Glenfiddich trademark dispute, Thril cola, Pizza King and Diageo."
 image: /assets/img/uploads/mcdowells-of-whisky-cola-and-pizzas.jpg
 optimized_image: /assets/img/uploads/mcdowells-of-whisky-cola-and-pizzas.jpg
-category: clusters
+category: brands
 tags:
   - Food & Beverage
   - Madras
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 In 1826, a Scotsman named Angus McDowell established a trading business in Madras, supplying imported wines, spirits, tea and other provisions to the British community. In 1850, James George Coleman, an Anglo-Indian who had served as a ship's captain, joined the firm and subsequently became its proprietor. Under Coleman, the business diversified into manufacturing cigars at George Town, Madras.
 

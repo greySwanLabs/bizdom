@@ -6,13 +6,14 @@ subtitle: In nineteenth-century England, swag was part of the vocabulary of thie
 description: In nineteenth-century England, swag was part of the vocabulary of thieves, referring to stolen goods.
 image: /assets/img/uploads/the-story-of-swag.jpg
 optimized_image: /assets/img/uploads/the-story-of-swag.jpg
-category: brands
+category: markets
 tags:
-  - FMCG
+  - Culture & History
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In Charles Dickens' 1838 novel *Oliver Twist*, Fagin asks the burglar Bill Sikes:

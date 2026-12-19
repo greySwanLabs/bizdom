@@ -9,9 +9,11 @@ optimized_image: /assets/img/uploads/the-first-chatbot-and-its-reluctant-creator
 category: tech
 tags:
   - Technology
-  - License Raj
+  - Global
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 Joseph Weizenbaum's secretary had watched him work on ELIZA for months. One day, she sat down at the terminal and began typing. After a few exchanges, she asked him to leave the room. Weizenbaum told the story in his 1976 book, *Computer Power and Human Reason*. In the same passage, he recalled proposing that he might arrange to read the conversations people had with the machine overnight. People accused him of spying. The computer scientist who had written the programme had discovered that its users already had a view about who was entitled to read what they told it.

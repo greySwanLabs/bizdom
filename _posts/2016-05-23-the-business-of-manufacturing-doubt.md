@@ -6,13 +6,14 @@ subtitle: "On 15 December 1953, the heads of America's major cigarette companies
 description: "On 15 December 1953, the heads of America's major cigarette companies gathered at New York's Plaza Hotel."
 image: /assets/img/uploads/the-business-of-manufacturing-doubt.jpg
 optimized_image: /assets/img/uploads/the-business-of-manufacturing-doubt.jpg
-category: brands
+category: markets
 tags:
   - Commodities
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 On 15 December 1953, the heads of America's major cigarette companies gathered at New York's Plaza Hotel. Studies connecting cigarette smoking with lung cancer were causing considerable anxiety within the industry. The companies engaged the public relations firm Hill & Knowlton and established the Tobacco Industry Research Committee.

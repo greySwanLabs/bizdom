@@ -8,10 +8,11 @@ image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
 optimized_image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
 category: brands
 tags:
-  - Publishing & Media
-  - South India
-  - License Raj
+  - Consumer & Retail
+  - Bombay
+  - Licence Raj
 author: sidart
+---
 ---
 
 In 1954, Nanu Gupta moved from Haryana to Bombay and began working in the distribution business of Usha International, which primarily dealt in sewing machines and electric fans. After spending nearly 13 years in the trade, Gupta decided to establish his own business.

@@ -10,9 +10,10 @@ category: brands
 tags:
   - Pharma & Healthcare
   - Bengal
-  - License Raj
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In the 22 February 1945 edition of The Indian Listener, an advertisement for Vino-Cod used the imagery of the Second World War to sell a health tonic. Fighter planes, warships and soldiers accompanied the headline, "Teamwork for Victory."

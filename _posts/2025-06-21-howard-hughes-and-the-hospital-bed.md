@@ -6,13 +6,14 @@ subtitle: "The crash that led an aviator to reinvent the hospital bed with 30 el
 description: "The crash that led an aviator to reinvent the hospital bed with 30 electric motors, and the flight he made before he could ever use it."
 image: /assets/img/uploads/howard-hughes-and-the-hospital-bed.jpg
 optimized_image: /assets/img/uploads/howard-hughes-and-the-hospital-bed.jpg
-category: founders
+category: tech
 tags:
-  - Auto & Mobility
+  - Pharma & Healthcare
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 On 7 July 1946, American industrialist and aviator Howard Hughes crashed his experimental XF-11 reconnaissance aircraft into a residential neighbourhood in Beverly Hills, California.

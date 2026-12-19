@@ -9,9 +9,10 @@ image: /assets/img/uploads/jaquar-bath-fittings.jpg
 optimized_image: /assets/img/uploads/jaquar-bath-fittings.jpg
 description: How N.L. Mehra built Essco and then Jaquar — from bath fittings in 1960s Delhi and a family split that forced a new brand, to ten-year warranties, Orientation Centres, and the luxury line Artize.
 tags:
-  - Finance & Markets
+  - Consumer & Retail
   - Delhi
-  - License Raj
+  - Licence Raj
+---
 ---
 
 In 1960, N.L. Mehra, a small textile trader, ventured into the manufacture of bath fittings from a 60-square-metre unit in Delhi's Walled City. Import restrictions introduced during India's Second Five-Year Plan had created opportunities for domestic manufacturers in an industry where European brands such as Armitage and Shanks catered to the premium segment.

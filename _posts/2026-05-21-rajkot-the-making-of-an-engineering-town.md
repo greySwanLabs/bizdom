@@ -10,9 +10,10 @@ category: clusters
 tags:
   - Heavy Engineering
   - Gujarat
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In November 2007, Rajkot-based Jyoti CNC Automation acquired Huron Graffenstaden, a French machine-tool manufacturer with an industrial history dating back to 1857. The all-cash transaction valued Huron at approximately Rs. 240 crore. The acquisition was undertaken through a wholly owned French subsidiary, Jyoti SAS, and brought with it Huron's marketing subsidiaries in Germany and Canada.

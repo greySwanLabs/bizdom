@@ -6,12 +6,13 @@ subtitle: "How Ardeshir Godrej's failed ventures gave way to locks, safes, soaps
 description: "The story of Godrej & Boyce — from Ardeshir Godrej's Anchor locks and a gold medal at the Calcutta Industrial Exhibition to the ballot boxes used in India's first general elections."
 image: /assets/img/uploads/godrej-from-anchor-locks-to-ballot-boxes.jpg
 optimized_image: /assets/img/uploads/godrej-from-anchor-locks-to-ballot-boxes.jpg
-category: clusters
+category: founders
 tags:
   - Heavy Engineering
   - Bombay
   - Pre-1947
 author: sidart
+---
 ---
 Before venturing into the business of manufacturing locks, Ardeshir Burjorji Godrej had tried his hand at law and manufacturing surgical instruments. The latter venture, financed by a loan of Rs 3,000 from Parsi merchant Merwanji Cama, reportedly failed when Ardeshir refused to market his instruments as British-made products.
 

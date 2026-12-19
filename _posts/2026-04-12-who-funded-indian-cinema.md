@@ -6,12 +6,13 @@ subtitle: "The money behind the movies: Bombay's cotton merchants, film distribu
 description: "From Chandulal Shah's cotton futures profits and F.E. Dinshaw's Bombay Talkies to minimum-guarantee distributors, the FFC's government grants and IDBI's first film loans."
 image: /assets/img/uploads/who-funded-indian-cinema.jpg
 optimized_image: /assets/img/uploads/who-funded-indian-cinema.jpg
-category: brands
+category: markets
 tags:
   - Publishing & Media
   - Bombay
-  - Post-1991
+  - Licence Raj
 author: sidart
+---
 ---
 *The money behind the movies: Bombay's cotton merchants, film distributors, private financiers and the eventual arrival of Indian banks.*
 

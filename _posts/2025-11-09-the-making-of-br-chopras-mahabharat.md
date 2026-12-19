@@ -9,9 +9,10 @@ optimized_image: /assets/img/uploads/the-making-of-br-chopras-mahabharat.jpg
 category: brands
 tags:
   - Publishing & Media
-  - Gujarat
-  - License Raj
+  - Bombay
+  - Licence Raj
 author: sidart
+---
 ---
 In my earlier post on [Ramanand Sagar's Ramayan](https://www.thebizdom.in/the-ramanand-sagars-epic/), I had written about the commercial and bureaucratic difficulties involved in bringing the epic to Indian television. Around 1985, the Information and Broadcasting Ministry had approached Ramanand Sagar and B.R. Chopra for television adaptations of the two Indian epics. Doordarshan subsequently staggered their telecast, partly to avoid splitting advertising revenues between the two serials.
 

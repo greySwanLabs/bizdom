@@ -3,9 +3,9 @@ title: Sticky beginnings
 author: sidart
 category: brands
 tags:
-  - Publishing & Media
+  - FMCG
   - Bombay
-  - License Raj
+  - Licence Raj
 date: '2022-05-12 09:00:00'
 layout: post
 image: /assets/img/uploads/sticky-beginnings.jpg
@@ -14,6 +14,7 @@ subtitle: How Fevicol became the glue that entered everyday Indian vocabulary
 description: "In 1959, the Parekh brothers replaced hot animal glue with a white
   synthetic resin called Fevicol, selling it carpenter to carpenter. Six decades
   on, the brand had its own Bollywood song."
+---
 ---
 
 The origins of Pidilite Industries can be traced to 1954, when Balvantray Kalyanji Parekh, along with his brother Sushil, started a business called Parekh Dyechem Industries. The brothers initially traded in dyes and subsequently ventured into manufacturing pigment emulsions used in textile printing.

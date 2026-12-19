@@ -1,7 +1,7 @@
 ---
 title: The origins of alcohol proof
 author: sidart
-category: brands
+category: markets
 date: 2021-08-25 09:00:00
 layout: post
 image: /assets/img/uploads/alcohol-proof.jpg
@@ -11,6 +11,7 @@ tags:
   - Food & Beverage
   - Global
   - Pre-1947
+---
 ---
 
 The strength of an alcoholic beverage is generally expressed in terms of alcohol by volume (ABV). However, another measure of alcoholic strength, known as ‘proof’, owes its origins to the taxation of liquor in England.

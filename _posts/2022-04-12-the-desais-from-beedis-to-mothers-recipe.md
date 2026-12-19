@@ -6,13 +6,14 @@ subtitle: The two businesses that once shared the Mother's Recipe brand now oper
 description: The two businesses that once shared the Mother's Recipe brand now operate independently.
 image: /assets/img/uploads/the-desais-from-beedis-to-mothers-recipe.jpg
 optimized_image: /assets/img/uploads/the-desais-from-beedis-to-mothers-recipe.jpg
-category: brands
+category: founders
 tags:
-  - Commodities
+  - Food & Beverage
   - Bombay
-  - Post-1991
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 The origins of India's commercial beedi industry can be traced to the tobacco-growing districts of Kheda and Panchmahal in Gujarat. Initially, tobacco was wrapped in kachnar leaves before tendu leaves became the preferred material.

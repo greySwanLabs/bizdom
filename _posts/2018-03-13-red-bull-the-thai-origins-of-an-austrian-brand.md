@@ -8,11 +8,12 @@ image: /assets/img/uploads/red-bull-the-thai-origins-of-an-austrian-brand.jpg
 optimized_image: /assets/img/uploads/red-bull-the-thai-origins-of-an-austrian-brand.jpg
 category: brands
 tags:
-  - Pharma & Healthcare
+  - Food & Beverage
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1976, Chaleo Yoovidhya, a Thai entrepreneur of Chinese ancestry who had previously worked as a pharmaceutical salesman, introduced an energy drink called *Krating Daeng*. The word *krating* refers to the gaur, a species of wild cattle found in Southeast Asia, while *daeng* means red in Thai.

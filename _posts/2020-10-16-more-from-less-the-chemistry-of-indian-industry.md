@@ -10,9 +10,10 @@ category: founders
 tags:
   - Textiles
   - Global
-  - Post-1991
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 In 1996, the Royal Society of London awarded its Leverhulme Medal to Professor Man Mohan Sharma for his research on multiphase chemical reactions in industrial processes.

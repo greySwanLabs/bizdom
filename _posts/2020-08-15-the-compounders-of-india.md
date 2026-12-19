@@ -6,12 +6,13 @@ subtitle: "The forgotten occupation behind the doctor's prescription"
 description: "From an 1812 military order to the Pharmacy Act of 1948 — the story of India's compounders, who prepared medicines by hand long before pharmaceutical factories existed."
 image: /assets/img/uploads/the-compounders-of-india.jpg
 optimized_image: /assets/img/uploads/the-compounders-of-india.jpg
-category: brands
+category: clusters
 tags:
   - Pharma & Healthcare
   - Bengal
   - Pre-1947
 author: sidart
+---
 ---
 *The forgotten occupation behind the doctor's prescription.*
 

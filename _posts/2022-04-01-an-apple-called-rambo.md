@@ -1,10 +1,11 @@
 ---
 title: An apple called Rambo
 author: sidart
-category: brands
+category: markets
 tags:
-  - FMCG
-  - License Raj
+  - Culture & History
+  - Global
+  - Licence Raj
 date: '2022-04-01 09:00:00'
 layout: post
 image: /assets/img/uploads/rambo-apple.jpg
@@ -13,6 +14,7 @@ subtitle: How an obscure American apple variety became an icon of popular cultur
 description: "David Morrell needed a name for his Vietnam veteran. His wife came
   home with apples of an old variety called Rambo. A decade later, Sylvester
   Stallone made the name immortal."
+---
 ---
 
 In 1968, Canadian-American novelist David Morrell began writing a novel about a Vietnam War veteran struggling to adjust to civilian life. While studying at Pennsylvania State University, Morrell had encountered several young Americans who had returned from Vietnam and learnt about their difficulties in readjusting to life back home.

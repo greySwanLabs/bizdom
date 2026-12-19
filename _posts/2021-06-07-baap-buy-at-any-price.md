@@ -12,7 +12,9 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623083515/Baap_dhx
 category: markets
 tags:
   - Finance & Markets
-  - License Raj
+  - India
+  - Current era
+---
 ---
 
 After the 1969-70 bear market in US, the conventional wisdom was formed that no one was smart enough to time the market. Hence, the "Great" companies were to be owned forever. Thus was born: NIFTY FIFTY

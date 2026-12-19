@@ -1,9 +1,9 @@
 ---
 title: Bad luck to any man
-category: brands
+category: markets
 tags:
-  - Finance & Markets
-  - Bombay
+  - Culture & History
+  - India
   - Pre-1947
 date: '2021-02-07 18:21:22'
 author: sidart
@@ -12,6 +12,7 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2t
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2ti1.png
 description: Four nations have all claimed rightful ownership of it, while it in another
   country now. The story of its movement.
+---
 ---
 
 At the turn of the 19th century, the British East India Company expanded its territorial control from coastal cities to the interior of the India subcontinent. 

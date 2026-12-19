@@ -11,7 +11,8 @@ category: founders
 tags:
   - Technology
   - Bombay
-  - License Raj
+  - Licence Raj
+---
 ---
 
 ## The Kohli's

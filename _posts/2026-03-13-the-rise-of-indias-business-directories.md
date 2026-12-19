@@ -9,10 +9,11 @@ optimized_image: "/assets/img/uploads/the-rise-of-indias-business-directories.jp
 category: tech
 tags:
   - Technology
-  - Global
-  - Post-1991
+  - India
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 In February 1864, an advertisement appeared in the British magazine *The Economist* announcing the forthcoming availability of Thacker's Post Office Directory in London. Priced at 30 shillings, the publication contained details of European and Indian mercantile firms operating in Calcutta, their partners, assistants and agents, besides information on merchants, traders and public companies.

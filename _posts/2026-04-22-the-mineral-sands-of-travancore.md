@@ -10,9 +10,10 @@ category: clusters
 tags:
   - Commodities
   - Kerala
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1909, a German chemist, C.W. Schomberg, noticed some unusual particles of sand adhering to a consignment of coir imported from Travancore. On examination, these yellowish-brown particles were found to contain monazite, a mineral rich in rare earth elements and thorium.

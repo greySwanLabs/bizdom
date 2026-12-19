@@ -6,12 +6,14 @@ subtitle: "How independent India created an affordable path from ordinary classr
 description: "How independent India created an affordable path from ordinary classrooms to the armed forces' officer cadre."
 image: /assets/img/uploads/the-making-of-sainik-schools.jpg
 optimized_image: /assets/img/uploads/the-making-of-sainik-schools.jpg
-category: tech
+category: markets
 tags:
-  - Commodities
-  - License Raj
+  - Culture & History
+  - India
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In the early years of independent India, the officer cadre of the Indian armed forces had considerable regional and socio-economic imbalances. The kind of residential public school education that prepared young boys for a career in the armed forces was largely beyond the financial reach of ordinary Indian families.

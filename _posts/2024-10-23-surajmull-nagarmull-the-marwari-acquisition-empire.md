@@ -10,9 +10,10 @@ category: founders
 tags:
   - Commodities
   - Bengal
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In September 1943, the Government of India took possession of three warehouses in Shamnagar, near Calcutta, under the Defence of India Rules. The warehouses belonged to the Sri Hanuman Seva Trust and were occupied by a jute trading firm called Surajmull Nagarmull.

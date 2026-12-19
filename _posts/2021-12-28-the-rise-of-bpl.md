@@ -10,7 +10,8 @@ description: How T.P. Gopalan Nambiar’s British Physical Laboratories, founded
 tags:
   - Consumer & Retail
   - Kerala
-  - License Raj
+  - Licence Raj
+---
 ---
 
 In 1963, T.P. Gopalan Nambiar established British Physical Laboratories (BPL) at Palakkad in Kerala to manufacture precision panel meters for the Indian defence forces. The company subsequently diversified into medical electronics, manufacturing instruments such as electrocardiographs, and moved its corporate headquarters to Dynamic House on Bangalore’s Church Street.

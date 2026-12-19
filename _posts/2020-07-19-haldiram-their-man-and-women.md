@@ -5,15 +5,16 @@ date: '2020-07-19 17:10:50'
 subtitle: 'Haldiram: From Bikaner to Everywhere'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram_lkahzg.png
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram_lkahzg.png
-category: brands
+category: founders
 tags:
-  - Publishing & Media
-  - Bengal
-  - License Raj
+  - Food & Beverage
+  - North India
+  - Licence Raj
 author: sidart
 description: Unknowingly, Mr. Haldiram started the Indian snack food industry into
   the world of branding. Read this Story and know more about the Male and most Female
   protagonists.
+---
 ---
 
 It’s funny that I first heard of the name Haldiram, while watching my then action hero’s movie Arjun Pandit. This 1999 movie will have Haldiram (Ashish Vidyarthi), a hideous criminal who runs a powerful gang. Well-Well all this got changed as by 2007, I started dating my wife and given that both of us were budding business quizzers. A lot of talk was around the growth of some desi brands. She been Marwadi, started telling me many tales, and one of such amazing kissa was about the House of Haldiram.

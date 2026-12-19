@@ -10,8 +10,9 @@ category: brands
 tags:
   - Food & Beverage
   - Delhi
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 
 Following Partition, Giani Gurcharan Singh, a sweetmeat vendor from Lyallpur (now Faisalabad in Pakistan), migrated to Delhi with his family. He initially sold sweets from a handcart before establishing Giani di Hatti in 1956 at Fatehpuri, Chandni Chowk. The word Giani means ‘the learned’ in Punjabi.

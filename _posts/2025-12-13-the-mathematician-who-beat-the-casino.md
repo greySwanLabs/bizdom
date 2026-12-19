@@ -10,9 +10,10 @@ category: tech
 tags:
   - Finance & Markets
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 When Edward Thorp went to Reno in 1961 to test his blackjack calculations, he promised to call his wife, Vivian, every day. Long-distance calls were expensive, so they devised a code. He would place a collect call and give the operator a version of his name in which the position and choice of an initial told Vivian how much he was ahead or behind. She could get the news and decline the call.

@@ -11,7 +11,8 @@ description: From a ₹500-a-month job offer at TELCO to co-founding Sycamore Ne
 tags:
   - Technology
   - Global
-  - Post-1991
+  - LPG era
+---
 ---
 
 In October 1999, a relatively young telecommunications equipment company called Sycamore Networks made its debut on Nasdaq. Within a few months, its market capitalisation touched $55 billion, making its co-founder, Gururaj Deshpande, popularly known as Desh, one of the wealthiest Indians in America.

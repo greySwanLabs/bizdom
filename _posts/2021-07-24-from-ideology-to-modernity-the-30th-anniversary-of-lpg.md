@@ -11,11 +11,11 @@ description: In 1991, a tumultuous year of failing monsoons, chaotic politics, a
   a severe balance of payments crisis, the minority Congress government of P.V. Narasimha
   Rao introduced a New Economic Policy (NEP).
 category: markets
-category: markets
 tags:
   - Finance & Markets
-  - Global
-  - License Raj
+  - India
+  - LPG era
+---
 ---
 
 In May 1991, India had airlifted 20 tonnes of confiscated gold to Zurich to raise $240 million, but somehow news didn’t get its attention, but it did prepare the News reporters to follow the event. 

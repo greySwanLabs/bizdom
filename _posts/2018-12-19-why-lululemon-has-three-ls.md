@@ -8,11 +8,12 @@ image: /assets/img/uploads/why-lululemon-has-three-ls.jpg
 optimized_image: /assets/img/uploads/why-lululemon-has-three-ls.jpg
 category: brands
 tags:
-  - FMCG
+  - Textiles
   - Global
-  - Post-1991
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 Before Chip Wilson sold yoga clothes, he ran Westbeach, a Canadian surf, skate and snowboard business. One of its brands was Homless Skateboards. Wilson recalled that Japanese buyers offered to buy the name even after he had stopped making the line. He took their interest as a clue about how a name could signal where a product came from.

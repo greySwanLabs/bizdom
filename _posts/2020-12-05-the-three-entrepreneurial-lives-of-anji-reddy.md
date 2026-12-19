@@ -5,7 +5,7 @@ category: founders
 tags:
   - Pharma & Healthcare
   - South India
-  - License Raj
+  - Licence Raj
 date: '2020-12-05 09:00:00'
 layout: post
 image: /assets/img/uploads/dr-reddys.jpg
@@ -14,6 +14,7 @@ subtitle: How a government-owned pharmaceutical factory helped lay the foundatio
 description: "Anji Reddy spent years learning bulk-drug chemistry at IDPL Hyderabad,
   then founded three companies in fourteen years. Dr Reddy's Laboratories went on to
   license its own molecules to Novartis and Novo Nordisk."
+---
 ---
 
 In 1992, while delivering his presidential address at the Indian Pharmaceutical Congress, Dr Kallam Anji Reddy spoke about the possibility of an Indian pharmaceutical company discovering a new drug with an investment of around ₹100 crore. At that time, Western estimates of the cost of developing a new drug ranged between $100 million and $200 million.

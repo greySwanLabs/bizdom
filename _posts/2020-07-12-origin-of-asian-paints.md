@@ -5,13 +5,14 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPai
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPaint_myd0vp.png
 category: brands
 tags:
-  - FMCG
+  - Consumer & Retail
   - Bombay
-  - Post-1991
+  - Pre-1947
 date: '2020-03-05 23:16:42'
 subtitle: Asian Paints was started in the year 1942, when four youthful men started
   manufacturing paints in their garage.
 author: sidart
+---
 ---
 
 In the 1940s, decorative paints was a commodity biz. consisting mainly of dry distemper/‘chuna’. Soon, we had a temporary ban on paint imports during World War II which created an opening. 

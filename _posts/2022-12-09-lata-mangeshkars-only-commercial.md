@@ -8,11 +8,12 @@ image: /assets/img/uploads/lata-mangeshkars-only-commercial.jpg
 optimized_image: /assets/img/uploads/lata-mangeshkars-only-commercial.jpg
 category: brands
 tags:
-  - Publishing & Media
+  - Pharma & Healthcare
   - Gujarat
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 Three future Bharat Ratna awardees, Lata Mangeshkar, Pandit Bhimsen Joshi and Ustad Bismillah Khan, featured in an advertising campaign for Glycodin cough syrup.

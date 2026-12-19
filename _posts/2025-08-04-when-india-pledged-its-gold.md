@@ -9,10 +9,11 @@ optimized_image: /assets/img/uploads/when-india-pledged-its-gold.jpg
 category: markets
 tags:
   - Finance & Markets
-  - Delhi
-  - License Raj
+  - India
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 One Sunday in 1991, C. Rangarajan had the Reserve Bank's Bombay office opened to check an insurance policy. A shipment of gold bound for Britain had an intermediate stop, and a doubt had arisen about whether the policy covered it. Rangarajan, then a deputy governor, found the words he was looking for. The cover was "vault to vault".

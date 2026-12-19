@@ -9,10 +9,11 @@ optimized_image: /assets/img/uploads/the-price-of-a-barrel-cover.jpg
 category: markets
 tags:
   - Energy
-  - Bombay
-  - License Raj
+  - India
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 On 24 January 1976, the Government of India took over the Indian operations of Burmah Shell. The company's origins went back to 1928, when Burmah Oil and the Asiatic Petroleum Company came together to sell petroleum products in India. Kerosene was a major part of the business, distributed in one- and four-gallon tins. On 15 October 1932, Burmah Shell supplied fuel for J.R.D. Tata’s inaugural Karachi–Bombay airmail flight, according to BPCL’s corporate history. It did so again when Tata retraced the journey thirty years later. Burmah Shell introduced LPG as a cooking fuel in the 1950s and started refining oil at Trombay in 1955.

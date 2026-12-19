@@ -8,9 +8,11 @@ image: /assets/img/uploads/the-pyramid-maslow-never-built.jpg
 optimized_image: /assets/img/uploads/the-pyramid-maslow-never-built.jpg
 category: markets
 tags:
-  - Publishing & Media
-  - License Raj
+  - Culture & History
+  - Global
+  - Licence Raj
 author: sidart
+---
 ---
 In 1960, Charles McDermid, a consulting psychologist working with Humber, Mundie and McClary, published an article titled *How Money Motivates Men* in the management journal Business Horizons. On page 94 appeared a five-tier pyramid representing human needs. McDermid proposed using it to design employee compensation packages, with the objective of achieving "maximum motivation at lowest cost".
 

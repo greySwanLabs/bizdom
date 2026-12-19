@@ -8,11 +8,12 @@ image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
 optimized_image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bengal
+  - Commodities
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In September 1833, the brig Tuscany reached Calcutta after four months at sea from Boston, carrying New England pond ice for the Boston merchant Frederic Tudor. About 180 tons had been loaded in May, and roughly 100 tons were still frozen on arrival. Tudor's partner William Rogers asked Calcutta customs to admit the cargo free of duty, and the government promised "every facility" to move it from ship to storehouse.

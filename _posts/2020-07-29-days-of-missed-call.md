@@ -11,8 +11,9 @@ category: tech
 tags:
   - Technology
   - India
-  - Post-1991
+  - LPG era
 author: sidart
+---
 ---
 
 ## Start

@@ -6,13 +6,14 @@ subtitle: The regular requirement of chartering ships for transporting sugar fam
 description: The regular requirement of chartering ships for transporting sugar familiarised the family with the economics of shipping.
 image: /assets/img/uploads/great-eastern-shipping-the-sugar-traders-who-bought-a-ship.jpg
 optimized_image: /assets/img/uploads/great-eastern-shipping-the-sugar-traders-who-bought-a-ship.jpg
-category: clusters
+category: founders
 tags:
-  - Commodities
+  - Heavy Engineering
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 During the First World War, three brothers, Chunilal, Maneklal and Jagjivan, sons of Ujamshi Natalia, established a commodity trading firm in Bombay under the name Jagjivan Ujamshi Mulji.

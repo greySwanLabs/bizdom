@@ -6,13 +6,14 @@ subtitle: "How London's weekly burial lists gave insurers a way to put a price o
 description: "How London's weekly burial lists gave insurers a way to put a price on age."
 image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
 optimized_image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
-category: brands
+category: markets
 tags:
-  - Consumer & Retail
+  - Finance & Markets
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In seventeenth-century London, it was possible to die of "Teeth". A weekly Bill of Mortality might list that cause alongside drowning, plague or "Rising of the Lights", a complaint involving the lungs. A reader could learn how many people had been buried in a parish and what supposedly killed them. One thing the early bills generally left out was how old they were.

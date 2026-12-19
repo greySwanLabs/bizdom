@@ -8,10 +8,12 @@ image: /assets/img/uploads/alexander-graham-bell-and-the-metal-detector.jpg
 optimized_image: /assets/img/uploads/alexander-graham-bell-and-the-metal-detector.jpg
 category: tech
 tags:
-  - FMCG
+  - Technology
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In July 1881, when American President James Garfield was shot, his doctors struggled to locate the bullet lodged inside his body. This was fourteen years before Wilhelm Röntgen's discovery of X-rays.

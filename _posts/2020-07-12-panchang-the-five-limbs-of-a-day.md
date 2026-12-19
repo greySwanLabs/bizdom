@@ -8,11 +8,12 @@ image: /assets/img/uploads/panchang-the-five-limbs-of-a-day.jpg
 optimized_image: /assets/img/uploads/panchang-the-five-limbs-of-a-day.jpg
 category: tech
 tags:
-  - Publishing & Media
-  - Bengal
-  - License Raj
+  - Culture & History
+  - India
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The word Panchang is derived from two Sanskrit words, *Pancha* (five) and *Anga* (limb). The traditional Hindu almanac is named so because it records five attributes of a day:

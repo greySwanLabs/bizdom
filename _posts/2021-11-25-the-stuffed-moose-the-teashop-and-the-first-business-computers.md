@@ -10,9 +10,10 @@ category: tech
 tags:
   - Technology
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 When James Marin started work at Remington Rand in December 1949, his desk was in a former horse stall. The building in Rowayton, Connecticut, still smelled of horses, he recalled. A stuffed moose's head hung above the fireplace. Marin was a mechanical designer, and the machine taking shape in the converted stable was the Remington Rand 409.

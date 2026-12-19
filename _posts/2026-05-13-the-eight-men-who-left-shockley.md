@@ -10,9 +10,10 @@ category: tech
 tags:
   - Technology
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 On Wednesday, 18 September 1957, William Shockley made a short entry in his notebook. "Group resigns."

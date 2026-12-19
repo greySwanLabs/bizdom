@@ -3,7 +3,7 @@ title: Germany's Biggest Business Family War
 author: sidart
 category: brands
 tags:
-  - Heavy Engineering
+  - Consumer & Retail
   - Global
   - Pre-1947
 date: '2010-01-14 00:00:00'
@@ -14,6 +14,7 @@ subtitle: The rivalry that helped the two brothers to establish two major sports
 description: One of the most famous stories in the history of business is the feud
   between the Dassler brothers, Adolf and Rudolf. The brothers had co-founded a company
   before World War II and had split it up afterwards.
+---
 ---
 
 Adidas and Puma may be among the most recognized brands in the world, but neither might exist if not for a bitter rivalry between two brothers from a little-known village in Germany. 

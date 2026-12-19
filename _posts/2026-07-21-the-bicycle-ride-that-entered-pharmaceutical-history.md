@@ -6,13 +6,14 @@ subtitle: "How a Swiss dye maker's research into a fungus that ruined rye harves
 description: "How a Swiss dye maker's research into a fungus that ruined rye harvests produced LSD-25."
 image: "/assets/img/uploads/the-bicycle-ride-that-entered-pharmaceutical-history.jpg"
 optimized_image: "/assets/img/uploads/the-bicycle-ride-that-entered-pharmaceutical-history.jpg"
-category: brands
+category: tech
 tags:
   - Pharma & Healthcare
   - Global
-  - License Raj
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 "Home by bicycle." Albert Hofmann added those three words to his laboratory journal two days after the ride. His entry for Monday, 19 April 1943, had stopped at five in the afternoon. He had recorded dizziness, anxiety, visual distortions and a desire to laugh. By then, writing had become difficult.

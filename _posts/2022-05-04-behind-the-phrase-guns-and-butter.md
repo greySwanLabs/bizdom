@@ -1,7 +1,7 @@
 ---
 title: 'Behind the Phrase: Guns and Butter'
 author: sidart
-category: brands
+category: markets
 date: 2022-05-04 09:00:00
 layout: post
 subtitle: From nitrate plants in Alabama and butter shortages in 1930s Germany to Paul Samuelson's textbook — how a wartime trade-off became economics vocabulary.
@@ -9,9 +9,10 @@ image: /assets/img/uploads/guns-and-butter.jpg
 optimized_image: /assets/img/uploads/guns-and-butter.jpg
 description: The uncertain origins of the phrase 'guns and butter' — tracing it from First World War nitrate factories at Muscle Shoals and Goering's famous remark to Samuelson's textbook and Eisenhower's Chance for Peace speech.
 tags:
-  - Food & Beverage
+  - Finance & Markets
   - Global
-  - License Raj
+  - Licence Raj
+---
 ---
 
 The origins of the expression ‘guns and butter’, commonly used by economists while discussing government expenditure on defence and social welfare, are somewhat uncertain.

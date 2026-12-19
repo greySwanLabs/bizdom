@@ -6,13 +6,14 @@ subtitle: "How a fruit of the Western Ghats found its way into four regional cui
 description: "How a fruit of the Western Ghats found its way into four regional cuisines and a GI tag."
 image: /assets/img/uploads/kokum-the-souring-agent-of-the-western-ghats.jpg
 optimized_image: /assets/img/uploads/kokum-the-souring-agent-of-the-western-ghats.jpg
-category: brands
+category: clusters
 tags:
-  - Commodities
+  - Food & Beverage
   - South India
-  - Post-1991
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 Known in botanical literature as *Garcinia indica*, kokum is indigenous to the Western Ghats of India. The tree is also known in English as the Goa Butter Tree or Indian Tallow Tree, names derived from the commercial uses of its seeds.

@@ -6,12 +6,13 @@ subtitle: "The 22-year-old printer who arrived in Lucknow in 1858 and built Indi
 description: "The story of Munshi Nawal Kishore and his Lucknow press: government textbook contracts, lithographed Qurans sold by instalment, the newspaper Avadh Akhbar, and a family that became one of India's great publishing dynasties."
 image: /assets/img/uploads/nawal-kishore-empire-of-books.jpg
 optimized_image: /assets/img/uploads/nawal-kishore-empire-of-books.jpg
-category: clusters
+category: founders
 tags:
   - Publishing & Media
   - North India
   - Pre-1947
 author: sidart
+---
 ---
 
 In 1868, Munshi Nawal Kishore purchased a property called Inayat Sultan from the British authorities in Lucknow for Rs 9,000. The property, along with the present-day Janpath Market in Hazratganj, had once belonged to Wajid Ali Shah and his wife, Begum Mallika Ahad. The Nawab's younger brother, Salman Qadr, had lived there before being exiled to Kanpur following the events of 1857. The property subsequently housed the offices of *Avadh Akhbar*, one of northern India's prominent Urdu newspapers.

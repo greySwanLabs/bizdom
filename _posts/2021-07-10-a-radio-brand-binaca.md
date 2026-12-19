@@ -5,13 +5,14 @@ layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625908694/bina1_gsypvm.jpg
 category: brands
 tags:
-  - Publishing & Media
-  - Global
-  - License Raj
+  - FMCG
+  - India
+  - Licence Raj
 subtitle: Binaca got changed to Cibaca, but still lost.
 description: In the 1970s, Hindi music lovers would tune in every week to listen to
   Binaca Geetmala, a popular countdown show of Hindi film songs.
 date: '2021-06-08 15:00:19'
+---
 ---
 
 When India attained independence, there were six radio stations in India, at Delhi, Bombay, Calcutta, Madras, Tiruchirapalli and Lucknow. AIR then had a coverage of just 2.5 % of the area and 11% of the population.  All India Radio has made it one of the largest media organisations in the world, and also made some iconic brands.

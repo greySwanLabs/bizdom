@@ -10,7 +10,8 @@ description: How a 1953 Reserve Bank committee under Ardeshir Darabshaw Shroff l
 tags:
   - Finance & Markets
   - Bombay
-  - License Raj
+  - Licence Raj
+---
 ---
 
 In October 1953, the Reserve Bank of India constituted a committee under Ardeshir Darabshaw Shroff, a prominent Bombay financier, to examine the availability of bank credit to private industry. Shroff had earlier been associated with the preparation of the Bombay Plan of 1944, which outlined a programme for India's economic development.

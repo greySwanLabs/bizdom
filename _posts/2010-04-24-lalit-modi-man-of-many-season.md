@@ -6,10 +6,11 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Mo
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Modi_rzk9rf.png
 category: founders
 tags:
-  - Commodities
-  - Global
-  - Post-1991
+  - Publishing & Media
+  - India
+  - LPG era
 author: sidart
+---
 ---
 
 **Timeline**

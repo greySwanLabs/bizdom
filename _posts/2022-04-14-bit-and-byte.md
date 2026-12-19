@@ -10,7 +10,9 @@ optimized_image: /assets/img/uploads/bit-and-byte.jpg
 description: The origins of 'bit' and 'byte' — Shannon's 1948 paper, Tukey's contraction of binary digit, Buchholz's spelling change at IBM, and Shannon's other life as the builder of the world's first wearable computer.
 tags:
   - Technology
-  - License Raj
+  - Global
+  - Licence Raj
+---
 ---
 
 In July 1948, Claude Shannon, an American mathematician working at Bell Laboratories, published a paper titled *A Mathematical Theory of Communication*. The paper contained what is generally regarded as the first published use of the word ‘bit’ in computing and information theory.

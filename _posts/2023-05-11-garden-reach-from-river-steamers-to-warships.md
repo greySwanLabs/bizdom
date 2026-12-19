@@ -6,12 +6,13 @@ subtitle: "How a Hooghly-side repair workshop for Ganges steamers became one of 
 description: "The story of GRSE — from the Rivers Steam Navigation Company and Garden Reach Workshops to INS Ajay, prefabricated bridges and the Dunagiri frigate."
 image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
 optimized_image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
-category: brands
+category: clusters
 tags:
-  - Food & Beverage
+  - Heavy Engineering
   - Bengal
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 On 15 July 2022, Dunagiri, the fourth frigate under the Indian Navy's Project 17A, was launched into the Hooghly at Kolkata. It was the second of three frigates being built by Garden Reach Shipbuilders & Engineers (GRSE) under a contract worth over Rs 19,200 crore.
 

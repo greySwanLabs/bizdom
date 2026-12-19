@@ -8,8 +8,10 @@ image: https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/9/1/2/132912_shut
 subtitle: From Maize to Haze
 description: How US's agricultural Subsidies were/are Fueling the Drug Trade?
 tags:
-- Commodities
-- Agriculture
+  - Commodities
+  - Global
+  - LPG era
+---
 ---
 
 The US (and developed nations) has historically subsidized its farmers directly and indirectly through a variety of different methods. The corn market, for example, is highly subsidised. From 1979 to 1992, OECD nations subsidies for maize producers increased from 28% to 38%.

@@ -2,9 +2,9 @@
 title: The fairytale success of Lijjat Papad
 category: brands
 tags:
-  - Commodities
+  - Food & Beverage
   - Bombay
-  - License Raj
+  - Licence Raj
 layout: post
 date: '2021-01-25 06:55:50'
 subtitle: Shri Mahila Griha Udyog Lijjat Papad.
@@ -12,6 +12,7 @@ description: Long before Playboy’s bunnies were the Nari Shakti in our generat
   there was another rabbit.
 image: https://pbs.twimg.com/media/EslyvS9UcAAn2aJ?format=jpg&name=medium
 author: sidart
+---
 ---
 
 ### Foundation

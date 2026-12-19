@@ -6,13 +6,14 @@ subtitle: "The garment we know as dungarees owes its name to Dongri, one of the 
 description: "The garment we know as dungarees owes its name to Dongri, one of the oldest localities of Bombay."
 image: /assets/img/uploads/dungarees-the-bombay-connection.jpg
 optimized_image: /assets/img/uploads/dungarees-the-bombay-connection.jpg
-category: tech
+category: brands
 tags:
   - Textiles
   - Bombay
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The garment we know as dungarees owes its name to Dongri, one of the oldest localities of Bombay. The name Dongri itself is derived from the Marathi word *dongar*, meaning a hill.

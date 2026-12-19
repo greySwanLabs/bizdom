@@ -9,10 +9,11 @@ optimized_image: /assets/img/uploads/how-dada-became-dalda.jpg
 category: brands
 tags:
   - FMCG
-  - Global
-  - License Raj
+  - India
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In the early 1930s, a Dutch firm called Dada & Co. was importing vanaspati into India as an inexpensive substitute for desi ghee. Vanaspati was made by hydrogenating vegetable oils to give them the consistency of ghee.

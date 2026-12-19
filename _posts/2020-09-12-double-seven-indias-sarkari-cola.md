@@ -10,7 +10,8 @@ description: When Coca-Cola left India in 1977, CFTRI Mysore brewed a sarkari co
 tags:
   - Food & Beverage
   - Punjab
-  - License Raj
+  - Licence Raj
+---
 ---
 
 Hari Vishnu Kamath (1907–1982), a former civil servant, freedom fighter and member of Parliament from the Janata Party, once won a cash prize for suggesting the name of a soft drink. The year was 1977, and India was looking for an indigenous alternative to Coca-Cola.

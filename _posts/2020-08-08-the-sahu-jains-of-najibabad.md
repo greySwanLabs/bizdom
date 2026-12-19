@@ -10,8 +10,9 @@ category: founders
 tags:
   - Finance & Markets
   - Delhi
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 
 In 1932, Shanti Prasad Jain, the younger son of Sahu Diwan Singh, a zamindar from Najibabad in Uttar Pradesh's Bijnor district, married Rama, the daughter of industrialist Ramkrishna Dalmia. Shanti Prasad soon joined his father-in-law's business, while his elder brother, Shriyans Prasad Jain, moved to Lahore, where he became vice-chairman of an insurance company.

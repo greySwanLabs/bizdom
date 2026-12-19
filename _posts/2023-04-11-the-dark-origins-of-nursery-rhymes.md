@@ -6,12 +6,13 @@ subtitle: "How much of the history behind our childhood rhymes is actually true?
 description: "From Ring Around the Rosie and the Great Plague to Bloody Mary and the melody of Twinkle Twinkle — separating nursery rhyme folklore from documented history."
 image: /assets/img/uploads/the-dark-origins-of-nursery-rhymes.jpg
 optimized_image: /assets/img/uploads/the-dark-origins-of-nursery-rhymes.jpg
-category: brands
+category: markets
 tags:
-  - Publishing & Media
+  - Culture & History
   - Global
   - Pre-1947
 author: sidart
+---
 ---
 *How much of the history behind our childhood rhymes is actually true?*
 

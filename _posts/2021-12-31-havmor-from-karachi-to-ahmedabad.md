@@ -10,7 +10,8 @@ description: How Satish Chandra Chona started Havmor in Karachi in 1944, lost it
 tags:
   - Food & Beverage
   - Gujarat
-  - License Raj
+  - Licence Raj
+---
 ---
 
 Satish Chandra Chona started his ice cream business in Karachi in 1944, naming it Havmor, a play on the words ‘Have More’. Barely three years later, following the Partition of India, Chona had to abandon the business he had built and migrate to India.

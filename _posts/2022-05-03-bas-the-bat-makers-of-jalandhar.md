@@ -8,10 +8,11 @@ image: /assets/img/uploads/bas-the-bat-makers-of-jalandhar.jpg
 optimized_image: /assets/img/uploads/bas-the-bat-makers-of-jalandhar.jpg
 category: brands
 tags:
-  - Publishing & Media
+  - Consumer & Retail
   - Punjab
-  - Post-1991
+  - Licence Raj
 author: sidart
+---
 ---
 
 When Sachin Tendulkar scored his 50th Test century at Centurion, South Africa, in December 2010, the bat he raised had been manufactured by a Jalandhar-based company called Beat All Sports (BAS).

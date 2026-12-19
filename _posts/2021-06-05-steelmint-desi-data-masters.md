@@ -11,10 +11,11 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmin
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmint_pa2wd1.png
 category: tech
 tags:
-  - Heavy Engineering
-  - Gujarat
-  - Post-1991
+  - Technology
+  - India
+  - LPG era
 author: sidart
+---
 ---
 
 ## The Steel Industry in India

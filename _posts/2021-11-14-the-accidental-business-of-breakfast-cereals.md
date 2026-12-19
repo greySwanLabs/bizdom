@@ -9,9 +9,11 @@ optimized_image: /assets/img/uploads/the-accidental-business-of-breakfast-cereal
 category: brands
 tags:
   - Food & Beverage
-  - License Raj
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 During the 1830s, an American Presbyterian minister, Sylvester Graham, began advocating a diet based on whole grains, vegetables and unrefined flour. His dietary philosophy gave us Graham flour and the Graham cracker.

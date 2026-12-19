@@ -10,8 +10,9 @@ category: brands
 tags:
   - Pharma & Healthcare
   - Bengal
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 In 1969, at the age of 42, Shriram Lagoo gave up a flourishing career as an ENT surgeon to become a full-time theatre actor. Having studied at B.J. Medical College in Pune, Lagoo had practised medicine in India and Tanzania. His first eight professional plays were commercially unsuccessful, before he found recognition with V.V. Shirwadkar's *Natsamrat* in 1970.
 

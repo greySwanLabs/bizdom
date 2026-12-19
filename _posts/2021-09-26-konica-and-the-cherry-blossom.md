@@ -8,11 +8,12 @@ image: /assets/img/uploads/konica-and-the-cherry-blossom.jpg
 optimized_image: /assets/img/uploads/konica-and-the-cherry-blossom.jpg
 category: brands
 tags:
-  - Publishing & Media
+  - Consumer & Retail
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In 1873, Rokusaburo Sugiura began selling photographic and lithographic materials at a shop in Tokyo. The business, subsequently known as Konishi Honten, would become one of Japan's earliest manufacturers of photographic equipment.

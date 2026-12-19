@@ -6,12 +6,13 @@ subtitle: "From Kadam Kadam Badhaye Ja to Jai Hind — how Subhas Chandra Bose's
 description: "Captain Ram Singh Thakuri's marching song, Abid Hasan's 'Jai Hind', Nazir Hussain's journey from the INA to India's first Bhojpuri film, and the families of Shah Nawaz Khan and Lakshmi Sahgal."
 image: /assets/img/uploads/the-ina-and-its-legacy-in-independent-india.jpg
 optimized_image: /assets/img/uploads/the-ina-and-its-legacy-in-independent-india.jpg
-category: brands
+category: markets
 tags:
-  - Publishing & Media
-  - South India
-  - License Raj
+  - Culture & History
+  - India
+  - Pre-1947
 author: sidart
+---
 ---
 *From Kadam Kadam Badhaye Ja to Jai Hind — how Subhas Chandra Bose's Indian National Army left its mark on the Army, cinema and politics.*
 

@@ -1,7 +1,7 @@
 ---
 title: Why Is It Called Portland Cement?
 author: sidart
-category: founders
+category: clusters
 date: 2022-03-01 09:00:00
 layout: post
 subtitle: The Isle of Portland, a Leeds bricklayer's 1824 patent, and how India's cement story began with seashells in Madras before Tata took managing agency of Porbandar.
@@ -10,8 +10,9 @@ optimized_image: /assets/img/uploads/portland-cement.jpg
 description: How Portland cement got its name from Dorset limestone rather than Oregon, Joseph Aspdin's 1824 patent, and the early days of India's cement industry — from a failed Madras seashell venture to Tata's Porbandar factory.
 tags:
   - Heavy Engineering
-  - Gujarat
+  - Global
   - Pre-1947
+---
 ---
 
 Portland cement, the most widely used type of cement in the world, has nothing to do with Portland, the largest city in the American state of Oregon. Its name comes from the Isle of Portland in Dorset, England, known for its pale-coloured limestone.

@@ -9,11 +9,11 @@ subtitle: Conceptualised in the cafeteria of Bain & Company, Zomato started as â
 description: Burrp was the first food tech company in India followed by Zomato; both
   tried to bring technology to the restaurant search and discovery space.
 category: tech
-category: tech
 tags:
-  - Finance & Markets
+  - Food & Beverage
   - Delhi
-  - Post-1991
+  - LPG era
+---
 ---
 
 ### The Brain at Bain

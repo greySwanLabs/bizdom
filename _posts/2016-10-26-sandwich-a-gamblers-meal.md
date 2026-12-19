@@ -6,13 +6,14 @@ subtitle: "The popular story behind the sandwich involves a British aristocrat, 
 description: "The popular story behind the sandwich involves a British aristocrat, a gambling table and a servant."
 image: "/assets/img/uploads/sandwich-a-gamblers-meal.jpg"
 optimized_image: "/assets/img/uploads/sandwich-a-gamblers-meal.jpg"
-category: brands
+category: markets
 tags:
   - Food & Beverage
-  - Bombay
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The popular story behind the sandwich involves a British aristocrat, a gambling table and a servant.

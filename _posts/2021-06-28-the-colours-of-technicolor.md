@@ -1,7 +1,7 @@
 ---
 title: The colours of Technicolor
 author: sidart
-category: brands
+category: tech
 date: 2021-06-28 09:00:00
 layout: post
 image: /assets/img/uploads/colours-of-technicolor.jpg
@@ -11,6 +11,7 @@ tags:
   - Publishing & Media
   - Global
   - Pre-1947
+---
 ---
 
 What is common to films such as *The Wizard of Oz*, *Down Argentine Way*, *The Adventures of Robin Hood*, *Gone with the Wind* and the 1949 British film *The Blue Lagoon*? All of them were filmed using Technicolor, a process that dominated Hollywood’s colour film production for much of the first half of the twentieth century.

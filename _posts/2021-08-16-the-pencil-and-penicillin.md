@@ -8,11 +8,12 @@ image: /assets/img/uploads/the-pencil-and-penicillin.jpg
 optimized_image: /assets/img/uploads/the-pencil-and-penicillin.jpg
 category: tech
 tags:
-  - Finance & Markets
+  - Pharma & Healthcare
   - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The words pencil and penicillin share a common linguistic ancestor. Both are derived from the Latin word *penicillus*, meaning a small paintbrush. In medieval England, the word pencil was originally used for an artist's brush, long before graphite became a writing material.

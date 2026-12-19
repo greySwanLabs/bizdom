@@ -10,9 +10,10 @@ category: brands
 tags:
   - Food & Beverage
   - Punjab
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In 1989, as PepsiCo prepared to sell cola in India, it installed a ₹22 crore tomato-processing plant at Zahura in Punjab's Hoshiarpur district. The plant would eventually be able to handle 650 tonnes of tomatoes a day. Pepsi's immediate problem was finding enough of the right tomatoes to keep it running.

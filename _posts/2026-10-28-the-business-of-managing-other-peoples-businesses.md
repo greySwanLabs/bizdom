@@ -6,13 +6,14 @@ subtitle: "The rise and abolition of India's managing agency system."
 description: "The rise and abolition of India's managing agency system."
 image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cover.jpg
 optimized_image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cover.jpg
-category: clusters
+category: markets
 tags:
   - Finance & Markets
-  - Calcutta
-  - License Raj
+  - Bengal
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 **The Lost Companies of India — Part 2**

@@ -8,11 +8,12 @@ subtitle: History of brandy, brandy 'aqua vitae' or the water of life, Arnaldus 
   Villanova
 description: The spirit distilled from the fermented juice of fruit, called brandy,
   is among the most important beverages in the world.
-category: brands
+category: markets
 tags:
   - Food & Beverage
   - Global
   - Pre-1947
+---
 ---
 
 The discovery of spirit distillation is closely associated with the making of brandy. Distilling, in a more organised fashion, may have started in Europe around the 12th century.  Brandy is a spirit distilled from wine. The name comes from the Dutch brandewijn, meaning burnt wine. Brandy generally contains 35-60% alcohol by volume (70-120 US proof).

@@ -8,10 +8,12 @@ image: /assets/img/uploads/necessity-was-the-mother-of-mathematics.jpg
 optimized_image: /assets/img/uploads/necessity-was-the-mother-of-mathematics.jpg
 category: tech
 tags:
-  - Publishing & Media
+  - Culture & History
+  - Global
   - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 In the fifth century BC, the Greek historian Herodotus offered an interesting explanation for the origins of geometry.

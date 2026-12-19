@@ -9,12 +9,13 @@ description: His theories on dialectical materialism and historical materialism 
   and revolutions and social changes.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon7dv.jpg
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon7dv.jpg
-category: founders
+category: markets
 tags:
-  - Commodities
+  - Finance & Markets
   - Global
   - Pre-1947
 author: sidart
+---
 ---
 
 Karl Marx was a German philosopher, political economist, and socialist activist. He is often described as the most influential scholar of modern times. His theories had inspired revolutionists of different schools of thoughts in their struggle for social change. 

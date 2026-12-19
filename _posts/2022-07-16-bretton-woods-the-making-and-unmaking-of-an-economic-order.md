@@ -10,8 +10,9 @@ category: markets
 tags:
   - Finance & Markets
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 On 1 July 1944, while the Second World War was still raging, 730 delegates from 44 countries assembled at the Mount Washington Hotel in Bretton Woods, New Hampshire. The intention was to avoid a recurrence of the competitive currency devaluations and trade restrictions that had characterised the years between the two world wars.
 

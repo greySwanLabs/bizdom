@@ -6,12 +6,14 @@ subtitle: Though the expression sounds somewhat old-fashioned in contemporary Am
 description: Though the expression sounds somewhat old-fashioned in contemporary American English, it continues to be part of everyday conversation in Luxembourg, where it is spelt Tipptopp.
 image: /assets/img/uploads/tiptop-an-english-word-that-found-a-home-in-luxembourg.jpg
 optimized_image: /assets/img/uploads/tiptop-an-english-word-that-found-a-home-in-luxembourg.jpg
-category: brands
+category: markets
 tags:
-  - Technology
-  - License Raj
+  - Culture & History
+  - Global
+  - Pre-1947
 author: sidart
 paginate: false
+---
 ---
 
 The English word *tiptop* can be traced back to 1702, when it referred to the highest point of something. Within a few decades, it had acquired the figurative meaning of something being excellent or of the highest quality.

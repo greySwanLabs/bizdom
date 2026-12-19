@@ -6,13 +6,14 @@ subtitle: "How the shipping container sent cargo downriver, and why the offices 
 description: "How the shipping container sent cargo downriver, and why the offices that replaced it needed a railway of their own."
 image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
 optimized_image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
-category: markets
+category: clusters
 tags:
   - Commodities
   - Global
-  - License Raj
+  - Licence Raj
 author: sidart
 paginate: false
+---
 ---
 
 In August 1968, a traffic officer, a foreman and thirteen dockers unloaded **4,181 tons** from the *American Lancer* at Tilbury in under twelve hours. The Port of London Authority reported the feat in its staff magazine. A few pages later came news of a send-off for seventy-four dockers, the first to receive severance pay from the authority.

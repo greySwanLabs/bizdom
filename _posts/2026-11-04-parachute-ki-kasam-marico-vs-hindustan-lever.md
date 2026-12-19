@@ -10,9 +10,10 @@ category: brands
 tags:
   - FMCG
   - Bombay
-  - License Raj
+  - LPG era
 author: sidart
 paginate: false
+---
 ---
 
 The name Parachute has its origins in the Second World War, when parachutes were still a novelty in the Indian subcontinent. They were associated with safety and reliability, qualities that the Mariwala family wanted consumers to associate with their coconut oil.

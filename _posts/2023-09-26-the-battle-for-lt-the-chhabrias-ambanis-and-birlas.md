@@ -10,8 +10,9 @@ category: founders
 tags:
   - Heavy Engineering
   - Bombay
-  - License Raj
+  - Licence Raj
 author: sidart
+---
 ---
 In 1938, two Danish engineers, Henning Holck-Larsen and Søren Kristian Toubro, established a partnership in Bombay, initially representing European manufacturers of dairy equipment. Both had come to India as representatives of F.L. Smidth, a Danish manufacturer of cement machinery. Their first office, at Mercantile Chambers in Ballard Estate, occupied barely 15 square metres.
 

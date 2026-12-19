@@ -11,7 +11,8 @@ description: How a roofing-tile factory in Morbi grew into the world's second-la
 tags:
   - Heavy Engineering
   - Gujarat
-  - Post-1991
+  - LPG era
+---
 ---
 
 In 1926, a businessman from Maharashtra, Parshuram Kanpule, moved to the princely state of Morbi in Gujarat and established a factory for manufacturing roofing tiles. Over the years, his business, Parshuram Potteries, diversified into stoneware pipes, sanitaryware, glazed tiles and refractories.
