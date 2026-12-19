@@ -1,5 +1,5 @@
 ---
-date: 2026-12-19 09:00:00
+date: 2026-08-08 09:00:00
 layout: post
 title: "Bandar Chhap: India's Original Charcoal Tooth Powder"
 subtitle: "How a guru's piece of charcoal became the grinning monkey on every Indian kirana shelf"
