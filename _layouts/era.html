@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="{{ site.language }}" class="no-js">
+    {% include head.html %}
+    <body class="main-page has-push-menu">
+        {% include svg-icons.html %}
+        {% include header.html %}
+        <section class="content">
+            <main class="home" id="post" role="main">
+                <h1 class="title-category">{{ page.heading }}</h1>
+                {% if page.description %}<p class="category-description" style="max-width:760px;margin:-0.6rem auto 1.6rem;color:#a9bab5;font-size:.95rem;line-height:1.55;">{{ page.description }}</p>{% endif %}
+                <div id="grid" class="row flex-grid">
+                    {% assign matched = site.posts | where_exp:"post","post.is_generated != true" | where_exp:"post","post.tags contains page.era_tag" %}
+                    {% for post in matched %}
+                        {% assign bd_batch = forloop.index0 | divided_by: 24 | plus: 1 %}
+                        <article class="box-item"{% if bd_batch > 1 %} data-batch="{{ bd_batch }}" hidden{% endif %}>
+                            <span class="category">
+                                {% include catlabel.html cat=post.category %}
+                                <a href="{{ site.baseurl }}/{{ site.categories_folder | default: 'category' }}/{{ post.category }}">
+                                    <span>{{ catlabel }}</span>
+                                </a>
+                            </span>
+                            <div class="box-body">
+                                <a class="cover" href="{{ post.url | prepend: site.baseurl }}">
+                                    {% if post.optimized_image %}
+                                        <img src="{{ post.optimized_image }}" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="450">
+                                    {% elsif post.image %}
+                                        <img src="{{ post.image }}" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="450">
+                                    {% else %}
+                                        <img src="/assets/img/off.jpg" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="450">
+                                    {% endif %}
+                                    {% include new-post-tag.html date=post.date %}
+                                    {% include read-icon.html %}
+                                </a>
+                                <div class="box-info">
+                                    <time datetime="{{ post.date | date_to_xmlschema }}" class="date">
+                                        {% include date.html date=post.date %}
+                                    </time>
+                                    <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
+                                        <h2 class="post-title">{{ post.title }}</h2>
+                                    </a>
+                                    <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">
+                                        <p class="description">{{ post.description }}</p>
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    {% endfor %}
+                </div>
+                {% if matched.size > 24 %}
+                    <button type="button" class="bd-load-more">Load more stories</button>
+                {% endif %}
+            </main>
+        </section>
+        {% include footer.html %}
+
+        <script>
+        (function () {
+          var btn = document.querySelector('.bd-load-more');
+          if (!btn) return;
+          btn.setAttribute('data-next', '2');
+          btn.addEventListener('click', function () {
+            var current = parseInt(btn.getAttribute('data-next'), 10);
+            document.querySelectorAll('.box-item[data-batch="' + current + '"]').forEach(function (el) {
+              el.removeAttribute('hidden');
+            });
+            if (document.querySelector('.box-item[data-batch="' + (current + 1) + '"]')) {
+              btn.setAttribute('data-next', current + 1);
+            } else {
+              btn.style.display = 'none';
+            }
+          });
+        })();
+        </script>
+    </body>
+</html>

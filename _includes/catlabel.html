@@ -1,1 +1,2 @@
-{% assign catlabel = site.data.pillars[include.cat] | default: include.cat %}
+{% assign catlabel = include.cat %}
+{% for p in site.data.pillars %}{% if p.slug == include.cat %}{% assign catlabel = p.short %}{% endif %}{% endfor %}

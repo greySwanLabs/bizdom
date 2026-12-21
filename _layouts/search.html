@@ -2,14 +2,15 @@
 ---
 [
   {% assign posts = site.posts | where_exp:"post","post.is_generated != true" %}
-  {% assign date_format = site.date_format | default: "%m/%d/%Y" %}
   {% for post in posts %}
+    {% assign cat_short = post.category %}
+    {% for p in site.data.pillars %}{% if p.slug == post.category %}{% assign cat_short = p.short %}{% endif %}{% endfor %}
     {
       "title"    : "{{ post.title | escape }}",
       "tags"     : "{{ post.tags | array_to_sentence_string }}",
-      "categories" : "{{ post.category }}",
+      "categories" : "{{ cat_short }}",
       "url"      : "{{ site.baseurl }}{{ post.url }}",
-      "date"     : "{{ post.date | date: date_format }}"
+      "date"     : "{{ post.date | date: "%d %b %Y" }}"
     } {% unless forloop.last %},{% endunless %}
   {% endfor %}
 ]

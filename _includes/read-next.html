@@ -1,0 +1,180 @@
+{% comment %}
+  Read Next: three build-time recommendations.
+  Tag order on every post is Sector, Geography, Era.
+  Slots: 1 continue-the-thread (curated path, else same pillar sharing a tag,
+  else same pillar), 2 same era (same geography preferred, closest date),
+  3 from the archive (different pillar, shared tag, deterministic pick).
+{% endcomment %}
+{% assign bd_pool = site.posts | where_exp:"post","post.is_generated != true" | where_exp:"post","post.path != page.path" %}
+{% assign bd_sector = page.tags[0] %}
+{% assign bd_geo = page.tags[1] %}
+{% assign bd_era = page.tags[2] %}
+{% assign bd_epoch = page.date | date: "%s" | plus: 0 %}
+
+{% assign bd_s1 = nil %}
+{% assign bd_w1 = "From the archive" %}
+{% for c in site.data.collections %}
+    {% if bd_s1 == nil %}
+        {% assign bd_idx = -1 %}
+        {% for s in c.stories %}
+            {% if s == page.slug %}{% assign bd_idx = forloop.index0 %}{% endif %}
+        {% endfor %}
+        {% if bd_idx >= 0 %}
+            {% assign bd_next = bd_idx | plus: 1 %}
+            {% if bd_next >= c.stories.size %}{% assign bd_next = 0 %}{% endif %}
+            {% assign bd_next_slug = c.stories[bd_next] %}
+            {% for post in bd_pool %}
+                {% if post.slug == bd_next_slug %}{% assign bd_s1 = post %}{% assign bd_w1 = "Continue the thread" %}{% endif %}
+            {% endfor %}
+        {% endif %}
+    {% endif %}
+{% endfor %}
+{% if bd_s1 == nil %}
+    {% for post in bd_pool %}
+        {% if bd_s1 == nil and post.category == page.category %}
+            {% if post.tags contains bd_sector or post.tags contains bd_geo %}
+                {% assign bd_s1 = post %}
+            {% endif %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
+{% if bd_s1 == nil %}
+    {% for post in bd_pool %}
+        {% if bd_s1 == nil and post.category == page.category %}{% assign bd_s1 = post %}{% endif %}
+    {% endfor %}
+{% endif %}
+{% if bd_s1 %}{% if bd_w1 == "From the archive" %}{% assign bd_w1 = "More from this shelf" %}{% endif %}{% endif %}
+
+{% assign bd_s2 = nil %}
+{% assign bd_best = 999999999 %}
+{% assign bd_w2 = "Same era" %}
+{% for post in bd_pool %}
+    {% if post.tags contains bd_era and post.tags contains bd_geo %}
+        {% if bd_s1 == nil or post.path != bd_s1.path %}
+            {% assign d = post.date | date: "%s" | plus: 0 %}
+            {% assign diff = d | minus: bd_epoch %}
+            {% if diff < 0 %}{% assign diff = 0 | minus: diff %}{% endif %}
+            {% if diff < bd_best %}
+                {% assign bd_best = diff %}
+                {% assign bd_s2 = post %}
+            {% endif %}
+        {% endif %}
+    {% endif %}
+{% endfor %}
+{% if bd_s2 == nil %}
+    {% assign bd_best = 999999999 %}
+    {% for post in bd_pool %}
+        {% if bd_s2 == nil and post.tags contains bd_era %}
+            {% if bd_s1 == nil or post.path != bd_s1.path %}
+                {% assign d = post.date | date: "%s" | plus: 0 %}
+                {% assign diff = d | minus: bd_epoch %}
+                {% if diff < 0 %}{% assign diff = 0 | minus: diff %}{% endif %}
+                {% if diff < bd_best %}
+                    {% assign bd_best = diff %}
+                    {% assign bd_s2 = post %}
+                {% endif %}
+            {% endif %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
+
+{% assign bd_s3 = nil %}
+{% assign bd_w3 = "From the archive" %}
+{% assign bd_c3 = 0 %}
+{% for post in bd_pool %}
+    {% if post.category != page.category %}
+        {% if post.tags contains bd_sector or post.tags contains bd_geo %}
+            {% if bd_s1 == nil or post.path != bd_s1.path %}
+                {% if bd_s2 == nil or post.path != bd_s2.path %}
+                    {% assign bd_c3 = bd_c3 | plus: 1 %}
+                {% endif %}
+            {% endif %}
+        {% endif %}
+    {% endif %}
+{% endfor %}
+{% if bd_c3 > 0 %}
+    {% assign bd_pick = bd_epoch | modulo: bd_c3 %}
+    {% assign bd_i = -1 %}
+    {% for post in bd_pool %}
+        {% if bd_s3 == nil and post.category != page.category %}
+            {% if post.tags contains bd_sector or post.tags contains bd_geo %}
+                {% if bd_s1 == nil or post.path != bd_s1.path %}
+                    {% if bd_s2 == nil or post.path != bd_s2.path %}
+                        {% assign bd_i = bd_i | plus: 1 %}
+                        {% if bd_i == bd_pick %}{% assign bd_s3 = post %}{% endif %}
+                    {% endif %}
+                {% endif %}
+            {% endif %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
+
+{% comment %} Fallbacks: most recent unused post for any empty slot {% endcomment %}
+{% if bd_s1 == nil %}
+    {% for post in bd_pool %}
+        {% if bd_s1 == nil %}
+            {% unless post.path == bd_s2.path or post.path == bd_s3.path %}{% assign bd_s1 = post %}{% endunless %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
+{% if bd_s2 == nil %}
+    {% for post in bd_pool %}
+        {% if bd_s2 == nil %}
+            {% unless post.path == bd_s1.path or post.path == bd_s3.path %}{% assign bd_s2 = post %}{% endunless %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
+{% if bd_s3 == nil %}
+    {% for post in bd_pool %}
+        {% if bd_s3 == nil %}
+            {% unless post.path == bd_s1.path or post.path == bd_s2.path %}{% assign bd_s3 = post %}{% endunless %}
+        {% endif %}
+    {% endfor %}
+{% endif %}
+
+<section class="bd-read-next" aria-label="Read next">
+    <h2>Read Next</h2>
+    <div class="bd-rn-grid">
+        {% for i in (1..3) %}
+            {% assign card = nil %}
+            {% assign why = "" %}
+            {% if i == 1 %}
+                {% assign card = bd_s1 %}{% assign why = bd_w1 %}
+            {% elsif i == 2 %}
+                {% assign card = bd_s2 %}{% assign why = bd_w2 %}
+            {% else %}
+                {% assign card = bd_s3 %}{% assign why = bd_w3 %}
+            {% endif %}
+            {% if card %}
+            <a class="bd-rn-card" href="{{ card.url | prepend: site.baseurl }}">
+                <div class="bd-rn-thumb">
+                    {% if card.optimized_image %}
+                        <img src="{{ card.optimized_image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="400">
+                    {% elsif card.image %}
+                        <img src="{{ card.image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="400">
+                    {% else %}
+                        <img src="/assets/img/off.jpg" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="400">
+                    {% endif %}
+                </div>
+                <div class="bd-rn-body">
+                    <span class="bd-rn-why">{{ why }}</span>
+                    <div class="bd-rn-badges">
+                        {% include catlabel.html cat=card.category %}
+                        <span>{{ catlabel }}</span>
+                        {% if card.tags[2] %}<span>{{ card.tags[2] }}</span>{% endif %}
+                    </div>
+                    <h3>{{ card.title }}</h3>
+                    <p>{{ card.description }}</p>
+                    {% assign bd_words = card.content | number_of_words %}
+                    {% if bd_words < 360 %}
+                        {% assign bd_mins = 1 %}
+                    {% else %}
+                        {% assign bd_mins = bd_words | divided_by: 180 %}
+                    {% endif %}
+                    <span class="bd-rn-meta">{{ bd_mins }} min to read</span>
+                </div>
+            </a>
+            {% endif %}
+        {% endfor %}
+    </div>
+</section>

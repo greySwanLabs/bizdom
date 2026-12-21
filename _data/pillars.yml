@@ -1,6 +1,17 @@
-# Display names for the five primary category pillars (slug -> label)
-brands: "Brands & Battles"
-founders: "Founders & Houses"
-clusters: "Industrial Clusters"
-markets: "Markets & Institutions"
-tech: "Tech & Commercialization"
+# The five primary category pillars.
+# short: drawer, pills, badges, cards, search. full: pillar page heading and <title> only.
+- slug: brands
+  short: "Brands & Battles"
+  full: "Brands & Battles"
+- slug: founders
+  short: "Founders & Houses"
+  full: "Founders & Houses"
+- slug: clusters
+  short: "Clusters"
+  full: "Industrial Clusters"
+- slug: markets
+  short: "Markets"
+  full: "Markets & Institutions"
+- slug: tech
+  short: "Tech"
+  full: "Tech & Commercialization"

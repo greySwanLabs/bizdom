@@ -1,20 +1,11 @@
 <header class="bar-header">
-    <a id="menu" role="button">
+    <button type="button" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar">
         <svg id="open" class="icon-menu"><use xlink:href="#icon-menu"></use></svg>
-    </a>
-    <h1 class="logo">
-        <a href="{{ site.baseurl }}/">
-            {% if site.use_logo %}
-                {% include logo.html %}
-            {% else %}
-                {{ site.name }}
-            {% endif %}
-        </a>
-    </h1>
-    <a id="search" class="dosearch" role="button">
+    </button>
+    <a class="logo" href="{{ site.baseurl }}/">{{ site.name }}</a>
+    <button type="button" id="search" class="dosearch" aria-label="Search" aria-expanded="false" aria-controls="search-wrapper">
         <svg class="icon-search"><use xlink:href="#icon-search"></use></svg>
-    </a>
-    
+    </button>
 </header>
 
 <div id="mask" class="overlay"></div>

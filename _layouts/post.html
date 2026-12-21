@@ -5,8 +5,9 @@
         {% include minutes-to-read.html %}
         {% include svg-icons.html %}
         {% include header.html %}
+        <div class="bd-read-progress" aria-hidden="true"></div>
 
-        <section class="post {% if site.two_columns_layout %}two-columns{% else %}one-column{% endif %}">
+        <section class="post one-column">
             <article role="article" class="post-content">
                 <p class="post-info">
                     {% if page.date %}
@@ -21,50 +22,32 @@
                 <h1 class="post-title">{{ page.title }}</h1>
                 <p class="post-subtitle">{{ page.subtitle }}</p>
 
+                {% if page.category %}
+                    {% assign bd_sector = page.tags[0] %}
+                    {% assign bd_geo = page.tags[1] %}
+                    {% assign bd_era = page.tags[2] %}
+                    {% assign bd_cat_short = page.category %}
+                    {% for p in site.data.pillars %}{% if p.slug == page.category %}{% assign bd_cat_short = p.short %}{% endif %}{% endfor %}
+                    <nav class="bd-taxonomy" aria-label="Story taxonomy">
+                        <a class="bd-tax" href="{{ site.baseurl }}/category/{{ page.category }}/">{{ bd_cat_short }}</a>
+                        {% if bd_era %}<a class="bd-tax" href="{{ site.baseurl }}/era/{{ bd_era | slugify }}/">{{ bd_era }}</a>{% endif %}
+                        {% if bd_sector %}<a class="bd-tax" href="{{ site.baseurl }}/tags/#{{ bd_sector | slugify }}">{{ bd_sector }}</a>{% endif %}
+                        {% if bd_geo %}<a class="bd-tax" href="{{ site.baseurl }}/tags/#{{ bd_geo | slugify }}">{{ bd_geo }}</a>{% endif %}
+                    </nav>
+                {% endif %}
+
                 {% if page.image and paginator.activated == nil %}
                     <img src="{{ page.image }}" alt="{{ page.title | strip_html | escape }}" class="post-cover">
                 {% endif %}
-
-                {% include pagination-post.html progressBar=true %}
 
                 {% include toc.html %}
 
                 {{ content }}
 
-                {% include pagination-post.html %}
+                {% include read-next.html %}
             </article>
 
-            {% if site.two_columns_layout %}
-                <aside class="see-also">
-                    <h2>{{ site.translations.text.see_also | default: "See also" }}</h2>
-                    <ul>
-                        {% assign next_posts = site.posts | where_exp:"post","post.is_generated != true" | where_exp:"post","post.path != page.path" %}
-                        {% assign shuffled_array = next_posts | shuffle %}
-                        {% for post in shuffled_array limit:3 %}
-                            <li>
-                                <a href="{{ post.url | prepend: site.baseurl }}">
-                                    {% if post.optimized_image %}
-                                        <img src="{{ post.optimized_image }}">
-                                    {% elsif post.image %}
-                                        <img src="{{ post.image }}">
-                                    {% else %}
-                                        <img src="/assets/img/off.jpg">
-                                    {% endif %}
-                                    <h3>{{ post.title }}</h3>
-                                </a>
-                            </li>
-                        {% endfor %}
-                    </ul>
-                </aside>
-            {% endif %}
-
         </section>
-
-        <!-- Add time bar only for pages without pagination -->
-        {% if paginator.activated == nil and site.show_time_bar == true %}
-            {% include time-bar.html %}
-            {% include recommendation.html %}
-        {% endif %}
 
         <!-- Show modal if the post is the last one -->
         {% if paginator.is_last and site.show_modal_on_finish_post %}

@@ -1,6 +1,33 @@
-<aside class="sidebar" id="sidebar">
+<aside class="sidebar" id="sidebar" aria-label="Site menu" aria-hidden="true">
+    <div class="bd-drawer-head">
+        <h2>Menu</h2>
+        <button type="button" class="bd-drawer-close" aria-label="Close menu">&times;</button>
+    </div>
     <nav id="navigation">
-      <h2>Menu</h2>
-      {% include links.html %}
+        <div class="bd-drawer-group">
+            <span>Browse</span>
+            <ul>
+                <li><a href="{{ site.baseurl }}/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a></li>
+                {% for p in site.data.pillars %}
+                    <li><a href="{{ site.baseurl }}/category/{{ p.slug }}/"{% if page.url contains '/category/' and page.slug == p.slug %} aria-current="page"{% endif %}>{{ p.short }}</a></li>
+                {% endfor %}
+                <li><a href="{{ site.baseurl }}/collections/"{% if page.url contains '/collections/' %} aria-current="page"{% endif %}>Collections</a></li>
+            </ul>
+        </div>
+        <div class="bd-drawer-group">
+            <span>Publication</span>
+            <ul>
+                <li><a href="{{ site.baseurl }}/newsletter/"{% if page.url contains '/newsletter' %} aria-current="page"{% endif %}>Newsletter</a></li>
+                <li><a href="{{ site.baseurl }}/about/"{% if page.url contains '/about' %} aria-current="page"{% endif %}>About</a></li>
+            </ul>
+        </div>
+        <div class="bd-drawer-group">
+            <span>Grey Swan Labs</span>
+            <ul>
+                <li><a href="https://datalab.affluenceq.com/" target="_blank" rel="noopener noreferrer">DataLab &#8599;</a></li>
+                <li><a href="https://www.getintel.in/" target="_blank" rel="noopener noreferrer">GetIntel &#8599;</a></li>
+                <li><a href="https://fw.greyswanlabs.com/" target="_blank" rel="noopener noreferrer">Frameworks &#8599;</a></li>
+            </ul>
+        </div>
     </nav>
 </aside>
