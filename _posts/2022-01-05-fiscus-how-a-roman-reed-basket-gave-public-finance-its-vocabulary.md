@@ -3,7 +3,7 @@ layout: post
 title: "Fiscus: How a Roman Reed Basket Gave Public Finance Its Vocabulary"
 subtitle: "Tracing the word \"fiscal\" from imperial tax collection to modern national budgets"
 description: "Tracing the word fiscal from an imperial Roman tax basket to the budget vocabulary of modern finance ministries."
-image: assets/img/uploads/fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary.jpg
+image: /assets/img/uploads/fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary.jpg
 category: markets
 tags:
   - Finance

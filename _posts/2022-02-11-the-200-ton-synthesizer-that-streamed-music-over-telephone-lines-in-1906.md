@@ -3,7 +3,7 @@ layout: post
 title: "The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906"
 subtitle: "How Thaddeus Cahill built a live-music subscription network a century before streaming, and why AT&T helped kill it"
 description: "How Thaddeus Cahill built a 200-ton live-music subscription network over telephone lines in 1906, and why AT&T helped kill it."
-image: assets/img/uploads/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906.jpg
+image: /assets/img/uploads/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906.jpg
 category: tech
 tags:
   - Technology

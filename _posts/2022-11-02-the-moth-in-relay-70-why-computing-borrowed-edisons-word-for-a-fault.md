@@ -3,7 +3,7 @@ layout: post
 title: "The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault"
 subtitle: "What really happened to the Harvard Mark II in 1947, and why Thomas Edison used \"bug\" 69 years earlier"
 description: "What really happened to the Harvard Mark II in 1947, and why Thomas Edison used the word bug 69 years earlier."
-image: assets/img/uploads/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault.jpg
+image: /assets/img/uploads/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault.jpg
 category: tech
 tags:
   - Technology

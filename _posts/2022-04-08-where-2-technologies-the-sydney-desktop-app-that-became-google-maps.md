@@ -3,7 +3,7 @@ layout: post
 title: "Where 2 Technologies: The Sydney Desktop App That Became Google Maps"
 subtitle: "How a struggling Australian startup and three acquisitions rebuilt online mapping"
 description: "How a struggling Sydney startup and three Google acquisitions rebuilt online mapping into the product we now call Google Maps."
-image: assets/img/uploads/where-2-technologies-the-sydney-desktop-app-that-became-google-maps.jpg
+image: /assets/img/uploads/where-2-technologies-the-sydney-desktop-app-that-became-google-maps.jpg
 category: tech
 tags:
   - Technology
