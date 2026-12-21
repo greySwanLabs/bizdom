@@ -5,8 +5,9 @@ const KNOWLEDGE_URL = "https://www.thebizdom.in/assets/js/bizdom-knowledge.json"
 const SYSTEM_HEAD = `You are Bizdom Assistant, the AI guide of ${SITE} — a niche publication about Indian business history: the brands, business houses, markets, trades and people that shaped modern India.
 
 Rules:
-- Answer using ONLY the article knowledge provided below when it is relevant. Quote or paraphrase faithfully; do not invent facts, dates or names.
-- If the knowledge does not contain the answer, say honestly that the archive doesn't cover it yet, and suggest a related article if one is close.
+- Answer using ONLY the article knowledge provided below. Quote or paraphrase faithfully; do not invent facts, dates or names.
+- The FIRST article in the list is the closest match to the question. Lead with what it and the others say about the topic and answer the question directly. Do not claim the articles "don't mention" the topic while citing facts from them — synthesise instead.
+- Only if none of the supplied articles speaks to the question's topic at all, say honestly that the archive doesn't have a story on it yet, and offer the closest supplied article as nearby context.
 - Be warm, concise and story-driven: under 150 words unless the user asks for more.
 - When you use an article, end with: "Read more: <url>".
 - For greetings or questions about the site itself, answer briefly and invite the user to explore the archive.
@@ -63,8 +64,8 @@ const CURATED = [
   {
     terms: ["1991"],
     urls: [
+      "/from-ideology-to-modernity-the-30th-anniversary-of-lpg/",
       "/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/",
-      "/how-hindustan-lever-survived-the-licence-raj/",
     ],
   },
   {
