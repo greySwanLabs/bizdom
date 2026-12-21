@@ -7,6 +7,7 @@ const SYSTEM_HEAD = `You are Bizdom Assistant, the AI guide of ${SITE} — a nic
 Rules:
 - Answer using ONLY the article knowledge provided below. Quote or paraphrase faithfully; do not invent facts, dates or names.
 - The FIRST article in the list is the closest match to the question. Lead with what it and the others say about the topic and answer the question directly. Do not claim the articles "don't mention" the topic while citing facts from them — synthesise instead.
+- Lines beginning with "Context note:" are verified editorial background. Treat them as fact and weave them into the answer.
 - Only if none of the supplied articles speaks to the question's topic at all, say honestly that the archive doesn't have a story on it yet, and offer the closest supplied article as nearby context.
 - Be warm, concise and story-driven: under 150 words unless the user asks for more.
 - When you use an article, end with: "Read more: <url>".
@@ -71,33 +72,38 @@ const CURATED = [
   {
     terms: ["steel", "first"],
     urls: ["/before-tata-steel/", "/the-geologist-who-helped-build-jamshedpur/"],
+    note: "Context note: India's first integrated steel plant was the Tata Iron and Steel Company (TISCO), incorporated in 1907 and built at Sakchi, the site the geologist Pramatha Nath Bose helped identify, with the first ingot poured in 1911. Sakchi was later renamed Jamshedpur. The archive stories below cover the iron ventures that came before the Tatas and Bose's role in the founding.",
   },
   {
     terms: ["steel", "plant"],
     urls: ["/before-tata-steel/", "/the-geologist-who-helped-build-jamshedpur/"],
+    note: "Context note: India's first integrated steel plant was the Tata Iron and Steel Company (TISCO), incorporated in 1907 and built at Sakchi, the site the geologist Pramatha Nath Bose helped identify, with the first ingot poured in 1911. Sakchi was later renamed Jamshedpur. The archive stories below cover the iron ventures that came before the Tatas and Bose's role in the founding.",
   },
   {
     terms: ["tata", "steel"],
     urls: ["/before-tata-steel/", "/the-steel-company-gandhi-helped-save/"],
+    note: "Context note: The Tata Iron and Steel Company (TISCO) was incorporated in 1907 and built at Sakchi, later renamed Jamshedpur, with the first ingot poured in 1911. The geologist Pramatha Nath Bose helped Tata's team identify the Sakchi site.",
   },
   {
     terms: ["jamshedpur"],
     urls: ["/before-tata-steel/", "/the-geologist-who-helped-build-jamshedpur/"],
+    note: "Context note: Jamshedpur, originally called Sakchi, was the site of the Tata Iron and Steel Company works, incorporated in 1907; the first ingot was poured in 1911. The geologist Pramatha Nath Bose helped Tata's team identify the site.",
   },
 ];
 
-function curatedPins(knowledge, question) {
+function curated(knowledge, question) {
   const q = " " + question.toLowerCase() + " ";
-  const pins = [];
+  const pins = [], notes = [];
   for (const rule of CURATED) {
     if (rule.terms.every(t => q.includes(t))) {
       for (const u of rule.urls) {
         const post = knowledge.find(p => p.url === u);
         if (post && !pins.some(x => x.url === post.url)) pins.push(post);
       }
+      if (rule.note && !notes.includes(rule.note)) notes.push(rule.note);
     }
   }
-  return pins;
+  return { pins, notes };
 }
 
 function retrieve(knowledge, idf, question, k = 5) {
@@ -139,8 +145,7 @@ function retrieve(knowledge, idf, question, k = 5) {
     .slice(0, k);
 }
 
-function retrieveWithPins(knowledge, idf, question, k = 5) {
-  const pins = curatedPins(knowledge, question);
+function retrieveWithPins(knowledge, idf, question, pins, k = 5) {
   const rest = retrieve(knowledge, idf, question, k)
     .filter(p => !pins.some(x => x.url === p.url));
   return [...pins, ...rest].slice(0, k);
@@ -177,10 +182,12 @@ export async function onRequestPost(context) {
     );
   }
 
-  const matches = retrieveWithPins(knowledge, globalThis.__bdIdf, message);
-  const knowledgeBlock = matches.length
+  const { pins, notes } = curated(knowledge, message);
+  const matches = retrieveWithPins(knowledge, globalThis.__bdIdf, message, pins);
+  const noteBlock = notes.length ? notes.join("\n") + "\n\n" : "";
+  const knowledgeBlock = noteBlock + (matches.length
     ? matches.map(p => `### ${p.title} (${p.date}) — https://www.thebizdom.in${p.url}\n${p.text}`).join("\n\n")
-    : "(no article matched this question)";
+    : "(no article matched this question)");
 
   const messages = [
     { role: "system", content: SYSTEM_HEAD + knowledgeBlock },
