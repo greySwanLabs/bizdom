@@ -1,8 +1,8 @@
 ---
 layout: post
-title: From Military Twill to Everyday Trousers: How Chinos Got Their Name
-subtitle: How colonial uniforms in the Philippines turned a cotton weave into civilian menswear
-description: How colonial uniforms in the Philippines turned a cheap cotton twill into the everyday menswear staple we call chinos.
+title: "From Military Twill to Everyday Trousers: How Chinos Got Their Name"
+subtitle: "How colonial uniforms in the Philippines turned a cotton weave into civilian menswear"
+description: "How colonial uniforms in the Philippines turned a cheap cotton twill into the everyday menswear staple we call chinos."
 image: assets/img/uploads/from-military-twill-to-everyday-trousers-how-chinos-got-their-name.jpg
 category: brands
 tags:

@@ -1,8 +1,8 @@
 ---
 layout: post
-title: The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament
-subtitle: From an 1888 regimental contest in Shimla to the curtain-raiser of Indian club football
-description: How an 1888 regimental football contest in Shimla, started by a recuperating Foreign Secretary, grew into Asia's oldest football tournament.
+title: "The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament"
+subtitle: "From an 1888 regimental contest in Shimla to the curtain-raiser of Indian club football"
+description: "How an 1888 regimental football contest in Shimla, started by a recuperating Foreign Secretary, grew into Asia's oldest football tournament."
 image: assets/img/uploads/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament.jpg
 category: markets
 tags:
