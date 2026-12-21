@@ -11,7 +11,7 @@ Rules:
 - When you use an article, end with: "Read more: <url>".
 - For greetings or questions about the site itself, answer briefly and invite the user to explore the archive.
 
-ARTICLE KNOWLEDGE (most relevant first):
+ARTICLE KNOWLEDGE (most relevant first; the first entries are the closest matches for this question):
 `;
 
 // Primary: DeepSeek V4.1 Flash (552B MoE) — far better grounded answers
@@ -56,7 +56,50 @@ function buildIdf(knowledge) {
   return idf;
 }
 
-function retrieve(knowledge, idf, question, k = 4) {
+// Curated topic pins: when a question clearly matches a theme the archive
+// covers through specific stories, guarantee those stories reach the model.
+// Keyed by "every term must appear in the question" (lowercased).
+const CURATED = [
+  {
+    terms: ["1991"],
+    urls: [
+      "/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/",
+      "/how-hindustan-lever-survived-the-licence-raj/",
+    ],
+  },
+  {
+    terms: ["steel", "first"],
+    urls: ["/before-tata-steel/", "/the-geologist-who-helped-build-jamshedpur/"],
+  },
+  {
+    terms: ["steel", "plant"],
+    urls: ["/before-tata-steel/", "/the-geologist-who-helped-build-jamshedpur/"],
+  },
+  {
+    terms: ["tata", "steel"],
+    urls: ["/before-tata-steel/", "/the-steel-company-gandhi-helped-save/"],
+  },
+  {
+    terms: ["jamshedpur"],
+    urls: ["/before-tata-steel/", "/the-geologist-who-helped-build-jamshedpur/"],
+  },
+];
+
+function curatedPins(knowledge, question) {
+  const q = " " + question.toLowerCase() + " ";
+  const pins = [];
+  for (const rule of CURATED) {
+    if (rule.terms.every(t => q.includes(t))) {
+      for (const u of rule.urls) {
+        const post = knowledge.find(p => p.url === u);
+        if (post && !pins.some(x => x.url === post.url)) pins.push(post);
+      }
+    }
+  }
+  return pins;
+}
+
+function retrieve(knowledge, idf, question, k = 5) {
   // match both plural and singular forms (reddys/reddy, founders/founder)
   const qTokens = [...new Set(tokenize(question).flatMap(t =>
     t.length > 3 && t.endsWith("s") ? [t, t.slice(0, -1)] : [t]
@@ -71,17 +114,19 @@ function retrieve(knowledge, idf, question, k = 4) {
   return knowledge
     .map(p => {
       const textHay = p.text.toLowerCase();
-      const headHay = (p.title + " " + p.tags.join(" ")).toLowerCase();
+      const titleHay = p.title.toLowerCase();
+      const tagHay = (p.tags || []).join(" ").toLowerCase();
       let score = 0, best = 0;
       for (const t of qTokens) {
         const w = idf.get(t) || 0;
         if (!w) continue;
-        const hit = headHay.includes(t) ? w + 1 : textHay.includes(t) ? w : 0; // small title/tag bonus
+        // rare tokens in the title are the strongest relevance signal we have
+        const hit = titleHay.includes(t) ? w * 3 : tagHay.includes(t) ? w * 2 : textHay.includes(t) ? w : 0;
         if (hit) { score += hit; if (hit > best) best = hit; }
       }
       // exact two-word phrase hits are strong evidence of relevance
       for (const b of bigrams) {
-        if (headHay.includes(b)) { score += 4; best += 2; }
+        if (titleHay.includes(b) || tagHay.includes(b)) { score += 6; best += 3; }
         else if (textHay.includes(b)) { score += 2; best += 1; }
       }
       return { ...p, score, best };
@@ -91,6 +136,13 @@ function retrieve(knowledge, idf, question, k = 4) {
     // "fevicol" always beats generic words like "iconic" or "become"
     .sort((a, b) => b.best - a.best || b.score - a.score)
     .slice(0, k);
+}
+
+function retrieveWithPins(knowledge, idf, question, k = 5) {
+  const pins = curatedPins(knowledge, question);
+  const rest = retrieve(knowledge, idf, question, k)
+    .filter(p => !pins.some(x => x.url === p.url));
+  return [...pins, ...rest].slice(0, k);
 }
 
 export async function onRequestPost(context) {
@@ -124,7 +176,7 @@ export async function onRequestPost(context) {
     );
   }
 
-  const matches = retrieve(knowledge, globalThis.__bdIdf, message);
+  const matches = retrieveWithPins(knowledge, globalThis.__bdIdf, message);
   const knowledgeBlock = matches.length
     ? matches.map(p => `### ${p.title} (${p.date}) — https://www.thebizdom.in${p.url}\n${p.text}`).join("\n\n")
     : "(no article matched this question)";
