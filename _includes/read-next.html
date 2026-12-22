@@ -6,9 +6,19 @@
   3 from the archive (different pillar, shared tag, deterministic pick).
 {% endcomment %}
 {% assign bd_pool = site.posts | where_exp:"post","post.is_generated != true" | where_exp:"post","post.path != page.path" %}
-{% assign bd_sector = page.tags[0] %}
-{% assign bd_geo = page.tags[1] %}
-{% assign bd_era = page.tags[2] %}
+{% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
+{% assign bd_era = nil %}
+{% assign bd_sector = nil %}
+{% assign bd_geo = nil %}
+{% for t in page.tags %}
+    {% if bd_era_vals contains t %}
+        {% assign bd_era = t %}
+    {% elsif bd_sector == nil %}
+        {% assign bd_sector = t %}
+    {% elsif bd_geo == nil %}
+        {% assign bd_geo = t %}
+    {% endif %}
+{% endfor %}
 {% assign bd_epoch = page.date | date: "%s" | plus: 0 %}
 
 {% assign bd_s1 = nil %}
@@ -161,7 +171,9 @@
                     <div class="bd-rn-badges">
                         {% include catlabel.html cat=card.category %}
                         <span>{{ catlabel }}</span>
-                        {% if card.tags[2] %}<span>{{ card.tags[2] }}</span>{% endif %}
+                        {% assign bd_card_tag = nil %}
+                        {% for t in card.tags %}{% if bd_card_tag == nil %}{% unless bd_era_vals contains t %}{% assign bd_card_tag = t %}{% endunless %}{% endif %}{% endfor %}
+                        {% if bd_card_tag %}<span>{{ bd_card_tag }}</span>{% endif %}
                     </div>
                     <h3>{{ card.title }}</h3>
                     <p>{{ card.description }}</p>

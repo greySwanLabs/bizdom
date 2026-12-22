@@ -23,9 +23,19 @@
                 <p class="post-subtitle">{{ page.subtitle }}</p>
 
                 {% if page.category %}
-                    {% assign bd_sector = page.tags[0] %}
-                    {% assign bd_geo = page.tags[1] %}
-                    {% assign bd_era = page.tags[2] %}
+                    {% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
+                    {% assign bd_era = nil %}
+                    {% assign bd_sector = nil %}
+                    {% assign bd_geo = nil %}
+                    {% for t in page.tags %}
+                        {% if bd_era_vals contains t %}
+                            {% assign bd_era = t %}
+                        {% elsif bd_sector == nil %}
+                            {% assign bd_sector = t %}
+                        {% elsif bd_geo == nil %}
+                            {% assign bd_geo = t %}
+                        {% endif %}
+                    {% endfor %}
                     {% assign bd_cat_short = page.category %}
                     {% for p in site.data.pillars %}{% if p.slug == page.category %}{% assign bd_cat_short = p.short %}{% endif %}{% endfor %}
                     <nav class="bd-taxonomy" aria-label="Story taxonomy">
