@@ -6,7 +6,7 @@ subtitle: "How the courtesans of northern India shaped the country's music, thea
 description: "The story of the tawaifs of Lucknow — from the municipal tax records of 1858–77 to Indar Sabha, Gauhar Jaan's gramophone records, Fatma Begum, Jaddanbai and Begum Akhtar."
 image: /assets/img/uploads/from-the-kothas-of-awadh-to-indian-cinema.jpg
 optimized_image: /assets/img/uploads/from-the-kothas-of-awadh-to-indian-cinema.jpg
-category: markets
+category: culture
 tags:
   - Publishing & Media
   - North India

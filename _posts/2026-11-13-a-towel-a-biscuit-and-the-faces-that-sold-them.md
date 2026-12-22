@@ -5,7 +5,7 @@ title: "A Towel, a Biscuit and the Faces That Sold Them"
 subtitle: "From a young Maneka Anand and a Nawab in suitings to Gabbar's biscuits and a then-unknown Aishwarya Rai."
 description: "From a young Maneka Anand and a Nawab in suitings to Gabbar's biscuits and a then-unknown Aishwarya Rai."
 image: /assets/img/uploads/a-towel-a-biscuit-and-the-faces-that-sold-them.jpg
-category: brands
+category: culture
 tags:
   - India
   - Consumer & Retail

@@ -4,7 +4,7 @@ title: "Gulshan Kumar and T-Series: The Juice Seller Who Broke HMV's Monopoly"
 subtitle: "How a Daryaganj fruit-juice seller used cheap cassettes, a copyright loophole and devotional music to dethrone the Gramophone Company of India."
 description: "From selling HMV records to owning the world's most-subscribed YouTube channel: the economics behind T-Series, version recordings, Aashiqui's two crore cassettes and the five-billion-view Hanuman Chalisa."
 image: /assets/img/uploads/gulshan-kumar-and-the-t-series-revolution.jpg
-category: founders
+category: culture
 tags:
   - Licence Raj
   - Cinema

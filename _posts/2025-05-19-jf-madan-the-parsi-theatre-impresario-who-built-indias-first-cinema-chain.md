@@ -4,7 +4,7 @@ title: "J.F. Madan: The Parsi Theatre Impresario Who Built India's First Cinema 
 subtitle: "How a ruined Parsi merchant's son went from supplying liquor to the British Army to controlling 127 cinemas and half of India's box office."
 description: "From the Elphinstone Dramatic Club to Madan Theatres: the story of J.F. Madan, who built India's first permanent cinema, the film with 71 songs, and a cinema monopoly that collapsed with the talkies."
 image: /assets/img/uploads/jf-madan-the-parsi-entrepreneur-who-built-indias-first-cinema-empire.jpg
-category: founders
+category: culture
 tags:
   - Pre-1947
   - Bombay

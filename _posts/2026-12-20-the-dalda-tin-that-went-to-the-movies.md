@@ -5,7 +5,7 @@ title: "The Dalda Tin That Went to the Movies"
 subtitle: "How a cooking-fat brand used travelling cinema, radio and jingles to teach India the language of mass advertising."
 description: "How a cooking-fat brand used travelling cinema, radio and jingles to teach India the language of mass advertising."
 image: /assets/img/uploads/the-dalda-tin-that-went-to-the-movies.jpg
-category: brands
+category: culture
 tags:
   - India
   - Consumer & Retail

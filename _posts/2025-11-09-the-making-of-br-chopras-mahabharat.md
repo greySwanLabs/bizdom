@@ -6,7 +6,7 @@ subtitle: "Fifteen thousand applications, actors who almost played someone else,
 description: "The story behind B.R. Chopra's Mahabharat — Gufi Paintal's eight-month casting marathon, Mukesh Khanna's switch from Dronacharya to Bhishma, Rahi Masoom Raza's screenplay and Main Samay Hoon."
 image: /assets/img/uploads/the-making-of-br-chopras-mahabharat.jpg
 optimized_image: /assets/img/uploads/the-making-of-br-chopras-mahabharat.jpg
-category: brands
+category: culture
 tags:
   - Publishing & Media
   - Bombay

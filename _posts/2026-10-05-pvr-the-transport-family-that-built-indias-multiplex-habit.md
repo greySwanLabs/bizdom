@@ -4,7 +4,7 @@ title: "PVR: The Transport Family That Built India's Multiplex Habit"
 subtitle: "How a 1978 cinema purchase in South Delhi, a 1994 warehouse fire, and a post-9/11 fax from Australia created India's 1,700-screen exhibition giant"
 description: "How a 1978 cinema purchase in South Delhi, a 1994 warehouse fire and a post-9/11 fax from Australia created India's 1,700-screen exhibition giant."
 image: /assets/img/uploads/pvr-the-transport-family-that-built-indias-multiplex-habit.jpg
-category: brands
+category: culture
 tags:
   - Licence Raj
   - Current era

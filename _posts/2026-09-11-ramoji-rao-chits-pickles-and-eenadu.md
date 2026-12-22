@@ -4,7 +4,7 @@ title: "Ramoji Rao: Chits, Pickles and Eenadu"
 subtitle: "How a chit-fund entrepreneur reinvented Telugu journalism with district editions, sold Andhra pickles and built the world's largest film studio complex."
 description: "How a chit-fund entrepreneur reinvented Telugu journalism with district editions, sold Andhra pickles and built the world's largest film studio complex."
 image: /assets/img/uploads/ramoji-rao-chits-pickles-and-eenadu.jpg
-category: founders
+category: culture
 tags:
   - Publishing & Media
   - Cinema

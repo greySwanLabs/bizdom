@@ -5,7 +5,7 @@ title: "The Comic Books That Raised a Generation"
 subtitle: "How film producers, Uncle Pai and Hindi pocket-book publishers turned railway bookstalls into a national distribution network."
 description: "How film producers, Uncle Pai and Hindi pocket-book publishers turned railway bookstalls into a national distribution network."
 image: /assets/img/uploads/the-comic-books-that-raised-a-generation.jpg
-category: brands
+category: culture
 tags:
   - India
   - Publishing & Media
