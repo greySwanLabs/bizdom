@@ -1,23 +1,35 @@
 # Curated homepage reading collections (see /collections/)
 - slug: architecture-of-indian-capitalism
   title: "The Architecture of Indian Capitalism"
-  hook: "Managing agencies, oil shocks, stock exchanges and the institutions that quietly financed two centuries of Indian business."
+  hook: "Managing agencies, banks, oil shocks, stock exchanges and the institutions that quietly financed two centuries of Indian business."
   stories:
     - the-business-of-managing-other-peoples-businesses
+    - the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks
+    - cesc-the-london-company-that-switched-on-calcutta
     - the-price-of-a-barrel-indias-history-of-oil-shocks
-    - the-story-of-bombay-stock-exchange
-    - the-industrial-children-of-indias-nuclear-programme
     - when-india-pledged-its-gold
+    - the-story-of-bombay-stock-exchange
+    - kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
+    - the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital
+    - burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen
+    - the-industrial-children-of-indias-nuclear-programme
 
 - slug: clusters-that-built-india
   title: "Clusters That Built India"
-  hook: "Small towns with world-class trades: perfume, textbooks, machine tools, locks and sporting goods."
+  hook: "Small towns with world-class trades: perfume, textbooks, machine tools, locks, matches, jeans and coaching."
   stories:
     - kannauj-the-making-of-indias-perfume-industry
     - s-chand-and-the-textbook-publishers-of-delhi
     - royal-enfield-the-men-from-kallidaikurichi-part-1
     - rajkot-the-making-of-an-engineering-town
     - aligarh-the-making-of-indias-lock-industry
+    - sivakasi-indias-matchbox-fireworks-and-printing-capital
+    - hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop
+    - margherita-how-assams-tea-chests-built-indias-plywood-industry
+    - alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors
+    - bellarys-jeans-economy-from-british-army-uniforms-to-indias-denim-bazaars
+    - bhiwandis-second-act-from-power-looms-to-online-shopping
+    - kota-the-factory-town-that-took-to-teaching
 
 - slug: david-vs-goliath
   title: "David vs Goliath"
@@ -28,6 +40,11 @@
     - when-rin-became-its-own-competitor
     - the-sardas-of-darjeeling-the-vahdam-story
     - salman-khan-and-campa-cola
+    - carona-the-forgotten-rival-of-bata
+    - dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel
+    - balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays
+    - swad-the-indore-candy-that-had-to-prove-it-was-a-medicine
+    - woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand
 
 - slug: merchants-and-trade-routes
   title: "Merchants & Trade Routes"
@@ -35,19 +52,24 @@
   stories:
     - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
     - the-chettiars-bankers-across-the-bay-of-bengal
+    - shekhawati-region-hub-of-army-traders
     - how-the-marwaris-came-to-calcutta
-    - before-essar-became-essar
     - tarachand-ghanshyamdas-the-great-marwari-firm
+    - the-somanys-the-gun-shop-and-oil-mill-behind-hindware-and-cera
+    - before-essar-became-essar
 
 - slug: business-of-print-and-ideas
   title: "The Business of Print & Ideas"
-  hook: "Publishers, booksellers and newspaper men: how reading became an industry in India."
+  hook: "Publishers, booksellers, printers and newspaper men: how reading became an industry in India."
   stories:
     - the-making-of-delhi-press
     - nawal-kishore-empire-of-books
     - wheeler-higginbotham-railway-booksellers
     - the-parsis-and-the-making-of-bombays-newspaper-industry
     - ram-advani-the-bookseller-of-hazratganj
+    - the-comic-books-that-raised-a-generation
+    - ramoji-rao-chits-pickles-and-eenadu
+    - sivakasi-indias-matchbox-fireworks-and-printing-capital
 
 - slug: origin-stories-and-naming
   title: "Origin Stories & Naming"
@@ -58,3 +80,6 @@
     - why-sneakers-are-called-sneakers
     - how-dada-became-dalda
     - the-motel-chain-that-sold-intel-its-name
+    - dukes-the-soft-drink-named-after-a-cricket-ball
+    - sugar-shakkar-cheeni-and-misri
+    - fair-and-lovely-the-science-behind-a-2000-crore-brand
