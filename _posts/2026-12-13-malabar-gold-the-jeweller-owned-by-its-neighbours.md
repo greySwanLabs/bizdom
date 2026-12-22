@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Founders & Houses | Era: LPG era – Current era*
-
 For decades, the organised gold jewellery business in India belonged to corporate balance sheets. Titan Company, backed by the Tata Group, built Tanishq by applying watchmaking discipline and national advertising to a fragmented market, a corporate lineage we touched on in [The Making of India's Watch Industry](https://www.thebizdom.in/the-making-of-indias-watch-industry/). Yet by FY25, India's largest jewellery retailer by turnover was not backed by a Mumbai conglomerate or a Silicon Valley venture fund. It was a Kozhikode-based company started in a 200-square-foot shop by a former spice trader who raised capital one showroom at a time from relatives, neighbours, employees, and Gulf migrants.
 
 ## From a failed ice factory to Kozhikode

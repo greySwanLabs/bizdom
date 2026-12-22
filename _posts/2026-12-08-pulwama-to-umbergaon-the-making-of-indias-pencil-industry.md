@@ -16,8 +16,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Clusters | Era: Pre-1947 – Current era*
-
 Almost every Indian who went to school between 1970 and 2010 remembers the red-and-black stripes of a Nataraj 621 HB pencil. Few stop to ask where the wood around the graphite came from. A wooden pencil looks simple, yet it sits at the end of a long industrial supply chain spanning timber plantations, kiln drying, graphite-clay extrusion, and precision lacquering. Before 1947, India imported nearly all of its pencils from Germany, Czechoslovakia, Japan, and Britain. Pre-war imports averaged about Rs 6.5 lakh a year; when the Second World War cut shipping lanes and dropped imports to Rs 2.3 lakh by 1944-45, small domestic workshops sprang up in Calcutta, Bombay, and Madras, only to struggle once foreign brands returned after the war.
 
 ## Three friends go to Germany

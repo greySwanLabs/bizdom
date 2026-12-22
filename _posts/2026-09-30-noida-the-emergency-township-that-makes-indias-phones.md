@@ -16,8 +16,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Clusters | Era: Licence Raj – Current era*
-
 Every 17 April, civic notices across Gautam Buddh Nagar mark "Noida Day". Few residents living in its high-rise apartments remember that Noida is not a historical town at all, but an acronym born during India's Emergency: the New Okhla Industrial Development Authority. On 17 April 1976, under Section 3(i) of the Uttar Pradesh Industrial Area Development Act, the state notified 36 villages across the Yamuna river from Delhi (later expanded to roughly 80 revenue villages) to pull small workshops and polluting factories out of Old Delhi and the crowded Okhla industrial estate.
 
 ## A stalled Emergency experiment

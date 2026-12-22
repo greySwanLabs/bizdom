@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Clusters | Era: Pre-1947 – Current era*
-
 In [The Map Underneath](https://www.thebizdom.in/the-map-underneath/), we looked at how India's oldest industrial towns rarely appeared by government decree; they grew out of local crops, railway junctions, and artisan networks. Few places illustrate that pattern better than Tiruppur, a town on the banks of the Noyyal river in western Tamil Nadu. Today, Tiruppur accounts for 55 to 60 per cent of India's overall knitwear exports and roughly 90 per cent of its cotton knitwear exports, generating Rs 40,000 crore to Rs 45,000 crore in overseas sales alongside Rs 27,000 crore in domestic turnover. A century ago, it was simply a railway cotton market where farmers brought raw bolls to be ginned.
 
 ## Cotton, the Depression, and the first knitting machine

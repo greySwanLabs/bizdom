@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Founders & Houses | Era: Licence Raj – Current era*
-
 Most Indian luxury hotel chains grew out of established business houses with deep balance sheets. The Taj Group rested on Tata capital, a story we traced in [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/), while Oberoi expanded over decades from colonial hill stations. The Leela took a stranger path. Its founder did not open his first hotel until he was in his mid-sixties, built it on land beside his lace-exporting factory near Bombay's international airport, and financed a nationwide string of marble palaces largely on borrowed money.
 
 ## From Kannur to Bleeding Madras

@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Tech | Era: LPG era – Current era*
-
 Indian software history is usually told in two chapters: the giant IT services exporters that grew out of Y2K maintenance, and the venture-funded consumer startups of Bengaluru. Sitting quietly outside both lanes is a small club of profitable, bootstrapped product companies. In [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/), we saw how Bharat Goenka built India's default accounting software without Silicon Valley capital. A decade later, a Chennai-anchored company called AdventNet took that bootstrapped model global, eventually becoming Zoho Corporation, a privately held cloud-software giant generating Rs 12,313 crore ($1.5 billion) in FY25 revenue and Rs 3,191 crore ($380 million) in net profit without raising a single rupee of venture capital.
 
 ## From Qualcomm to a Las Vegas trade show

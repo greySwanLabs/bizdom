@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Clusters | Era: Pre-1947 – Current era*
-
 Drive forty kilometres southeast from Bengaluru's Electronic City along the national highway, cross an invisible state border into Tamil Nadu, and the landscape changes abruptly from glass software towers to sprawling factory sheds stamping chassis, machining gears, and assembling electric scooters. Hosur sits inside Tamil Nadu's Krishnagiri district, yet its commercial rhythm has always been tied to Bengaluru's engineers and highways. Long before it became India's two-wheeler workshop, however, Hosur was famous in colonial records for horses, cattle, and roses.
 
 ## From Tipu Sultan's pastures to the Kangayam bull

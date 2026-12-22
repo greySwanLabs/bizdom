@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Founders & Houses | Era: Licence Raj – Current era*
-
 Walk into almost any hardware shop in India and ask for a miniature circuit breaker, a domestic switch, or a ceiling fan, and the name Havells sits near the front of the shelf. Many shoppers assume the company is European, perhaps German or British, carried over from colonial engineering catalogues. In [Indian Brands, Firangi Names](https://www.thebizdom.in/indian-brands-firangi-names/), we noted how Indian consumer businesses often adopted foreign-sounding labels to win trust from buyers trained to equate imported goods with reliability. Havells did not invent its name in a branding agency. Its founder bought it off a Delhi trader in 1971 for a reported Rs 7 lakh to Rs 10 lakh, and the name itself came from a man called Haveli Ram Gandhi.
 
 ## From Malerkotla to Bhagirath Place

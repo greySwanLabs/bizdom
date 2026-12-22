@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Clusters | Era: Pre-1947 – Current era*
-
 India produces almost no rough diamonds of its own, yet eight to nine out of every ten natural diamonds set in rings, earrings, and watches worldwide pass through the workshops of one Gujarati city: Surat. According to Gem and Jewellery Export Promotion Council (GJEPC) figures, India accounts for roughly 92 per cent of the world's polished diamonds by piece count, 85 per cent by carat volume, and over 65 per cent by value. That global monopoly was not built by state subsidies or mining leases. It was assembled across a century by two Gujarati communities, Palanpuri Jain traders and Saurashtra Patel farmers, working a niche that European diamond cutters had written off as worthless.
 
 ## Postal parcels from Antwerp

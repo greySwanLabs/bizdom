@@ -15,8 +15,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Founders & Houses | Era: Pre-1947 – Current era*
-
 In [H.D. Vasudeva & Hawkins](https://www.thebizdom.in/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition/), we traced how a Partition-displaced executive licensed a British pressure cooker in 1957 and built Hawkins around an inside-fitting lid. Two years before Vasudeva signed that deal, however, a Madras trading house had already put India's first famous pressure cooker on kitchen shelves: the five-litre "77 Delight", nicknamed after its Rs 77 retail price. The firm behind it was founded by a merchant who went on to serve twice as independent India's Finance Minister, resigned over the country's first major financial scandal, and left behind a kitchenware empire his grandson had to rescue from near-bankruptcy by selling school atlases.
 
 ## Sunlight Soap, Gripe Water, and the Mundhra Affair

@@ -14,8 +14,6 @@ author: sidart
 paginate: false
 ---
 
-*Category: Markets | Era: Licence Raj – LPG era*
-
 Long before systematic investment plans (SIPs) or mutual fund mobile apps existed, middle-class Indian households held one financial instrument alongside bank fixed deposits and Life Insurance Corporation (LIC) policies: Unit Scheme 1964, universally known as US-64. Parents bought US-64 units for daughters' weddings, salaried employees parked retirement gratuities in it, and cooperative banks treated it as near-cash. When the scheme abruptly froze redemptions on 4 July 2001, it shook roughly two crore Indian investors and exposed the danger of running a stock-market fund as if it were a government savings bank.
 
 ## A monopoly born by Act of Parliament
