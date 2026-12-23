@@ -2,17 +2,49 @@
 layout: default
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 0px auto;
-    max-width: 600px;
-    text-align: center;
-    padding-top: 60px;
-  }
-</style>
+<div class="container bd-404">
+  <p class="bd-eyebrow">404</p>
+  <h1>That page is not in the archive.</h1>
+  <p>Search hundreds of stories, browse a shelf, or start with one of the latest articles.</p>
 
-<div class="container">
-  <img src="/assets/img/404.gif" width="100%" alt="{{ site.translations.error_404.image_alt | default: '404 - Page not found' }}">
-  <p><strong>{{ site.translations.error_404.title | default: "Page not found :(" }}</strong></p>
-  <p>{{ site.translations.error_404.message | default: "I'm sorry. We couldn't find the page you are looking for." }}</p>
+  <form class="bd-404-search" role="search" aria-label="Search TheBizdom">
+    <label class="bd-sr-only" for="bd-404-query">Search stories</label>
+    <input id="bd-404-query" type="search" placeholder="Try a company, person or place" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+
+  <nav class="bd-404-pillars" aria-label="Browse by shelf">
+    {% for pillar in site.data.pillars %}
+      <a href="{{ '/category/' | append: pillar.slug | append: '/' | relative_url }}">{{ pillar.short }}</a>
+    {% endfor %}
+  </nav>
+
+  <h2>Latest stories</h2>
+  <div class="bd-404-stories">
+    {% for post in site.posts limit: 3 %}
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    {% endfor %}
+  </div>
 </div>
+
+<script>
+(function () {
+  var form = document.querySelector('.bd-404-search');
+  if (!form) return;
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var query = document.getElementById('bd-404-query').value.trim();
+    var searchButton = document.getElementById('search');
+    if (!searchButton || !query) return;
+    searchButton.click();
+    window.setTimeout(function () {
+      var input = document.querySelector('.search-wrapper .search-field');
+      if (!input) return;
+      input.value = query;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+      input.dispatchEvent(new KeyboardEvent('keyup', { bubbles: true }));
+      input.focus();
+    }, 100);
+  });
+})();
+</script>

@@ -6,6 +6,8 @@
     {% assign title = '' %}
     {% if page.layout == 'author' %}
         {% assign title = page.display_name %}
+    {% elsif page.url == '/' or page.url == '/index.html' %}
+        {% assign title = 'TheBizdom: Stories from Indian Business History' %}
     {% elsif page.title %}
         {% assign title = page.title | append: " | " | append: site.name %}
     {% else %}
@@ -78,6 +80,17 @@
       "image": {{ image | jsonify }},
       "description": {{ description | jsonify }},
       "mainEntityOfPage": { "@type": "WebPage", "@id": {{ url | jsonify }} }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
+        { "@type": "ListItem", "position": 2, "name": {{ page.category | capitalize | jsonify }}, "item": "{{ site.url }}/category/{{ page.category }}/" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ url | jsonify }} }
+      ]
     }
     </script>
     {% endif %}

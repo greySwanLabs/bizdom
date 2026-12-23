@@ -111,74 +111,75 @@ body.main-page .bar-header {
   overflow: hidden;
   background: var(--bd-night);
 
-  .bd-hero-img {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-  }
-
   .pixels {
     display: none;
   }
+}
 
-  .bd-scrim {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-  }
+/* Split hero: uncropped 16:9 cover, text never sits on the artwork */
+.hero.bd-hero-split {
+  display: grid;
+  grid-template-columns: 1fr;
+  height: auto;
+  min-height: 0;
+  padding-top: var(--bd-header-h);
 
-  .bd-scrim-top {
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.55), transparent 28%);
-  }
+  .bd-hero-art {
+    background: var(--bd-night);
 
-  .bd-scrim-bottom {
-    background: linear-gradient(0deg, #141414 0%, rgba(20, 20, 20, 0.85) 35%, transparent 70%);
+    img.bd-hero-img {
+      display: block;
+      position: static;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+    }
   }
 
   .content {
-    justify-content: flex-end;
-    padding: 0 0 rem(60px) 10%;
+    position: relative;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    padding: 28px 20px 40px;
+    justify-content: center;
 
     .title {
+      text-shadow: none;
       font-size: clamp(1.6rem, 6.5vw, 3.125rem);
       line-height: 1.15;
     }
 
     .description {
+      text-shadow: none;
       font-size: clamp(1rem, 2.6vw, 1.5rem);
+    }
+
+    .buttons {
+      margin-top: 28px;
     }
   }
 }
 
-@media (max-width: 640px) {
-  .hero {
-    height: auto;
-    min-height: 70svh;
+@media (min-width: 900px) {
+  .hero.bd-hero-split {
+    grid-template-columns: 1.05fr 1fr;
+    align-items: stretch;
+
+    .bd-hero-art {
+      order: 2;
+      display: flex;
+      align-items: center;
+
+      img.bd-hero-img {
+        height: 100%;
+      }
+    }
 
     .content {
-      position: relative;
-      width: 100%;
-      height: auto;
-      min-height: 70svh;
-      padding: calc(var(--bd-header-h) + 24px) 20px 32px;
-
-      .description {
-        display: -webkit-box;
-        -webkit-line-clamp: 3;
-        -webkit-box-orient: vertical;
-        overflow: hidden;
-      }
-
-      .buttons {
-        margin-top: rem(24px);
-      }
+      order: 1;
+      padding: 64px 6% 64px 10%;
     }
   }
 }
@@ -548,7 +549,7 @@ aside.see-also {
   }
 
   .bd-rn-thumb {
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 16 / 9;
     overflow: hidden;
     background: linear-gradient(110deg, #eef2f1 30%, #f7faf9 45%, #eef2f1 60%);
     background-size: 200% 100%;
@@ -623,6 +624,47 @@ aside.see-also {
 @media (prefers-reduced-motion: reduce) {
   .bd-rn-thumb {
     animation: none;
+  }
+}
+
+/* Beat the theme's .post-content padding and max-width inside Read Next */
+.post-content .bd-read-next {
+  h2,
+  h3,
+  p {
+    padding: 0;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  h2 {
+    margin-top: 0;
+  }
+
+  h3 {
+    margin-top: 0;
+  }
+
+  p {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .post-content .bd-taxonomy {    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .post-content .bd-read-next > h2 {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .post-content .bd-read-next .bd-rn-grid {
+    padding-left: 20px;
+    padding-right: 20px;
+    scroll-padding-left: 20px;
   }
 }
 
@@ -728,8 +770,9 @@ a.bd-colcard {
 
 a.bd-dispatch-card {
   display: flex;
-  gap: 14px;
-  align-items: flex-start;
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
   background: rgba(255, 255, 255, 0.04);
   border: 1px solid rgba(255, 255, 255, 0.09);
   border-radius: 10px;
@@ -746,8 +789,9 @@ a.bd-dispatch-card {
   }
 
   img {
-    width: 96px;
-    height: 96px;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
     border-radius: 6px;
     flex-shrink: 0;
@@ -1067,4 +1111,131 @@ footer {
   .footer-network > span {
     font-size: 12px;
   }
+}
+
+/* Archive cards: 16:9 cover boxes so printed titles stay whole */
+.flex-grid .box-item .cover {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.flex-grid .box-item .cover img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+
+/* Contact desk */
+.bd-contact {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: left;
+
+  ul {
+    padding-left: 1.2rem;
+  }
+
+  li + li {
+    margin-top: 1.2rem;
+  }
+}
+
+
+/* Missing page: keep the archive one action away */
+.bd-404 {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 64px 20px;
+  text-align: center;
+
+  .bd-eyebrow {
+    color: var(--bd-meta);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 0.4rem 0 0.8rem;
+  }
+}
+
+.bd-404-search {
+  display: flex;
+  gap: 8px;
+  max-width: 560px;
+  margin: 2rem auto;
+
+  input {
+    min-width: 0;
+    flex: 1;
+    border: 1px solid var(--bd-meta);
+    border-radius: 4px;
+    padding: 12px 14px;
+    font: inherit;
+  }
+
+  button {
+    border: 0;
+    border-radius: 4px;
+    background: var(--bd-night);
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    padding: 12px 20px;
+  }
+}
+
+.bd-404-pillars {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 2.5rem;
+
+  a {
+    border: 1px solid var(--bd-meta);
+    border-radius: 999px;
+    padding: 7px 12px;
+    text-decoration: none;
+  }
+}
+
+.bd-404-stories {
+  display: grid;
+  gap: 12px;
+
+  a {
+    color: var(--bd-night);
+    font-weight: 700;
+    text-decoration: none;
+  }
+}
+
+.bd-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 480px) {
+  .bd-404-search {
+    flex-direction: column;
+  }
+}
+
+
+.new-post-tag[hidden] {
+  display: none;
 }

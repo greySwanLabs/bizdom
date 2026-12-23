@@ -51,7 +51,7 @@
   figcaption,
   img + em {
     display: block;
-    color: darken($lightGray, 30%);
+    color: var(--bd-meta);
     text-align: center;
     @include mainFont(300);
   }
@@ -88,7 +88,7 @@
   }
 
   p.post-subtitle {
-    color: darken($lightGray, 30%);
+    color: var(--bd-meta);
     font-size: rem(17px);
     margin: rem(10px) auto;
     line-height: 1.6;
@@ -113,7 +113,7 @@
     @include mainFont(300);
     font-size: rem(13px);
     letter-spacing: 0;
-    color: darken($lightGray, 30%);
+    color: var(--bd-meta);
     margin: 0 auto;
 
     @include media(">=sm") {
@@ -610,7 +610,7 @@
 .icon-calendar {
   width: rem(14px);
   height: rem(14px);
-  fill: darken($lightGray, 30%);
+  fill: var(--bd-meta);
   vertical-align: middle;
   margin-right: rem(3px);
 }

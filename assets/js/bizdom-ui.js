@@ -1,3 +1,5 @@
+---
+---
 /* TheBizdom UI behaviours: drawer focus trap and scroll lock, reading
    progress bar, search empty state and no-results chips.
    Runs after the theme script and only reacts to its class toggles. */
@@ -70,15 +72,20 @@
     }
   }
 
+  /* New Post labels expire three days after publication, even between builds. */
+  Array.prototype.forEach.call(document.querySelectorAll(".new-post-tag[data-post-date]"), function (tag) {
+    var published = Date.parse(tag.getAttribute("data-post-date"));
+    var age = Date.now() - published;
+    tag.hidden = !(age >= 0 && age <= 259200000);
+  });
+
   /* ------------------------------------------------------------------ */
   /* Search: observe toggle, aria, empty state, starter queries         */
   /* ------------------------------------------------------------------ */
   var PILLARS = [
-    ["Brands & Battles", "/category/brands/"],
-    ["Founders & Houses", "/category/founders/"],
-    ["Clusters", "/category/clusters/"],
-    ["Markets", "/category/markets/"],
-    ["Tech", "/category/tech/"]
+    {% for pillar in site.data.pillars %}
+    [{{ pillar.short | jsonify }}, {{ '/category/' | append: pillar.slug | append: '/' | jsonify }}]{% unless forloop.last %},{% endunless %}
+    {% endfor %}
   ];
   var ERAS = [
     ["Pre-1947", "/era/pre-1947/"],

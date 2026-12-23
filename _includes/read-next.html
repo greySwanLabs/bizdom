@@ -1,173 +1,33 @@
 {% comment %}
-  Read Next: three build-time recommendations.
-  Tag order on every post is Sector, Geography, Era.
-  Slots: 1 continue-the-thread (curated path, else same pillar sharing a tag,
-  else same pillar), 2 same era (same geography preferred, closest date),
-  3 from the archive (different pillar, shared tag, deterministic pick).
+  Read Next: three scored recommendations from _data/related.json.
+  Regenerate after adding posts: python scripts/build_related.py
+  Scores: reading path 5, shared sector 3, shared place 2, same category 2, shared era 1.
+  Cap 12 appearances per story; manual front-matter read_next wins; labels say why.
 {% endcomment %}
-{% assign bd_pool = site.posts | where_exp:"post","post.is_generated != true" | where_exp:"post","post.path != page.path" %}
+{% assign bd_entries = site.data.related[page.slug] %}
 {% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
-{% assign bd_era = nil %}
-{% assign bd_sector = nil %}
-{% assign bd_geo = nil %}
-{% for t in page.tags %}
-    {% if bd_era_vals contains t %}
-        {% assign bd_era = t %}
-    {% elsif bd_sector == nil %}
-        {% assign bd_sector = t %}
-    {% elsif bd_geo == nil %}
-        {% assign bd_geo = t %}
-    {% endif %}
-{% endfor %}
-{% assign bd_epoch = page.date | date: "%s" | plus: 0 %}
 
-{% assign bd_s1 = nil %}
-{% assign bd_w1 = "From the archive" %}
-{% for c in site.data.collections %}
-    {% if bd_s1 == nil %}
-        {% assign bd_idx = -1 %}
-        {% for s in c.stories %}
-            {% if s == page.slug %}{% assign bd_idx = forloop.index0 %}{% endif %}
-        {% endfor %}
-        {% if bd_idx >= 0 %}
-            {% assign bd_next = bd_idx | plus: 1 %}
-            {% if bd_next >= c.stories.size %}{% assign bd_next = 0 %}{% endif %}
-            {% assign bd_next_slug = c.stories[bd_next] %}
-            {% for post in bd_pool %}
-                {% if post.slug == bd_next_slug %}{% assign bd_s1 = post %}{% assign bd_w1 = "Continue the thread" %}{% endif %}
-            {% endfor %}
-        {% endif %}
-    {% endif %}
-{% endfor %}
-{% if bd_s1 == nil %}
-    {% for post in bd_pool %}
-        {% if bd_s1 == nil and post.category == page.category %}
-            {% if post.tags contains bd_sector or post.tags contains bd_geo %}
-                {% assign bd_s1 = post %}
-            {% endif %}
-        {% endif %}
-    {% endfor %}
-{% endif %}
-{% if bd_s1 == nil %}
-    {% for post in bd_pool %}
-        {% if bd_s1 == nil and post.category == page.category %}{% assign bd_s1 = post %}{% endif %}
-    {% endfor %}
-{% endif %}
-{% if bd_s1 %}{% if bd_w1 == "From the archive" %}{% assign bd_w1 = "More from this shelf" %}{% endif %}{% endif %}
-
-{% assign bd_s2 = nil %}
-{% assign bd_best = 999999999 %}
-{% assign bd_w2 = "Same era" %}
-{% for post in bd_pool %}
-    {% if post.tags contains bd_era and post.tags contains bd_geo %}
-        {% if bd_s1 == nil or post.path != bd_s1.path %}
-            {% assign d = post.date | date: "%s" | plus: 0 %}
-            {% assign diff = d | minus: bd_epoch %}
-            {% if diff < 0 %}{% assign diff = 0 | minus: diff %}{% endif %}
-            {% if diff < bd_best %}
-                {% assign bd_best = diff %}
-                {% assign bd_s2 = post %}
-            {% endif %}
-        {% endif %}
-    {% endif %}
-{% endfor %}
-{% if bd_s2 == nil %}
-    {% assign bd_best = 999999999 %}
-    {% for post in bd_pool %}
-        {% if bd_s2 == nil and post.tags contains bd_era %}
-            {% if bd_s1 == nil or post.path != bd_s1.path %}
-                {% assign d = post.date | date: "%s" | plus: 0 %}
-                {% assign diff = d | minus: bd_epoch %}
-                {% if diff < 0 %}{% assign diff = 0 | minus: diff %}{% endif %}
-                {% if diff < bd_best %}
-                    {% assign bd_best = diff %}
-                    {% assign bd_s2 = post %}
-                {% endif %}
-            {% endif %}
-        {% endif %}
-    {% endfor %}
-{% endif %}
-
-{% assign bd_s3 = nil %}
-{% assign bd_w3 = "From the archive" %}
-{% assign bd_c3 = 0 %}
-{% for post in bd_pool %}
-    {% if post.category != page.category %}
-        {% if post.tags contains bd_sector or post.tags contains bd_geo %}
-            {% if bd_s1 == nil or post.path != bd_s1.path %}
-                {% if bd_s2 == nil or post.path != bd_s2.path %}
-                    {% assign bd_c3 = bd_c3 | plus: 1 %}
-                {% endif %}
-            {% endif %}
-        {% endif %}
-    {% endif %}
-{% endfor %}
-{% if bd_c3 > 0 %}
-    {% assign bd_pick = bd_epoch | modulo: bd_c3 %}
-    {% assign bd_i = -1 %}
-    {% for post in bd_pool %}
-        {% if bd_s3 == nil and post.category != page.category %}
-            {% if post.tags contains bd_sector or post.tags contains bd_geo %}
-                {% if bd_s1 == nil or post.path != bd_s1.path %}
-                    {% if bd_s2 == nil or post.path != bd_s2.path %}
-                        {% assign bd_i = bd_i | plus: 1 %}
-                        {% if bd_i == bd_pick %}{% assign bd_s3 = post %}{% endif %}
-                    {% endif %}
-                {% endif %}
-            {% endif %}
-        {% endif %}
-    {% endfor %}
-{% endif %}
-
-{% comment %} Fallbacks: most recent unused post for any empty slot {% endcomment %}
-{% if bd_s1 == nil %}
-    {% for post in bd_pool %}
-        {% if bd_s1 == nil %}
-            {% unless post.path == bd_s2.path or post.path == bd_s3.path %}{% assign bd_s1 = post %}{% endunless %}
-        {% endif %}
-    {% endfor %}
-{% endif %}
-{% if bd_s2 == nil %}
-    {% for post in bd_pool %}
-        {% if bd_s2 == nil %}
-            {% unless post.path == bd_s1.path or post.path == bd_s3.path %}{% assign bd_s2 = post %}{% endunless %}
-        {% endif %}
-    {% endfor %}
-{% endif %}
-{% if bd_s3 == nil %}
-    {% for post in bd_pool %}
-        {% if bd_s3 == nil %}
-            {% unless post.path == bd_s1.path or post.path == bd_s2.path %}{% assign bd_s3 = post %}{% endunless %}
-        {% endif %}
-    {% endfor %}
-{% endif %}
-
+{% if bd_entries %}
 <section class="bd-read-next" aria-label="Read next">
     <h2>Read Next</h2>
     <div class="bd-rn-grid">
-        {% for i in (1..3) %}
-            {% assign card = nil %}
-            {% assign why = "" %}
-            {% if i == 1 %}
-                {% assign card = bd_s1 %}{% assign why = bd_w1 %}
-            {% elsif i == 2 %}
-                {% assign card = bd_s2 %}{% assign why = bd_w2 %}
-            {% else %}
-                {% assign card = bd_s3 %}{% assign why = bd_w3 %}
-            {% endif %}
+        {% for entry in bd_entries limit: 3 %}
+            {% assign card = site.posts | where: "slug", entry.slug | first %}
             {% if card %}
             <a class="bd-rn-card" href="{{ card.url | prepend: site.baseurl }}">
                 <div class="bd-rn-thumb">
-                    {% if card.optimized_image %}
-                        <img src="{{ card.optimized_image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="400">
+                    {% if card.cover_plain %}
+                        <img src="{{ card.cover_plain }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
+                    {% elsif card.optimized_image %}
+                        <img src="{{ card.optimized_image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
                     {% elsif card.image %}
-                        <img src="{{ card.image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="400">
+                        <img src="{{ card.image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
                     {% else %}
-                        <img src="/assets/img/off.jpg" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="400">
+                        <img src="/assets/img/off.jpg" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
                     {% endif %}
                 </div>
                 <div class="bd-rn-body">
-                    <span class="bd-rn-why">{{ why }}</span>
+                    <span class="bd-rn-why">{{ entry.why }}</span>
                     <div class="bd-rn-badges">
                         {% include catlabel.html cat=card.category %}
                         <span>{{ catlabel }}</span>
@@ -190,3 +50,4 @@
         {% endfor %}
     </div>
 </section>
+{% endif %}
