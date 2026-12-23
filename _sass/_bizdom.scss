@@ -1285,11 +1285,21 @@ footer {
   }
 }
 
-.bd-search-status,
-.bd-search-summary {
+.bd-search-status {
   margin: 0;
   padding: 12px 4px;
   color: #eaf2ef;
+}
+
+.bd-search-summary {
+  box-sizing: border-box;
+  margin: 0 0 8px;
+  border-radius: 6px;
+  background: var(--bd-paper);
+  color: var(--bd-meta);
+  padding: 10px 18px;
+  font-size: 0.85rem;
+  font-weight: 700;
 }
 
 .bd-search-result {
