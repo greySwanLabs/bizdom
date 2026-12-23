@@ -33,3 +33,9 @@ In 1987, when Britain's Rover Group decided to sell its Indian interests, the pr
 There is another familiar automobile brand associated with Saran. In 1951, working with Bhailal Patel and K.C. Varma, he helped establish Motor Industries Company (MICO). The company had 21 shareholders, a capital of over Rs 28 lakh and just two employees, Saran and Varma. Saran's Madras residence served as its initial office.
 
 MICO subsequently began manufacturing spark plugs at Adugodi, Bangalore, under licence from Germany's Robert Bosch. In 2008, it was renamed Bosch Limited.
+
+## Further reading
+
+- [Murugappa: From Burma to Madras](https://www.thebizdom.in/murugappa-from-burma-to-madras/)
+- [Of Whisky, Pumps and Power: The Merchant Houses of Madras](https://www.thebizdom.in/of-whisky-pumps-and-power-the-merchant-houses-of-madras/)
+- [Will Maharaja smile back?](https://www.thebizdom.in/will-maharaja-smile-back/)

@@ -98,3 +98,9 @@ In 2003, Mother Dairy took over Dhara's distribution from the Amul federation. F
 Dhara survived the competition from brands such as Fortune, Sundrop and Saffola, expanding into different varieties of refined and filtered oils. In 2023, NDDB reported annual Dhara sales exceeding two lakh tonnes.
 
 Operation Golden Flow's ambition of lasting self-sufficiency remained unfulfilled. Its most enduring commercial legacy, however, was the little carton that helped persuade Indians to stop buying their cooking oil loose.
+
+## Further reading
+
+- [Cello: The Rathods of Sadri](https://www.thebizdom.in/cello-the-rathods-of-sadri/)
+- [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)
+- [A Frankie, a Fudge and a Military Mess: India Before McDonald's](https://www.thebizdom.in/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds/)

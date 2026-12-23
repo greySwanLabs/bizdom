@@ -21,3 +21,9 @@ A third, independent origin emerged during the Spanish Civil War. In 1937, Aleja
 Despite these British, French, and Spanish roots, the English-speaking world's most common name for the game came from Germany. Postwar German manufacturers built sturdy coin-operated tables known as *Kicker* or *Tischfussball*. In 1962, Lawrence Patterson, an American serviceman who had encountered the game while stationed in West Germany, imported German tables to the United States and began marketing them commercially. The German word *Fussball*, meaning foot and ball, was adapted into American English as "foosball".
 
 During the 1970s, coin-operated foosball tables became a staple of American bars, arcades, and bowling alleys, spawning professional tours and competing table standards across Europe and North America. Today, the International Table Soccer Federation recognises multiple official table designs from France, Germany, Italy, and the United States, preserving the separate national workshops that built the same game without knowing about one another.
+
+## Further reading
+
+- [How Much Is a Buttload?](https://www.thebizdom.in/how-much-is-a-buttload/)
+- [An apple called Rambo](https://www.thebizdom.in/an-apple-called-rambo/)
+- [Fiscus: How a Roman Reed Basket Gave Public Finance Its Vocabulary](https://www.thebizdom.in/fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary/)

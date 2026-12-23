@@ -32,3 +32,9 @@ Until 1939, Sykes and his daughter Josephine were involved in hand-finishing the
 To commemorate its centenary in 2011, Rolls-Royce announced a limited collection of 100 Phantom motor cars. The mascots for these cars would be cast in silver and mounted on gold-plated bases. The familiar Rolls-Royce badges would also feature a reversed silver-on-black colour scheme.
 
 The Ghost and Phantom cars manufactured at Goodwood during the centenary year would carry a special inscription at the base of their mascots, ‘Spirit of Ecstasy Centenary – 2011’, rendered in a typeface called ITC Willow, whose lettering draws upon the Art Nouveau tradition.
+
+## Further reading
+
+- [Before Michelin made tyres](https://www.thebizdom.in/before-michelin-made-tyres/)
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+- [The origins of Garnier](https://www.thebizdom.in/the-origins-of-garnier/)

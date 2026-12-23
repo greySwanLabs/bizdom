@@ -42,3 +42,9 @@ Pakistan, meanwhile, continues to operate its own Canteen Stores Department, hea
 The Indian CSD's headquarters, Adelphi, stands near Mumbai's Churchgate railway station. According to a published account of its history, the land once belonged to Sir Shah Nawaz Bhutto, who served as the Diwan of Junagadh during Partition.
 
 His son, Zulfikar Ali Bhutto, would later become Pakistan's prime minister.
+
+## Further reading
+
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
+- [When Calculation Meant Counting Pebbles](https://www.thebizdom.in/when-calculation-meant-counting-pebbles/)
+- [The Origin of Propaganda](https://www.thebizdom.in/the-origin-of-propaganda/)

@@ -108,3 +108,9 @@ Premier subsequently collaborated with Italy's Fiat to manufacture the Fiat 1100
 Walchand died on 8 April 1953, aged 70.
 
 Decades later, two enterprises originating from his industrial ventures found themselves contributing to India's space programme: Hindustan Aeronautics Limited and Walchandnagar Industries. Both owed their existence to an entrepreneur who had begun his independent business career constructing railway tracks near Solapur.
+
+## Further reading
+
+- [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
+- [Cello: The Rathods of Sadri](https://www.thebizdom.in/cello-the-rathods-of-sadri/)
+- [Vinod Saraf's Bet on the Chemical Behind Ibuprofen](https://www.thebizdom.in/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen/)

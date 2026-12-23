@@ -94,3 +94,7 @@ On 23 April 2023, Gemini Sankaran died in Kannur, aged 98.
 The following day, Gemini Circus was performing in Kanhangad in Kerala’s Kasaragod district.
 
 Jumbo was in Bengaluru.
+
+## Further reading
+
+- [The Bachchans Bought Ipca in the Year of Sholay. Their Accountant Stayed for Half a Century.](https://www.thebizdom.in/the-bachchans-bought-ipca-in-the-year-of-sholay-their-accountant-stayed-for-half-a-century/)

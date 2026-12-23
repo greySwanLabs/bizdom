@@ -35,3 +35,9 @@ The subsequent investigation revealed that there was insufficient evidence that 
 In June 2016, an American court approved a $14 million settlement and formally declared the song to be in the public domain.
 
 Incidentally, Mildred Hill's original handwritten composition had been lying amongst her papers at the University of Louisville for decades. It was rediscovered in August 2015.
+
+## Further reading
+
+- [Why Sneakers Are Called Sneakers](https://www.thebizdom.in/why-sneakers-are-called-sneakers/)
+- [Brand Story of Tilda](https://www.thebizdom.in/brand-story-of-tilda/)
+- [Before Nivea turned blue](https://www.thebizdom.in/before-nivea-turned-blue/)

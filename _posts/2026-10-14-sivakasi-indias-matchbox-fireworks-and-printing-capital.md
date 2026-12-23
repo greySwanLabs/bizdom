@@ -114,3 +114,9 @@ Repeated factory accidents have also brought attention to occupational safety in
 Despite these challenges and the arrival of digital technologies, Sivakasi's printing business continues to find customers. In January 2026, the Tamil Nadu Calendar Manufacturers Association estimated that the town's roughly 100 calendar manufacturing units produced around 4.5 crore calendars annually.
 
 The approaching Tamil Nadu Assembly elections had generated additional demand. Political parties were placing bulk orders for calendars featuring their leaders, extending a commercial practice that Sivakasi's printers had perfected several decades earlier.
+
+## Further reading
+
+- [Tiruppur: The Making of India's Banian Town](https://www.thebizdom.in/tiruppur-the-making-of-indias-banian-town/)
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [The Banking Coast: How Udupi and Mangalore Gave India Five Banks](https://www.thebizdom.in/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks/)

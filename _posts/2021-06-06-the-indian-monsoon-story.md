@@ -90,3 +90,9 @@ Pakora is a savoury deep-fried cake containing bits of onion, potato, cauliflowe
 In north India, pakoras are sold standing in front of shops in plastic bags which you can hold with two hands while standing in rain, eating it.
 
 Let's pray for another good season of Barsaat!!
+
+## Further reading
+
+- [Spices: A Chilli and Pepper Story](https://www.thebizdom.in/spices-a-chilli-and-pepper-story/)
+- [How Cotton Shaped our World?](https://www.thebizdom.in/how-cotton-shaped-our-world/)
+- [The Business of Manufacturing Doubt](https://www.thebizdom.in/the-business-of-manufacturing-doubt/)

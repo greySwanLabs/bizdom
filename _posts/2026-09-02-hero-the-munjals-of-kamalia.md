@@ -54,3 +54,9 @@ Critics predicted that Hero would struggle without Japanese engine technology. I
 The breakup involved a largely invisible asset: the dealer and service network. Honda could build its own four-stroke motorcycles, but Hero retained the relationships it had established with thousands of retailers and mechanics. Hero's new motorcycles could be sold and serviced through that network while the company developed its engines and platforms independently of Honda.
 
 Today, the Munjal family's businesses are divided among branches of the extended family, with Hero MotoCorp listed in Mumbai and Hero Cycles still registered at Hero Nagar on Ludhiana's G. T. Road, where the four brothers from Kamalia first turned bicycle parts into an industrial empire.
+
+## Further reading
+
+- [Mahindra & Mohammed: The Partner Who Went to Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/)
+- [Sonalika: Of Wheat and Tractors](https://www.thebizdom.in/sonalika-of-wheat-and-tractors/)
+- [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)

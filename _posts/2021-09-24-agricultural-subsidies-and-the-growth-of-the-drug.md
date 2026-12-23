@@ -30,3 +30,9 @@ From 1980 to 1988 in Bolivia, Colombia, and Peru the area dedicated to coca-grow
 
 As rich countries subsidized their farmers, coca farmers prospered.
 When you subsidize something, you get more of it (and at times it becomes a Cobra effect). But sometimes the story doesn't end there.
+
+## Further reading
+
+- [The magical mineral](https://www.thebizdom.in/the-magical-mineral/)
+- [The Indian Monsoon Story](https://www.thebizdom.in/the-indian-monsoon-story/)
+- [Spices: A Chilli and Pepper Story](https://www.thebizdom.in/spices-a-chilli-and-pepper-story/)

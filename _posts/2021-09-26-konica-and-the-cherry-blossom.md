@@ -27,3 +27,9 @@ In 1923, the company also established a professional school of photography, whic
 The Konica name was introduced for a camera in 1948. In 1987, Konishiroku renamed itself Konica Corporation and brought its products under a common brand.
 
 Konica merged with another Japanese camera manufacturer, Minolta, in 2003. Just three years later, Konica Minolta withdrew from the camera business, transferring certain assets of its digital SLR camera operations to Sony.
+
+## Further reading
+
+- [Before Electrolux](https://www.thebizdom.in/before-electrolux/)
+- [The Stag story](https://www.thebizdom.in/the-stag-story/)
+- [The Onitsuka Tiger Story](https://www.thebizdom.in/the-onitsuka-tiger-story/)

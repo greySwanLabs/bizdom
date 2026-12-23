@@ -44,3 +44,9 @@ Four years after Ambalal's death in 1967, Calico amalgamated with the residual c
 By 1982, the Sarabhai group had become India's seventh-largest industrial house, with combined annual sales of approximately Rs 366 crore. However, family disputes, ageing machinery and mounting liabilities gradually undermined Calico. The Gujarat High Court ordered its winding up in 1998.
 
 Among the architectural landmarks left behind by the business was the Calico Dome on Ahmedabad's Relief Road. The textile showroom hosted fashion shows in the 1970s featuring a young college student who would subsequently become a Bollywood star, Parveen Babi.
+
+## Further reading
+
+- [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)
+- [The Railway Contractors of Kutch](https://www.thebizdom.in/the-railway-contractors-of-kutch/)
+- [The Man who talked to machines.](https://www.thebizdom.in/how-jindals-mastered-steel/)

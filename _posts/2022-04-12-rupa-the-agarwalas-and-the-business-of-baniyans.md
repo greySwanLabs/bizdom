@@ -55,3 +55,9 @@ In 2016, Rupa's subsidiary Oban Fashions acquired the Indian licensing rights fo
 However, building a business around international brands proved expensive. In FY2020, Oban Fashions recorded a net loss of Rs 18.47 crore on operating revenues of Rs 37.82 crore.
 
 The bulk of Rupa's business continued to come from its homegrown brands, with Frontline alone accounting for approximately 30 per cent of its sales in 2021.
+
+## Further reading
+
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)
+- [Burberry and the Trench Coat](https://www.thebizdom.in/burberry-and-the-trench-coat/)
+- [Dungarees: The Bombay Connection](https://www.thebizdom.in/dungarees-the-bombay-connection/)

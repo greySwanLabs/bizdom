@@ -23,3 +23,9 @@ A popular account also associates the practice with British sailors, who suppose
 In 1816, Britain adopted a more scientific method of determining alcoholic strength based on the specific gravity of the liquid. Under the British system, 100 proof corresponded to approximately 57.1 per cent alcohol by volume.
 
 The Americans adopted a different standard, under which proof is simply twice the ABV. Thus, a bottle of whisky containing 40 per cent alcohol is described as 80 proof in the United States.
+
+## Further reading
+
+- [Alcohol and the Business of War](https://www.thebizdom.in/alcohol-and-the-business-of-war/)
+- [The Italian Origins of Bisleri](https://www.thebizdom.in/the-italian-origins-of-bisleri/)
+- [Making of  Tea: Capitalism, Culture, and More](https://www.thebizdom.in/making-of-tea-capitalism-culture-and-more/)

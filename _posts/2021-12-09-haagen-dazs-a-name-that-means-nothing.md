@@ -31,3 +31,9 @@ Interestingly, the Danish language does not use the letter 'ä'. Häagen-Dazs me
 In 1976, the couple's daughter, Doris, opened the first Häagen-Dazs ice cream parlour in Brooklyn Heights. Seven years later, the family sold the business to Pillsbury.
 
 Long before foreign-sounding names became fashionable among Indian consumer brands, an immigrant family in New York had successfully invented an imaginary Danish identity for its ice cream.
+
+## Further reading
+
+- [The Accidental Business of Breakfast Cereals](https://www.thebizdom.in/the-accidental-business-of-breakfast-cereals/)
+- [The Horlick Mountains](https://www.thebizdom.in/the-horlick-mountains/)
+- [Two ACTs](https://www.thebizdom.in/two-acts/)

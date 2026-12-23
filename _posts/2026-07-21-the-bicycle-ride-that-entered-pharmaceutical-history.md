@@ -55,3 +55,9 @@ By 1965, Sandoz was fielding enquiries that had little to do with developing a m
 The bicycle acquired an anniversary much later. In 1985, Thomas Roberts, a professor at Northern Illinois University, organised a gathering at his home in DeKalb. Hofmann's first suspected exposure, 16 April, fell on a Tuesday that year. The nineteenth fell on a Friday, a better evening to get people together. The date now marked as **Bicycle Day** owes something to two practical decisions, made forty-two years apart. In Basel, there was no car available. In DeKalb, Friday suited the guests.
 
 *Adapted and expanded from [Creator Does Not Own the Outcome](https://thegreyswan.substack.com/p/creator-does-not-own-the-outcome), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)
+- [Howard Hughes and the Hospital Bed](https://www.thebizdom.in/howard-hughes-and-the-hospital-bed/)
+- [From Insulin to Ozempic: A Century of Injectable Medicine](https://www.thebizdom.in/from-insulin-to-ozempic-a-century-of-injectable-medicine/)

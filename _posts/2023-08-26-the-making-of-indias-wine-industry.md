@@ -49,3 +49,9 @@ In 2007, the Italian Secci family joined hands with the Sekhri and Mohite-Patil 
 The following year, Krishna Prasad and Uma Chigurupati, founders of pharmaceutical company Granules India, ventured into winemaking near Hampi. Their brand, KRSMA, combines their respective names. According to the family's account, Krishna's first encounter with wine had been through a local bishop who had procured it from the Vatican.
 
 Incidentally, despite India's considerable grape-growing industry, only around 2% of its grape production goes into wine. According to an RBI study published in 2024, around 77% is consumed or marketed as fresh grapes, 20% goes into raisins, and the remaining 1% into juices and concentrates.
+
+## Further reading
+
+- [Kokum: The Souring Agent of the Western Ghats](https://www.thebizdom.in/kokum-the-souring-agent-of-the-western-ghats/)
+- [Garden Reach: From River Steamers to Warships](https://www.thebizdom.in/garden-reach-from-river-steamers-to-warships/)
+- [The Map Underneath](https://www.thebizdom.in/the-map-underneath/)

@@ -159,3 +159,9 @@ In Udupi, however, Haji Abdullah's former residence still survives. On 12 March 
 Its collection includes ancient Indian coins, some dating back to the Mauryan and Satavahana periods, alongside records of South Canara's banking history.
 
 The building remains perhaps the most appropriate place to trace the origins of the district's banking industry, which began with Rs 5,000 in capital and a room in a merchant's house.
+
+## Further reading
+
+- [Fiscus: How a Roman Reed Basket Gave Public Finance Its Vocabulary](https://www.thebizdom.in/fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary/)
+- [Tiruppur: The Making of India's Banian Town](https://www.thebizdom.in/tiruppur-the-making-of-indias-banian-town/)
+- [When London Lost Its Docks](https://www.thebizdom.in/when-london-lost-its-docks/)

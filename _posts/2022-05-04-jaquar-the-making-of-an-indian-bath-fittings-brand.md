@@ -26,3 +26,9 @@ Initially, dealers were reluctant to stock the unfamiliar brand. The Mehras inve
 In 2001, Jaquar introduced its Orientation Centres, where customers could experience bathroom fittings before purchasing them. The company subsequently entered sanitaryware, shower enclosures and lighting.
 
 The old Essco name survives as the group's affordable bath fittings brand, while Jaquar caters to the premium segment and Artize, introduced in the early 2010s, to the luxury bathroom market.
+
+## Further reading
+
+- [Kent: From Oil Meters to Water Purifiers](https://www.thebizdom.in/kent-from-oil-meters-to-water-purifiers/)
+- [BAS: The Bat Makers of Jalandhar](https://www.thebizdom.in/bas-the-bat-makers-of-jalandhar/)
+- [The One-Rupee Book](https://www.thebizdom.in/the-one-rupee-book/)

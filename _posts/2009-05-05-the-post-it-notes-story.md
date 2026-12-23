@@ -25,3 +25,9 @@ In 1977, 3M introduced the product in four American cities under the name Press 
 The response encouraged 3M to launch Post-it Notes across the United States in April 1980.
 
 Incidentally, the product’s familiar canary-yellow colour was reportedly an accident. The laboratory next door had some yellow scrap paper, which Fry used during the initial experiments.
+
+## Further reading
+
+- [Germany's Biggest Business Family War](https://www.thebizdom.in/germanys-biggest-business-family-war/)
+- [Before Michelin made tyres](https://www.thebizdom.in/before-michelin-made-tyres/)
+- [The wartime origins of Fanta](https://www.thebizdom.in/the-wartime-origins-of-fanta/)

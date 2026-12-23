@@ -32,3 +32,9 @@ In 1898 his company went public in one of the most successful share issues in st
 Thomas Lipton  suggested the idea of a football world cup as early as 1909 and even donated the international football cup played in Turin. He sponsored the Sir Thomas Lipton Trophy, the Lipton Challenge Cup and the Copa Lipton.
 ### Fall of the great business
 Lipton’s major mistake was to concentrate on his own retail shops. While he kept on expanding his retail business,  but other shopkeepers saw this as competition and opted to stock other brands. Sales withered away, His own shops also began to close because of bad management, and finally he sold his business to the Lever Brothers/Unilever in 1927.
+
+## Further reading
+
+- [Sumati Morarjee: The Lioness of Indian Shipping](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/)
+- [More from Less: The Chemistry of Indian Industry](https://www.thebizdom.in/more-from-less-the-chemistry-of-indian-industry/)
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)

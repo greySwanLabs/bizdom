@@ -30,3 +30,9 @@ In 1951, Advani shifted to Hazratganj's Mayfair Building, which also housed the 
 His bookshop became a regular haunt of historians and writers, including William Dalrymple, Ruskin Bond and Amitav Ghosh. Scholars researching Awadh often relied on Advani to locate obscure publications and out-of-print books.
 
 Advani died on 9 March 2016, aged 95. The bookshop closed in November that year, after nearly seven decades of business.
+
+## Further reading
+
+- [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)
+- [Mayapuri: The Press That Gave Us Motu Patlu](https://www.thebizdom.in/mayapuri-the-press-that-gave-us-motu-patlu/)
+- [Of Banias, Agarwals and Marwaris](https://www.thebizdom.in/of-banias-agarwals-and-marwaris/)

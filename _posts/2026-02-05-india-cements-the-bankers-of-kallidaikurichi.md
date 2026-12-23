@@ -121,3 +121,9 @@ In April 2026, UltraTech confirmed that it had completed the migration of India 
 Sankar, the name under which Sankaralinga Iyer's factory had first sold cement in 1949, disappeared from fresh cement supplies alongside two other familiar southern Indian brands, Coromandel and Raasi.
 
 **Recommended reading:** *India's New Capitalists: Caste, Business, and Industry in a Modern Nation* by Harish Damodaran (2008).
+
+## Further reading
+
+- [Before Tata Steel](https://www.thebizdom.in/before-tata-steel/)
+- [Shyam Steel: The Beriwalas of Howrah](https://www.thebizdom.in/shyam-steel-the-beriwalas-of-howrah/)
+- [The Godrej Brothers: From Locks to Ballot Boxes](https://www.thebizdom.in/the-godrej-brothers-from-locks-to-ballot-boxes/)

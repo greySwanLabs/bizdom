@@ -27,3 +27,9 @@ According to the Roman historian Pliny the Elder, the Rhodians sold this equipme
 The sculptor, Chares of Lindos, took twelve years to complete the statue. Standing approximately 33 metres tall, it became known as the **Colossus of Rhodes**, one of the Seven Wonders of the Ancient World.
 
 An earthquake around 226 BC brought down the statue. Even in its ruined state, it remained an attraction for visitors for centuries.
+
+## Further reading
+
+- [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)
+- [The Origin of Humour](https://www.thebizdom.in/the-origin-of-humour/)
+- [When Calculation Meant Counting Pebbles](https://www.thebizdom.in/when-calculation-meant-counting-pebbles/)

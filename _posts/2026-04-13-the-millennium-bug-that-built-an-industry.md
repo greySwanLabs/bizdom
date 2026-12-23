@@ -79,3 +79,9 @@ The millennium bug had given Indian companies access to the computer systems of 
 Maintaining, upgrading and eventually replacing those applications became a much larger business than fixing the millennium bug itself.
 
 *Adapted and expanded from [The Death of the In-Between](https://thegreyswan.substack.com/p/the-death-of-the-in-between), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The Rise of India's Business Directories](https://www.thebizdom.in/the-rise-of-indias-business-directories/)
+- [The First Chatbot and Its Reluctant Creator](https://www.thebizdom.in/the-first-chatbot-and-its-reluctant-creator/)
+- [Attention Is All You Need](https://www.thebizdom.in/attention-is-all-you-need/)

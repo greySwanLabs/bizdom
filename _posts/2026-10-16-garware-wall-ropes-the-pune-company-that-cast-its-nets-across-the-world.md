@@ -94,3 +94,9 @@ By FY2026, its consolidated annual revenue had reached approximately Rs 1,529 cr
 In July 2025, Garware acquired Norway's Offshore & Trawl Supply and Advanced Mooring Supply.
 
 Nearly half a century after obtaining American rope-making technology, the Maharashtra-based enterprise was acquiring Scandinavian expertise in the very maritime industry that had provided its original market.
+
+## Further reading
+
+- [HCL: Six Men Who Left DCM](https://www.thebizdom.in/hcl-six-men-who-left-dcm/)
+- [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
+- [Metro Shoes: The Shoe Shop Named After a Bombay Cinema](https://www.thebizdom.in/metro-shoes-the-shoe-shop-named-after-a-bombay-cinema/)

@@ -31,3 +31,9 @@ In 1976, researchers Mahmoud Wahba and Lawrence Bridwell reviewed the available 
 There is another forgotten aspect of Maslow's work. In 1969, he proposed self-transcendence, the pursuit of something beyond one's individual self, as a higher motivation than self-actualisation.
 
 Maslow had revised his theory before his death in 1970. The five-tier pyramid that subsequently found its way into millions of management textbooks continued to represent an earlier version of his thinking.
+
+## Further reading
+
+- [The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament](https://www.thebizdom.in/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament/)
+- [The Dark Origins of Nursery Rhymes](https://www.thebizdom.in/the-dark-origins-of-nursery-rhymes/)
+- [How the Coconut Got Its Name](https://www.thebizdom.in/how-the-coconut-got-its-name/)

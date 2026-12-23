@@ -81,3 +81,9 @@ Aftermath: the Supreme Court also ordered for a CBI probe into the massive funds
 "Life eventually boils down to a choice- you either stand by your principles and responsibility, or you don't."
 
 Mr. Roy can still claim to be innocent, while his innocent customer got duped. Hope often brings you surprises. While it may be good, or bring out the best in people, it can sometimes be dangerous.
+
+## Further reading
+
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
+- [The origins of double-entry bookkeeping](https://www.thebizdom.in/the-origins-of-double-entry-bookkeeping/)
+- [The curious history of the one-rupee note](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/)

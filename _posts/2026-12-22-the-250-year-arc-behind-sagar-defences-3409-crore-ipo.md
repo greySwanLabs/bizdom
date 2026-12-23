@@ -138,3 +138,9 @@ And then there is the proposed shipyard.
 Sagar Defence began with the rather attractive proposition that a customer could acquire an autonomous vessel without having to buy a new boat.
 
 Eleven years later, more than 60% of the fresh capital it proposes to raise from the Indian public has been earmarked for building a manufacturing campus at a shipyard of its own.
+
+## Further reading
+
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+- [The Brands Behind India's Walls](https://www.thebizdom.in/the-brands-behind-indias-walls/)
+- [The 57-Year Pendulum: Bank Nationalisation and the Return of Foreign Capital](https://www.thebizdom.in/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/)

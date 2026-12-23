@@ -51,3 +51,9 @@ The 2025 directions also formalised the method of valuing pledged ornaments. Onl
 In its results for the quarter ended September 2026, published on 31 October, Muthoot Finance disclosed standalone loan assets of Rs 1,87,810 crore, of which Rs 1,78,956 crore were gold loans. Consolidated loan assets, including its subsidiaries, had reached Rs 2,09,317 crore. Its pledged jewellery represented approximately 204 tonnes of gold content.
 
 This is not gold owned by the company, nor does it mean that there are 204 tonnes of complete ornaments in its vaults. It is gold content in jewellery held as security for loans, and ordinarily returned when customers repay. The company that started trading commodities along the Pampa River had built a national financial business around one of India's oldest forms of household savings.
+
+## Further reading
+
+- [The Pursuit of Gold](https://www.thebizdom.in/the-pursuit-of-gold/)
+- [Ramoji Rao: Chits, Pickles and Eenadu](https://www.thebizdom.in/ramoji-rao-chits-pickles-and-eenadu/)
+- [The Chettiars: Bankers Across the Bay of Bengal](https://www.thebizdom.in/the-chettiars-bankers-across-the-bay-of-bengal/)

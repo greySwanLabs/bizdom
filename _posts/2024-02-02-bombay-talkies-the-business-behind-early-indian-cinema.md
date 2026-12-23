@@ -33,3 +33,9 @@ Chunilal's son, Madan Mohan, would later become one of Hindi cinema's celebrated
 Before releasing its last film, *Baadbaan*, in 1954, Bombay Talkies had introduced audiences to Dilip Kumar in *Jwar Bhata* (1944) and given Dev Anand his first major commercial success with *Ziddi* (1948).
 
 Decades later, on 10 October 2010, Rajnarayan Dube's grandson, Girish Ghanshyam Dube, announced the revival of the Bombay Talkies banner on his grandfather's birth centenary.
+
+## Further reading
+
+- [Who Financed India's Early Cinema?](https://www.thebizdom.in/who-financed-indias-early-cinema/)
+- [Mughal-e-Azam and the Friday Release](https://www.thebizdom.in/mughal-e-azam-and-the-friday-release/)
+- [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)

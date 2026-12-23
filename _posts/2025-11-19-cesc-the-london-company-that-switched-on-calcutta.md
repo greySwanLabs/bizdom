@@ -102,3 +102,9 @@ In December 2021, the Institute of Electrical and Electronics Engineers recognis
 Today, the original electricity franchise of 5.64 square miles has expanded to approximately 567 square kilometres.
 
 Few Indian enterprises offer such an uninterrupted commercial history, connecting Victorian engineering, British managing agencies, colonial urbanisation and modern Indian capitalism through a single business: selling electricity.
+
+## Further reading
+
+- [The Jungle Origins of Indian Petroleum](https://www.thebizdom.in/the-jungle-origins-of-indian-petroleum/)
+- [Penny Universities: The Coffeehouses of London](https://www.thebizdom.in/penny-universities-the-coffeehouses-of-london/)
+- [When India Pledged Its Gold](https://www.thebizdom.in/when-india-pledged-its-gold/)

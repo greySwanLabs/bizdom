@@ -50,3 +50,9 @@ In November 2019, Colgate introduced Charcoal Clean, a black gel toothpaste cont
 Over a century after introducing its charcoal powder, Nogi continues to sell the product. It has also introduced a tube of its own, marketed under the rather unusual name of Monkey Brand Un-Toothpaste.
 
 The grinning monkey that once identified a tin of traditional Indian tooth powder now appears on a toothpaste containing activated charcoal.
+
+## Further reading
+
+- [Fair & Lovely: The Science Behind a ₹2,000-Crore Brand](https://www.thebizdom.in/fair-and-lovely-the-science-behind-a-2000-crore-brand/)
+- [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)
+- [Nilkamal: How a Bombay Button Maker Built India's Plastic Chair Empire](https://www.thebizdom.in/nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire/)

@@ -33,3 +33,9 @@ Entering the Indian market in 1994, Kellogg introduced corn flakes alongside whe
 Kellogg subsequently introduced Chocos in 1996 and Frosties in 1997. In August 1998, it launched Mazza, a cereal range developed around three Indian flavour combinations: Mango Elaichi, Coconut Kesar and Rose.
 
 By 2022, Kellogg's Indian breakfast portfolio even included upma.
+
+## Further reading
+
+- [The Horlick Mountains](https://www.thebizdom.in/the-horlick-mountains/)
+- [Two ACTs](https://www.thebizdom.in/two-acts/)
+- [A brain tonic called Coca-Cola](https://www.thebizdom.in/a-brain-tonic-called-coca-cola/)

@@ -52,3 +52,9 @@ The final landmark of pre-Independence New Delhi hospitality grew out of wartime
 During the 1950s and 1960s, the Ambassador's Jewel Box nightclub became one of the liveliest evening addresses in the capital, enforcing a strict dress code of lounge suits and evening gowns while live bands played for diplomats, journalists and Delhi's younger social set. Over the decades, the Ambassador changed management and eventually joined the Tata group's Indian Hotels Company Limited, operating today as Ambassador, New Delhi under the IHCL SeleQtions banner.
 
 Several of these properties still serve guests. Cecil’s estate became St. Xavier’s School, while Hotel India’s fame survived through the Nirula restaurant business. The Oberois acquired a number of hotels rather than starting with empty plots. The Nirulas, conversely, found that food was a more scalable business than the rooms they let out. Both approaches began with customers entering a hotel, but led to quite different companies.
+
+## Further reading
+
+- [Indian Coffee House: The Caf\u00e9 Run by Its Waiters](https://www.thebizdom.in/indian-coffee-house-the-caf-run-by-its-waiters/)
+- [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)

@@ -26,3 +26,9 @@ In 1868, American journalist Christopher Latham Sholes and his associates patent
 In India, Godrej began manufacturing its indigenously developed M-9 typewriter in 1955. Its design was based on an American Woodstock typewriter, and subsequent models incorporated technical assistance from Optima, an East German manufacturer.
 
 The QWERTY keyboard, developed during the evolution of Sholes' typewriter, survives today even on our smartphones.
+
+## Further reading
+
+- [The colours of Technicolor](https://www.thebizdom.in/the-colours-of-technicolor/)
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
+- [Bit and Byte](https://www.thebizdom.in/bit-and-byte/)

@@ -109,3 +109,9 @@ There is an older precedent elsewhere in India. In 1951, Haji Ajmal Ali, origina
 The domestic market itself is changing, with Titan's SKINN, Bella Vita, AdilQadri and several smaller brands selling bottled fragrances through online marketplaces.
 
 In August 2024, the Uttar Pradesh government estimated that Kannauj had between 350 and 500 perfume manufacturing units, serving a domestic market worth around Rs 600 crore and exporting perfumes and essential oils worth Rs 55–60 crore.
+
+## Further reading
+
+- [Aligarh: The Making of India's Lock Industry](https://www.thebizdom.in/aligarh-the-making-of-indias-lock-industry/)
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [A Tale of Two Mayfairs](https://www.thebizdom.in/a-tale-of-two-mayfairs/)

@@ -100,3 +100,9 @@ The scale has moderated in recent years. According to ICRA's March 2026 assessme
 On 14 November 2023, the partnership established by the Singh family in 1992 was finally converted into a private limited company.
 
 The corporate name, Woodland (Aero Club) Private Limited, still preserves the identity of the leather exporter whose fortunes were once closely tied to the Soviet economy.
+
+## Further reading
+
+- [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)
+- [Kent: From Oil Meters to Water Purifiers](https://www.thebizdom.in/kent-from-oil-meters-to-water-purifiers/)
+- [Nivia: The Football from Jalandhar](https://www.thebizdom.in/nivia-the-football-from-jalandhar/)

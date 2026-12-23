@@ -26,3 +26,9 @@ BAS had been supplying bats to Tendulkar since his teenage years. Its other cust
 For much of its history, BAS remained relatively unknown to television audiences, as the logos displayed on cricketers' bats belonged to their sponsors. At the 2011 World Cup, the company began promoting its own brand more visibly. During India's quarter-final against Australia, Tendulkar even sported the BAS logo on the back of his bat.
 
 In 2013, the company handcrafted two special bats for Tendulkar ahead of his 200th and final Test match.
+
+## Further reading
+
+- [Kent: From Oil Meters to Water Purifiers](https://www.thebizdom.in/kent-from-oil-meters-to-water-purifiers/)
+- [The rise of BPL](https://www.thebizdom.in/the-rise-of-bpl/)
+- [Konica and the Cherry Blossom](https://www.thebizdom.in/konica-and-the-cherry-blossom/)

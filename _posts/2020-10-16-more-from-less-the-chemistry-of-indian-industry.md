@@ -79,3 +79,9 @@ In a 1997 interview, Sharma disclosed that the department had generated Rs 43 la
 In 2014, Britain's Institution of Chemical Engineers introduced the Sharma Medal, recognising sustained contributions to chemical engineering research.
 
 Since 2018, the medal has carried a monetary award supported by donations from two other Indian chemical scientists, A.V. Rama Rao, founder of Avra Laboratories, and Sharma's former UDCT colleague, J.B. Joshi.
+
+## Further reading
+
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)
+- [Before Essar became Essar](https://www.thebizdom.in/before-essar-became-essar/)
+- [The Sahu Jains of Najibabad](https://www.thebizdom.in/the-sahu-jains-of-najibabad/)

@@ -93,3 +93,9 @@ The next phase of competition may increasingly involve tablets. In 2019, Novo re
 Interestingly, one of the earliest attempts to administer the pancreatic extract in Toronto, in December 1921, involved giving it orally to a diabetic physician named Joseph Gilchrist. The experiment failed because digestive processes rendered the insulin ineffective.
 
 More than a century later, pharmaceutical researchers have partially overcome that same obstacle, though with a different hormone.
+
+## Further reading
+
+- [The Bachchans Bought Ipca in the Year of Sholay. Their Accountant Stayed for Half a Century.](https://www.thebizdom.in/the-bachchans-bought-ipca-in-the-year-of-sholay-their-accountant-stayed-for-half-a-century/)
+- [The Pencil and Penicillin](https://www.thebizdom.in/the-pencil-and-penicillin/)
+- [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)

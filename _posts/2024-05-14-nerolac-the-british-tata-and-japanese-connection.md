@@ -47,3 +47,9 @@ As with [Lakmé](https://www.thebizdom.in/the-making-of-lakme/), the Tatas decid
 Announced in September 1999 and completed in February 2000, the transaction involved Forbes Gokak and its associates selling their 28.56 per cent holding to Kansai at Rs 250 per share, for approximately Rs 109 crore.
 
 Kansai's shareholding consequently increased to 64.52 per cent. On 11 July 2006, Goodlass Nerolac Paints Limited was renamed Kansai Nerolac Paints Limited.
+
+## Further reading
+
+- [Lifebuoy and the Curious Case of Tata's OK Soap](https://www.thebizdom.in/lifebuoy-and-the-curious-case-of-tatas-ok-soap/)
+- [Sticky beginnings](https://www.thebizdom.in/sticky-beginnings/)
+- [The Making of Lakme](https://www.thebizdom.in/the-making-of-lakme/)

@@ -33,3 +33,9 @@ In 1966, Quant received the Order of the British Empire (OBE) for her contributi
 The rise of models such as Twiggy further popularised the miniskirt internationally. Quant's business expanded into cosmetics, footwear and other accessories, many carrying her distinctive daisy-shaped trademark.
 
 In 2000, Quant resigned as a director of Mary Quant Ltd following a change in the company's ownership. Her Japanese business associates took control of the enterprise, and the British designer's familiar daisy trademark found a particularly enduring commercial home in Japan.
+
+## Further reading
+
+- [The Spirit of Ecstasy](https://www.thebizdom.in/the-spirit-of-ecstasy/)
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+- [The origins of Garnier](https://www.thebizdom.in/the-origins-of-garnier/)

@@ -28,3 +28,9 @@ Shannon himself had some rather unusual interests outside information theory, in
 Approximately the size of a cigarette packet, the device was operated through switches concealed inside a shoe and was designed to predict where a roulette ball would land. The two tested their invention in Las Vegas, although problems with its wiring prevented sustained use.
 
 Thorp subsequently applied his mathematical abilities to the stock market and became one of the early practitioners of quantitative investing.
+
+## Further reading
+
+- [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)
+- [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)
+- [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)

@@ -49,3 +49,9 @@ He joined and TCS also won the job, and the system became operational for 140,00
 TCS then entered into a joint venture (JV) with Burroughs that allowed TCS to import and distribute Burroughs computers. The stringent import restrictions of that era meant that TCS will have export twice its import value over the next five years. TCS thus began to take up outsourcing contracts for Burroughs. The very first contract involved converting a hospital accounting package called the Burroughs Hospital Information System (BHIS).
 
 Later, he progressed onward to become its CEO. Much of the transformation in TCS took place under Kohli. The first institution to start the department was IIT Kanpur. When Kohli came to know of it, he recruited all its graduates into TCS!
+
+## Further reading
+
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)
+- [Sumati Morarjee: The Lioness of Indian Shipping](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/)
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)

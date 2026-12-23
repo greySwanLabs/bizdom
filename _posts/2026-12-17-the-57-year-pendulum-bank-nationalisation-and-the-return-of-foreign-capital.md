@@ -60,3 +60,9 @@ A bank raising money by issuing new equity can use the additional capital to sup
 The less publicised proposals in the Bill concern the people who sit on bank boards. The legislation would require at least one woman independent director and broaden the qualifications for directors to include information technology, fintech, risk management, green finance, and environmental, social and governance expertise. Acquiring 5% or more of capital or voting rights would require prior RBI approval.
 
 Bank unions have opposed the changes, fearing a gradual dilution of the public character of the institutions. The proposed framework retains majority state ownership; what the non-government shareholders can demand from management and whether banks can attract their capital on favourable terms remain separate matters. Fifty-seven years after the first ordinance, Parliament is revisiting Acts written to put banks under government control, this time to reduce their dependence on the government's own finances.
+
+## Further reading
+
+- [Why Corporate Accounts Outlive Consumer Discounts: TCI, Cox & Kings and the Ixigo–Yatra Deal](https://www.thebizdom.in/why-corporate-accounts-outlive-consumer-discounts-tci-cox-and-kings-and-the-ixigo-yatra-deal/)
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+- [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)

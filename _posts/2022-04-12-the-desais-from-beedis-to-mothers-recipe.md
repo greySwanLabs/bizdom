@@ -61,3 +61,9 @@ In 2019, ADF entered the agency distribution business overseas, distributing pro
 For the financial year ended March 2021, ADF Foods (NSE: ADFFOODS; BSE: 519183), under the leadership of Bimal Thakkar, reported consolidated operating revenues of Rs 369 crore and a net profit of approximately Rs 50 crore.
 
 The two businesses that once shared the Mother's Recipe brand now operate independently. Desai Foods has built a substantial domestic packaged food business, while much of ADF's business continues to come from overseas markets.
+
+## Further reading
+
+- [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)
+- [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)
+- [The fairytale success of Lijjat Papad](https://www.thebizdom.in/the-fairytale-success-of-lijjat-papad/)

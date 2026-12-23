@@ -32,3 +32,9 @@ Its industrial applications remained limited until the nineteenth century. In 18
 In 1876, Henry Wickham transported rubber tree seeds from Brazil to London's Royal Botanic Gardens at Kew. Seedlings were subsequently dispatched to Ceylon and Southeast Asia, laying the foundations of the Asian rubber industry.
 
 In India, experimental rubber cultivation had begun at Calcutta's Botanical Gardens in 1873. The country's first commercial plantation of *Hevea brasiliensis* was established at Thattekadu, Kerala, in 1902.
+
+## Further reading
+
+- [The man who bet on bandwidth](https://www.thebizdom.in/the-man-who-bet-on-bandwidth/)
+- [Miasma: When Bad Air Was Blamed for Disease](https://www.thebizdom.in/miasma-when-bad-air-was-blamed-for-disease/)
+- [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)

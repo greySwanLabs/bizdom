@@ -33,3 +33,9 @@ In the 1950s, concerns over the adulteration of desi ghee with vanaspati even pr
 Dalda's market dominance was subsequently challenged by branded liquid cooking oils, including Saffola, introduced by the [Mariwala family](https://www.thebizdom.in/the-making-of-marico/) in 1965.
 
 In 2003, Hindustan Lever sold its edible oils business, including Dalda, to Bunge for ₹90 crore. The following year, West Bury and a group of employees acquired the Pakistani business from Unilever, creating Dalda Foods Limited.
+
+## Further reading
+
+- [When Rin Became Its Own Competitor](https://www.thebizdom.in/when-rin-became-its-own-competitor/)
+- [When Wheel Detergent Became a Political Problem](https://www.thebizdom.in/when-wheel-detergent-became-a-political-problem/)
+- [The Salt Wars: How Tata Salt Turned a Commodity into a National Brand](https://www.thebizdom.in/the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand/)

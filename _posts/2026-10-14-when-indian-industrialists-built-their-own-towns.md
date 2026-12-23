@@ -120,3 +120,9 @@ The steel plants at Bhilai, Rourkela and Durgapur were developed with technical 
 These projects created new urban settlements, complete with schools, hospitals, markets and residential sectors.
 
 The association between industry and geography also produced some unusual names. A railway ticket to Tatanagar, an address in Batanagar or a letter posted from Kirloskarwadi continues to carry the identity of the enterprise around which the settlement was built, long after its founding generation has passed away.
+
+## Further reading
+
+- [Dhule: The Town Built Around a Road and a River](https://www.thebizdom.in/dhule-the-town-built-around-a-road-and-a-river/)
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [The Banking Coast: How Udupi and Mangalore Gave India Five Banks](https://www.thebizdom.in/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks/)

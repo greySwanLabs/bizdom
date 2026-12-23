@@ -38,3 +38,9 @@ This model mirrored the centuries-old merchant trust networks along India's west
 The scale of that grassroots structure eventually surpassed India's most famous corporate jeweller. By 2026, Malabar Gold & Diamonds operated more than 400 showrooms across 14 countries, including the Middle East, the United States, the United Kingdom, Singapore, and Malaysia. According to India Ratings and corporate filings, Malabar Gold's FY25 revenue stood at roughly Rs 66,100 crore to Rs 66,900 crore (with standalone retail margins thin at around 1.2 per cent net profit and 1.4 per cent operating margin, reflecting high-volume bullion and gold trading), ahead of Titan Company's jewellery division (Tanishq, Mia, and Zoya), which reported FY25 total income of Rs 46,571 crore excluding bullion sales. In March 2026, M.P. Ahammed entered the Forbes World's Billionaires list for the first time with an estimated net worth of $1 billion.
 
 Yet the very financing structure that built Malabar now complicates its next chapter. Institutional investors and stock-market regulators prefer a single clean holding company, not a web of dozens of LLPs and store-level SPVs with thousands of minority shareholders. Preparing for a potential public listing targeted around 2027 or 2028 has forced Malabar into a complex consolidation involving a reported 51-company merger and negotiated share-swap ratios. To reach the public bourses, the Kozhikode jeweller has to buy out or fold in the very neighbours and Gulf savers whose small cheques put gold into its first display cases.
+
+## Further reading
+
+- [The Leela: The Lace Exporter Who Built Palaces](https://www.thebizdom.in/the-leela-the-lace-exporter-who-built-palaces/)
+- [The Mineral Sands of Travancore](https://www.thebizdom.in/the-mineral-sands-of-travancore/)
+- [Indian Coffee House: The Caf\u00e9 Run by Its Waiters](https://www.thebizdom.in/indian-coffee-house-the-caf-run-by-its-waiters/)

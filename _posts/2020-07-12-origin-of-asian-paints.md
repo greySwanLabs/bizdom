@@ -32,3 +32,9 @@ Then by the 1950s, they launched another innovative product—the washable diste
 And then by the 1950s, they introduced its mascot—Gattu, the mischievous kid, R K Laxman created that. However, to name it, they ran a 'Give Me a Name contest', offering a prize of Rs 500. And that contest was won by B.N.Rele and D.S.Aras. The mascot found appeal with the middle-classes. He was used only in print advertisements and packaging till 1970s and by 1990s was also seen on television advertisements. 
 
 The four families together held the majority shares of the company. But disputes started over the global rights in 1990s when the company expanded beyond India. The disputes resulted in Choksey selling their 13.7% shares and exiting in 1997. Champaklal died in July 1997 and his son Atul took over. After failed collaboration talks with the British company Imperial Chemical Industries, Choksey's shares were mutually bought by the remainder three family and Unit Trust of India. As of 2008, the Choksi, Dani and Vakil families hold a share of 47.81%.
+
+## Further reading
+
+- [Stag: From Sialkot to Meerut](https://www.thebizdom.in/stag-from-sialkot-to-meerut/)
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)
+- [Why Sneakers Are Called Sneakers](https://www.thebizdom.in/why-sneakers-are-called-sneakers/)

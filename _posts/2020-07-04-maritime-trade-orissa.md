@@ -46,3 +46,8 @@ Then, we have a Parsi connection also. In present-day Iran, there is a costal ci
 Today their maritime traditions are preserved in the legends and cultural activities. The Tapoi festival in honour of Goddess Mangala, Khudarkuni Osha in the month of Bhadra and Boita Bandana were other such examples.  
 Blessings & grace of the Gods and Goddesses were often invoked for successful trading voyages. Such sea gods and goddesses were Baruna, Laxmi, Mangala, Kalijai, Narayani, Bhagabati, Gangamata, Ramachandi, Harachandi, Kondhoni, Biraja, Bhatarika, Taratarini, Basuli, Joginees, etc.
 But, do the rest of India knows about this interesting Maritime trade linkage of Orissa. Do we know that Sri lanka had a Kalinga king Magha who died in 1255, making the road for Chola and Pandyan Kings?
+
+## Further reading
+
+- [Shekhawati region: Hub of Army & Traders](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/)
+- [Lambretta: From Milan to Lucknow](https://www.thebizdom.in/lambretta-from-milan-to-lucknow/)

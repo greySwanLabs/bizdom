@@ -29,3 +29,9 @@ On 18 August 1951, Maulana Abul Kalam Azad formally inaugurated IIT Kharagpur. I
 Sir Jnana Chandra Ghosh, who had previously served as the Director of the Indian Institute of Science, Bangalore, became its first Director.
 
 In 1956, Parliament declared IIT Kharagpur an Institution of National Importance. The original detention camp building still survives on its campus.
+
+## Further reading
+
+- [The mystery of MCC colours](https://www.thebizdom.in/the-mystery-of-mcc-colours/)
+- [18th June in Goa](https://www.thebizdom.in/18th-june-in-goa/)
+- [Gama and the Rise of Yoga](https://www.thebizdom.in/gama-and-the-rise-of-yoga/)

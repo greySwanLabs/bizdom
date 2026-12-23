@@ -28,3 +28,9 @@ In 1886, Levi Strauss introduced its Two Horse trademark, depicting two horses a
 The company introduced jeans for women in 1934. Two years later, it began attaching a small red label to the right back pocket of its trousers, making the brand recognisable even from a distance.
 
 Much of the popular association of jeans with American youth culture came after the Second World War. Interestingly, the company itself continued to call its trousers waist overalls for decades. It was only around 1960 that Levi Strauss adopted the term jeans for the product.
+
+## Further reading
+
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)
+- [The Mini story](https://www.thebizdom.in/the-mini-story/)
+- [Before Nivea turned blue](https://www.thebizdom.in/before-nivea-turned-blue/)

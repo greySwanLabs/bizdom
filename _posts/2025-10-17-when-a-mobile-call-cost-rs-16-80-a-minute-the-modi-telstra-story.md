@@ -109,3 +109,9 @@ Another major pricing disruption came in September 2016, when Mukesh Ambani laun
 According to Reliance, Jio acquired ten crore subscribers within 170 days.
 
 Twenty-one years earlier, a Nokia handset had connected two Indian politicians through the MobileNet network in Calcutta. By then, Indian telecommunications companies were increasingly competing over how many gigabytes their subscribers consumed rather than how many minutes they spoke.
+
+## Further reading
+
+- [C-DOT and the Yellow PCO Booth: How India Connected Before Mobile Phones](https://www.thebizdom.in/c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones/)
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
+- [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)

@@ -48,3 +48,9 @@ K.K. Birla identifies Agarwals, Oswals and Maheshwaris as three prominent north 
 The Maheshwaris trace their origins to Kshatriyas who adopted the Vaishya occupation. Similar traditions of martial ancestry exist among the Khatris of Punjab and the Lohanas of Gujarat and Sindh.
 
 The term Marwari itself acquired a wider geographical meaning outside Rajasthan. Many of Calcutta's prominent Marwari industrial families, including the Birlas of Pilani, the Goenkas of Dundlod and the Singhanias of Singhana, originated in Shekhawati rather than Marwar proper.
+
+## Further reading
+
+- [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)
+- [Dunlopillo: From Tyres to Mattresses](https://www.thebizdom.in/dunlopillo-from-tyres-to-mattresses/)
+- [Butto Kristo Paul & Co.: The Counter Before the Factory](https://www.thebizdom.in/butto-kristo-paul-co-the-counter-before-the-factory/)

@@ -60,3 +60,9 @@ According to a 2017 parliamentary reply, 238 companies that had come to the publ
 In August 2026, SEBI issued an interim order concerning Dhenu Buildcon Infra, previously known as the Hingir Rampur Coal Company, incorporated in 1909. The regulator's preliminary examination found that the firm's market capitalisation had increased from roughly ₹3 crore to ₹4,925 crore between August 2024 and July 2026, despite negligible operating revenue. SEBI alleged that the purported ₹1,000 crore in financing arose from a repeatedly circulated ₹25 crore rather than independent loans. It restrained the six preferential allottees from selling their holdings while its investigation continued.
 
 India's regular equity market now settles predominantly on T+1, one business day after trading. Shares are held electronically, and an investor can inspect exchange filings within seconds of their release. Yet in July 2026, when officials investigated the company formerly known as Hingir Rampur Coal, the evidence included something that would have been familiar to the exchange officials investigating vanishing companies in 1999: a visit to an office address.
+
+## Further reading
+
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
+- [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
+- [The 57-Year Pendulum: Bank Nationalisation and the Return of Foreign Capital](https://www.thebizdom.in/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/)

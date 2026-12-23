@@ -30,3 +30,9 @@ His first patent was granted in 1972.
 And, EMI was now producing the first viable scanners for medical purposes. Soon, Hounsfield along with Allan Cormack won the 1979 Nobel Prize in Medicine. 
 
 But, credit should go to folks who purchased Beatles’ records from EMI. Without which, CT Scan should have taken more years. Afterall, EMI used the profits made from Beatles records to invest in Hounsfield’s scanning technology.
+
+## Further reading
+
+- [Miasma: When Bad Air Was Blamed for Disease](https://www.thebizdom.in/miasma-when-bad-air-was-blamed-for-disease/)
+- [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)
+- [Discovering X-rays](https://www.thebizdom.in/discovering-x-rays/)

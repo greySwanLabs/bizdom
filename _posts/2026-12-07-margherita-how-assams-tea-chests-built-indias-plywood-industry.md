@@ -117,3 +117,9 @@ Among the biggest beneficiaries was Yamunanagar in Haryana, where farmers had al
 Within a few years, Yamunanagar emerged as one of India's most important plywood manufacturing centres.
 
 An industry that had originally developed in Assam because importing wooden tea chests was expensive had, seven decades later, begun importing timber and relocating factories because its original source of wood could no longer sustain its expansion.
+
+## Further reading
+
+- [Kannauj: The Making of India's Perfume Industry](https://www.thebizdom.in/kannauj-the-making-of-indias-perfume-industry/)
+- [When Indian Industrialists Built Their Own Towns](https://www.thebizdom.in/when-indian-industrialists-built-their-own-towns/)
+- [Aligarh: The Making of India's Lock Industry](https://www.thebizdom.in/aligarh-the-making-of-indias-lock-industry/)

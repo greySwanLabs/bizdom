@@ -106,3 +106,9 @@ Raymond Lifestyle was listed independently in September 2024. Raymond Realty fol
 Among the assets behind the new property company was the site acquired by the Singhanias in the 1940s to manufacture woollen fabrics.
 
 A century after the arrival of a woollen mill in Thane, much of its commercial value can be understood from a residential property brochure rather than a fabric catalogue.
+
+## Further reading
+
+- [The Sindhi Trading Routes: From Lagos to Manila](https://www.thebizdom.in/the-sindhi-trading-routes-from-lagos-to-manila/)
+- [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)

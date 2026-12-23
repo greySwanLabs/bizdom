@@ -23,3 +23,9 @@ Havmor gradually became a popular name in Gujarat. Over the following decades, s
 In November 2017, South Korea's Lotte Confectionery announced the acquisition of Havmor's ice cream business for ₹1,020 crore. The Chona family retained its restaurant business.
 
 A brand born in undivided India had, after seven decades, become part of a South Korean confectionery group.
+
+## Further reading
+
+- [Häagen-Dazs: A Name That Means Nothing](https://www.thebizdom.in/haagen-dazs-a-name-that-means-nothing/)
+- [The Accidental Business of Breakfast Cereals](https://www.thebizdom.in/the-accidental-business-of-breakfast-cereals/)
+- [The Horlick Mountains](https://www.thebizdom.in/the-horlick-mountains/)

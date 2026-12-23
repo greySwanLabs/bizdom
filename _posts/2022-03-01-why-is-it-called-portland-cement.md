@@ -26,3 +26,9 @@ Aspdin's son William subsequently improved the manufacturing process by employin
 Incidentally, India's early experiment with cement manufacturing began in Madras in 1904, using seashells as a source of lime. The venture was commercially unsuccessful.
 
 A decade later, the Indian Cement Company established a factory at Porbandar in Gujarat, marking the beginning of large-scale cement manufacturing in India. Tata Sons was its managing agent.
+
+## Further reading
+
+- [Before Tata Steel](https://www.thebizdom.in/before-tata-steel/)
+- [The Bomb They Called the Gadget](https://www.thebizdom.in/the-bomb-they-called-the-gadget/)
+- [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)

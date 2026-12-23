@@ -87,3 +87,9 @@ In 2018, Excel Industries was reclassified as a public shareholder of Punjab Che
 The September 2026 shareholding disclosures of Punjab Chemicals provide an interesting record of the surviving relationships. Excel Industries owns 4.77 per cent, while Jai Shroff holds a beneficial interest of 19.56 per cent through Demuric Holdings.
 
 More than six decades after four Shroffs signed Excel's incorporation document, their family's industrial and financial interests continue to intersect across India's chemical industry.
+
+## Further reading
+
+- [Sumati Morarjee: The Lioness of Indian Shipping](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/)
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)
+- [Before Essar became Essar](https://www.thebizdom.in/before-essar-became-essar/)

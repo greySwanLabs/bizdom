@@ -55,3 +55,9 @@ That arrangement puts a different name behind the purchase. A patient who has ne
 Seen from that counter in Amritsar, India's two experiments in generic medicines addressed different bills. The 1970 law gave more factories the opportunity to make the drug. Jan Aushadhi gave the patient another place to buy it. Between those two achievements lay the prescription, the stockist's terms and the price printed on the strip.
 
 *Adapted and expanded from [Jan Aushadhi and Generics](https://thegreyswan.substack.com/p/jan-aushadhi-and-generics-is-this), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
+- [The American Tariff That Encouraged Cotton Mills](https://www.thebizdom.in/the-american-tariff-that-encouraged-cotton-mills/)
+- [When Satyam's Cash Disappeared](https://www.thebizdom.in/when-satyams-cash-disappeared/)

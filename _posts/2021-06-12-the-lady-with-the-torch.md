@@ -22,3 +22,9 @@ Over the following decades, the film studio's logo underwent several changes. Th
 The version familiar to moviegoers was created in 1992 by American artist Michael Deas. For the painting, photographer Kathy Anderson persuaded a colleague, Jenny Joseph, to pose wearing a makeshift drape and holding a small lamp. Joseph was a graphic artist at *The Times-Picayune*, a newspaper published in New Orleans, and had no previous experience as a professional model.
 
 The painting was subsequently animated for Columbia's opening sequence. Joseph's brief modelling assignment thus gave Hollywood one of its most recognisable studio logos.
+
+## Further reading
+
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)
+- [The Making of Navneet](https://www.thebizdom.in/the-making-of-navneet/)
+- [The Business of Singing Happy Birthday](https://www.thebizdom.in/the-business-of-singing-happy-birthday/)

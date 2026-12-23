@@ -58,3 +58,9 @@ What happened next was out of some horror movie. Jimmy would later tell, "His ey
 The poor Jimmy somehow escaped and got into his plane for London. He later died in 1978, when Air India’s first-ever Boeing 747 crashed into the Arabian Sea, killing all 213 people on board.
 
 And, the movie would have to wait till April 2006 to be officially released in Lahore.
+
+## Further reading
+
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)
+- [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
+- [CSD: The Army Canteen and the Bhutto Connection](https://www.thebizdom.in/csd-the-army-canteen-and-the-bhutto-connection/)

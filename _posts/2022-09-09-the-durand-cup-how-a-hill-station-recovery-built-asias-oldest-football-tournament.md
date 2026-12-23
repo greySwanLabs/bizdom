@@ -21,3 +21,9 @@ Two shifts changed the tournament's geography and character in 1940. First, the 
 When the Durand Cup returned in 1950 at New Delhi, independent India retained the military institution behind it rather than letting it lapse. The Durand Football Tournament Society continued to run the event with the backing of the Indian Armed Forces. Even the silverware reflected the transfer of power: India's first President, Dr. Rajendra Prasad, introduced the President's Cup as a rolling trophy to replace the colonial Viceroy's Trophy. Hyderabad City Police won the 1950 edition, defeating Mohun Bagan, and the following decades saw public-sector, police, and military sides such as Madras Regimental Centre, Border Security Force, and Hindustan Aircraft Limited compete directly against Kolkata's club giants.
 
 As Indian football professionalised and national leagues expanded, the Durand Cup briefly risked sliding into an exhibition fixture. That changed from 2022, when clubs from the Indian Super League and I-League began participating regularly, turning the tournament into the season's opening competition across multiple host cities, including Kolkata, Shillong, Jamshedpur, Imphal, and Kokrajhar. Today, the Indian Army, Navy, and Air Force still field guest teams alongside professional clubs like Mohun Bagan Super Giant, East Bengal, and recent back-to-back winners NorthEast United FC, keeping an 1888 cantonment contest embedded in India's football calendar.
+
+## Further reading
+
+- [The Making of Sainik Schools](https://www.thebizdom.in/the-making-of-sainik-schools/)
+- [Four Inventors, a Matchbox and a Civil War Hospital: The Tangled History of Foosball](https://www.thebizdom.in/four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball/)
+- [How Much Is a Buttload?](https://www.thebizdom.in/how-much-is-a-buttload/)

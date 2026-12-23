@@ -27,3 +27,9 @@ Another surviving expression is 'water butt', still commonly used in Britain for
 These measurements varied depending on the commodity being traded, with different standards for wine, beer and ale.
 
 However, despite the tempting historical connection, there is no conclusive evidence that the modern American slang 'buttload' originated from this medieval unit of measurement.
+
+## Further reading
+
+- [An apple called Rambo](https://www.thebizdom.in/an-apple-called-rambo/)
+- [Fiscus: How a Roman Reed Basket Gave Public Finance Its Vocabulary](https://www.thebizdom.in/fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary/)
+- [Behind the Word: Conclave](https://www.thebizdom.in/behind-the-word-conclave/)

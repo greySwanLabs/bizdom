@@ -22,3 +22,9 @@ Backed by investors through the New England Electric Music Company and later the
 The business ran into a physical wall built into the city's infrastructure. Because the Telharmonium pushed strong, unamplified electrical currents down standard telephone cables, its musical signals leaked into adjacent lines through electromagnetic crosstalk. Ordinary New York telephone subscribers trying to make business calls suddenly heard faint renditions of Bach or Chopin cutting across their conversations. AT&T and local telephone operators, facing mounting complaints from paying phone customers, refused to let the high-power signals share their network.
 
 Building a separate dedicated cable grid across Manhattan proved far too expensive, while the rapid rise of radio broadcasting and affordable gramophones soon offered cheaper ways to distribute music. Cahill's venture went bankrupt in 1914, and the giant machines were eventually scrapped. None of the Telharmoniums survive today, though Cahill's tonewheel principle reappeared two decades later in a compact, commercially successful form inside the Hammond electric organ.
+
+## Further reading
+
+- [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)
+- [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
+- [When “Computer” Was a Job Title](https://www.thebizdom.in/when-computer-was-a-job-title/)

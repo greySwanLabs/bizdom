@@ -101,3 +101,9 @@ In 2024-25, India's coir exports stood at Rs 4,343 crore, of which approximately
 Alleppey Coir received Geographical Indication registration in 2007. In 2014, the International Coir Museum opened at Kalavoor, near Alappuzha, documenting the industry's technological and commercial history.
 
 Almost a century and a half after American protectionism threatened Alleppey's matting exports, the most valuable export category of India's coir industry is a material that its nineteenth-century manufacturers once considered waste.
+
+## Further reading
+
+- [The Mineral Sands of Travancore](https://www.thebizdom.in/the-mineral-sands-of-travancore/)
+- [Medimix and Chandrika: Two Soap Empires with Kerala Roots](https://www.thebizdom.in/medimix-and-chandrika-two-soap-empires-with-kerala-roots/)
+- [Bhiwandi's Second Act: From Power Looms to Online Shopping](https://www.thebizdom.in/bhiwandis-second-act-from-power-looms-to-online-shopping/)

@@ -49,3 +49,9 @@ Tobin was concerned that rapid cross-border movements of capital would restrict 
 In an article published in September 2001, he explained that a transaction tax of just 0.05% would be negligible for a one-time currency conversion. However, for someone undertaking taxable transactions every week, it could reduce annual returns by around 2.5 percentage points.
 
 By then, the Tobin tax had been adopted as a cause by several anti-globalisation movements. Tobin, a supporter of free trade and international institutions, publicly distanced himself from these campaigners. He continued, however, to advocate his original proposal, suggesting that its administration could even be entrusted to the IMF, an institution born out of Bretton Woods.
+
+## Further reading
+
+- [The Pursuit of Gold](https://www.thebizdom.in/the-pursuit-of-gold/)
+- [Behind the Phrase: Guns and Butter](https://www.thebizdom.in/behind-the-phrase-guns-and-butter/)
+- [The Origins of PEP](https://www.thebizdom.in/the-origins-of-pep/)

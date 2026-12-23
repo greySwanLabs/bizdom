@@ -189,3 +189,9 @@ The original listed company and the revived travel brand are distinct commercial
 There is a curious geographical proximity to the three businesses associated with the Kerkar family. The Taj Mahal Hotel at Apollo Bunder, the former registered office of Cox & Kings at Turner Morrison Building on Bank Street, and the old headquarters of Grindlays Bank were all part of Bombay's historic commercial district.
 
 The fortunes of the three businesses, however, would follow very different paths.
+
+## Further reading
+
+- [Vijay Sales: The 40-Square-Foot Shop](https://www.thebizdom.in/vijay-sales-the-40-square-foot-shop/)
+- [The Stag story](https://www.thebizdom.in/the-stag-story/)
+- [Origin of Asian Paints](https://www.thebizdom.in/origin-of-asian-paints/)

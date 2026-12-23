@@ -41,3 +41,9 @@ Three decades of contract work taught the families how to run high-speed, low-co
 In 2012, Italy's F.I.L.A. (Fabbrica Italiana Lapis ed Affini), a century-old European stationery group, took a strategic stake in DOMS, eventually holding 51 per cent before the company went public and giving the Umbergaon maker global design inputs and exclusive export channels across FILA's territories. Between FY22 and FY23 alone, DOMS's operating revenue jumped from Rs 683.60 crore to Rs 1,211.89 crore, with net profit reaching Rs 102.87 crore. When DOMS Industries launched its Rs 1,200 crore initial public offering in December 2023 (priced at Rs 750 to Rs 790 a share, with FILA selling Rs 800 crore worth of stock while retaining roughly 31 per cent), the shares listed on 20 December 2023 at a 77 per cent premium.
 
 Today, DOMS competes directly against both Hindustan Pencils and ITC's Classmate, the conglomerate-backed notebook giant, while expanding into toys and bags through stakes in ClapJoy and Skido Industries. Pick up a school pencil anywhere in India today and you are holding a cross-country industrial bargain: Kashmiri poplar cut in Pulwama, graphite extruded in Gujarat, and a factory town that spent thirty years making other people's brands before putting its own name on the box.
+
+## Further reading
+
+- [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [Maruti 800: The People's Car That Took Two Attempts](https://www.thebizdom.in/maruti-800-the-peoples-car-that-took-two-attempts/)

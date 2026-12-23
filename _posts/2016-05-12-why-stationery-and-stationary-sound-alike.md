@@ -25,3 +25,9 @@ In 1403, the authorities in London approved the formation of a guild of statione
 By the middle of the seventeenth century, the meaning of stationer had narrowed to a dealer in writing materials, such as paper, ink and sealing wax. The noun stationery appeared in the eighteenth century, with its modern sense recorded in 1727.
 
 For those who still get confused between stationery and stationary, there is a historical justification for the confusion. The paper sold by a stationer owes its name to the shopkeeper who stayed in one place.
+
+## Further reading
+
+- [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)
+- [Swadeshi Movement](https://www.thebizdom.in/swadeshi-movement/)
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)

@@ -98,3 +98,9 @@ Thus, the same mineral-rich coastline that once supplied raw materials for Europ
 ---
 
 *Adapted and expanded from [The Mineral Veto](https://thegreyswan.substack.com/p/the-mineral-veto), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The long journey of ‘ginger’](https://www.thebizdom.in/the-long-journey-of-ginger/)
+- [The Forgotten Silk Mills of Bombay](https://www.thebizdom.in/the-forgotten-silk-mills-of-bombay/)
+- [The Map Underneath](https://www.thebizdom.in/the-map-underneath/)

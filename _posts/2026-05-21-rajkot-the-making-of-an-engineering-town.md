@@ -139,3 +139,9 @@ TERI and the Rajkot chapter of the Institute of Indian Foundrymen also worked wi
 In the 1960s, Bhaktinagar's industrial sheds housed manufacturers of diesel engines alongside those making wall clocks. By November 2026, Jyoti CNC had announced the development of a machine capable of undertaking turning, milling, gear cutting and grinding operations in a single setup.
 
 Seventy years after the establishment of the Bhaktinagar industrial estate, the original business of manufacturing machinery for Saurashtra's farmers continues to coexist with businesses supplying components and machines to some of the world's largest industrial manufacturers.
+
+## Further reading
+
+- [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)
+- [The Railway Contractors of Kutch](https://www.thebizdom.in/the-railway-contractors-of-kutch/)
+- [The Man who talked to machines.](https://www.thebizdom.in/how-jindals-mastered-steel/)

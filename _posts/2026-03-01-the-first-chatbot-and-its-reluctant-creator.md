@@ -39,3 +39,9 @@ For decades, most people who met ELIZA were using a rewrite. Bernie Cosell's Lis
 The recovered code included a feature that made sense of the name Weizenbaum had borrowed from Shaw. Typing a plus sign took ELIZA out of conversation mode and let the user change the rules it answered by. When you typed it, the machine replied, "PLEASE INSTRUCT ME".
 
 *Adapted and expanded from [The Age of Genius](https://thegreyswan.substack.com/p/the-age-of-genius), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)
+- [Attention Is All You Need](https://www.thebizdom.in/attention-is-all-you-need/)
+- [Syrma SGS: The Tandons and India's Floppy Disk Business](https://www.thebizdom.in/syrma-sgs-the-tandons-and-indias-floppy-disk-business/)

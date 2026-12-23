@@ -31,3 +31,9 @@ In 1991–92, McDowell acquired the liquor business of [Forbes & Campbell](https
 McDowell's distillery at Bethora, Goa, established in 1971, subsequently manufactured single malt whisky. In 1994, its packaging became the subject of a trademark dispute with the Scottish distiller William Grant & Sons, which owned Glenfiddich.
 
 Following its acquisition of Shaw Wallace in 2005, McDowell was renamed United Spirits in 2006. The business returned to British ownership in 2014, when Diageo acquired a controlling stake.
+
+## Further reading
+
+- [Ratna Cafe: From Mathura to Madras](https://www.thebizdom.in/ratna-cafe-from-mathura-to-madras/)
+- [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)
+- [A brain tonic called Coca-Cola](https://www.thebizdom.in/a-brain-tonic-called-coca-cola/)

@@ -27,3 +27,7 @@ After the war, Coca-Cola resumed its regular operations and production of the or
 In 1955, Coca-Cola's bottler in Naples, Italy, revived the brand with a new formulation using oranges. The orange-flavoured beverage was subsequently introduced in other European markets and reached the United States in 1960.
 
 Over the years, Fanta's advertising came to be associated with youth, friendship and fun, quite removed from the circumstances of wartime scarcity in which the brand originated.
+
+## Further reading
+
+- [Germany's Biggest Business Family War](https://www.thebizdom.in/germanys-biggest-business-family-war/)

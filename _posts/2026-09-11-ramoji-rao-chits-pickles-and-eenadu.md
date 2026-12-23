@@ -52,3 +52,9 @@ Rao's political relationship with the Telugu Desam Party was not confined to the
 The group's financial activities also attracted regulatory scrutiny. Beginning in 2006, the Andhra Pradesh authorities questioned the acceptance of deposits by Margadarsi Financiers, a separate concern from Margadarsi Chit Fund. The firm defended its scheme and maintained that it had repaid depositors, while the ensuing litigation continued for years. The distinction between the two entities matters: a registered chit, in which members contribute to a common pool, is different from a company or individual accepting deposits from the public.
 
 Awarded the Padma Vibhushan in 2016, Ramoji Rao died in Hyderabad on 8 June 2024 at the age of 87. The following day, he was cremated at Smruthi Vanam inside Ramoji Film City. His son Cherukuri Kiron took on leadership responsibilities. The studio complex also became a tourist attraction, with visitors paying to see permanent film sets and gardens even when no feature film was being shot.
+
+## Further reading
+
+- [The Khodays: From Silk to Peter Scot](https://www.thebizdom.in/the-khodays-from-silk-to-peter-scot/)
+- [Amrut: From the Army Canteen to Scotland](https://www.thebizdom.in/amrut-from-the-army-canteen-to-scotland/)
+- [Kokum: The Souring Agent of the Western Ghats](https://www.thebizdom.in/kokum-the-souring-agent-of-the-western-ghats/)

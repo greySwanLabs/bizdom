@@ -54,3 +54,9 @@ One such product was insulin glargine, commercialised in the United States throu
 Biocon Biologics completed the acquisition of Viatris's global biosimilars business on 29 November 2022. The transaction included an immediate $2 billion cash payment and $1 billion in convertible preferred equity. It brought the Indian manufacturer commercial operations and customer relationships in countries where a partner had previously sold its products. The North American integration was completed in September 2023.
 
 Biocon's enzyme business changed ownership in 2007, when it was sold for $115 million. Its manufacturing and research activities passed to Novozymes, the Danish enzyme specialist, which subsequently acquired another identity through its merger with Chr. Hansen to form Novonesis. The business that had begun by collecting papaya latex in Bangalore continued in another corporate family.
+
+## Further reading
+
+- [Serum Institute: The Horse Breeders Who Made Vaccines](https://www.thebizdom.in/serum-institute-the-horse-breeders-who-made-vaccines/)
+- [Wipro: The Vanaspati Company That Wrote Software](https://www.thebizdom.in/wipro-the-vanaspati-company-that-wrote-software/)
+- [Infosys: Seven Engineers and Rs 10,000](https://www.thebizdom.in/infosys-seven-engineers-and-rs-10000/)

@@ -35,3 +35,8 @@ The charts also became familiar to generations of Japanese children when colour 
 Today, the Ishihara test is primarily used to detect red-green colour vision deficiencies. Other tests are needed to identify certain deficiencies involving blue and yellow. In aviation, a person who fails the initial screening may undergo further assessment, depending on the applicable medical standards.
 
 More than a century after Ishihara published his first booklet, the original watercolour designs are still preserved at the University of Tokyo.
+
+## Further reading
+
+- [Discovering X-rays](https://www.thebizdom.in/discovering-x-rays/)
+- [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)

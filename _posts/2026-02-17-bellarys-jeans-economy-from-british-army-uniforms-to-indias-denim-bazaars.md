@@ -112,3 +112,9 @@ Bellary is more commonly associated with its enormous iron ore reserves, mining 
 Its garment industry, however, evolved through a completely different commercial arrangement, relying on family workshops, migrant merchants and generations of skilled tailors.
 
 The British Army that originally commissioned uniforms from Bellary disappeared with Independence. The tailoring community stayed, eventually supplying schoolchildren, regional garment wholesalers, department stores and India's expanding market for affordable jeans.
+
+## Further reading
+
+- [Dhule: The Town Built Around a Road and a River](https://www.thebizdom.in/dhule-the-town-built-around-a-road-and-a-river/)
+- [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)
+- [Levi Strauss and the Birth of Blue Jeans](https://www.thebizdom.in/levi-strauss-and-the-birth-of-blue-jeans/)

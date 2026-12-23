@@ -90,3 +90,9 @@ This subsequently became a commercial problem for the city itself.
 By 2023, Kota was reportedly attracting approximately 2.5 lakh students annually, supporting an economy estimated at Rs 6,500-7,000 crore. Two years later, amid competition from online education and coaching centres in other cities, falling enrolments and concerns over student welfare, that business had shrunk to around Rs 3,500 crore.
 
 The coaching institutes could open branches elsewhere or take their classes online. The thousands of people who had built student hostels in Kota had considerably fewer options.
+
+## Further reading
+
+- [Dhule: The Town Built Around a Road and a River](https://www.thebizdom.in/dhule-the-town-built-around-a-road-and-a-river/)
+- [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)
+- [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)

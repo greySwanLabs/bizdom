@@ -99,3 +99,9 @@ The old Cadbury name nevertheless retained substantial commercial value.
 So did the distinctive purple associated with Dairy Milk, despite several changes to the wrapper over the years. The packaging that became fundamental to the company's recovery in 2003 has evolved considerably since the first imported Cadbury chocolates were repacked in Bombay.
 
 The 1994 cricket advertisement had persuaded Indian adults that they could buy a chocolate to celebrate something. Nine years later, Cadbury's management had discovered just how much the little wrapper mattered to its ability to sell that chocolate.
+
+## Further reading
+
+- [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)
+- [The Sindhi Trading Routes: From Lagos to Manila](https://www.thebizdom.in/the-sindhi-trading-routes-from-lagos-to-manila/)

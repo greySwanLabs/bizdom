@@ -49,3 +49,9 @@ Raza's appointment attracted objections from some Hindu organisations. In a Janu
 It was Raza who suggested making Time the narrator. Dilip Kumar and N.T. Rama Rao were reportedly considered for the voice, which eventually went to Harish Bhimani, who had also lent his voice to the devil in Onida's television advertisements.
 
 Incidentally, according to a parliamentary reply dated 22 November 1988, B.R. Films paid Doordarshan Rs 2 lakh per episode in sponsorship fees, receiving 180 seconds of commercial airtime in return. Doordarshan reported average gross advertising revenues of Rs 45 lakh per episode. Its October 1988 audience survey recorded a national average viewership rating of 75%, reaching 90% in Ahmedabad.
+
+## Further reading
+
+- [Before JioSaavn, There Was BODVOD](https://www.thebizdom.in/before-jiosaavn-there-was-bodvod/)
+- [BookMyShow: From Rugby Tickets to Bollywood](https://www.thebizdom.in/bookmyshow-from-rugby-tickets-to-bollywood/)
+- [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)

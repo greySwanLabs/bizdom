@@ -79,3 +79,9 @@ On 23 March 2018, Reliance announced the combination of JioMusic and Saavn, valu
 On 4 December 2018, JioSaavn was launched with a catalogue of over 45 million songs.
 
 Incidentally, Spotify, which had commercially launched in Europe in October 2008, entered India only on 26 February 2019. Among the features it introduced specifically for Indian listeners were playlists organised around film actors.
+
+## Further reading
+
+- [BookMyShow: From Rugby Tickets to Bollywood](https://www.thebizdom.in/bookmyshow-from-rugby-tickets-to-bollywood/)
+- [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)
+- [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)

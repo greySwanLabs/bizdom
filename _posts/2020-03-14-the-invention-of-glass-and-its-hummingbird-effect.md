@@ -62,3 +62,9 @@ Charles Vernon Boys, a British physicist, developed a slender glass fiber in 188
 We used transparent glass fibers and lasers to produce fiber optics, which led to the availability of the internet. Now, selfie photos are taken using Glass lenses, stored in fiberglass circuitry, sent via ultrathin Glass cables, and viewed on Glass screens. 
 
 For a much more detailed reading. Grab Steven Johnson’s HOW WE GOT TO NOW (Six Innovations That Made the Modern World).
+
+## Further reading
+
+- [The Japanese Origins of the Rickshaw](https://www.thebizdom.in/the-japanese-origins-of-the-rickshaw/)
+- [Einstein's Nobel Prize and the Physics of a Leaf](https://www.thebizdom.in/einsteins-nobel-prize-and-the-physics-of-a-leaf/)
+- [When Europe Distrusted Zero](https://www.thebizdom.in/when-europe-distrusted-zero/)

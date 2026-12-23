@@ -94,3 +94,9 @@ Harpal Singh never sold his car. Following his death in 2010, it remained outsid
 The company restored it using components sourced from India and Japan. In November 2026, DIA 6479 received the Fédération Internationale des Véhicules Anciens' World Vehicle Heritage Award, the first Indian vehicle to secure that distinction.
 
 The hatchback that once cost Rs 47,500 now resides at Maruti Suzuki's headquarters.
+
+## Further reading
+
+- [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)
+- [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
+- [Hero: The Munjals of Kamalia](https://www.thebizdom.in/hero-the-munjals-of-kamalia/)

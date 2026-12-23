@@ -40,3 +40,9 @@ Eighteen months later, the 2008 global financial crisis froze European construct
 With its balance sheet repaired, Havells turned back to Indian living rooms. In May 2017, under Qimat Rai Gupta's son Anil Rai Gupta (who also co-founded Ashoka University in Sonipat), the company completed the Rs 1,600 crore debt-free acquisition of Lloyd Electric's consumer durables division, funding the purchase entirely from internal cash. Overnight, Havells owned a national air-conditioner, television, and washing-machine brand.
 
 Entering mass-market appliances, however, changed the company's financial profile. Switchgear and cables carry steady industrial margins; air conditioners require heavy summer advertising, dealer incentives, and price fights against Voltas, LG, and Daikin. Becoming a household name expanded Havells' top line while squeezing the margins that behind-the-wall electricals had built. Fifty-five years after the Bhagirath Place deal, and months after paying Rs 129.60 crore to clear the last legal cloud over the trademark, Haveli Ram Gandhi's anglicised name sits on switches, cables, fans, and air conditioners across India.
+
+## Further reading
+
+- [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
+- [The Fountain Pen Gandhi Asked For](https://www.thebizdom.in/the-fountain-pen-gandhi-asked-for/)
+- [Maruti 800: The People's Car That Took Two Attempts](https://www.thebizdom.in/maruti-800-the-peoples-car-that-took-two-attempts/)

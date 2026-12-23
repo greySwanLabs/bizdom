@@ -91,3 +91,9 @@ The prejudice against hereditary female performers, however, survived Independen
 One of the celebrated singers of the twentieth century, born in Faizabad to a courtesan named Mushtari Bai, had herself recorded music and acted in films under the name Akhtaribai Faizabadi. After marrying a Lucknow barrister, she withdrew from public performances for several years.
 
 When she returned to the concert stage around 1950, audiences came to know her by another name: Begum Akhtar.
+
+## Further reading
+
+- [A Tale of Two Mayfairs](https://www.thebizdom.in/a-tale-of-two-mayfairs/)
+- [Nawal Kishore: The Man Who Built an Empire of Books](https://www.thebizdom.in/nawal-kishore-empire-of-books/)
+- [Ram Advani: The Bookseller of Hazratganj](https://www.thebizdom.in/ram-advani-the-bookseller-of-hazratganj/)

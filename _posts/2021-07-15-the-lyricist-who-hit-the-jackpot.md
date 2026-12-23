@@ -23,3 +23,9 @@ His winnings also belong to an interesting period in the history of Indian taxat
 The Finance Act of 1978 went a step further by introducing Section 194BB. Beginning 1 June 1978, bookmakers and licensed racecourse operators were required to deduct tax at source on horse racing winnings exceeding ₹2,500.
 
 The taxman had finally arrived at the racecourse.
+
+## Further reading
+
+- [Mughal-E-Azam: The surrounding drama](https://www.thebizdom.in/mughal-e-azam-the-drama-around-it/)
+- [When the Colour Queen sold telephones](https://www.thebizdom.in/when-the-colour-queen-sold-telephones/)
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)

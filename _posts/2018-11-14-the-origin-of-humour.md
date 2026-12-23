@@ -25,3 +25,9 @@ Our vocabulary still carries the remnants of this medical theory in the words sa
 Over time, humour acquired the meaning of a person's disposition, mood or peculiar inclination. In 1598, the English playwright Ben Jonson presented his comedy *Every Man in His Humour*, building characters around their dominant personality traits and eccentricities. Such exaggerated human behaviour became a source of amusement, contributing to the modern meaning of humour.
 
 The original medical usage also survives in ophthalmology. The fluids within our eyes are still called aqueous humour and vitreous humour.
+
+## Further reading
+
+- [The Origin of Propaganda](https://www.thebizdom.in/the-origin-of-propaganda/)
+- [When Calculation Meant Counting Pebbles](https://www.thebizdom.in/when-calculation-meant-counting-pebbles/)
+- [Why Stationery and Stationary Sound Alike](https://www.thebizdom.in/why-stationery-and-stationary-sound-alike/)

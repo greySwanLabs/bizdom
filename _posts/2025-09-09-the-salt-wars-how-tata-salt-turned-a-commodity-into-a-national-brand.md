@@ -59,3 +59,9 @@ There was also a considerable manufacturing advantage. Salt production was integ
 In 2020, Tata Chemicals transferred its consumer products business to Tata Global Beverages, creating Tata Consumer Products.
 
 Salt, once a relatively inexpensive industrial by-product, thus found itself alongside Tata Tea and Tetley in the portfolio of a dedicated consumer goods company.
+
+## Further reading
+
+- [The making of Nirma](https://www.thebizdom.in/the-making-of-nirma/)
+- [The Soap War of India](https://www.thebizdom.in/the-soap-war-of-india/)
+- [Nerolac: The British, Tata and Japanese Connection](https://www.thebizdom.in/nerolac-the-british-tata-and-japanese-connection/)

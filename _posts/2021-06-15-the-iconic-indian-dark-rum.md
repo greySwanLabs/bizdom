@@ -61,3 +61,9 @@ And, then they set up a big industrial hub — Mohan Nagar — near Ghaziabad. I
 They also built new breweries/factories during the 1970s and 1980s at Chandigarh, Madras, Nepal, and Kakinada near Hyderabad.
 
 It is now symbolic of being tough and masculine. But then what makes OLD MONK so different in taste. Well, some say since it was manufactured from the spring water of Solan, which was ideally suited for brewing, the liquor manufactured here has gained acclaim for its taste.
+
+## Further reading
+
+- [Haldiram: Their Men and Women](https://www.thebizdom.in/haldiram-their-man-and-women/)
+- [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)
+- [Baidyanath: The Legacy of Ayurveda](https://www.thebizdom.in/baidyanath-the-legacy-of-ayurveda/)

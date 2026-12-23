@@ -31,3 +31,9 @@ Jain had meanwhile established a fruit processing facility in Jalgaon in 1996. I
 By 2015, Jain had emerged as the world's largest mango processor, securing a three-year contract worth Rs 751 crore to supply mango pulp to Hindustan Coca-Cola Beverages, the bottler of Maaza.
 
 Bhavarlal Jain, popularly known as Bhau, received the Padma Shri in 2008. Among his other contributions to Jalgaon were the Anubhuti schools and Gandhi Teerth, a Rs 100 crore museum and Gandhian research centre inaugurated by President Pratibha Patil in March 2012.
+
+## Further reading
+
+- [The Making of an Agrochemical giant from india](https://www.thebizdom.in/the-making-of-an-agrochemical-giant-from-india/)
+- [Murugappa: From Burma to Madras](https://www.thebizdom.in/murugappa-from-burma-to-madras/)
+- [The Indian Bankers of the Silk Road](https://www.thebizdom.in/the-indian-bankers-of-the-silk-road/)

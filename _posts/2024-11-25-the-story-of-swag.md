@@ -33,3 +33,9 @@ By the late twentieth century, American record companies were using swag to desc
 Meanwhile, another meaning emerged through *swagger*, a word used by Shakespeare in the late sixteenth century to describe boastful or insolent behaviour.
 
 Modern popular culture shortened swagger to swag, associating it with confidence and personal style. At corporate conferences, however, swag still refers to the merchandise one carries home.
+
+## Further reading
+
+- [The Agricultural Origins of Culture](https://www.thebizdom.in/the-agricultural-origins-of-culture/)
+- [The Pyramid Maslow Never Built](https://www.thebizdom.in/the-pyramid-maslow-never-built/)
+- [The Dark Origins of Nursery Rhymes](https://www.thebizdom.in/the-dark-origins-of-nursery-rhymes/)

@@ -29,3 +29,9 @@ Alembic also offered free audio cassettes of her songs with bottles of Glycodin.
 In 2004, Glycodin gained further popularity through its award-winning 'Uhu Uhu' commercial, featuring the tagline 'Khansi Ki Chhutti'.
 
 Alembic eventually moved Glycodin back into the prescription medicines segment and stopped advertising it directly to consumers. For Lata Mangeshkar, whose singing career spanned seven decades, Glycodin remained her only known commercial brand endorsement.
+
+## Further reading
+
+- [The Business of Remembering](https://www.thebizdom.in/the-business-of-remembering/)
+- [Havmor: From Karachi to Ahmedabad](https://www.thebizdom.in/havmor-from-karachi-to-ahmedabad/)
+- [Aspirin’s journey](https://www.thebizdom.in/aspirins-journey/)

@@ -53,3 +53,9 @@ What they own today.
 
 ![](https://pbs.twimg.com/media/EprWrYRUcAABwXW?format=png&name=small)
 While all the four sons are busy in expanding their steel empire, daughter Seema Jindal Jajodia run Nourish Organics that offers a wide range of wholesome, multi-grain breakfast cereals, nutrient-dense cookies.
+
+## Further reading
+
+- [Tarachand Ghanshyamdas: The Great Marwari Firm](https://www.thebizdom.in/tarachand-ghanshyamdas-the-great-marwari-firm/)
+- [Sumati Morarjee: The Lioness of Indian Shipping](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/)
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)

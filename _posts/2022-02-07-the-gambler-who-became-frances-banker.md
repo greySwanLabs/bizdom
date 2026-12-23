@@ -42,3 +42,9 @@ On 21 May, a decree announced staged reductions in both the official share price
 The overseas trading business survived the collapse in reorganised form. It kept its footholds in Pondicherry and Chandernagore and went on to establish posts at places such as Mahé, on the pepper coast. A letter to the directors of the Compagnie des Indes, sent from Chandernagore in December 1765, survives among Robert Clive's papers. One of its signatories was Jean Law de Lauriston, the banker's nephew, who went on to govern the French possessions in India.
 
 *Adapted and expanded from [Mississippi Company by John Law](https://thegreyswan.substack.com/p/mississippi-company-by-john-law-an), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)
+- [From ideology to modernity: The 30th anniversary of LPG](https://www.thebizdom.in/from-ideology-to-modernity-the-30th-anniversary-of-lpg/)

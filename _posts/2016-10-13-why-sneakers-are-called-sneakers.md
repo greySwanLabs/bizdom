@@ -26,3 +26,9 @@ An even earlier reference appeared in an 1862 book, *Female Life in Prison*, in 
 In 1916, the United States Rubber Company consolidated its various footwear brands under a single name, Keds. A year later, the Converse Rubber Shoe Company introduced its All Star basketball shoe, which subsequently became associated with basketball player Chuck Taylor.
 
 In India, Bata began manufacturing footwear at Konnagar, near Calcutta, in 1932, before moving production to Batanagar. For generations of Indian schoolchildren, however, these rubber-soled canvas shoes were simply known as tennis shoes, irrespective of whether they ever played tennis.
+
+## Further reading
+
+- [The Post-it Notes story](https://www.thebizdom.in/the-post-it-notes-story/)
+- [Germany's Biggest Business Family War](https://www.thebizdom.in/germanys-biggest-business-family-war/)
+- [Brand Story of Tilda](https://www.thebizdom.in/brand-story-of-tilda/)

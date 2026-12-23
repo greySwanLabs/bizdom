@@ -23,3 +23,9 @@ Einstein had been touring Japan when the prize was presented in Stockholm the pr
 The puzzle was what happened when light struck a metal surface. Once the light was above a certain frequency, turning up the brightness could knock out more electrons. To make the fastest electrons come out with more energy, you had to raise the frequency. Einstein's 1905 paper explained this by treating light as packets of energy, now called photons. A brighter beam of the same colour delivers more packets. A beam of higher frequency carries more energy in each packet.
 
 A leaf also puts those packets to work. When chlorophyll absorbs a photon, the energy can reach a reaction centre, where an excited electron is passed to another molecule. In the metal experiment, the electron escapes the surface. In the leaf, the electron stays in a chain of molecular reactions that helps the plant make sugars. To replace electrons lost at one of its reaction centres, the plant splits water. The oxygen it releases comes from that water.
+
+## Further reading
+
+- [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)
+- [When Europe Distrusted Zero](https://www.thebizdom.in/when-europe-distrusted-zero/)
+- [Alcohol: From Cosmetics to Chemistry](https://www.thebizdom.in/alcohol-from-cosmetics-to-chemistry/)

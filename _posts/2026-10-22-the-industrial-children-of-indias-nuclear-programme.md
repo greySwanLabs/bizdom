@@ -141,3 +141,9 @@ When Kanavi revisited the subject in his [April 1999 special report](https://ref
 Some of those capabilities now find buyers among international manufacturers of industrial machinery, power-generation equipment and fuel cells.
 
 The little Hyderabad workshop that began by undertaking machining work for BHEL in 1970 now supplies equipment to an American company whose fuel cells are being used to power modern data centres.
+
+## Further reading
+
+- [Finolex: The Chhabrias of Shikarpur](https://www.thebizdom.in/finolex-the-chhabrias-of-shikarpur/)
+- [Mahindra & Mohammed: The Partner Who Went to Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/)
+- [The Godrej Brothers: From Locks to Ballot Boxes](https://www.thebizdom.in/the-godrej-brothers-from-locks-to-ballot-boxes/)

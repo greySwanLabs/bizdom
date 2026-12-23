@@ -38,3 +38,9 @@ His toughest crisis struck Prestige itself in the late 1970s and early 1980s. Co
 TTK made an unusual commercial decision: it deliberately refused to patent the Gasket Release System, letting rival Indian manufacturers copy the safety slot freely so bursting cookers would not destroy consumer confidence in the entire category. To reassure nervous buyers, TTK launched a memorable 1982 television campaign built around the line "Jo biwi se kare pyaar, woh Prestige se kaise kare inkaar" (if you love your wife, how can you say no to Prestige).
 
 The combination of the GRS safety slot, household advertising, and expansion into non-stick cookware, gas stoves, and mixers lifted TTK Prestige to roughly 40 per cent of India's organised pressure-cooker market versus Hawkins' 27 per cent in industry estimates, while sister company TTK Healthcare quietly expanded into medical devices and consumer brands including Skore condoms. T.T. Jagannathan, who passed away in October 2025 and was awarded the Padma Shri posthumously in 2026, left behind a rare corporate artifact: a safety groove cut into the rim of millions of Indian pressure cookers, built to solve a counterfeit-parts crisis and given away to competitors to save a market.
+
+## Further reading
+
+- [TVS: The Bus Company of Madurai](https://www.thebizdom.in/tvs-the-bus-company-of-madurai/)
+- [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
+- [H.D. Vasudeva & Hawkins: Starting a Pressure Cooker Empire at Age 54 After Partition](https://www.thebizdom.in/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition/)

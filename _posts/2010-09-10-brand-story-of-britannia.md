@@ -32,3 +32,9 @@ The following year, the Wadia Group acquired a stake in ABIL, UK and became an e
 The approach was accompanied by innovative pricing and packaging, making the biscuits affordable for different consumer segments. For instance, Milk Bikis was re-launched in 2006 as a product fortified with calcium, iron, iodine and four “smart
 nutrients”— vitamins B1, B6, B12 and D. Sold with the message that four biscuits provided the equivalent energy of a glass of milk.
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1594831441/0f34f1da-76e3-4972-bc04-b68cf92ecc49_cmpwkq.jpg)
+
+## Further reading
+
+- [The wartime origins of Fanta](https://www.thebizdom.in/the-wartime-origins-of-fanta/)
+- [The origins of Garnier](https://www.thebizdom.in/the-origins-of-garnier/)
+- [The Post-it Notes story](https://www.thebizdom.in/the-post-it-notes-story/)

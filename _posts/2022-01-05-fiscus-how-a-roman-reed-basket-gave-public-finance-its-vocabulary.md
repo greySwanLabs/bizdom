@@ -22,3 +22,9 @@ That shift took on political meaning under the Roman Empire. During the Roman Re
 Roman legal texts preserved the word long after the western empire fell. Medieval European jurists and royal administrations borrowed *fiscus* to describe the crown's revenue apparatus, and the adjective *fiscalis* entered French before crossing into English. By the 1560s, "fiscal" was recorded in English with the specific sense of "pertaining to public revenue" or the state treasury.
 
 The same Latin basket left behind several close relatives in modern commercial and legal English. "Fisc" still appears in legal and economic writing as a formal term for the state treasury. "Confiscate" comes from *confiscare*, meaning to seize private property and transfer it into the *fiscus*, literally placing it into the emperor's basket. Modern central banks, finance ministries, and bond markets operate with electronic ledgers and April-to-March accounting calendars rather than coin baskets, yet every time a government announces its fiscal year or debates a fiscal rule, it is still using Rome's word for the container that carried tax money to the capital.
+
+## Further reading
+
+- [Behind the Word: Conclave](https://www.thebizdom.in/behind-the-word-conclave/)
+- [The foot soldiers](https://www.thebizdom.in/the-foot-soldiers/)
+- [Tiptop: An English Word That Found a Home in Luxembourg](https://www.thebizdom.in/tiptop-an-english-word-that-found-a-home-in-luxembourg/)

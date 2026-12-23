@@ -92,3 +92,9 @@ Delhi Press introduced the Marathi edition of *Champak* in 1971, Gujarati in 197
 The English magazine with which Vishwa Nath had started his publishing business also underwent a change. In 1988, *Caravan* was recast as a general-interest magazine called *Alive*. It was Vishwa Nath's grandson, Anant Nath, who subsequently revived the old name, relaunching *The Caravan* in 2010 as a magazine of politics and culture, priced at ₹40 a copy.
 
 The Nath family, which once sold printing services to others, had by then spent nearly a century in the business of print. Its publications ranged from the animal stories of Champakvan to some of the longest pieces of political journalism published in Indian magazines.
+
+## Further reading
+
+- [Mayapuri: The Press That Gave Us Motu Patlu](https://www.thebizdom.in/mayapuri-the-press-that-gave-us-motu-patlu/)
+- [The One-Rupee Book](https://www.thebizdom.in/the-one-rupee-book/)
+- [The Hotels That Housed the Making of New Delhi](https://www.thebizdom.in/the-hotels-that-housed-the-making-of-new-delhi/)

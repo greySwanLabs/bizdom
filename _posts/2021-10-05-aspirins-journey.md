@@ -24,3 +24,9 @@ Aspirin was marketed in a powder form in 1899—delivered to medicine shops in 2
 The conquest of space was also a race between the two superpowers of the time – the USSR and the USA.  However, one brand was common in their efforts. 
 ![](https://www.bayer.com/sites/default/files/inline-images/aspirin_im_weltraum_info_01.jpg)
 > Both the Soviets and the Americans put together on-board pharmacies for their astronauts, and both included a number of basic components – above all drugs to combat complaints that could jeopardize the success of the missions, such as nausea, respiratory problems, gastrointestinal disorders and headaches. In 1967, NASA defined a list of priority drugs and active ingredients. At the very top was: acetylsalicylic acid, the ingredient of AspirinTM.
+
+## Further reading
+
+- [The German connection of Cipla](https://www.thebizdom.in/the-german-connection-of-cipla/)
+- [Before Alkem Laboratories](https://www.thebizdom.in/before-alkem-laboratories/)
+- [Karkhana Zinda Tilismath - Since 1920](https://www.thebizdom.in/karkhana-zinda-tilismath-since-1920/)

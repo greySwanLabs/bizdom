@@ -22,3 +22,9 @@ Running a four-nation consortium required dividing power so no single country do
 The timing worked in the consortium's favour. European air travel was entering a phase of gradual deregulation, and independent travel agencies needed a system that gave them reliable access to European carriers without relying solely on American-owned networks. By pooling inventory from four major flag carriers and opening the network to other airlines, Amadeus gave agencies a single terminal for multi-carrier itineraries. Revenue came primarily from transaction fees paid by airlines and travel suppliers each time a booking was processed, turning an internal cost centre into a high-margin technology business.
 
 Over the next two decades, Amadeus outgrew its original role as a defensive alliance. It expanded beyond distribution into passenger service systems, supplying the underlying software that airlines use to manage inventory, check-in, and departure control. In 2010, Amadeus IT Holding went public on the Madrid stock exchange, allowing the founding airlines to gradually reduce their direct shareholdings while remaining commercial customers. What began as a 1987 coalition to counter Sabre now operates as one of the world's largest travel-technology providers, still anchored in its original Madrid, Nice, and Erding hubs.
+
+## Further reading
+
+- [The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament](https://www.thebizdom.in/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament/)
+- [Four Inventors, a Matchbox and a Civil War Hospital: The Tangled History of Foosball](https://www.thebizdom.in/four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball/)
+- [Bretton Woods: The Making and Unmaking of an Economic Order](https://www.thebizdom.in/bretton-woods-the-making-and-unmaking-of-an-economic-order/)

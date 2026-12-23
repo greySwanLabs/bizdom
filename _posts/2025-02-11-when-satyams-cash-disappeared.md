@@ -51,3 +51,9 @@ The criminal case ran on a different timetable. In April 2015, a Hyderabad trial
 The board had found a buyer in just over three months. It took more than four years for Satyam shareholders to receive shares in the merged company and six for the trial court to sentence its founder. The first deadline the new board had to meet was much closer. The people still doing the work expected to be paid at the end of January.
 
 *Adapted and expanded from [The Outcome Gap](https://thegreyswan.substack.com/p/the-outcome-gap), originally published in TheGreySwan.*
+
+## Further reading
+
+- [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
+- [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)
+- [How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly](https://www.thebizdom.in/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/)

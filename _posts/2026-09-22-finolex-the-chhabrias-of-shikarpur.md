@@ -195,3 +195,9 @@ It was at the latter institution that he chose to release the story of his own l
 **Recommended reading:**
 
 *There's No Such Thing as a Self-Made Man* by Pralhad P. Chhabria (2008).
+
+## Further reading
+
+- [The Battle for L&T: The Chhabrias, Ambanis and Birlas](https://www.thebizdom.in/the-battle-for-lt-the-chhabrias-ambanis-and-birlas/)
+- [Mahindra & Mohammed: The Partner Who Went to Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/)
+- [The Godrej Brothers: From Locks to Ballot Boxes](https://www.thebizdom.in/the-godrej-brothers-from-locks-to-ballot-boxes/)

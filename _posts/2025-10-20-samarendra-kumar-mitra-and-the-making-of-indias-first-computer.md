@@ -86,3 +86,9 @@ By this time, India's earliest programmers, computer maintenance engineers and d
 As we saw in [The Company That IBM Left Behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/), indigenous computer maintenance capabilities would become particularly valuable when IBM withdrew from India in 1978.
 
 Decades before Bangalore became synonymous with software, India's computing capabilities were being assembled in the laboratories of Calcutta and Bombay, quite literally, from discarded wartime electronics.
+
+## Further reading
+
+- [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)
+- [When “Computer” Was a Job Title](https://www.thebizdom.in/when-computer-was-a-job-title/)
+- [When a Mobile Call Cost Rs 16.80 a Minute: The Modi Telstra Story](https://www.thebizdom.in/when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story/)

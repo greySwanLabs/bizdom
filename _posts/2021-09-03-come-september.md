@@ -30,3 +30,9 @@ One can also hear strains of the tune in *Meri Jaan A, Meri Jaan B* from Kamal S
 Incidentally, Darin became increasingly involved in American politics during the 1960s, campaigned for Robert F. Kennedy and was present at the Ambassador Hotel in Los Angeles when Kennedy was assassinated in 1968.
 
 Darin himself died in 1973, aged just 37.
+
+## Further reading
+
+- [The lyricist who hit the jackpot](https://www.thebizdom.in/the-lyricist-who-hit-the-jackpot/)
+- [Mughal-E-Azam: The surrounding drama](https://www.thebizdom.in/mughal-e-azam-the-drama-around-it/)
+- [Swadeshi Movement](https://www.thebizdom.in/swadeshi-movement/)

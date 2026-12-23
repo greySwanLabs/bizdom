@@ -158,3 +158,9 @@ It shows seven Kirloskar Cummins engines installed together in a five-megawatt p
 More than half a century later, the company is still in the business of supplying large diesel engines to generate electricity.
 
 Except that some of its biggest customers now pay it to ensure that their computers never discover that the electricity went off.
+
+## Further reading
+
+- [HCL: Six Men Who Left DCM](https://www.thebizdom.in/hcl-six-men-who-left-dcm/)
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)

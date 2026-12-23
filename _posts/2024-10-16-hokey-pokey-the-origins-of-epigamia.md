@@ -23,3 +23,9 @@ The parent company, DRUMS Food International, derived its name from the initials
 Following the advice of Shripad Nadkarni, Coca-Cola India's former marketing head, the business ventured into packaged ice creams in 2014. However, seasonal fluctuations in demand prompted the company to introduce Greek yoghurt under the Epigamia brand in 2015.
 
 The name Epigamia refers to the ancient Greek practice of permitting intermarriage between different communities. Its founders drew inspiration from the diplomatic settlement between Chandragupta Maurya and Seleucus Nicator around 303 BCE.
+
+## Further reading
+
+- [Duke's: The Soft Drink Named After a Cricket Ball](https://www.thebizdom.in/dukes-the-soft-drink-named-after-a-cricket-ball/)
+- [Parle: The Great Indian Fizz](https://www.thebizdom.in/parle-the-great-indian-fizz/)
+- [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)

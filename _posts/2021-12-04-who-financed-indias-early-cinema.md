@@ -81,3 +81,9 @@ Five years after Sharda's unsuccessful attempt to raise public capital, Himanshu
 Dinshaw made part of his Malad estate available for the studio. Sethna, meanwhile, had business interests extending across cotton mills, banking and insurance.
 
 It was within this professionally managed, corporate-funded film studio that a young laboratory assistant named Kumudlal Ganguly would begin his acting career in 1936. We know him better as Ashok Kumar.
+
+## Further reading
+
+- [The lyricist who hit the jackpot](https://www.thebizdom.in/the-lyricist-who-hit-the-jackpot/)
+- [Mughal-E-Azam: The surrounding drama](https://www.thebizdom.in/mughal-e-azam-the-drama-around-it/)
+- [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)

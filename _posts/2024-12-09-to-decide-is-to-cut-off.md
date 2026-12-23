@@ -25,3 +25,9 @@ Deciduous is a lookalike. Its Latin root is cadere, meaning 'to fall'. Think of 
 Pliny the Elder also connected a cut with the name Caesar. He wrote that the first bearer of the name had been cut from his mother's womb. The familiar version tells the story about Julius Caesar himself. His mother, Aurelia, lived well into his adult life, which makes that version unlikely.
 
 Today we usually decide by making up our minds. The old image still fits. Accept one job offer and you close off another future you could have had.
+
+## Further reading
+
+- [The Story of Swag](https://www.thebizdom.in/the-story-of-swag/)
+- [The Agricultural Origins of Culture](https://www.thebizdom.in/the-agricultural-origins-of-culture/)
+- [The Pyramid Maslow Never Built](https://www.thebizdom.in/the-pyramid-maslow-never-built/)

@@ -28,3 +28,9 @@ Cipla expanded its manufacturing activities to meet the wartime demand for medic
 Hamied's eldest son, Yusuf, also pursued chemistry abroad, obtaining his doctorate from Cambridge University before joining Cipla in 1961. He would subsequently become one of the proponents of changing India's pharmaceutical patent laws to facilitate domestic drug manufacturing.
 
 In 2001, Cipla attracted international attention when it offered to supply a combination of three HIV/AIDS medicines to Médecins Sans Frontières for $350 per patient per year, at a time when treatment through patented medicines could cost several thousand dollars annually.
+
+## Further reading
+
+- [Before Alkem Laboratories](https://www.thebizdom.in/before-alkem-laboratories/)
+- [Karkhana Zinda Tilismath - Since 1920](https://www.thebizdom.in/karkhana-zinda-tilismath-since-1920/)
+- [Baidyanath: The Legacy of Ayurveda](https://www.thebizdom.in/baidyanath-the-legacy-of-ayurveda/)

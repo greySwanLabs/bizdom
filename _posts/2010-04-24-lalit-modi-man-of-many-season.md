@@ -54,3 +54,7 @@ Modi's fortune further escalated after he entered the Board of Control for Crick
 Lalit Modi's family and friends are an integral part of the IPL. Minal's sister Kavita is married to Suresh Chellaram who owns a majority share in the Rajasthan Royals franchise which incidentally had the lowest bid amount at the auction in 2008.
 Lalit’s step-daughter Karima is married to Gaurav, son of Monica and Vivek Burman of the Dabur group. The marriage caused a stir in the Burman family similar to the one in the Modi family when Lalit and Minal tied the knot. Gaurav is a stakeholder in Global Cricket Venture, a firm that has the digital, mobile and internet rights of the IPL. His brother Mohit Burman is a co-owner in Kings XI Punjab, which he owns as part of the consortium consisting of his childhood friends Karan Paul and Ness Wadia, and Wadia’s ex-girlfriend Preity Zinta.
 One of the owners of Kolkata Knight Riders is also an old friend of Lalit Modi’s. Jay Mehta, son of Mahinder Mehta, who owned Saurashtra Cements, and Lalit are childhood buddies.
+
+## Further reading
+
+- [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)

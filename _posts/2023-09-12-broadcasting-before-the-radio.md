@@ -26,3 +26,9 @@ Its application to radio communication came around 1921. On 14 November 1922, th
 Radio subsequently gave advertisers access to geographically dispersed consumers. One of India's most successful examples of this was [Binaca Geetmala](https://www.thebizdom.in/a-radio-brand-binaca/), which began in 1952 on Radio Ceylon.
 
 The original agricultural meaning, meanwhile, survives in farming terminology, where broadcast sowing remains a widely practised method of seed distribution.
+
+## Further reading
+
+- [The Birth of the Typewriter](https://www.thebizdom.in/the-birth-of-the-typewriter/)
+- [The colours of Technicolor](https://www.thebizdom.in/the-colours-of-technicolor/)
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)

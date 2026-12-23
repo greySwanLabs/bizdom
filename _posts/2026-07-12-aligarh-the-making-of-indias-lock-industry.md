@@ -169,3 +169,9 @@ By 2024, Aligarh had approximately 6,000 lock-making establishments, according t
 The industrial geography of Aligarh has also changed. While the older household workshops remain scattered across localities such as Shah Jamal, Usman Para and Gular Road, larger factories have come up in the Industrial Estate, Tala Nagri and Chherat.
 
 There is a curious circularity to Aligarh's relationship with India's automobile industry. While hundreds of its smaller workshops continue to manufacture locks using discarded metal from automobile factories, businesses such as Pavna now manufacture components that go into new vehicles produced by some of those very companies.
+
+## Further reading
+
+- [The Making of India's Watch Industry](https://www.thebizdom.in/the-making-of-indias-watch-industry/)
+- [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)
+- [Rajkot: The Making of an Engineering Town](https://www.thebizdom.in/rajkot-the-making-of-an-engineering-town/)

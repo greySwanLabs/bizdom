@@ -44,3 +44,9 @@ Anyway's not many know that the Baidyanath group started India’s first Ayurved
 The business was further divided into 4 groups: [Kolkata Group](https://www.baidyanath.com/), [Nagpur Group](https://www.baidyanath.co/), [Jhansi Group](https://www.baidyanath.co.in/) and [Patna Group](https://baidyanath.net.in/) . However, the brand and the visual identity of all these four groups remain same.  
 
 Somehow when we talk about Ayurveda, the legacy of Baidyanath is not talked about much like Dabur or present-day Patanjali.
+
+## Further reading
+
+- [The ENO Story](https://www.thebizdom.in/the-eno-story/)
+- [Rooh Afza: A Princess, a Newspaper and a Sharbat](https://www.thebizdom.in/rooh-afza-a-princess-a-newspaper-and-a-sharbat/)
+- [Stag: From Sialkot to Meerut](https://www.thebizdom.in/stag-from-sialkot-to-meerut/)

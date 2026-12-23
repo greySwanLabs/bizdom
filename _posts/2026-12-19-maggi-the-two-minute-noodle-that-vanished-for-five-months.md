@@ -106,3 +106,9 @@ The business had begun with an attempt to introduce an unfamiliar packaged food 
 By 2015, the same yellow packets had become so thoroughly embedded in Indian grocery distribution that Nestlé could measure exactly what happened when it removed all of them.
 
 Within less than two months of putting them back, it again accounted for a third of the category it had helped create.
+
+## Further reading
+
+- [Cadbury Dairy Milk: The Chocolate That Grew Up](https://www.thebizdom.in/cadbury-dairy-milk-the-chocolate-that-grew-up/)
+- [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)

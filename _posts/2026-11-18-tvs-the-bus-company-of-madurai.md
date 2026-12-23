@@ -52,3 +52,9 @@ Between 2020 and 2023, the fourth generation formally unwound those cross-holdin
 The significance of the group's separation is clearer when one looks at its listed companies. An investor in Sundaram Finance owns an interest in a lender, while investors in Sundram Fasteners, Wheels India and TVS Motor have exposure to quite different businesses. The rearrangement loosened the common family ownership structure without requiring all these industrial businesses to abandon the names by which successive generations of Indian customers had known them.
 
 In Madurai, Southern Roadways continues to transport parcels. The business still bears the name of the company incorporated in 1946, when the original transport enterprise was expanding from passengers to goods.
+
+## Further reading
+
+- [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+- [Royal Enfield: The Men from Kallidaikurichi](https://www.thebizdom.in/royal-enfield-the-men-from-kallidaikurichi-part-1/)

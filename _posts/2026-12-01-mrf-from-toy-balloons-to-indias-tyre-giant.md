@@ -107,3 +107,9 @@ That is how an industrial enterprise with profits accumulated over decades came 
 K.M. Mammen Mappillai had died twenty years earlier, in March 2003.
 
 His company still begins its published corporate history with the tiny rubber shed at Tiruvottiyur. Its automobile tyres, cricket sponsorships and expensive shares came considerably later.
+
+## Further reading
+
+- [TVS: The Bus Company of Madurai](https://www.thebizdom.in/tvs-the-bus-company-of-madurai/)
+- [TTK Prestige: How a Madras Distributor Built India's Pressure-Cooker Habit](https://www.thebizdom.in/ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit/)
+- [Maruti 800: The People's Car That Took Two Attempts](https://www.thebizdom.in/maruti-800-the-peoples-car-that-took-two-attempts/)

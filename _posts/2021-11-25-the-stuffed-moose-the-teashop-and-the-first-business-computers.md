@@ -43,3 +43,9 @@ Britain's tax office booked LEO for the 1954 Budget, expecting to need new table
 The following year a courier brought the new rates to Lyons after the Budget speech. The team cleared LEO's schedule and ran the calculations overnight. The tax office had its tables the next morning, a job that had previously taken weeks by hand. The British Transport Commission had a longer assignment. It wanted to standardise freight charges, so it asked Lyons to work out distances between some 7,000 rail goods depots. LEO fitted that job into spare evenings over 18 months.
 
 Back at the teashops, each manager had a standing order for the bread, cakes and other supplies the shop usually needed. Each day they phoned in the changes. LEO used those figures to tell the kitchens what to make and the warehouse what to pack, in the order the shops would be visited. Some branches had no telephone. A member of staff would go to a public phone box at an agreed time and wait for Lyons to ring.
+
+## Further reading
+
+- [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
+- [When “Computer” Was a Job Title](https://www.thebizdom.in/when-computer-was-a-job-title/)
+- [Story of Automation](https://www.thebizdom.in/story-of-automation/)

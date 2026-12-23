@@ -29,3 +29,9 @@ Another Swedish collaboration came in 1982, when Forbes & Campbell joined hands 
 Eureka Forbes became part of the Shapoorji Pallonji Group in 2002. Two decades later, Advent International acquired a controlling stake through its investment vehicle, Lunolux.
 
 Incidentally, Bombay once had a Forbes Street, named after John Forbes. It was subsequently renamed V.B. Gandhi Marg, after the Indian businessman and social reformer Vithal Balkrishna Gandhi. The old name survives in One Forbes, an office building in Mumbai's Fort area.
+
+## Further reading
+
+- [Jain Irrigation: From Kerosene to Mango Pulp](https://www.thebizdom.in/jain-irrigation-from-kerosene-to-mango-pulp/)
+- [The Making of an Agrochemical giant from india](https://www.thebizdom.in/the-making-of-an-agrochemical-giant-from-india/)
+- [The Forgotten Silk Mills of Bombay](https://www.thebizdom.in/the-forgotten-silk-mills-of-bombay/)

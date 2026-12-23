@@ -69,3 +69,9 @@ Already made them a rich farming community, their success in construction projec
 The spread and vitality of maritime trade was directly linked with the spread and vitality of Buddhism in Andhra for over 600 years. Traders found that in Buddhism, there were fewer barriers between them and the other classes (cultivators and artisans) with whom they came into contact with in the business of trade. But then it's gone way back. Let me give you two theories and it's up to you to make your own conclusion.  
 First: Economic decline of the society within which it had become so intertwined and identified lead to its own decline?
 Second: The aggressive reinvented Hinduism forced them. The Hindu takeover of the Jain temple at Chitharal, whether by lapse or appropriation, was part of a process that happened all over South India over the course of some five hundred years, beginning in the seventh century. In some areas the Jain religion continued to be practised (in selective pockets and again by Traders only) but by the twelfth century Buddhism had been all but extinguished throughout the subcontinent.
+
+## Further reading
+
+- [Maritime Trade History of Kalinga](https://www.thebizdom.in/maritime-trade-orissa/)
+- [Shekhawati region: Hub of Army & Traders](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/)
+- [Lambretta: From Milan to Lucknow](https://www.thebizdom.in/lambretta-from-milan-to-lucknow/)

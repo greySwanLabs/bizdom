@@ -29,3 +29,9 @@ In 1975, the company diversified into moulded polyethylene containers, initially
 Following the separation of its textile and plastics businesses in 2017, both encountered financial difficulties. In March 2023, Reliance Industries and ACRE acquired Sintex Industries through insolvency proceedings, while Welspun acquired Sintex-BAPL, the business behind the familiar Sintex water tanks.
 
 The two businesses continue to maintain manufacturing facilities in Kalol, the same north Gujarat town where the Kapadia mill was registered in 1919.
+
+## Further reading
+
+- [The Business of Remembering](https://www.thebizdom.in/the-business-of-remembering/)
+- [The Compounders of India](https://www.thebizdom.in/the-compounders-of-india/)
+- [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)

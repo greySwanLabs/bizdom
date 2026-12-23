@@ -28,3 +28,9 @@ To have a source of capital to propel the industrial growth of the nation. It wa
 Another big business in the financial services area was New India Assurance, which was later nationalised. Other businesses were Tata Constructions and Tata Electrochemicals. Not that all were planned. Many were created as part of the ever-growing Tata empire.
 
 However, Post the War recession was to test this new Tata empire. Tata Constructions was sold to Walchand Hirachand to form Premier Construction Company (now HCC).  And the Bank from Tata also met the same fate. It was amalgamated with the Central Bank of India (a Bank that was started by fellow Parsis: Sorabji Pochkhanawala and Pherozesha Mehta) in 1923.
+
+## Further reading
+
+- [The Sahu Jains of Najibabad](https://www.thebizdom.in/the-sahu-jains-of-najibabad/)
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [Thomas Lipton: The Man Who Invented Himself](https://www.thebizdom.in/thomas-lipton-the-man-who-invented-himself/)

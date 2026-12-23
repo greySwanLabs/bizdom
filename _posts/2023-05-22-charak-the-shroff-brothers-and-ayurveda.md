@@ -37,3 +37,9 @@ The company subsequently ventured into consumer healthcare and personal care thr
 Under the arrangement, the newspaper group committed Rs 250 crore towards advertising and promotional expenditure in exchange for equity. The agreement was terminated in March 2021, after Bennett Coleman had contributed Rs 53 crore through share warrants.
 
 By 2022, Charak's products were available across two lakh retail outlets in India and exported to more than 30 countries.
+
+## Further reading
+
+- [Before Alkem Laboratories](https://www.thebizdom.in/before-alkem-laboratories/)
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)
+- [Baidyanath: The Legacy of Ayurveda](https://www.thebizdom.in/baidyanath-the-legacy-of-ayurveda/)

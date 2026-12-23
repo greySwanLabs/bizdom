@@ -25,3 +25,9 @@ Bombay's early securities business had a considerable presence of Parsis and, ov
 Much before computer terminals appeared on Dalal Street, trading was conducted through the open outcry system. There were jobbers who specialised in particular shares, quoting buying and selling prices and earning money on the difference. Another feature of the Indian stock market was *badla*, an arrangement under which speculators could carry forward their outstanding positions to the next settlement period by paying a financing charge.
 
 The introduction of screen-based trading by the National Stock Exchange in 1994, followed by BSE in 1995, gradually did away with the need for brokers to be physically present in the trading ring. For generations of Bombay's broking families, the membership card of the stock exchange had been a valuable family asset in its own right.
+
+## Further reading
+
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
+- [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)
+- [Sandwich: A Gambler's Meal](https://www.thebizdom.in/sandwich-a-gamblers-meal/)

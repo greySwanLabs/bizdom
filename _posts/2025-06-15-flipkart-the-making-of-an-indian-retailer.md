@@ -159,3 +159,9 @@ As of June 2025, Flipkart claims more than 500 million registered users and 1.4 
 On 12 June 2025, it announced the opening of a 4.5 lakh sq. ft. fulfilment centre in Patna, serving both large and small merchandise categories and supporting a network of more than 6,600 sellers in Bihar.
 
 Eighteen years earlier, its founders had struggled to find a single book in Bangalore for a customer in Mahbubnagar.
+
+## Further reading
+
+- [The Couple Who Changed Supermarket Shopping](https://www.thebizdom.in/the-couple-who-changed-supermarket-shopping/)
+- [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
+- [Before Bubble Wrap Was Packaging](https://www.thebizdom.in/before-bubble-wrap-was-packaging/)

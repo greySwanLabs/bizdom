@@ -66,3 +66,9 @@ On 20 August 1897, Ronald Ross, working in Secunderabad, discovered malaria para
 The miasma theory gradually disappeared from mainstream medicine. However, several public health measures introduced by its proponents, including draining marshes, improving ventilation and separating sewage from drinking water, survived.
 
 Much of the sewerage infrastructure that Victorian London built to protect its inhabitants from foul smells continues to protect the city from waterborne diseases today.
+
+## Further reading
+
+- [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)
+- [Discovering X-rays](https://www.thebizdom.in/discovering-x-rays/)
+- [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)

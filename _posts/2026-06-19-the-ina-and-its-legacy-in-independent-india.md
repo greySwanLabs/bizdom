@@ -35,3 +35,9 @@ Major General Shah Nawaz Khan, one of the three INA officers tried at the Red Fo
 Another veteran, Captain Lakshmi Sahgal, who commanded the Rani of Jhansi Regiment, established a charitable medical practice in Kanpur. Her daughter Subhashini Ali subsequently entered Parliament, while her grandson Shaad Ali ventured into filmmaking, directing *Saathiya* (2002) and *Bunty Aur Babli* (2005).
 
 In 2002, at the age of 87, Lakshmi Sahgal contested India's presidential election against A.P.J. Abdul Kalam.
+
+## Further reading
+
+- [Indian Coffee House: The Caf\u00e9 Run by Its Waiters](https://www.thebizdom.in/indian-coffee-house-the-caf-run-by-its-waiters/)
+- [How July and August Got Their Names](https://www.thebizdom.in/how-july-and-august-got-their-names/)
+- [To Decide Is to Cut Off](https://www.thebizdom.in/to-decide-is-to-cut-off/)

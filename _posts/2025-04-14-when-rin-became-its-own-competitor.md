@@ -33,3 +33,9 @@ Under Nitin Paranjpe, Hindustan Lever subsequently decided to transfer Rin Supre
 Internally, some Hindustan Lever executives jokingly referred to this exercise as *Project Daulatabad*, after Muhammad bin Tughlaq's decision to shift his capital from Delhi to Daulatabad.
 
 The cheaper descendant of the original Rin eventually inherited the Rin brand name.
+
+## Further reading
+
+- [Nerolac: The British, Tata and Japanese Connection](https://www.thebizdom.in/nerolac-the-british-tata-and-japanese-connection/)
+- [Lifebuoy and the Curious Case of Tata's OK Soap](https://www.thebizdom.in/lifebuoy-and-the-curious-case-of-tatas-ok-soap/)
+- [Sticky beginnings](https://www.thebizdom.in/sticky-beginnings/)

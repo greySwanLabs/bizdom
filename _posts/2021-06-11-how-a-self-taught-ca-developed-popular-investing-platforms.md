@@ -133,3 +133,9 @@ As Ayush Concluded :
 Bonus: Companies been invested via MITTAL ANALYTICS PRIVATE LIMITED
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1623409011/sc1_f3kjei.jpg)
 Note: This is just for illustration and is more than a year only information and they might NOT own any of these stocks as of now.  It's just to give an idea of their thought process.
+
+## Further reading
+
+- [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/)
+- [Shekhawati region: Hub of Army & Traders](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/)
+- [Tata War Babies](https://www.thebizdom.in/tata-war-babies/)

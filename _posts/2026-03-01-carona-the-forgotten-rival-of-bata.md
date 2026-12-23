@@ -50,3 +50,9 @@ By March 1997, accumulated losses stood at Rs 30.53 crore, exceeding the company
 Puma terminated its arrangement that year, returning to India in 2002 through Planet Sports before establishing its own subsidiary in 2006.
 
 In March 2003, fifty years after Carona's incorporation, BIFR recommended winding up the company. Its promoters subsequently appealed, and the rehabilitation proceedings continued for several more years.
+
+## Further reading
+
+- [Nilkamal: How a Bombay Button Maker Built India's Plastic Chair Empire](https://www.thebizdom.in/nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire/)
+- [Vijay Sales: The 40-Square-Foot Shop](https://www.thebizdom.in/vijay-sales-the-40-square-foot-shop/)
+- [The Stag story](https://www.thebizdom.in/the-stag-story/)

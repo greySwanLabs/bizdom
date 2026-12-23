@@ -54,3 +54,9 @@ Sify's subsequent business increasingly consisted of providing connectivity and 
 Rediff took a different route. In August 2024, payments company Infibeam Avenues acquired a controlling interest of approximately 54 per cent. Its stake increased to 82.66 per cent by March 2026, after additional transactions. Renamed AvenuesAI, the parent transferred an enterprise commerce software business and a subsidiary to Rediff in September 2025 for a combined consideration of approximately Rs 800 crore, partly settled through fresh shares.
 
 On 17 November 2026, Rediff disclosed updated papers for a proposed Rs 600 crore initial public offering in India. The accompanying plans included investments in Rediff One, Rediff Pay and Rediff TV. A company that had gone to Nasdaq in June 2000 hoping to monetise the Indian internet audience was preparing to raise capital on Indian exchanges, with payment services and enterprise software among its businesses.
+
+## Further reading
+
+- [Jio 2016: The Price War That Ended Indian Telecom's Crowd](https://www.thebizdom.in/jio-2016-the-price-war-that-ended-indian-telecoms-crowd/)
+- [NIIT and Aptech: When India Went to Computer Class](https://www.thebizdom.in/niit-and-aptech-when-india-went-to-computer-class/)
+- [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)

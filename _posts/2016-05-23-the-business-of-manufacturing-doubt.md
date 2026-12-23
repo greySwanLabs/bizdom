@@ -33,3 +33,9 @@ That year, the publisher Macmillan initially agreed to publish the manuscript. T
 In 1965, Bradford Hill published his nine considerations for assessing whether an observed statistical association represented a causal relationship. They became foundational to epidemiology.
 
 Huff's second manuscript survives in the tobacco industry documents made public following litigation against cigarette manufacturers. Its chapter headings include biased sampling, significance, misleading graphs, and correlation and causation. Much the same territory had made his 1954 book a bestseller.
+
+## Further reading
+
+- [Why Stationery and Stationary Sound Alike](https://www.thebizdom.in/why-stationery-and-stationary-sound-alike/)
+- [Swadeshi Movement](https://www.thebizdom.in/swadeshi-movement/)
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)

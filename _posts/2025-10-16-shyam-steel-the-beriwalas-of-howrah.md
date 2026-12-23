@@ -71,3 +71,9 @@ In February 2024, the group inaugurated a Rs 1,500 crore integrated steel plant 
 There is, incidentally, another prominent Kolkata-based steel business with a similar name. Shyam Metalics, promoted by Mahabir Prasad Agarwal, traces its origins to a steel trading business established in 1981. The family entered manufacturing through Shyam SEL, incorporated in 1991.
 
 Both businesses manufacture TMT bars, sponge iron and billets, though the stock exchange-listed Shyam Metalics and Shyam Steel belong to two distinct business families.
+
+## Further reading
+
+- [Apeejay: From Jalandhar to Park Street](https://www.thebizdom.in/apeejay-from-jalandhar-to-park-street/)
+- [The Geologist Who Helped Build Jamshedpur](https://www.thebizdom.in/the-geologist-who-helped-build-jamshedpur/)
+- [Garden Reach: From River Steamers to Warships](https://www.thebizdom.in/garden-reach-from-river-steamers-to-warships/)

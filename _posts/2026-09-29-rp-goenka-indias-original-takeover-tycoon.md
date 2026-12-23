@@ -100,3 +100,9 @@ By December 1990, the RPG Group's turnover was estimated at ₹2,000 crore, acco
 In 2010, Rama Prasad divided his businesses between his sons. Harsh retained RPG Enterprises, including CEAT, KEC and the pharmaceutical business. Sanjiv's group, formally established in 2011, inherited CESC, Phillips Carbon Black, Saregama and Spencer's.
 
 When Rama Prasad Goenka died in April 2013, the combined annual turnover of the two groups was estimated at around ₹30,000 crore.
+
+## Further reading
+
+- [Hindustan Motors: the iconic and historic car makers](https://www.thebizdom.in/hindustan-motors-the-iconic-and-historic-car-makers/)
+- [The Japanese Origins of the Rickshaw](https://www.thebizdom.in/the-japanese-origins-of-the-rickshaw/)
+- [Hero: The Munjals of Kamalia](https://www.thebizdom.in/hero-the-munjals-of-kamalia/)

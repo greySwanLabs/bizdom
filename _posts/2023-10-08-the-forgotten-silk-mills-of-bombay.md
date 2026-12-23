@@ -27,3 +27,9 @@ Competition from inexpensive Japanese artificial silk forced the mill to suspend
 There is an interesting coincidence in the corporate records. Podar Silks and Synthetics Limited was registered on 27 August 1983, exactly a hundred years after the registration of the Sassoon and Alliance Silk Mill Company.
 
 Bombay's other major silk factory, Chhoi Silk Mills, established in Parel in 1895, also changed hands. In September 1943, anticipating wartime demand for parachute silk, A.M. Murugappa Chettiar and three associates acquired the mill. Renamed Jaya Spun Silk Mills, it was sold to Mysore Spun Silk Mills for Rs 7.9 lakh in 1946, becoming a lesser-known industrial venture of the [Murugappa family](https://www.thebizdom.in/murugappa-from-burma-to-madras/).
+
+## Further reading
+
+- [Jain Irrigation: From Kerosene to Mango Pulp](https://www.thebizdom.in/jain-irrigation-from-kerosene-to-mango-pulp/)
+- [The Making of an Agrochemical giant from india](https://www.thebizdom.in/the-making-of-an-agrochemical-giant-from-india/)
+- [The Indian Bankers of the Silk Road](https://www.thebizdom.in/the-indian-bankers-of-the-silk-road/)

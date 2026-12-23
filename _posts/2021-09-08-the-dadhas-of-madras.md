@@ -41,3 +41,9 @@ The emergence of online pharmacies introduced a different set of requirements to
 In August 2020, Reliance Retail Ventures announced an investment of approximately ₹620 crore in the Netmeds business, acquiring a majority stake in its parent company, Vitalic Health, along with full ownership of certain subsidiaries.
 
 There is an unusual commercial connection between the two transactions. Within a span of twenty-three years, businesses developed by a pharmaceutical trading family from Madras had become part of two of India's largest corporate groups, Sun Pharma and Reliance Industries.
+
+## Further reading
+
+- [Bengal Chemical: The Business of Swadeshi](https://www.thebizdom.in/bengal-chemical-the-business-of-swadeshi/)
+- [Mr. Parry of Parry's Cornerwale](https://www.thebizdom.in/mr-parry-of-parrys-cornerwale/)
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)

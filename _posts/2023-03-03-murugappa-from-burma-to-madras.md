@@ -26,3 +26,9 @@ In 1949, anticipating a growing market for affordable personal transport in inde
 Meanwhile, EID Parry was struggling financially. As mentioned in my earlier piece, R. Venkataraman, the then finance minister, helped bring the prospective buyer and sellers together. Murugappa acquired EID Parry in 1981, gaining a substantial presence in sugar and fertilisers.
 
 Often described as southern India's Tata Group, Murugappa's businesses today include Coromandel International, TI Cycles and EID Parry. The acquisition of the latter also brought the Chettiar banking family to Dare House, a building that preserves the names and commercial histories of two nineteenth-century European merchants in Madras.
+
+## Further reading
+
+- [Mr. Parry of Parry's Cornerwale](https://www.thebizdom.in/mr-parry-of-parrys-cornerwale/)
+- [Of Whisky, Pumps and Power: The Merchant Houses of Madras](https://www.thebizdom.in/of-whisky-pumps-and-power-the-merchant-houses-of-madras/)
+- [The Dadhas of Madras](https://www.thebizdom.in/the-dadhas-of-madras/)

@@ -121,3 +121,9 @@ Several of the acquired industrial enterprises subsequently encountered financia
 The abolition of managing agencies in April 1970 brought an end to the corporate arrangement through which much of the group's industrial expansion had been undertaken.
 
 One of the physical reminders of that arrangement can still be found on the western side of Kolkata's Dalhousie Square. The building is called McLeod House, after the managing agency whose commercial interests once extended from the jute mills along the Hooghly to the narrow-gauge railways of rural Bengal.
+
+## Further reading
+
+- [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
+- [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)
+- [Dunlopillo: From Tyres to Mattresses](https://www.thebizdom.in/dunlopillo-from-tyres-to-mattresses/)

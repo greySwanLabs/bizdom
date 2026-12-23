@@ -38,3 +38,9 @@ Following the liberalisation policy of the Government of India since the early 1
 HLL in 1993 organised the merger into itself of the 75-year old Tata Oil Mills Company (Tomco). Tata’s also sold the domestic and international sales and marketing network of Lakme to a 50:50 joint venture called Lakme-Lever. And, finally, in 1996 Tata sold off their stakes in Lakmé Lever to HLL, for Rs 200 Crore. 
 
 The money was reinvested into another business that was conceptualized by Simone Tata. She went on to create Trent and Westside, which is now run by her son Noel Tata.
+
+## Further reading
+
+- [The Making of Marico](https://www.thebizdom.in/the-making-of-marico/)
+- [From Tagore to the Cinthol man](https://www.thebizdom.in/from-tagore-to-the-cinthol-man/)
+- [History of face cream](https://www.thebizdom.in/history-of-face-cream/)

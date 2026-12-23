@@ -57,3 +57,9 @@ Titan described itself that year as India's leading producer of **quartz analogu
 Allwyn's industrial history ended in stages. Financial losses brought Hyderabad Allwyn into restructuring in 1993. Voltas took over the refrigerator business, while the watch division became a separate company, **Allwyn Watches Limited**. The automobile and bus-body business went into another company. The 1990s thus saw the break-up of the enterprise that had put one name on so many goods. The Comptroller and Auditor General records the watch company as being under liquidation from **December 2006**.
 
 There is still a small second-hand trade in Allwyn watches. For someone buying one in the 1980s, the Seiko connection offered a reason to trust what was inside the case. For a collector looking for one today, part of the attraction is what Hyderabad put on the outside.
+
+## Further reading
+
+- [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)
+- [Rajkot: The Making of an Engineering Town](https://www.thebizdom.in/rajkot-the-making-of-an-engineering-town/)
+- [Garden Reach: From River Steamers to Warships](https://www.thebizdom.in/garden-reach-from-river-steamers-to-warships/)

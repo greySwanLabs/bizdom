@@ -121,3 +121,9 @@ On 22 December 2026, the West Bengal government announced that it had accepted a
 It remains a proposal, rather than a functioning factory.
 
 The land at the centre of the proposed Rs 25,000 crore development is the same land from which Tata Motors removed its assembly machinery eighteen years earlier.
+
+## Further reading
+
+- [Hosur: How a Cattle Farm Became India's Two-Wheeler Workshop](https://www.thebizdom.in/hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop/)
+- [Pulwama to Umbergaon: The Making of India's Pencil Industry](https://www.thebizdom.in/pulwama-to-umbergaon-the-making-of-indias-pencil-industry/)
+- [MRF: From Toy Balloons to India's Tyre Giant](https://www.thebizdom.in/mrf-from-toy-balloons-to-indias-tyre-giant/)

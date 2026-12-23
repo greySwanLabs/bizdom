@@ -21,3 +21,9 @@ One of the problems faced by Indian industrialists in those days was the availab
 ICICI's original business was financing industrial projects through loans and investments. Following the liberalisation of India's financial sector in the 1990s, it ventured into commercial banking by establishing ICICI Bank in 1994.
 
 In 2002, through a reverse merger, the parent financial institution was amalgamated with its banking subsidiary. The name of the industrial financing institution established in 1955 thus survived as that of a commercial bank.
+
+## Further reading
+
+- [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)

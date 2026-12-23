@@ -49,3 +49,9 @@ The following year, 1994, produced an even cleaner break from formal celebrity e
 The Cadbury commercial was memorable enough to be revived in 2021. This time, it was a woman batting while a man in the stands celebrated her performance. Ogilvy kept the same setting and musical association while reversing the roles in the older commercial. Twenty-seven years after the original, the agency could introduce another cricketing audience without starting with an entirely new campaign.
 
 Pepsi was introducing faces that would eventually sell other brands. Cadbury was trying to remove the idea that chocolate belonged only in a child’s lunchbox, a positioning problem very different from Pepsi’s. In retrospect, the remarkable thing about these commercials is how much of the casting work took place before an actor became a household name. For Amjad Khan, the film had made the commercial possible. For Aishwarya Rai, the commercial anticipated the film career.
+
+## Further reading
+
+- [The Sindhi Trading Routes: From Lagos to Manila](https://www.thebizdom.in/the-sindhi-trading-routes-from-lagos-to-manila/)
+- [PVR: The Transport Family That Built India's Multiplex Habit](https://www.thebizdom.in/pvr-the-transport-family-that-built-indias-multiplex-habit/)
+- [Ramoji Rao: Chits, Pickles and Eenadu](https://www.thebizdom.in/ramoji-rao-chits-pickles-and-eenadu/)

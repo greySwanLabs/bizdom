@@ -104,3 +104,9 @@ In 2018, Metro Shoes Limited was renamed Metro Brands Limited, recognising its e
 On 22 December 2021, Metro Brands listed on the Indian stock exchanges following an initial public offering of approximately Rs 1,367 crore.
 
 Seventy-four years earlier, Abdul Malik Tejani had borrowed money to acquire a small shoe shop from his departing employer. The business that began with that transaction had become a publicly listed national retailer without establishing a large network of its own shoe factories.
+
+## Further reading
+
+- [The Leela: The Lace Exporter Who Built Palaces](https://www.thebizdom.in/the-leela-the-lace-exporter-who-built-palaces/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+- [Cello: The Rathods of Sadri](https://www.thebizdom.in/cello-the-rathods-of-sadri/)

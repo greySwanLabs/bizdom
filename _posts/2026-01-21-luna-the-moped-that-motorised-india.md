@@ -101,3 +101,9 @@ On 7 February 2024, Kinetic Green, the electric-mobility company headed by Arun 
 A battery replaced the original two-stroke engine. But the step-through frame, 16-inch wheels and utility-oriented design returned. Its advertised payload capacity of 150 kilograms reflected the requirements of shopkeepers and delivery operators rather than buyers of premium electric scooters.
 
 As in 1972, the company was selling a relatively modest vehicle for regular journeys and small commercial errands. This time, the opportunity had arisen from the difference in price between an electric bicycle and a conventional electric scooter.
+
+## Further reading
+
+- [Nilkamal: How a Bombay Button Maker Built India's Plastic Chair Empire](https://www.thebizdom.in/nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire/)
+- [Medimix and Chandrika: Two Soap Empires with Kerala Roots](https://www.thebizdom.in/medimix-and-chandrika-two-soap-empires-with-kerala-roots/)
+- [Woodland: How the Collapse of the Soviet Union Created an Indian Footwear Brand](https://www.thebizdom.in/woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand/)

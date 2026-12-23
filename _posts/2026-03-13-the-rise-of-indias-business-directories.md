@@ -104,3 +104,9 @@ What Thacker's had once accomplished through an annually published volume had be
 ---
 
 *Adapted and expanded from [The Inversion Point](https://thegreyswan.substack.com/p/the-inversion-point), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The First Chatbot and Its Reluctant Creator](https://www.thebizdom.in/the-first-chatbot-and-its-reluctant-creator/)
+- [Attention Is All You Need](https://www.thebizdom.in/attention-is-all-you-need/)
+- [Syrma SGS: The Tandons and India's Floppy Disk Business](https://www.thebizdom.in/syrma-sgs-the-tandons-and-indias-floppy-disk-business/)

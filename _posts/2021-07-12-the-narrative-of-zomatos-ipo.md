@@ -157,3 +157,9 @@ Over the last 3 years, Zomato has lost >Rs4000 crores. But the excitement of hav
 It is said that the public market values companies on numbers rather than narratives. This will be a testing time for this saying, esp in this bull market, since despite of whatever I have put together, **this will be a watershed moment!**
 
 But then, to make rational decisions in an uncertain world, you have to be able to sort reliable information from misinformation, and the credible from the incredible.
+
+## Further reading
+
+- [The wall in Wall Street](https://www.thebizdom.in/the-wall-in-wall-street/)
+- [Operation Fish: When Britain's gold went to Canada](https://www.thebizdom.in/operation-fish/)
+- [BAAP (Buy-at-any-price)](https://www.thebizdom.in/baap-buy-at-any-price/)

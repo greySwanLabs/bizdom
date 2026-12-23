@@ -24,3 +24,9 @@ In 2002, owing to ill health, Triloknath Gupta contemplated closing the restaura
 Much of the credit for maintaining its distinctive taste goes to Kaliaperumal, a cook from Trichy who joined the restaurant in the mid-1970s. He learnt the intricacies of preparing sambar from the Iyer cooks employed there. By 2011, he was preparing nearly 3,500 litres of sambar daily for the restaurant's various outlets.
 
 Despite mastering the newer steam-based cooking equipment, Kaliaperumal remained particularly fond of the flavours produced in the old kitchen, where sambar was prepared over firewood in tin-lined brass vessels.
+
+## Further reading
+
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+- [The wartime origins of Fanta](https://www.thebizdom.in/the-wartime-origins-of-fanta/)
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)

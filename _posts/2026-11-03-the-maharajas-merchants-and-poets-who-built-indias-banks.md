@@ -60,3 +60,9 @@ Five years later, in Mewar, Rai Bahadur P.C. Chatterji, the finance minister of 
 More than a century after most of these charters were signed, consolidation has redrawn the roster, though not as thoroughly as many assume. Two of the princely-era names disappeared into larger rivals: State Bank of Saurashtra was the first associate bank merged into State Bank of India on 13 August 2008, and Bank of Rajasthan was absorbed by ICICI Bank in 2010.
 
 Many others survived. Bank of India, Union Bank, Indian Bank, Punjab National Bank and Punjab & Sind Bank remain public-sector lenders. Jammu & Kashmir Bank remains listed, while City Union Bank and Federal Bank emerged as private-sector banks. Their persistence is a reminder of how much of India’s modern financial map was created at the initiative of provincial businessmen and merchants.
+
+## Further reading
+
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)
+- [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
+- [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)

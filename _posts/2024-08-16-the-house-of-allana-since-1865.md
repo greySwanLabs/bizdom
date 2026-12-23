@@ -93,3 +93,9 @@ Allana's consumer business today includes Sunny and Priya edible oils, Pristine 
 The group's meat processing business has also provided the raw material for another commercial opportunity. Since 2008, Allana has supplied pet treats and chews to international buyers. In 2022, it introduced its own pet food brand, Bowlers, followed by a dedicated manufacturing facility at Zaheerabad in Telangana in 2024.
 
 Outside its factories and businesses, the Allana name remains visible on schools in Mumbai and colleges of pharmacy, architecture, management and information technology in Pune, established with assistance from the family's charitable trusts.
+
+## Further reading
+
+- [The Desais: From Beedis to Mother's Recipe](https://www.thebizdom.in/the-desais-from-beedis-to-mothers-recipe/)
+- [Duke's: The Soft Drink Named After a Cricket Ball](https://www.thebizdom.in/dukes-the-soft-drink-named-after-a-cricket-ball/)
+- [Parle: The Great Indian Fizz](https://www.thebizdom.in/parle-the-great-indian-fizz/)

@@ -29,3 +29,9 @@ On 1 April 1938, Nestlé launched its soluble coffee powder in Switzerland under
 Meanwhile, Brazil's coffee surplus found its way into American popular music. In 1946, Frank Sinatra recorded *The Coffee Song*, written by Bob Hilliard and Dick Miles, with its now familiar line:
 
 ‘They've got an awful lot of coffee in Brazil.’
+
+## Further reading
+
+- [The first brandy](https://www.thebizdom.in/the-first-brandy/)
+- [The origins of alcohol proof](https://www.thebizdom.in/the-origins-of-alcohol-proof/)
+- [Making of  Tea: Capitalism, Culture, and More](https://www.thebizdom.in/making-of-tea-capitalism-culture-and-more/)

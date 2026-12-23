@@ -76,3 +76,9 @@ Prafulla Chandra Ray died in June 1944, three years before Independence. To mark
 The company opened its fourth factory at Kanpur in 1949, but began incurring losses from the mid-1950s. The Government of India took over its management in 1977 and nationalised it in December 1980.
 
 The company survives under the name Bengal Chemicals & Pharmaceuticals Limited. Among the products still associated with the enterprise founded by the Presidency College professor are two familiar household brands, Cantharidine Hair Oil and Lamp Brand Phenol.
+
+## Further reading
+
+- [The Compounders of India](https://www.thebizdom.in/the-compounders-of-india/)
+- [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)

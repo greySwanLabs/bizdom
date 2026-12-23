@@ -69,3 +69,9 @@ One trenchant criticism that dogged BSE before it was corporatised in 2007 was t
 Morarjee Goculdas Spinning and Weaving Co., Ltd. Established in 1871, it is the oldest textile unit in the country and the fifth company to be listed on the stock exchange. First acquired by Seth Piramal Chaturbhuj Makharia in 1934 it is the oldest surviving company registered on Bombay Stock Exchange (self-claim)
 ![](https://www.forbes.co.in/images/history/desktop/banner.jpg)
 But it seems Forbes & Co is the oldest company that is still trading. It was started as a Scottish agency and mercantile business in 1797. And, now is owned by Shapoorji Pallonji Group.
+
+## Further reading
+
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)

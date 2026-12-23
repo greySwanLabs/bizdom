@@ -54,3 +54,9 @@ While Coca-Cola and IBM withdrew from India during 1977–78, Thomas negotiated 
 In July 1982, the government finally permitted Unilever to retain its majority stake.
 
 A decade later, following India's economic liberalisation, Hindustan Lever would acquire one of its oldest Indian competitors, Tata Oil Mills Company (TOMCO), through a merger initiated in 1993 and completed in December 1994.
+
+## Further reading
+
+- [When Rin Became Its Own Competitor](https://www.thebizdom.in/when-rin-became-its-own-competitor/)
+- [Nerolac: The British, Tata and Japanese Connection](https://www.thebizdom.in/nerolac-the-british-tata-and-japanese-connection/)
+- [Lifebuoy and the Curious Case of Tata's OK Soap](https://www.thebizdom.in/lifebuoy-and-the-curious-case-of-tatas-ok-soap/)

@@ -37,3 +37,9 @@ Apart from shipping, Sumati had a keen interest in Indian history, philosophy an
 Sumati received the Padma Vibhushan in 1971. She remained associated with Scindia even as the company ran into financial difficulties and passed into the control of government financial institutions in 1987.
 
 In her later years, she unsuccessfully appealed for the revival of Scindia. She affectionately referred to the company's ships as her daughters.
+
+## Further reading
+
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)
+- [Before Essar became Essar](https://www.thebizdom.in/before-essar-became-essar/)
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)

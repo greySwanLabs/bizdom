@@ -32,3 +32,9 @@ Around the beginning of the twentieth century, members of Calcutta's Chinese com
 Rickshaw pulling subsequently became an occupation for thousands of migrants, particularly those arriving in Calcutta from Bihar.
 
 The introduction of cycle rickshaws and, later, motorised three-wheelers considerably changed the economics of the business. Even the modern battery-powered e-rickshaw retains the name of a nineteenth-century Japanese vehicle whose defining feature was that it required neither an animal nor an engine to move.
+
+## Further reading
+
+- [Einstein's Nobel Prize and the Physics of a Leaf](https://www.thebizdom.in/einsteins-nobel-prize-and-the-physics-of-a-leaf/)
+- [When Europe Distrusted Zero](https://www.thebizdom.in/when-europe-distrusted-zero/)
+- [Alcohol: From Cosmetics to Chemistry](https://www.thebizdom.in/alcohol-from-cosmetics-to-chemistry/)

@@ -53,3 +53,9 @@ Alkem’s founders illustrate the alternative route through pharmaceutical distr
 By the late 1990s and 2000s, the rules of the game shifted again. India's entry into the World Trade Organization and the return of product patents in 2005 pushed domestic drug makers to look beyond Indian clinic waiting rooms toward regulated Western markets, especially the United States, where billions of dollars of blockbuster drugs were coming off patent.
 
 The next phase demanded a different set of skills. Developing a generic formulation that met US regulatory requirements often involved bioequivalence studies, a technical dossier and inspection of the manufacturing site. Companies built compliance departments and invested in laboratory infrastructure. The sales capability that had helped them compete for Indian prescriptions remained valuable in domestic branded generics, while the overseas business required manufacturing and regulatory competence. It was a striking journey for founders who began by explaining other companies’ products to local doctors.
+
+## Further reading
+
+- [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
+- [Biocon: Papaya Enzymes to Insulin](https://www.thebizdom.in/biocon-papaya-enzymes-to-insulin/)
+- [Serum Institute: The Horse Breeders Who Made Vaccines](https://www.thebizdom.in/serum-institute-the-horse-breeders-who-made-vaccines/)

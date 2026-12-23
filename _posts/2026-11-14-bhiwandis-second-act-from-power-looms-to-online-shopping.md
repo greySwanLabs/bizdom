@@ -92,3 +92,9 @@ The parallels with the redevelopment of Bombay's mill lands are apparent. In Low
 The textile industry, however, has hardly disappeared. Hundreds of thousands of looms remain in operation.
 
 Inside Bhiwandi, workers continue weaving unfinished cloth for distant markets. In the surrounding villages, warehouse employees scan barcodes, pack parcels and load delivery trucks carrying goods for those very markets.
+
+## Further reading
+
+- [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)
+- [The Sindhi Trading Routes: From Lagos to Manila](https://www.thebizdom.in/the-sindhi-trading-routes-from-lagos-to-manila/)
+- [Davar and Chhotalal: The Men Who Built India's Cotton Mill Industry](https://www.thebizdom.in/davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry/)

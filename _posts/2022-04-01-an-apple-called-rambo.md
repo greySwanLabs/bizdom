@@ -24,3 +24,9 @@ Morrell was still looking for a suitable name for his protagonist when his wife 
 The novel, titled *First Blood*, was published in 1972. A decade later, Sylvester Stallone played Rambo in its Hollywood adaptation. The filmmakers changed the ending of the original novel, in which Rambo dies, allowing the character to return in subsequent films.
 
 The name of a rather obscure variety of apple thus became part of popular culture worldwide.
+
+## Further reading
+
+- [Fiscus: How a Roman Reed Basket Gave Public Finance Its Vocabulary](https://www.thebizdom.in/fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary/)
+- [Behind the Word: Conclave](https://www.thebizdom.in/behind-the-word-conclave/)
+- [The foot soldiers](https://www.thebizdom.in/the-foot-soldiers/)

@@ -31,3 +31,9 @@ Several academic journals had initially rejected his paper, considering the subj
 Meanwhile, in 1982, Connecticut introduced America's pioneering automobile Lemon Law, requiring manufacturers to provide a replacement or refund for qualifying vehicles that could not be repaired after reasonable attempts.
 
 An expression that originated in commercial deception had found its way into advertising, economic theory and consumer protection legislation.
+
+## Further reading
+
+- [An apple called Rambo](https://www.thebizdom.in/an-apple-called-rambo/)
+- [The Origins of PEP](https://www.thebizdom.in/the-origins-of-pep/)
+- [The Gambler Who Became France's Banker](https://www.thebizdom.in/the-gambler-who-became-frances-banker/)

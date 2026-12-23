@@ -70,3 +70,9 @@ The commercial value of Boroline's consistency became evident in August 2024, wh
 Among the evidence of Boroline's long commercial history was an advertisement dating back to 1947.
 
 Nearly eight decades after Independence, the advertising of a Swadeshi entrepreneur was still helping protect the business he had built.
+
+## Further reading
+
+- [Indian Coffee House: The Caf\u00e9 Run by Its Waiters](https://www.thebizdom.in/indian-coffee-house-the-caf-run-by-its-waiters/)
+- [Kissan: The Fruit Brand That Partition Divided](https://www.thebizdom.in/kissan-the-fruit-brand-that-partition-divided/)
+- [Fair & Lovely: The Science Behind a ₹2,000-Crore Brand](https://www.thebizdom.in/fair-and-lovely-the-science-behind-a-2000-crore-brand/)

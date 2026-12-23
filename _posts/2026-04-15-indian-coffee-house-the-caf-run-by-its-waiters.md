@@ -116,3 +116,9 @@ For the Indian Coffee House societies, rising rental and operational costs creat
 Yet the cooperatives have retained the unusual organisational structure that Gopalan helped establish.
 
 When an Indian Coffee House customer calls for the bill, the waiter bringing it to the table may also be a member of the cooperative society entitled to elect the management running the establishment.
+
+## Further reading
+
+- [The IIT That Began in a Prison](https://www.thebizdom.in/the-iit-that-began-in-a-prison/)
+- [Medimix and Chandrika: Two Soap Empires with Kerala Roots](https://www.thebizdom.in/medimix-and-chandrika-two-soap-empires-with-kerala-roots/)
+- [Double Horse: From the Rice Bazaars of Thrissur](https://www.thebizdom.in/double-horse-from-the-rice-bazaars-of-thrissur/)

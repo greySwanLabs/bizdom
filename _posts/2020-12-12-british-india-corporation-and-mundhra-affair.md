@@ -58,3 +58,9 @@ T.T.K. had to resign. HM became the forerunner of other financial scamsters of m
 British India Corporation survives as government prefers to source uniforms from the PSU. They manufactured textiles for both civilian and armed forces and was nationalized by the Government in 1981. Its two woollen mills in Kanpur and Punjab, known for the Lal Imli & Dhariwal brands, and brand Lal Emili was a favourite brand among the police folks in North India. 
 ![](https://pbs.twimg.com/media/EpDSmWaUcAEdusv?format=jpg&name=small)
 BIC used to control many sugars firm. When they decided to control only on textile they sold many of these. One of the units was sold to Saraogi family. Late Meenakshi Saraogi turned this into an amazing company: Balrampur Chini.
+
+## Further reading
+
+- [Shekhawati region: Hub of Army & Traders](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/)
+- [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)
+- [The origins of double-entry bookkeeping](https://www.thebizdom.in/the-origins-of-double-entry-bookkeeping/)

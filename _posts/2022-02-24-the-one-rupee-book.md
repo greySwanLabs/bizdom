@@ -26,3 +26,9 @@ He subsequently introduced the *Gharelu Library Yojana* (Home Library Scheme), d
 Amongst Malhotra's most commercially successful authors was Gulshan Nanda, whose novel *Jheel Ke Us Paar* (1972) had an initial print run of five lakh copies.
 
 Incidentally, in June 2018, Penguin Random House India acquired Hind Pocket Books, sixty years after Malhotra had set up his publishing house.
+
+## Further reading
+
+- [Kent: From Oil Meters to Water Purifiers](https://www.thebizdom.in/kent-from-oil-meters-to-water-purifiers/)
+- [The Colonel in fiction](https://www.thebizdom.in/the-colonel-in-fiction/)
+- [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)

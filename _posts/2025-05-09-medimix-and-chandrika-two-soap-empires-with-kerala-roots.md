@@ -68,3 +68,9 @@ Chandrika, meanwhile, became the subject of a commercial contest between Marico 
 In June 2004, Wipro acquired the Chandrika trademark and brand rights for ₹23.8 crore, bringing it alongside Santoor in its consumer-care portfolio.
 
 In 2007, the Medimix business was divided between two branches of the founder's family. His son, Pradeep Cholayil, took responsibility for northern and international markets, while his son-in-law, A.V. Anoop, developed the southern business under the AVA Group. Both continue to market the familiar green soap.
+
+## Further reading
+
+- [The rise of BPL](https://www.thebizdom.in/the-rise-of-bpl/)
+- [Double Horse: From the Rice Bazaars of Thrissur](https://www.thebizdom.in/double-horse-from-the-rice-bazaars-of-thrissur/)
+- [Woodland: How the Collapse of the Soviet Union Created an Indian Footwear Brand](https://www.thebizdom.in/woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand/)

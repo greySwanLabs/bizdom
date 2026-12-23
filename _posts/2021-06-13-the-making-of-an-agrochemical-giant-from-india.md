@@ -61,3 +61,9 @@ Interestingly around the same time, the other side of the Shroff decided to sell
 ### Now
 ![](https://pbs.twimg.com/media/EqJcfjVUcAEmAfK?format=jpg&name=small)
 Recently UPL OpenAg (Open Agriculture - Open Access To Agriculture Network Around The Globe) is going through a lot of corporate governance issues. But that's how Jai Shroff (aggressive in their acts) has been operating UPL in recent past.
+
+## Further reading
+
+- [Faqir Chand Kohli and his role in India’s IT revolution](https://www.thebizdom.in/faqir-chand-kohli-and-his-role-in-indias-it-revolution/)
+- [Mr. Parry of Parry's Cornerwale](https://www.thebizdom.in/mr-parry-of-parrys-cornerwale/)
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)

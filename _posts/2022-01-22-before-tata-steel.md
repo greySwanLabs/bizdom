@@ -80,3 +80,9 @@ The Kulti works merged with IISCO in 1936. Three years later, steel production c
 Over a century after Heath's first experiments, two distinct industrial lineages had emerged in eastern India around Jamshedpur and Burnpur.
 
 In 2006, IISCO was merged with the Steel Authority of India. The Kulti works, whose origins went back to 1870, had outlived several governments, managing agencies and generations of metallurgical technology.
+
+## Further reading
+
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)
+- [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)
+- [Wheeler and Higginbotham's: The Booksellers of Indian Railways](https://www.thebizdom.in/wheeler-higginbotham-railway-booksellers/)

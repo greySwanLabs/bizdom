@@ -127,3 +127,9 @@ In 1987, six of the tea companies associated with Andrew Yule, including Banarha
 - [Companies Act, 1956, original text](https://cdn.nestjs.wipolex.wji.prd.web1.wipo.int/wipolex/en/legislation/details/14908), especially sections 326, 348 and 354; [Companies (Amendment) Act, 1969](https://upload.wikimedia.org/wikipedia/commons/6/61/Acts_of_the_Parliament_of_India_1969.pdf#page=101), section 4.
 - Nasir Tyabji, [*Forging Capitalism in Nehru's India*, chapter 7: Denouement — The Final Abolition of Managing Agencies](https://doi.org/10.1093/acprof:oso/9780199457595.003.0007), Oxford University Press, 2015.
 - [Tata Industries — corporate history](https://www.tata.com/business/tata-industries); [Andrew Yule — group history](https://andrewyule.com/about_group.php) and [company profile](https://www.andrewyule.com/profile.php).
+
+## Further reading
+
+- [Indian Life Insurance Sector](https://www.thebizdom.in/indian-life-insurance-sector/)
+- [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)

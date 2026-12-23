@@ -101,3 +101,9 @@ By July 2009, the partners had announced an initial financing arrangement of $82
 Disney was to handle the worldwide marketing and distribution of DreamWorks' films, with Reliance retaining the distribution rights for India.
 
 **Recommended reading:** *From Bombay to Bollywood: The Making of a Global Media Industry* by Aswin Punathambekar (2013) and *Bombay Hustle: Making Movies in a Colonial City* by Debashree Mukherjee (2020).
+
+## Further reading
+
+- [Who Financed India's Early Cinema?](https://www.thebizdom.in/who-financed-indias-early-cinema/)
+- [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)
+- [The lyricist who hit the jackpot](https://www.thebizdom.in/the-lyricist-who-hit-the-jackpot/)

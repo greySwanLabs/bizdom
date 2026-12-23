@@ -26,3 +26,9 @@ In 1992, the company roped in Sunny Deol, then among Bollywood's popular action 
 The company began exporting its products in 1993 and organised a conference for its hosiery dealers the following year. Biswanath Hosiery Mills was subsequently reorganised under Lux Industries in 1995.
 
 Interestingly, while Lux went on to associate itself with several Bollywood stars, including Salman Khan and Shah Rukh Khan, its most enduring contribution to Indian advertising remains a casual remark made by a filmmaker.
+
+## Further reading
+
+- [The Mini story](https://www.thebizdom.in/the-mini-story/)
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+- [The Business of Singing Happy Birthday](https://www.thebizdom.in/the-business-of-singing-happy-birthday/)

@@ -103,3 +103,9 @@ In December 2025, Syrma commenced construction of a printed circuit board manufa
 The proposed investment of around Rs 1,600 crore includes facilities for manufacturing multilayer circuit boards and copper-clad laminates, the material on which electronic circuits are fabricated.
 
 Almost five decades after Manny Tandon improvised a coil-winding machine using parts of a domestic sewing machine, the family's electronics business is investing in manufacturing the circuit boards on which those magnetic components are mounted.
+
+## Further reading
+
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
+- [Bit and Byte](https://www.thebizdom.in/bit-and-byte/)
+- [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)

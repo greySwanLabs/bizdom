@@ -72,3 +72,9 @@ It was the first passenger car plant in Asia, outside Japan. Only the Volkswagen
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1623168542/raghu_1_gz2qnj.jpg)
 The brand also feature on the cover of the book by the famous photographer - Raghubir Singh
 > A red Ambassador on its cover, what could be more iconic!.
+
+## Further reading
+
+- [The Japanese Origins of the Rickshaw](https://www.thebizdom.in/the-japanese-origins-of-the-rickshaw/)
+- [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)
+- [Dunlopillo: From Tyres to Mattresses](https://www.thebizdom.in/dunlopillo-from-tyres-to-mattresses/)

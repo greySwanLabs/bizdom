@@ -25,3 +25,9 @@ Aelius Galenus, sometimes called Claudius Galenus or Galen of Pergamum. He was a
 He mixed water, beeswax and olive oil to create the first cold cream, but later versions also used a mix of almond oil, rose petal extract and beeswax.  These were the key moisturizer ingredients of the cold cream formulated by him.
 
 In France, it is still known as cérat de Galien (Galen’s Wax).
+
+## Further reading
+
+- [The making of Nirma](https://www.thebizdom.in/the-making-of-nirma/)
+- [A Radio Brand: Binaca](https://www.thebizdom.in/a-radio-brand-binaca/)
+- [The Soap War of India](https://www.thebizdom.in/the-soap-war-of-india/)

@@ -64,3 +64,9 @@ In 2019, HUL removed the familiar shade guides and contrasting faces from its pa
 On 2 July 2020, Fair & Lovely was renamed Glow & Lovely. Its men's range became Glow & Handsome.
 
 The brand name changed, but niacinamide, the vitamin investigated in Hindustan Lever's Bombay laboratory nearly five decades earlier, remained a key ingredient.
+
+## Further reading
+
+- [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)
+- [Nilkamal: How a Bombay Button Maker Built India's Plastic Chair Empire](https://www.thebizdom.in/nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire/)
+- [Vijay Sales: The 40-Square-Foot Shop](https://www.thebizdom.in/vijay-sales-the-40-square-foot-shop/)

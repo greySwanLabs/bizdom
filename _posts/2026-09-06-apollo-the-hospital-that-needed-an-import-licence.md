@@ -51,3 +51,9 @@ Reddy had originally set out to reduce the need for patients to travel abroad fo
 The company expanded from hospitals into retail pharmacy, diagnostics and insurance-related services. Its 2011 annual report counted 54 hospitals with over 8,700 beds across the group. By FY2025-26, Apollo reported 78 hospitals and 10,970 beds, including managed and specialised facilities, alongside 7,289 pharmacies and over 2,500 diagnostic centres. Its digital service Apollo 24/7, which combined online consultations with access to diagnostics and pharmacies, reported over 47 million registered users.
 
 The original hospital on Greams Road in Madras is still in operation. The site now offers advanced diagnostic and surgical equipment. It remains the first hospital of the corporate group that originally had to raise capital and secure import approvals for a single CT scanner.
+
+## Further reading
+
+- [The Dadhas of Madras](https://www.thebizdom.in/the-dadhas-of-madras/)
+- [The three entrepreneurial lives of Anji Reddy](https://www.thebizdom.in/the-three-entrepreneurial-lives-of-anji-reddy/)
+- [Karkhana Zinda Tilismath - Since 1920](https://www.thebizdom.in/karkhana-zinda-tilismath-since-1920/)

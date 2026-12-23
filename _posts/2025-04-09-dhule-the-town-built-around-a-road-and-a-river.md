@@ -97,3 +97,9 @@ This enabled farmers to share both the benefits of plentiful rainfall and the co
 The young engineer who arrived at Datarti in 1884 had been asked to restore the flow of water through an existing agricultural network.
 
 In his autobiography, Visvesvaraya acknowledged that the aqueduct he was replacing had probably been constructed before British rule.
+
+## Further reading
+
+- [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)
+- [Garden Reach: From River Steamers to Warships](https://www.thebizdom.in/garden-reach-from-river-steamers-to-warships/)
+- [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)

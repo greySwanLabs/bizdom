@@ -81,3 +81,9 @@ Desai would subsequently oversee Titan's diversification into jewellery under th
 Meanwhile, the 1977 volume that had brought Mahadevan and Desai together remained an important reference for scholars investigating the Indus civilisation. The script itself remains undeciphered.
 
 The printing assignment, however, had found the Tatas an entirely new business.
+
+## Further reading
+
+- [Flipkart: The Making of an Indian Retailer](https://www.thebizdom.in/flipkart-the-making-of-an-indian-retailer/)
+- [Chitale Bandhu: The Dairy Farmer Who Put Bakarwadi on India's Retail Shelves](https://www.thebizdom.in/chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves/)
+- [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)

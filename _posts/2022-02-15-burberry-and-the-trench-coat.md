@@ -27,3 +27,9 @@ During the First World War, British officers generally purchased their own unifo
 Burberry's association with aviation is relatively less known. In 1937, Betty Kirby-Green participated in a record-breaking return flight between England and Cape Town in an aircraft named *The Burberry*.
 
 For its 160th anniversary in 2016, Burberry commissioned Oscar-winning filmmaker Asif Kapadia to make a three-minute commercial, [The Tale of Thomas Burberry](https://www.kodak.com/en/motion/blog-post/the-tale-of-thomas-burberry/). Featuring Domhnall Gleeson as Burberry and Dominic West as Shackleton, the commercial was shot on Kodak's 35mm film and presented in the style of a Hollywood movie trailer.
+
+## Further reading
+
+- [Dungarees: The Bombay Connection](https://www.thebizdom.in/dungarees-the-bombay-connection/)
+- [Jockey: There is ONLY one](https://www.thebizdom.in/jockey-there-is-only-one/)
+- [Why Lululemon Has Three Ls](https://www.thebizdom.in/why-lululemon-has-three-ls/)

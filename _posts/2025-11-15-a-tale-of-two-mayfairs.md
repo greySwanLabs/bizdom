@@ -41,3 +41,9 @@ According to *The Lucknow Observer*, the film ran for nearly two years. Raj Kapo
 Mayfair Cinema closed in 1996. Ram Advani's bookshop survived for another twenty years, finally closing in November 2016.
 
 Today, a Lucknow Metro entrance stands in front of the old Mayfair building.
+
+## Further reading
+
+- [Nawal Kishore: The Man Who Built an Empire of Books](https://www.thebizdom.in/nawal-kishore-empire-of-books/)
+- [Ram Advani: The Bookseller of Hazratganj](https://www.thebizdom.in/ram-advani-the-bookseller-of-hazratganj/)
+- [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)

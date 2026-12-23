@@ -31,3 +31,7 @@ An exasperated Indira eventually handed the telephone to Rao. Realising the sour
 On 2 February 1978, the Election Commission recognised Congress (I) as a national party and allotted it the hand symbol.
 
 Incidentally, Congress was not the first political party in independent India to use the hand. During the first general elections, a version of the symbol had been allotted to the All India Forward Bloc (Ruikar Group).
+
+## Further reading
+
+- [Before Nivea turned blue](https://www.thebizdom.in/before-nivea-turned-blue/)

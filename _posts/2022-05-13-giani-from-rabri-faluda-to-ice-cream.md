@@ -24,3 +24,9 @@ Gurcharan Singh's eldest son, Gurbachan Singh, joined the family business in 197
 The third generation ventured into franchising, taking the business beyond Old Delhi. Gurbachan's son Taranjit Singh, who studied frozen dessert making in Italy, introduced several new products, including a rather amusing sundae called ‘Kuch Nahi’, meant for customers accompanying their families who insisted they wanted nothing to eat.
 
 Incidentally, Giani Ice Cream and Giani's Ice Cream, despite their nearly identical names and shared origins at Fatehpuri, are operated by different branches of the original family.
+
+## Further reading
+
+- [The Story of Zomato](https://www.thebizdom.in/the-story-of-zomato/)
+- [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)
+- [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)

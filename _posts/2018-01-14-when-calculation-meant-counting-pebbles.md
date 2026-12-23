@@ -29,3 +29,9 @@ By the seventeenth century, calculus had acquired a more general mathematical me
 The original Latin word *calculus* was itself a diminutive of *calx*, meaning a piece of limestone. Chalk and calcium also trace their names to this Latin root.
 
 In medicine, the word retains something closer to its original meaning. A kidney stone, for instance, is still known as a renal calculus.
+
+## Further reading
+
+- [The Origin of Propaganda](https://www.thebizdom.in/the-origin-of-propaganda/)
+- [Why Stationery and Stationary Sound Alike](https://www.thebizdom.in/why-stationery-and-stationary-sound-alike/)
+- [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)

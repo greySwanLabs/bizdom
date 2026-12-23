@@ -25,3 +25,9 @@ In 1910, an artist named Mirza Noor Ahmad designed the colourful label for the s
 Following Partition, Majeed's younger son, Hakim Mohammad Said, moved to Karachi in 1948 and established Hamdard there. In 1953, Hamdard Pakistan commenced operations in Dhaka, which subsequently became an independent entity following the creation of Bangladesh in 1971.
 
 Rooh Afza thus became a rather unusual brand, manufactured by three separate Hamdard establishments in three different countries, all tracing their origins to the same Delhi dawakhana.
+
+## Further reading
+
+- [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)
+- [Why Lululemon Has Three Ls](https://www.thebizdom.in/why-lululemon-has-three-ls/)

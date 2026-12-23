@@ -82,3 +82,9 @@ In 2023, Ipca spent over Rs 1,540 crore acquiring a controlling 52.67% stake in 
 By FY26, Ipca's consolidated revenue had reached Rs 9,646 crore. Its Zerodol family of pain-management medicines alone crossed Rs 1,500 crore in annual Indian market sales, according to IQVIA data for September 2026.
 
 As of December 2026, Ipca commanded a market capitalisation exceeding Rs 46,000 crore. Its executive chairman was still Premchand Godha, the chartered accountant who had joined its board on 31 October 1975, in the year of *Sholay*.
+
+## Further reading
+
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)
+- [Charak: The Shroff Brothers and Ayurveda](https://www.thebizdom.in/charak-the-shroff-brothers-and-ayurveda/)
+- [Before Alkem Laboratories](https://www.thebizdom.in/before-alkem-laboratories/)

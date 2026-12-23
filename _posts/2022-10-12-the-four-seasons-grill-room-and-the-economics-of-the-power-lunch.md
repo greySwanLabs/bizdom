@@ -21,3 +21,9 @@ The centre of that shift was the Four Seasons Restaurant on the ground floor of 
 In October 1979, Lee Eisenberg, then editor-in-chief of *Esquire* magazine, published a feature profiling this midday ritual at the Four Seasons and coined the phrase "power lunch". As Eisenberg observed, the room was not filled solely with chief executives, but with "head thinkers": magazine editors, book publishers, creative directors, architects, and financiers. Architect Philip Johnson kept a regular table there; figures such as writer Nora Ephron, author Tom Wolfe, and former Secretary of State Henry Kissinger became regulars. Being seated near the centre of the Grill Room signalled professional standing; being placed near the kitchen doors signalled the opposite.
 
 The format spread quickly to financial and media districts worldwide, turning high-end daytime service into a reliable revenue stream for urban restaurants that once depended mostly on dinner. The original Four Seasons Restaurant in the Seagram Building closed in 2016 after a lease dispute, and remote work later dented weekday corporate dining, but the 60-minute working lunch and the phrase Eisenberg gave it in 1979 remain part of corporate vocabulary.
+
+## Further reading
+
+- [The Great Crash and Coffee](https://www.thebizdom.in/the-great-crash-and-coffee/)
+- [The first brandy](https://www.thebizdom.in/the-first-brandy/)
+- [The origins of alcohol proof](https://www.thebizdom.in/the-origins-of-alcohol-proof/)

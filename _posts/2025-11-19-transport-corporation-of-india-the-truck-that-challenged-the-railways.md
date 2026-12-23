@@ -112,3 +112,9 @@ In 2020, to mark the birth centenary of Prabhu Dayal Agarwal, India Post produce
 The entrepreneur who began his working life as a shop assistant in Calcutta had spent his career building an alternative to India's railway-dependent freight system.
 
 Ironically, his successors now operate a business where railways themselves have become an integral part of its transportation network.
+
+## Further reading
+
+- [Shyam Steel: The Beriwalas of Howrah](https://www.thebizdom.in/shyam-steel-the-beriwalas-of-howrah/)
+- [A Frankie, a Fudge and a Military Mess: India Before McDonald's](https://www.thebizdom.in/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds/)
+- [Nawal Kishore: The Man Who Built an Empire of Books](https://www.thebizdom.in/nawal-kishore-empire-of-books/)

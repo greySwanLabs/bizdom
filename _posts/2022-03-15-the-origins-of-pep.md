@@ -24,3 +24,9 @@ In September 2000, the Swiss Federal Banking Commission released the findings of
 Incidentally, Swiss regulators had introduced special scrutiny of politically connected customers as early as 1986, following the discovery of assets belonging to Ferdinand Marcos, the former President of the Philippines.
 
 The Abacha affair gave the concept international prominence. In 2003, the Financial Action Task Force (FATF) formally incorporated requirements concerning foreign PEPs into its recommendations. In 2012, these were extended to domestic PEPs and officials of international organisations.
+
+## Further reading
+
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)
+- [The origins of double-entry bookkeeping](https://www.thebizdom.in/the-origins-of-double-entry-bookkeeping/)
+- [The Gambler Who Became France's Banker](https://www.thebizdom.in/the-gambler-who-became-frances-banker/)

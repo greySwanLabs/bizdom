@@ -31,3 +31,9 @@ Its durability and relatively low cost made the fabric particularly suitable for
 Interestingly, three familiar words associated with workwear have geographical origins. Dungaree is associated with Bombay's Dongri, denim with the French city of Nîmes (*de Nîmes*), and jeans with the Italian port city of Genoa.
 
 In 1873, Levi Strauss and Jacob Davis patented the use of metal rivets to reinforce work trousers. Their product, which eventually became famous as the Levi's 501, was originally marketed as 'waist overalls'.
+
+## Further reading
+
+- [The Making of Lakme](https://www.thebizdom.in/the-making-of-lakme/)
+- [The Making of Marico](https://www.thebizdom.in/the-making-of-marico/)
+- [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)

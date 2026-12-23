@@ -38,3 +38,9 @@ The wooden box and four keys were handed over to the Company’s chairman, John 
 Nader Shah on the Peacock Throne, whose jewels included the Koh-i-Noor diamond. 
 
 > Nader Shah looted Mughal Delhi, taking away with him the Peacock Throne, into which was embedded the legendary Koh-i-Noor diamond. He returned to Persia, leaving Muhammad Shah a powerless king with an empty treasury and the Mughal Empire bankrupt and fractured beyond repair.
+
+## Further reading
+
+- [How a Failed Siege Funded a Wonder of the World](https://www.thebizdom.in/how-a-failed-siege-funded-a-wonder-of-the-world/)
+- [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)
+- [The Origin of Humour](https://www.thebizdom.in/the-origin-of-humour/)

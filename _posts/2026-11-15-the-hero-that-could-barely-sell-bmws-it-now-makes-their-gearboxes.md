@@ -116,3 +116,9 @@ BMW, Ducati and enviolo feature among its major customers.
 So does Hero MotoCorp.
 
 Nearly four decades after the Austrian-engineered Hero Puch encountered competition from Hero Honda, the two branches of the Munjal family have found another way of doing business with each other.
+
+## Further reading
+
+- [Hero: The Munjals of Kamalia](https://www.thebizdom.in/hero-the-munjals-of-kamalia/)
+- [Mahindra & Mohammed: The Partner Who Went to Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/)
+- [Sonalika: Of Wheat and Tractors](https://www.thebizdom.in/sonalika-of-wheat-and-tractors/)

@@ -25,3 +25,9 @@ Railway construction also opened up other business opportunities. In 1894, Khora
 Another prominent contractor was Rai Bahadur Jagmal Raja Chauhan, who undertook the construction of the foundations and erection of the steel girders of Bally Bridge across the Hooghly, inaugurated in 1931.
 
 The bridge, originally named Willingdon Bridge after the British Viceroy, is now known as Vivekananda Setu. Rather unusually, the first train to cross it was named after its Indian contractor, the Jagmal Raja Express.
+
+## Further reading
+
+- [The Man who talked to machines.](https://www.thebizdom.in/how-jindals-mastered-steel/)
+- [Apeejay: From Jalandhar to Park Street](https://www.thebizdom.in/apeejay-from-jalandhar-to-park-street/)
+- [Great Eastern Shipping: The Sugar Traders Who Bought a Ship](https://www.thebizdom.in/great-eastern-shipping-the-sugar-traders-who-bought-a-ship/)

@@ -27,3 +27,9 @@ Kokum finds its way into four distinctive regional cuisines: Gujarati dal, Mahar
 The seeds have a different commercial use. They yield a fat known as kokum butter, which was traditionally used as an edible fat. Its relatively high melting point makes it useful in the confectionery industry as an alternative to cocoa butter. It is also used in soaps, lip balms and other cosmetic products.
 
 In March 2016, Sindhudurg and Ratnagiri Kokum received a Geographical Indication (GI) registration, following an application by the Sindhudurg Ratnagiri Mahakokum Sanstha.
+
+## Further reading
+
+- [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)
+- [The Map Underneath](https://www.thebizdom.in/the-map-underneath/)
+- [The Vespa Story: Bajaj, LML and the Italian Connection](https://www.thebizdom.in/the-vespa-story-bajaj-lml-and-the-italian-connection/)

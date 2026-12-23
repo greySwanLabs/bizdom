@@ -58,3 +58,9 @@ An OTA can earn a higher percentage of a leisure hotel booking than of a large b
 Yatra reports approximately 97% corporate client retention, with more than seventy of its top hundred corporate customers having stayed for over five years. Ixigo already has an extensive hotel inventory. Yatra supplies a group of buyers that would be difficult to assemble through consumer advertising alone.
 
 There is a qualification to its value. During the September 2026 quarter, Yatra's revenue fell 39% year-on-year to ₹214 crore, partly because of weakness in its MICE business. Its reported return on equity is only around 2.34%. There will be considerable work for the new owner beyond consolidating financial statements. An employee travelling to an unfamiliar town does not care which company owns the booking software; the employer will care very much if the negotiated room rate has disappeared from it.
+
+## Further reading
+
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+- [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)

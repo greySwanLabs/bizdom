@@ -25,3 +25,9 @@ It was only in the 1980s that Cinthol acquired its distinctly masculine image. A
 Over the following decades, Cinthol's brand ambassadors included Shah Rukh Khan, Arvind Swamy, John Abraham and Hrithik Roshan.
 
 In August 2018, when Imran Khan became the Prime Minister of Pakistan, an Indian soap brand acquired a rather unusual piece of advertising trivia. One of its former brand ambassadors had become the head of government of a neighbouring country.
+
+## Further reading
+
+- [The beauty soap of film stars](https://www.thebizdom.in/the-beauty-soap-of-film-stars/)
+- [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)
+- [The Making of Mysore Sandal Soap](https://www.thebizdom.in/the-making-of-mysore-sandal-soap/)

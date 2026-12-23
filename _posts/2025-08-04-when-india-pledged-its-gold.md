@@ -41,3 +41,9 @@ On 18 July, the day the final consignment went out, Singh gave the Lok Sabha an 
 The RBI repaid the gold-backed loans between September and November. SBI bought back its gold too, and the government sold that bullion to the RBI. The two deals left the Reserve Bank with 65.27 tonnes held overseas. The bars had crossed the sea because lenders insisted on having them within reach. After repayment, the RBI kept them abroad as part of its reserves, available for another transaction without organising another airlift.
 
 *Adapted and expanded from [Gold: The Golden Safe Haven](https://thegreyswan.substack.com/p/gold-the-golden-safe-haven-from-sovereign), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The Pursuit of Gold](https://www.thebizdom.in/the-pursuit-of-gold/)
+- [Operation Fish: When Britain's gold went to Canada](https://www.thebizdom.in/operation-fish/)
+- [Keynes, the Fund Manager](https://www.thebizdom.in/keynes-the-fund-manager/)

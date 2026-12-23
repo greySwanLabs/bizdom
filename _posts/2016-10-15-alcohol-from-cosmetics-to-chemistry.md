@@ -29,3 +29,9 @@ The sixteenth-century physician and alchemist Paracelsus employed the term for l
 With the development of organic chemistry, the meaning widened once again. Ethanol, the alcohol found in alcoholic beverages, became one member of a much larger family of chemical compounds. Methanol, known as wood alcohol because it was historically obtained through the destructive distillation of wood, belongs to the same family.
 
 English separately borrowed the word kohl from Arabic towards the end of the eighteenth century. Thus, the language acquired two words from the same source, one now found on cosmetics counters and the other on bottles of whisky.
+
+## Further reading
+
+- [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)
+- [Discovering X-rays](https://www.thebizdom.in/discovering-x-rays/)
+- [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)

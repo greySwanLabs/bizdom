@@ -24,3 +24,9 @@ In those days, telephone companies were trying to persuade affluent Indian house
 Another actress who appeared in these advertisements was Pramila, originally named Esther Victoria Abraham, who would go on to win the inaugural Miss India beauty pageant in 1947.
 
 Incidentally, according to a US Department of Commerce report, British India had just 1,25,400 telephone lines in March 1945. Most were operated by the government's Posts and Telegraphs Department.
+
+## Further reading
+
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)
+- [Mughal-E-Azam: The surrounding drama](https://www.thebizdom.in/mughal-e-azam-the-drama-around-it/)
+- [Before Alkem Laboratories](https://www.thebizdom.in/before-alkem-laboratories/)

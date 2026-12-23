@@ -78,3 +78,9 @@ Then they kept on improving their products, they also used a unique parameter to
 The brand overtook Hindustan Unilever’s Wheel as far back as November 2011, when Ghari claimed a market share of 17.3%, whereas Wheel was at 16.9%
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1625855611/ghari1_ad91en.jpg)
 Today the House of Ghari is probably the biggest business house of Kanpur. But then, let's wait and see how their other business perform in coming years.
+
+## Further reading
+
+- [The beauty soap of film stars](https://www.thebizdom.in/the-beauty-soap-of-film-stars/)
+- [The Making of Mysore Sandal Soap](https://www.thebizdom.in/the-making-of-mysore-sandal-soap/)
+- [From Tagore to the Cinthol man](https://www.thebizdom.in/from-tagore-to-the-cinthol-man/)

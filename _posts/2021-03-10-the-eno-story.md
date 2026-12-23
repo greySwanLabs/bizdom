@@ -30,3 +30,9 @@ By 1876, sales of his fruit salt had grown to such an extent that he opened a fa
 The location of his pharmacy in Newcastle, a busy seaport, was an advantage for him. Both sea-captains and sailors purchased his preparation as a safeguard "against sea-sickness, fever, and change of climate" for their journeys abroad. 
 
 Demands for supplies were gradually received from other retailers and wholesalers, both from surrounding counties and abroad. Demand grew to the extent that a small factory was established in Newcastle - and then the capacity of this was also exceeded.
+
+## Further reading
+
+- [Rooh Afza: A Princess, a Newspaper and a Sharbat](https://www.thebizdom.in/rooh-afza-a-princess-a-newspaper-and-a-sharbat/)
+- [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)
+- [Jockey: There is ONLY one](https://www.thebizdom.in/jockey-there-is-only-one/)

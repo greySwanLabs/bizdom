@@ -77,3 +77,9 @@ Grasim, meanwhile, acquired a controlling 51.1% stake in UltraTech. The combined
 Fifteen years later, in March 2019, L&T entered into an agreement to acquire a 20.32% stake in Mindtree from Café Coffee Day founder V.G. Siddhartha and his associated companies for approximately Rs 3,269 crore.
 
 Despite opposition from Mindtree's founding management, L&T proceeded with open-market purchases and a public offer at Rs 980 per share. By July 2019, it had acquired 60.06% of the Bengaluru-based technology company, in what was widely described as the Indian IT industry's first hostile takeover.
+
+## Further reading
+
+- [Great Eastern Shipping: The Sugar Traders Who Bought a Ship](https://www.thebizdom.in/great-eastern-shipping-the-sugar-traders-who-bought-a-ship/)
+- [The Shroffs: A Family That Shaped India's Chemical Industry](https://www.thebizdom.in/the-shroffs-a-family-that-shaped-indias-chemical-industry/)
+- [Sumati Morarjee: The Lioness of Indian Shipping](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/)

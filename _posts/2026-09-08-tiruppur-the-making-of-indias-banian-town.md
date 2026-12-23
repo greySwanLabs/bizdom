@@ -42,3 +42,9 @@ In January 2011, acting on a writ petition filed by downstream farmers in 2003, 
 Even after solving its water crisis, Tiruppur faced a labour crunch. As Tamil Nadu's wages rose well above Bangladesh's, factories began recruiting heavily from Bihar, Jharkhand, Odisha, and West Bengal; internal migrants grew to exceed 60 per cent of the workforce. Following 2012 controversies over young women living in factory-run dormitories, the Tiruppur Stakeholder Forum drafted hostel and welfare guidelines that Tamil Nadu enacted into law in 2014. Today, more than 160 of India's 350 Worldwide Responsible Accredited Production (WRAP) certified garment factories sit in Tiruppur.
 
 In 2025, global trade politics rattled the town twice in four months. In April 2025, initial United States tariff hikes on China, Vietnam, and Bangladesh briefly diverted 10 to 15 per cent of Chinese apparel orders toward Tiruppur. By August 2025, however, when Washington raised tariffs on Indian textiles from 25 per cent to 50 per cent, American buyers paused shipments. With the United States accounting for 30 to 35 per cent of Tiruppur's exports and exporter net margins sitting at just 5 to 7 per cent, the Tiruppur Exporters' Association warned that Rs 12,000 crore in business was immediately exposed. A century after its first knitting machine arrived beside the railway tracks, the banian town's fortunes still depend on two flows it does not fully control: global tariff schedules and the water level in the Noyyal.
+
+## Further reading
+
+- [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
+- [Jockey: There is ONLY one](https://www.thebizdom.in/jockey-there-is-only-one/)
+- [Dhule: The Town Built Around a Road and a River](https://www.thebizdom.in/dhule-the-town-built-around-a-road-and-a-river/)

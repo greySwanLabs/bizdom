@@ -35,3 +35,9 @@ Quinine also found an unusual distribution channel in British India. In the earl
 Each packet cost one pice, equivalent to one-sixty-fourth of a rupee. The government used its extensive postal network to distribute the medicine, with postmasters receiving a commission on sales.
 
 For a period in British India, one could purchase an antimalarial medicine at the village post office.
+
+## Further reading
+
+- [A brain tonic called Coca-Cola](https://www.thebizdom.in/a-brain-tonic-called-coca-cola/)
+- [McDowell's: Of Whisky, Cola and Pizzas](https://www.thebizdom.in/mcdowells-of-whisky-cola-and-pizzas/)
+- [Amrut: From the Army Canteen to Scotland](https://www.thebizdom.in/amrut-from-the-army-canteen-to-scotland/)

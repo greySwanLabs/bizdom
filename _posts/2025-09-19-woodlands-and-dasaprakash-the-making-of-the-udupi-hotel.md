@@ -56,3 +56,9 @@ Their growth also exposed inherited caste restrictions to public pressure. Separ
 The pattern was replicated elsewhere. In Bangalore, two former cooks from coastal Karnataka started Mavalli Tiffin Rooms (MTR) in 1924. In Bombay, Rama Nayak established Udupi Sri Krishna Boarding in Matunga in 1942.
 
 The two Madras hotel chains subsequently expanded internationally. Krishna Rao opened Woodlands Drive-In in 1962, where customers were served meals in their cars. Dasaprakash reached New Delhi in 1979, opening a restaurant inside the Ambassador Hotel.
+
+## Further reading
+
+- [McDowell's: Of Whisky, Cola and Pizzas](https://www.thebizdom.in/mcdowells-of-whisky-cola-and-pizzas/)
+- [Ratna Cafe: From Mathura to Madras](https://www.thebizdom.in/ratna-cafe-from-mathura-to-madras/)
+- [Double Horse: From the Rice Bazaars of Thrissur](https://www.thebizdom.in/double-horse-from-the-rice-bazaars-of-thrissur/)

@@ -57,3 +57,9 @@ The American Civil War had recently disrupted the international cotton trade, cr
 By April 1866, Reuters had acquired over fifty subscribers in India, most of them associated with the cotton trade.
 
 For Bombay's merchants, the value of a telegram containing a commodity quotation could considerably exceed the cost of transmitting it. A century before computer terminals appeared in dealing rooms, Reuters was already selling financial information as a commercial product.
+
+## Further reading
+
+- [Money, Metals and Gresham's Law](https://www.thebizdom.in/money-metals-and-greshams-law/)
+- [Penny Universities: The Coffeehouses of London](https://www.thebizdom.in/penny-universities-the-coffeehouses-of-london/)
+- [Indian Life Insurance Sector](https://www.thebizdom.in/indian-life-insurance-sector/)

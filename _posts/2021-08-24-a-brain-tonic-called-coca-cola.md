@@ -24,3 +24,9 @@ On 8 May 1886, Jacobs’ Pharmacy in downtown Atlanta began selling Pemberton’
 The name Coca-Cola was suggested by Frank Mason Robinson, Pemberton’s bookkeeper, who believed that the two Cs would look attractive in advertisements. Robinson also designed the distinctive lettering using Spencerian script, a style of penmanship popular in nineteenth-century America.
 
 The script continues to be used in Coca-Cola’s logo.
+
+## Further reading
+
+- [Double Seven: India's Sarkari Cola](https://www.thebizdom.in/double-seven-indias-sarkari-cola/)
+- [The Italian Origins of Bisleri](https://www.thebizdom.in/the-italian-origins-of-bisleri/)
+- [The iconic Indian dark rum](https://www.thebizdom.in/the-iconic-indian-dark-rum/)

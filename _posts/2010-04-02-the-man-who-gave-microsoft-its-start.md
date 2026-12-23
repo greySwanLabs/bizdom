@@ -31,3 +31,7 @@ Roberts sold MITS to Pertec Computer Corporation in 1977 and moved to Georgia, w
 On 1 April 2010, Roberts died at the age of 68 following a prolonged illness. In a joint statement, Gates and Allen recalled how Roberts had been willing to take a chance on two young men interested in computers at a time when few people owned one.
 
 By the time of his death, the man often referred to as the father of the personal computer had spent more years practising medicine than running a computer company.
+
+## Further reading
+
+- [The Post-it Notes story](https://www.thebizdom.in/the-post-it-notes-story/)

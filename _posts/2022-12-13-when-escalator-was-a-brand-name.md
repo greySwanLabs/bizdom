@@ -22,3 +22,9 @@ The moving stairway had several inventors. At Coney Island in 1896, visitors cou
 In 1950, the rival Haughton Elevator Company challenged the trademark. People were already using *escalator* for moving stairways made by any company. Otis's ads showed that it was using the word much the same way, alongside the ordinary noun *elevator*. The U.S. Patent Office cancelled the registration.
 
 Otis tried another name. In 1963, it registered *Escal-Aire*. The goods listed on the registration were 'moving stairways and parts thereof'.
+
+## Further reading
+
+- [From Military Twill to Everyday Trousers: How Chinos Got Their Name](https://www.thebizdom.in/from-military-twill-to-everyday-trousers-how-chinos-got-their-name/)
+- [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)
+- [Häagen-Dazs: A Name That Means Nothing](https://www.thebizdom.in/haagen-dazs-a-name-that-means-nothing/)

@@ -25,3 +25,9 @@ KFC itself has experimented with placing its founder in fictional settings. In 2
 In 2017, to coincide with Mother’s Day, KFC released *Tender Wings of Desire*, a Victorian-era romance novella featuring Harland Sanders as the romantic interest.
 
 Two years later, KFC ventured into the world of video games with *I Love You, Colonel Sanders!*, a dating simulator in which players could attempt to win the Colonel’s affection.
+
+## Further reading
+
+- [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)
+- [When the Colour Queen sold telephones](https://www.thebizdom.in/when-the-colour-queen-sold-telephones/)
+- [The lady with the torch](https://www.thebizdom.in/the-lady-with-the-torch/)

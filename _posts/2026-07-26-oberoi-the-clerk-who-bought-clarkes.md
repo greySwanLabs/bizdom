@@ -48,3 +48,9 @@ Oberoi's expansion was not confined to providing rooms. By the late 1950s, East 
 The training school was another investment in a shared resource. The group could open hotels in a new location without recruiting all of its managers from existing properties. Students learnt the economics of a hotel along with its service operations and went through practical assignments. The school, now called the Oberoi Centre of Learning and Development, became a source of managerial talent for the wider Indian hospitality industry.
 
 Awarded the Padma Bhushan in 2001, Rai Bahadur Mohan Singh Oberoi died in May 2002 at the age of 103. His son Prithvi Raj Singh (Biki) Oberoi carried the group into ultra-luxury resorts under the Vilas banner in Agra, Jaipur, and Udaipur. Today, the Oberoi Group operates through EIH Limited, and on Chaura Maidan Road in Shimla, The Oberoi Cecil, reopened in April 1997 after an extensive restoration, still welcomes guests to the same hillside where a 24-year-old clerk fled the plague in 1922 and signed on for Rs 50 a month.
+
+## Further reading
+
+- [A Frankie, a Fudge and a Military Mess: India Before McDonald's](https://www.thebizdom.in/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds/)
+- [Mahindra & Mohammed: The Partner Who Went to Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/)
+- [Cello: The Rathods of Sadri](https://www.thebizdom.in/cello-the-rathods-of-sadri/)

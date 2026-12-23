@@ -28,3 +28,9 @@ In 1979, the family also entered paper manufacturing through Bajaj Paper Mills, 
 Under the third generation of the family, represented by Aman Bajaj, the group's old comic characters found a new audience on television. On 16 October 2012, Nickelodeon began broadcasting a 3D animated adaptation of Motu Patlu, produced by filmmaker Ketan Mehta's Maya Digital Studios. The series completed 1,000 episodes in September 2020.
 
 There is also an interesting geographical connection to this business. According to the Bajaj family, the industrial locality in Delhi where they established their printing press was earlier known as Rewari Line Industrial Area. The popularity of their film magazine eventually gave the locality its present name, Mayapuri.
+
+## Further reading
+
+- [The One-Rupee Book](https://www.thebizdom.in/the-one-rupee-book/)
+- [John Murray's Red Books and the Business of Sightseeing](https://www.thebizdom.in/john-murrays-red-books-and-the-business-of-sightseeing/)
+- [The Sahu Jains of Najibabad](https://www.thebizdom.in/the-sahu-jains-of-najibabad/)

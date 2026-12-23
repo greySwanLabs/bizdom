@@ -99,3 +99,9 @@ The original Elphinstone Picture Palace subsequently operated under the names Mi
 One reminder of the man who pioneered India's cinema exhibition business still survives on the map of central Kolkata.
 
 It is called Madan Street.
+
+## Further reading
+
+- [Tom Alter: The Cricket Coach Who Came to Bombay to Become Rajesh Khanna](https://www.thebizdom.in/tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna/)
+- [How Two Trapeze Artistes Bought a Circus on Instalments](https://www.thebizdom.in/how-two-trapeze-artistes-bought-a-circus-on-instalments/)
+- [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)

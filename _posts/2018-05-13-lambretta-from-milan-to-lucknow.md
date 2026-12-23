@@ -49,3 +49,7 @@ SIL had purchased Innocenti's three-wheeler machinery in 1973 as well. Its Lambr
 The government initiated SIL's closure in 2021, and approximately 147 acres of its factory premises were transferred to Uttar Pradesh's industrial development authority in December 2022.
 
 The Italian name was auctioned separately. According to submissions recorded in a 2026 Delhi High Court judgment, August Ventures paid Rs 6.86 crore in 2022 for SIL's rights over Lambretta, Lambro and associated trademarks. The trademark claims remain contested.
+
+## Further reading
+
+- [The Spirit of Ecstasy](https://www.thebizdom.in/the-spirit-of-ecstasy/)

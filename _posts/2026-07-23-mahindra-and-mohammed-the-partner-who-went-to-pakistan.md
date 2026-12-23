@@ -52,3 +52,9 @@ The original technical agreement with Chrysler (which had acquired the Jeep bran
 The group acquired Punjab Tractors, maker of the Swaraj brand, in 2007, adding an established dealership and a tractor range with particularly strong roots in Punjab. Swaraj originated in an indigenous tractor project and was marketed independently of the Mahindra brand. The acquisition thus reunited two distinct strands of Indian agricultural engineering, one built through a foreign manufacturing collaboration and the other through domestic research.
 
 Today, Mahindra & Mahindra is the world's largest tractor manufacturer by volume and one of India's leading SUV makers, operating across automotive, farm equipment, IT services (Tech Mahindra), and financial services. Yet the company's official stock ticker and everyday shorthand remain M&M, a permanent trace of the 1945 Ludhiana steel-trading firm whose third partner left for Karachi to run Pakistan's treasury.
+
+## Further reading
+
+- [Sonalika: Of Wheat and Tractors](https://www.thebizdom.in/sonalika-of-wheat-and-tractors/)
+- [Walchand Hirachand: The Contractor Who Built Ships, Aircraft and Motor Cars](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/)
+- [The Godrej Brothers: From Locks to Ballot Boxes](https://www.thebizdom.in/the-godrej-brothers-from-locks-to-ballot-boxes/)

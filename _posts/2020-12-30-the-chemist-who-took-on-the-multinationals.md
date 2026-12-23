@@ -88,3 +88,9 @@ Gharda, who has no children, has been directing considerable resources towards e
 In 2007, an engineering college was established by the Gharda Foundation at Lavel, near Khed in Maharashtra's Ratnagiri district, not very far from the company's chemical factory at Lote.
 
 Among the courses offered at the Gharda Institute of Technology is, of course, chemical engineering. The man who once struggled to get a permanent teaching position in Bombay now has an engineering college of his own in the Konkan.
+
+## Further reading
+
+- [The three entrepreneurial lives of Anji Reddy](https://www.thebizdom.in/the-three-entrepreneurial-lives-of-anji-reddy/)
+- [Sumati Morarjee: The Lioness of Indian Shipping](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/)
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)

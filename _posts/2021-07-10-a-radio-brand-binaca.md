@@ -43,3 +43,9 @@ Binaca was then sold to Dabur in 1966 by Reckitt Benckiser. Later Cibaca was sol
 Dr. Fresh owns the brand right for the breath spray, and market it as "Binaca – A Blast That Lasts".
 
 Today, Binaca is just part of fond childhood memories.
+
+## Further reading
+
+- [From Tagore to the Cinthol man](https://www.thebizdom.in/from-tagore-to-the-cinthol-man/)
+- [The beauty soap of film stars](https://www.thebizdom.in/the-beauty-soap-of-film-stars/)
+- [The Making of Mysore Sandal Soap](https://www.thebizdom.in/the-making-of-mysore-sandal-soap/)

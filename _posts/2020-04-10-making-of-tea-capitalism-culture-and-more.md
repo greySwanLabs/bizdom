@@ -81,3 +81,9 @@ Now, British in order to enhance the cultivation of Tea, were connecting Railway
 Dwarakanath, Rabindranath’s grandfather was also involved in the trade so were almost all the Calcutta’s other large British firms, like Andrew Yule, Shaw Wallace, [Williamson-Magor](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/) and Duncan Brothers.
 
 Tea was boosting British industrialism, as an invaluable relaxant and stimulant for workers. Thus allowing the growth of industry, cities and population that had an interlocking effect on the British Empire. And, they gained enormous wealth during its years of tea trade in India.
+
+## Further reading
+
+- [Alcohol and the Business of War](https://www.thebizdom.in/alcohol-and-the-business-of-war/)
+- [Sandwich: A Gambler's Meal](https://www.thebizdom.in/sandwich-a-gamblers-meal/)
+- [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)

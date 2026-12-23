@@ -52,3 +52,9 @@ Chandamama’s difficulties were visible well before the Geodesic acquisition. T
 In March 2007, Mumbai software company Geodesic acquired a 94 per cent stake in Chandamama for Rs 10.2 crore. It hoped to develop digital products from the archive. The print magazine ceased publication in 2013, and Geodesic’s financial troubles subsequently placed its assets in the hands of a Bombay High Court official liquidator. In January 2019 the court directed the sale of Chandamama’s intellectual property. A magazine created by two film producers had passed, through a software business and a bond default, into a liquidation process.
 
 Tinkle took a different path. It became part of ACK Media in 2007 and continued producing the magazine, holiday digests and digital editions. The characters introduced decades earlier were still familiar to younger readers. For the comic publishers, extending the economic life of an illustrated story was as important as writing a new one.
+
+## Further reading
+
+- [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)
+- [PVR: The Transport Family That Built India's Multiplex Habit](https://www.thebizdom.in/pvr-the-transport-family-that-built-indias-multiplex-habit/)
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)

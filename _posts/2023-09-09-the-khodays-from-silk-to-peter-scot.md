@@ -47,3 +47,9 @@ On 27 May 2008, the Supreme Court of India ruled in favour of Khoday Distillerie
 Khoday Distilleries went public in 1986 and was renamed Khoday India Limited in 1992.
 
 Srihari Khoday, a prominent member of the family, was also involved in Kannada literature and cinema, financing several films. He is credited with helping introduce pub culture to Bangalore by opening a pub in 1986, well before the city's association with the technology industry and its subsequent emergence as India's pub capital.
+
+## Further reading
+
+- [Amrut: From the Army Canteen to Scotland](https://www.thebizdom.in/amrut-from-the-army-canteen-to-scotland/)
+- [Kokum: The Souring Agent of the Western Ghats](https://www.thebizdom.in/kokum-the-souring-agent-of-the-western-ghats/)
+- [The Desais: From Beedis to Mother's Recipe](https://www.thebizdom.in/the-desais-from-beedis-to-mothers-recipe/)

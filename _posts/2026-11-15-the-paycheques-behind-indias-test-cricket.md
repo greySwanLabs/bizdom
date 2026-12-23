@@ -61,3 +61,9 @@ On 9 February 1995, a three-judge Supreme Court bench of Justices P.B. Sawant, S
 Over the following years, private broadcasters began competing for rights to Indian cricket. Television revenue poured into the BCCI's treasury, enabling proper player central contracts, steep match fees and eventually the launch of the Indian Premier League in 2008, an entrepreneurial chapter we covered earlier in [Lalit Modi: Man of Many Season](https://www.thebizdom.in/lalit-modi-man-of-many-season/).
 
 Central contracts and franchise cricket did not render the old corporate teams irrelevant, especially for players outside the international squad. But they reversed the economics at the top of the game. The cricket board could now earn substantial money from selling the spectacle to advertisers and broadcasters, and distribute part of that income to the athletes. A few decades earlier, the athlete had needed an employer willing to pay him while he took time away from work to play.
+
+## Further reading
+
+- [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)
+- [Who funded Indian Cinema?](https://www.thebizdom.in/who-funded-indian-cinema/)

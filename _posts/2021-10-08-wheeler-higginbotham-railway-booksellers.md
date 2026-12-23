@@ -39,3 +39,9 @@ The exclusive railway selling rights enjoyed by Wheeler and Higginbotham's were 
 Incidentally, another famous publishing business owes its origins to a railway bookstall. In 1934, Allen Lane, returning from a visit to Agatha Christie, reportedly failed to find anything suitable to read at Exeter railway station. The following year, he established Penguin Books, selling paperback editions for sixpence each.
 
 *Book reference: Indian Railways: The Weaving of a National Tapestry, by Bibek Debroy, Sanjay Chadha and Vidya Krishnamurthi (Penguin, 2017).*
+
+## Further reading
+
+- [The Business of Remembering](https://www.thebizdom.in/the-business-of-remembering/)
+- [The Compounders of India](https://www.thebizdom.in/the-compounders-of-india/)
+- [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)

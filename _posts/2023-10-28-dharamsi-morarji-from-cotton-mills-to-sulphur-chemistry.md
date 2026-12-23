@@ -35,3 +35,9 @@ Much like the [Sarabhai family](https://www.thebizdom.in/calico-mills-the-making
 At its peak, DMCC manufactured around five lakh tonnes of Single Superphosphate annually across five locations. Changes in fertiliser subsidies in 1992, however, adversely affected its business, eventually prompting its withdrawal from fertiliser manufacturing and diversification into speciality chemicals.
 
 In October 2022, the company was renamed DMCC Speciality Chemicals Limited. Another branch of the family's original industrial enterprise, Morarjee Goculdas Spinning and Weaving Company, had been acquired by Piramal Chaturbhuj as early as 1935, continuing its operations under the Morarjee name.
+
+## Further reading
+
+- [The Battle for L&T: The Chhabrias, Ambanis and Birlas](https://www.thebizdom.in/the-battle-for-lt-the-chhabrias-ambanis-and-birlas/)
+- [Great Eastern Shipping: The Sugar Traders Who Bought a Ship](https://www.thebizdom.in/great-eastern-shipping-the-sugar-traders-who-bought-a-ship/)
+- [The Shroffs: A Family That Shaped India's Chemical Industry](https://www.thebizdom.in/the-shroffs-a-family-that-shaped-indias-chemical-industry/)

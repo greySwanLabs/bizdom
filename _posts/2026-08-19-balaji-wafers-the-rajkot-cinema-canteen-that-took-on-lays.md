@@ -107,3 +107,9 @@ In January 2026, the family announced a strategic investment agreement with Amer
 Incidentally, the original sandwich business never disappeared. The family's old canteen enterprise eventually evolved into **Two Slices**, a sandwich chain operating in Gujarat.
 
 The Viranis are still selling both products that occupied their little cinema refreshment counter in the 1970s.
+
+## Further reading
+
+- [Dhara and Operation Golden Flow: How NDDB Took On India's Edible Oil Cartel](https://www.thebizdom.in/dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+- [Arvind: The Ahmedabad Mill That Bet on Denim](https://www.thebizdom.in/arvind-the-ahmedabad-mill-that-bet-on-denim/)

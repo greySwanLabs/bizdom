@@ -104,3 +104,9 @@ The increasingly active market for mill shares also led to the establishment of 
 According to economic historian Tirthankar Roy, India had 58 cotton mills employing around 40,000 people in 1880. By 1914, there were 271 mills, employing approximately 2.6 lakh workers.
 
 Almost eight decades before the launch of the Swadeshi-era Arvind Mills, Davar and Ranchhodlal had persuaded Indian financiers to invest in the technology that had enabled Lancashire's textile manufacturers to compete with India's traditional weaving industry.
+
+## Further reading
+
+- [Dungarees: The Bombay Connection](https://www.thebizdom.in/dungarees-the-bombay-connection/)
+- [Walchand Hirachand: The Contractor Who Built Ships, Aircraft and Motor Cars](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/)
+- [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)

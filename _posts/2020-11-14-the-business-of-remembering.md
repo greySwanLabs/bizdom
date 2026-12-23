@@ -35,3 +35,9 @@ A survey of 351 pharmacists across twelve districts of Gujarat, conducted in 200
 While subsequent clinical studies reported improvements in certain memory functions among adults experiencing age-related memory difficulties, they did not establish that these products could improve examination results.
 
 The Gujarat survey found that the largest age group purchasing memory and vitality-enhancing medicines was 11–20 years.
+
+## Further reading
+
+- [The Compounders of India](https://www.thebizdom.in/the-compounders-of-india/)
+- [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)
+- [Maritime Trade History of Kalinga](https://www.thebizdom.in/maritime-trade-orissa/)

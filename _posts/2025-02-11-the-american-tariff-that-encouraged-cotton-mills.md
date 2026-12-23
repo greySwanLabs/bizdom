@@ -42,3 +42,9 @@ When peace reopened trade, British cloth arrived in volume and American mills fa
 Economic historians Douglas Irwin and Joseph Davis found little change in the overall growth trend of American manufacturing during the trade disruptions. Cotton mills expanded through years that were punishing for trades such as shipbuilding. What Congress did in 1816 was more specific. It extended protection for mills already in operation, and it did so by charging the same minimum duty on a ten-cent yard of cloth as on a twenty-five-cent yard.
 
 *Adapted and expanded from [Who Really Pays the Price?](https://thegreyswan.substack.com/p/the-us-tariff-game-who-really-pays), originally published in TheGreySwan.*
+
+## Further reading
+
+- [Calico Mills: The Making of the Sarabhai Empire](https://www.thebizdom.in/calico-mills-the-making-of-the-sarabhai-empire/)
+- [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)
+- [How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly](https://www.thebizdom.in/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/)

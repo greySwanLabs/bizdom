@@ -27,3 +27,9 @@ Nearly a century later, on 17 May 1792, twenty-four stockbrokers and merchants s
 The association subsequently developed into the New York Stock and Exchange Board in 1817, which was renamed the New York Stock Exchange in 1863.
 
 The name of a seventeenth-century Dutch defensive structure thus entered the vocabulary of global finance.
+
+## Further reading
+
+- [Operation Fish: When Britain's gold went to Canada](https://www.thebizdom.in/operation-fish/)
+- [BAAP (Buy-at-any-price)](https://www.thebizdom.in/baap-buy-at-any-price/)
+- [Power of Information](https://www.thebizdom.in/power-of-information/)

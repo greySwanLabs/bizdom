@@ -27,3 +27,9 @@ This created an unusual problem for Hindustan Lever. Around the time of the 1989
 This was an era when Doordarshan had a near-monopoly over television broadcasting in India, making it particularly important for consumer brands.
 
 The political life of the symbol was relatively short. In January 1993, the Election Commission temporarily froze the Chakra symbol following a split within the Janata Dal. Wheel detergent, meanwhile, would eventually overtake Nirma in the Indian detergent market.
+
+## Further reading
+
+- [Sticky beginnings](https://www.thebizdom.in/sticky-beginnings/)
+- [The Making of Lakme](https://www.thebizdom.in/the-making-of-lakme/)
+- [The Making of Marico](https://www.thebizdom.in/the-making-of-marico/)

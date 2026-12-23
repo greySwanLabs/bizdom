@@ -40,3 +40,9 @@ As the historian David Alan Grier recounts in *When Computers Were Human*, the p
 At the University of Pennsylvania, six women who had worked as human computers were chosen to program ENIAC, the Electronic Numerical Integrator and Computer, unveiled in 1946. Jean Jennings Bartik and her colleagues translated a sequence of calculations into cables and switch settings, then checked whether the machine produced the expected answers. Frankel took a different route into electronic computing. In the 1950s, he designed the LGP-30, an early computer intended for one user at a time. It weighed about 360 kilograms, which counted as small in its day.
 
 Some of the New York project's work outlived the job title in another form. Two of its former computers, Milton Abramowitz and Irene Stegun, went on to edit the US government's *Handbook of Mathematical Functions*. Abramowitz died before it was finished, and Stegun saw it through to publication in 1964. Its successor is now online. Values that once occupied a roomful of people with worksheets can be found in a browser.
+
+## Further reading
+
+- [Story of Automation](https://www.thebizdom.in/story-of-automation/)
+- [SteelMint: Desi Data Masters](https://www.thebizdom.in/steelmint-desi-data-masters/)
+- [The Motel Chain That Sold Intel Its Name](https://www.thebizdom.in/the-motel-chain-that-sold-intel-its-name/)

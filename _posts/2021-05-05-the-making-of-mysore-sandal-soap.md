@@ -26,3 +26,9 @@ In 1980, the government soap and sandalwood oil factories were brought together 
 By 2006, Mysore Sandal Soap was an Rs. 80 crore brand in an Indian soap market estimated at Rs. 4,500 crore. Much of its clientele was over 40 years of age, with a particularly strong following in Tamil Nadu.
 
 To attract younger consumers, KSDL signed a two-year endorsement contract worth Rs. 70 lakh with Mahendra Singh Dhoni in January 2006. However, the association ended prematurely on 20 December 2007, following a dispute over Dhoni's availability for advertising shoots. The matter subsequently went into arbitration.
+
+## Further reading
+
+- [Karkhana Zinda Tilismath - Since 1920](https://www.thebizdom.in/karkhana-zinda-tilismath-since-1920/)
+- [Jockey: There is ONLY one](https://www.thebizdom.in/jockey-there-is-only-one/)
+- [Before Nivea turned blue](https://www.thebizdom.in/before-nivea-turned-blue/)

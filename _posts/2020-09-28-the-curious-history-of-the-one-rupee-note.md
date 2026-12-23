@@ -27,3 +27,9 @@ Its production was discontinued in 1994 and resumed in 2015.
 In February 2020, the Ministry of Finance notified a revised design, predominantly pink and green in colour, incorporating the signature of Finance Secretary Atanu Chakraborty.
 
 The reverse features grains representing India's agricultural economy and an illustration of Sagar Samrat, the offshore oil drilling platform commissioned in 1973 and associated with the discovery of oil at Bombay High.
+
+## Further reading
+
+- [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
+- [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)
+- [Newton and the bubble](https://www.thebizdom.in/newton-and-the-bubble/)

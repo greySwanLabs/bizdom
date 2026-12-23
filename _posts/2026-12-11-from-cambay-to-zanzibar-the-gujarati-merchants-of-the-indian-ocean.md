@@ -88,3 +88,9 @@ There is another Gujarati business family whose story we have covered earlier.
 Narsidas Thakrar, originally from Porbandar, had established a trading business in Uganda. Following Idi Amin's expulsion of Asians in 1972, the family moved to Britain, where it expanded its business in a commodity considerably more familiar to Indian households.
 
 Basmati rice, marketed under the brand name [Tilda](https://www.thebizdom.in/brand-story-of-tilda/).
+
+## Further reading
+
+- [The Indian Bankers of the Silk Road](https://www.thebizdom.in/the-indian-bankers-of-the-silk-road/)
+- [The Indian Monsoon Story](https://www.thebizdom.in/the-indian-monsoon-story/)
+- [The Ice King Who Never Bought an Ice Machine](https://www.thebizdom.in/the-ice-king-who-never-bought-an-ice-machine/)

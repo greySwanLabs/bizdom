@@ -235,3 +235,9 @@ We know the clock tower today as the Rajabai Tower.
 - Claude Markovits, [*India and the World: A History of Connections, c. 1750–2000*](https://doi.org/10.1017/9781316899847), Cambridge University Press, 2021.
 - Prashant Kidambi, Manjiri Kamat and Rachel Dwyer (eds.), [*Bombay Before Mumbai: Essays in Honour of Jim Masselos*](https://academic.oup.com/book/36962), Oxford University Press, 2019.
 - Asiya Siddiqi, [*Bombay's People, 1860–98: Insolvents in the City*](https://academic.oup.com/book/26563), Oxford University Press, 2017.
+
+## Further reading
+
+- [Forbes: From Cotton Trading to Aquaguard](https://www.thebizdom.in/forbes-from-cotton-trading-to-aquaguard/)
+- [The Forgotten Silk Mills of Bombay](https://www.thebizdom.in/the-forgotten-silk-mills-of-bombay/)
+- [Jain Irrigation: From Kerosene to Mango Pulp](https://www.thebizdom.in/jain-irrigation-from-kerosene-to-mango-pulp/)

@@ -39,3 +39,9 @@ Yang remembered picking *yahoo* for its dictionary meaning, a rude or uncivilise
 Around the same time, Sabeer Bhatia and Jack Smith were building an email service people could open from any computer with a web browser. In one account, Smith and his wife were making a list of possible names ending in *mail* when she suggested **Hotmail**. Smith spotted four letters in order, **H**, **T**, **M** and **L**. They stood for *HyperText Markup Language*, the language used to structure web pages. The early spelling **HoTMaiL** made the connection visible.
 
 Hewlett-Packard had put its name on an instrument in a sound studio. Hotmail could put its name in front of someone who had never signed up. A short invitation to get a free Hotmail account went out at the bottom of users' emails. When Microsoft announced the acquisition at the end of 1997, it said the service had more than nine million members.
+
+## Further reading
+
+- [The man who bet on bandwidth](https://www.thebizdom.in/the-man-who-bet-on-bandwidth/)
+- [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)
+- [The company that IBM left behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/)

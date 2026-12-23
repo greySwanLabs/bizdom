@@ -29,3 +29,9 @@ In 1995, their successor companies were amalgamated into Gluconate Health Ltd., 
 The business survives today as a West Bengal government-owned pharmaceutical enterprise, supplying medicines and medical kits to hospitals, government institutions and Anganwadi centres.
 
 Curiously, an official government audit manual from 2020 still lists a preparation called Vinacord among Gluconate's products, although its relationship with the original Vino-Cod remains unverified.
+
+## Further reading
+
+- [Dunlopillo: From Tyres to Mattresses](https://www.thebizdom.in/dunlopillo-from-tyres-to-mattresses/)
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)

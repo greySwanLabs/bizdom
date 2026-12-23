@@ -53,3 +53,9 @@ The word *algebra* comes from the title of his book, while *algorithm* derives f
 There is a similar history behind the words *calculate* and *calculus*. The Romans used small stones as counters on their counting boards. The Latin word for such a pebble was *calculus*.
 
 The same word survives in medical terminology, where a kidney stone is called a renal calculus.
+
+## Further reading
+
+- [Panchang: The Five Limbs of a Day](https://www.thebizdom.in/panchang-the-five-limbs-of-a-day/)
+- [Alcohol: From Cosmetics to Chemistry](https://www.thebizdom.in/alcohol-from-cosmetics-to-chemistry/)
+- [Broadcasting Before the Radio](https://www.thebizdom.in/broadcasting-before-the-radio/)

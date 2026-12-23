@@ -53,3 +53,9 @@ Marico's investment banker, Ashok Wadhwa, insisted that the digits of its bid am
 Including transaction costs, the acquisition cost Rs 227 crore and took Marico's share of the branded coconut oil market above 60 per cent. Lever also agreed to stay out of the filtered coconut oil category for five years.
 
 Marico retained Nihar as a separate brand, primarily because of its established consumer base and distribution network in eastern India, particularly Bihar and Jharkhand, where Parachute had historically been relatively weak.
+
+## Further reading
+
+- [How Hindustan Lever Survived the Licence Raj](https://www.thebizdom.in/how-hindustan-lever-survived-the-licence-raj/)
+- [The Making of Marico](https://www.thebizdom.in/the-making-of-marico/)
+- [When Rin Became Its Own Competitor](https://www.thebizdom.in/when-rin-became-its-own-competitor/)

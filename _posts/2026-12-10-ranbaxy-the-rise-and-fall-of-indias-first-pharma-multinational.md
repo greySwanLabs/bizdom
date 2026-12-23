@@ -50,3 +50,9 @@ In January 2012, a US federal court entered a consent decree imposing requiremen
 Saddled with banned factories and regulatory restrictions, Daiichi Sankyo looked for an exit. On 7 April 2014, Dilip Shanghvi's Sun Pharmaceutical Industries agreed to acquire Ranbaxy in an all-share transaction valued at $3.2 billion in equity (around $4 billion including debt), offering 0.80 Sun Pharma share for each Ranbaxy share. The merger closed in March 2015, and Daiichi sold its resulting ~9 per cent stake in Sun Pharma the following month.
 
 In 2016, a Singapore International Arbitration Centre (SIAC) tribunal awarded Daiichi Sankyo roughly $525 million in damages against the former Ranbaxy promoters for concealing regulatory investigations during the 2008 sale, which led to further enforcement proceedings in India. After the 2015 merger into Sun Pharma, the Ranbaxy corporate name was retired, ending the 78-year run of the Amritsar firm that had once taught Indian pharma how to enter America.
+
+## Further reading
+
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+- [Rooh Afza: A Princess, a Newspaper and a Sharbat](https://www.thebizdom.in/rooh-afza-a-princess-a-newspaper-and-a-sharbat/)

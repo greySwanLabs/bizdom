@@ -71,3 +71,9 @@ A man who made ‘standing on the shoulder of giants’ famous was in fact, had 
 Mercury poisoning has been suspected: traces of the metal were found in his hair. It fits with his experiments in alchemy, and could explain why he became eccentric in his old age.
 
 In his study of the early bubbles of the 17th and 18th century, Charles Mackay (1841) said that ‘men … think in herds; it will be seen that they go mad in herds, while they recover their senses slowly, one by one’.
+
+## Further reading
+
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
+- [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)

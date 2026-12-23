@@ -52,3 +52,9 @@ The flashiest domestic entrant of that decade was Rotomac, founded in 1992 in Ka
 Nearly every phase of India's pen industry has been overtaken by the next. Camlin is Japanese-owned, Reynolds fought bitter trademark battles and ceded shelf space to newer domestic makers, Rotomac collapsed into insolvency, and inexpensive ballpoints are commonplace.
 
 Yet on Fort Gate Street in Rajahmundry, Ratnam Pen Works continues to make handmade ebonite pens. Unlike a disposable writing instrument, a fountain pen can be repaired, fitted with a different nib and used for decades. Its buyer might pay far more than a pupil would spend on an entire term’s supply of ballpoints. Gandhi’s old letter, carefully kept by the family that made his pen, proved to be a remarkably durable advertisement.
+
+## Further reading
+
+- [The Comic Books That Raised a Generation](https://www.thebizdom.in/the-comic-books-that-raised-a-generation/)
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+- [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)

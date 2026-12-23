@@ -29,3 +29,9 @@ In 1925, the ornamental yellow packaging was replaced by the now familiar blue t
 In India, Nivea products were marketed for many years by J.L. Morison.
 
 On 25 July 2011, as part of its centenary celebrations, Nivea opened an exhibition at New York's Grand Central Terminal. Among the exhibits tracing the German brand's commercial history was the evolution of its most familiar product, the humble round tin of skin cream.
+
+## Further reading
+
+- [The origins of Garnier](https://www.thebizdom.in/the-origins-of-garnier/)
+- [The Mini story](https://www.thebizdom.in/the-mini-story/)
+- [The Spirit of Ecstasy](https://www.thebizdom.in/the-spirit-of-ecstasy/)

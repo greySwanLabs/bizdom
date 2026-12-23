@@ -24,3 +24,9 @@ In those days, Indian carpenters largely depended on animal-based glue, which ha
 In 1963, the company established its first modern manufacturing plant at Kondivita village in Bombay, the premises which would later house Pidilite's corporate headquarters.
 
 Over the years, helped by its memorable advertising campaigns, Fevicol entered the vocabulary of ordinary Indians. By 2012, it had even found its way into a Bollywood song, *Fevicol Se*, in the film Dabangg 2.
+
+## Further reading
+
+- [The Making of Lakme](https://www.thebizdom.in/the-making-of-lakme/)
+- [The Making of Marico](https://www.thebizdom.in/the-making-of-marico/)
+- [From Tagore to the Cinthol man](https://www.thebizdom.in/from-tagore-to-the-cinthol-man/)

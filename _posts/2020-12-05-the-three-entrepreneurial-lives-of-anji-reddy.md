@@ -90,3 +90,9 @@ Reddy continued to pursue pharmaceutical research, a subject that remained close
 The Hyderabad unit of IDPL, meanwhile, gradually lost its commercial relevance and fell into financial difficulties. Many of the businesses established by its former employees went on to become considerably larger than the parent institution.
 
 Among the less-remembered contributions of India's industrialisation programme of the 1960s was the creation of such institutions. In the case of Hyderabad, a government factory established with Soviet assistance to reduce the country's dependence on imported medicines ended up providing the technical manpower for an industry that would earn its revenues by exporting them.
+
+## Further reading
+
+- [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)
+- [Tata War Babies](https://www.thebizdom.in/tata-war-babies/)
+- [Thomas Lipton: The Man Who Invented Himself](https://www.thebizdom.in/thomas-lipton-the-man-who-invented-himself/)

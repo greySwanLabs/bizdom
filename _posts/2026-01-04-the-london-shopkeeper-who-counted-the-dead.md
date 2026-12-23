@@ -41,3 +41,9 @@ James Dodson took up the insurance problem in the 1750s. By then London's bills 
 Londoners had once opened a Bill of Mortality to decide whether it was time to leave the city. At the Equitable, a later set of the same records helped decide what two neighbours of different ages would pay for the same sum assured.
 
 *Adapted and expanded from [The Silent Revolution](https://thegreyswan.substack.com/p/the-silent-revolution), originally published in TheGreySwan.*
+
+## Further reading
+
+- [Penny Universities: The Coffeehouses of London](https://www.thebizdom.in/penny-universities-the-coffeehouses-of-london/)
+- [When India Pledged Its Gold](https://www.thebizdom.in/when-india-pledged-its-gold/)
+- [Keynes, the Fund Manager](https://www.thebizdom.in/keynes-the-fund-manager/)

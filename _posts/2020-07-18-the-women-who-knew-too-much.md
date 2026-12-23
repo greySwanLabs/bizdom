@@ -44,3 +44,9 @@ She also wanted to start a mathematics university–Ganitha Kshetra–in Hyderab
 
 ![](https://images.csmonitor.com/csm/2013/11/DEVI.jpg?alias=standard_900x600nc)
 On 4 November 2013, Google honoured Shakuntala Devi with a Doodle on what would have been her 84th birthday. And in a few weeks from now we will also witness what looks like a good biopic on her.
+
+## Further reading
+
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [How well do you know about the origins of some Indian Occupational Surnames?](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/)
+- [Lalit Modi: Man of Many Season](https://www.thebizdom.in/lalit-modi-man-of-many-season/)

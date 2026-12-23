@@ -27,3 +27,9 @@ Nor did the early machines win where pond ice could reach. Alexander Twining's c
 The machines won first where Tudor's voyage was longest. The International Ice Company began making ice in Madras in 1874. In Calcutta, the managing agency George Henderson & Co. formed the Bengal Ice Company in 1878, and Balmer Lawrie & Co. formed the Crystal Ice Company in 1882. In Bombay, after a shortage in 1877 and 1878, the ice committee resolved to end its contract with the Tudor company. The historian Devika Shankar argues that shipping mattered as much: steamers and iron hulls that took on water as ballast removed the cheap passage that made a melting cargo pay. In the United States, factory ice overtook natural ice only around 1914.
 
 Had Tudor backed the machine, it would have paid first in Calcutta, Bombay and Madras, and only in the 1870s, a decade after his death. In Calcutta, that business went to managing agencies. The stone ice house built for Tudor's cargoes was pulled down in 1882, according to later accounts of the city. Balmer Lawrie is still in business, as a government-owned company in Kolkata.
+
+## Further reading
+
+- [Surajmull Nagarmull: The Marwari Acquisition Empire](https://www.thebizdom.in/surajmull-nagarmull-the-marwari-acquisition-empire/)
+- [Forbes: From Cotton Trading to Aquaguard](https://www.thebizdom.in/forbes-from-cotton-trading-to-aquaguard/)
+- [Jain Irrigation: From Kerosene to Mango Pulp](https://www.thebizdom.in/jain-irrigation-from-kerosene-to-mango-pulp/)

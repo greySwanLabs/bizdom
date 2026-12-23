@@ -58,3 +58,9 @@ Following Framji's death on 12 February 1851, it was announced that the revenues
 A public subscription was also organised to establish an institution in his memory. The Framjee Cawasjee Institute, located opposite Metro Cinema in Mumbai, continues to house the People's Free Reading Room and Library.
 
 Interestingly, according to a July 2023 report in *Parsiana*, the institute had entered into a commercial arrangement with a Reliance company that was expected to increase its monthly rental income from Rs 3 lakh to nearly Rs 30 lakh. Part of this income would support its educational scholarship programme.
+
+## Further reading
+
+- [The Paisa Fund: Crowdfunding India's Industrialisation](https://www.thebizdom.in/the-paisa-fund-crowdfunding-indias-industrialisation/)
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)

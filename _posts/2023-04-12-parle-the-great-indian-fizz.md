@@ -28,3 +28,9 @@ In 1976 came Maaza, offering mango pulp in a bottled, non-carbonated drink. Foll
 By the time Pepsi arrived, only four of Parle's 62 bottling plants were company-owned. The rest were franchisees, some of whom began switching to Pepsi.
 
 On 12 November 1993, Parle assigned the trademarks of Thums Up, Limca, Maaza, Gold Spot, Citra and Rim Zim to Coca-Cola. The transaction, however, did not cover all overseas rights to Maaza. In 2008, almost six decades after the Gluco-Cola episode, the Chauhans and Coca-Cola were back in a trademark dispute.
+
+## Further reading
+
+- [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)
+- [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)
+- [The fairytale success of Lijjat Papad](https://www.thebizdom.in/the-fairytale-success-of-lijjat-papad/)

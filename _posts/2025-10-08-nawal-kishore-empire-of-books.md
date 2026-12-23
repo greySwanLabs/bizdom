@@ -40,3 +40,9 @@ By the time Nawal Kishore died in 1895, his publishing house had produced an est
 Back in Lucknow, part of the historic printing establishment was redeveloped in 2023 into a commercial and heritage space called Le Press.
 
 *Book reference: A Life Less Extraordinary: My Journey through Politics, Passion, and Purpose, by Lav Bhargava (Hay House India, 2024).*
+
+## Further reading
+
+- [Ram Advani: The Bookseller of Hazratganj](https://www.thebizdom.in/ram-advani-the-bookseller-of-hazratganj/)
+- [John Murray's Red Books and the Business of Sightseeing](https://www.thebizdom.in/john-murrays-red-books-and-the-business-of-sightseeing/)
+- [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)

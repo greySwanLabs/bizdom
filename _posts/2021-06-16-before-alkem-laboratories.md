@@ -27,3 +27,9 @@ Alkem initially operated as a pharmaceutical marketing company before setting up
 Over the following decades, Alkem built a particularly strong presence in the antibiotics market. In 2006, its antibiotic brand Taxim became the first anti-infective drug in India to register annual domestic sales exceeding ₹100 crore.
 
 In December 2015, forty-two years after its establishment, Alkem Laboratories made its debut on the Indian stock exchanges.
+
+## Further reading
+
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)
+- [From Tagore to the Cinthol man](https://www.thebizdom.in/from-tagore-to-the-cinthol-man/)
+- [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)

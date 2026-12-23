@@ -52,3 +52,9 @@ NIIT spun off its software-solutions arm as NIIT Technologies in 2004. Baring Pr
 Aptech went through a sharper ownership change. SSI acquired a 27.2 per cent stake in 2003 and subsequently sold shares to an investor consortium in 2005 that included Rakesh Jhunjhunwala and Radhakishan Damani. Aptech's investment in Arena Multimedia, established in 1996, proved particularly useful as demand grew for animation and visual effects. In 2010 it acquired Maya Academy of Advanced Creativity (MAAC). By then a franchisee could operate courses for animators, designers and aviation personnel as well as computer programmers.
 
 The NIIT and Aptech names survive on training centres. Some of their graduates now work at companies such as Coforge and Hexaware, software businesses that originated in the very firms that once sold India's students computer courses.
+
+## Further reading
+
+- [HCL: Six Men Who Left DCM](https://www.thebizdom.in/hcl-six-men-who-left-dcm/)
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)

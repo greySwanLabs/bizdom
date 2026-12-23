@@ -41,3 +41,9 @@ Kipling reportedly remarked:
 In 1907, at the age of 41, he became the first English-language writer to receive the Nobel Prize in Literature. He remains its youngest recipient.
 
 Naulakha was acquired by the Landmark Trust in 1992 and subsequently restored. Today, visitors can rent the house, stay among Kipling's original furnishings and even sit in the study where he wrote the adventures of Mowgli.
+
+## Further reading
+
+- [The One-Rupee Book](https://www.thebizdom.in/the-one-rupee-book/)
+- [Who Financed India's Early Cinema?](https://www.thebizdom.in/who-financed-indias-early-cinema/)
+- [Come September](https://www.thebizdom.in/come-september/)

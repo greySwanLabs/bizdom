@@ -31,3 +31,9 @@ Another word associated with the fruit, *copra*, referring to its dried kernel, 
 A 2011 genetic study of 1,322 coconut samples suggested two independent geographical origins of coconut cultivation: the islands of Southeast Asia and the southern margins of the Indian subcontinent.
 
 The Portuguese themselves introduced coconuts to Cape Verde in 1499, from where they subsequently spread along the Atlantic coast and into the Caribbean.
+
+## Further reading
+
+- [From Military Twill to Everyday Trousers: How Chinos Got Their Name](https://www.thebizdom.in/from-military-twill-to-everyday-trousers-how-chinos-got-their-name/)
+- [The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament](https://www.thebizdom.in/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament/)
+- [The Making of Sainik Schools](https://www.thebizdom.in/the-making-of-sainik-schools/)

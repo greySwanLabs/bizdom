@@ -27,3 +27,9 @@ Incidentally, Mazagon Dock in Bombay, another repair facility associated with Br
 In 1961, Garden Reach delivered INS Ajay, the first warship built indigenously for independent India's Navy. In 1975, it ventured into manufacturing prefabricated steel bridges for use in remote areas. Customers included the Border Roads Organisation and several state government departments. This diversification into engineering prompted its renaming on 31 December 1976.
 
 In 2014, GRSE delivered CGS Barracuda to Mauritius, India's first warship built for export. The company was listed on India's stock exchanges in October 2018.
+
+## Further reading
+
+- [Apeejay: From Jalandhar to Park Street](https://www.thebizdom.in/apeejay-from-jalandhar-to-park-street/)
+- [The Geologist Who Helped Build Jamshedpur](https://www.thebizdom.in/the-geologist-who-helped-build-jamshedpur/)
+- [Why Is It Called Portland Cement?](https://www.thebizdom.in/why-is-it-called-portland-cement/)

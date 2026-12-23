@@ -27,3 +27,9 @@ In those days, the word 'Scotch' was also used as a derogatory expression for st
 3M adopted Scotch as its brand name. In 1930, Drew developed transparent adhesive tape, which found widespread use during the Great Depression, when American households used it to mend things they could no longer afford to replace.
 
 In 1945, 3M even introduced the Scottish tartan pattern on its tape packaging. The company subsequently extended the name to other products, including Scotchgard (1956) and Scotch-Brite (1958).
+
+## Further reading
+
+- [Why Sneakers Are Called Sneakers](https://www.thebizdom.in/why-sneakers-are-called-sneakers/)
+- [Origin of Asian Paints](https://www.thebizdom.in/origin-of-asian-paints/)
+- [Stag: From Sialkot to Meerut](https://www.thebizdom.in/stag-from-sialkot-to-meerut/)

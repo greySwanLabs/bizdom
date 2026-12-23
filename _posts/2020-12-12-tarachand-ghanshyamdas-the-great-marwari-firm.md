@@ -33,3 +33,9 @@ Disagreements among ten partners resulted in the dissolution of the original par
 Among its partners was Janki Prasad Poddar, who had adopted his maternal grandson, Bimal Kumar. During the 1950s, Bimal Kumar and his brothers, Suresh and Vinod Neotia, continued in petroleum distribution through Radhakrishna Bimal Kumar, a Burmah Shell franchisee. They subsequently diversified into fertiliser and cement trading.
 
 In the 1980s, the Neotia brothers joined hands with Narotam Sekhsaria, their sister-in-law Bimla Poddar's brother, to establish Gujarat Ambuja Cements.
+
+## Further reading
+
+- [Thomas Lipton: The Man Who Invented Himself](https://www.thebizdom.in/thomas-lipton-the-man-who-invented-himself/)
+- [The three entrepreneurial lives of Anji Reddy](https://www.thebizdom.in/the-three-entrepreneurial-lives-of-anji-reddy/)
+- [Tata War Babies](https://www.thebizdom.in/tata-war-babies/)

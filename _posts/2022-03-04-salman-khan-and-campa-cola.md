@@ -28,3 +28,9 @@ Campa Cola had emerged as one of India's popular soft drink brands following Coc
 Incidentally, the music for the commercial was composed by Ronnie Desai and Shiv Mathur.
 
 Kailash himself uploaded the [original Campa Cola advertisement](https://www.youtube.com/watch?v=3o7GT3Jcnfs) on YouTube in August 2018.
+
+## Further reading
+
+- [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)
+- [The fairytale success of Lijjat Papad](https://www.thebizdom.in/the-fairytale-success-of-lijjat-papad/)
+- [A brain tonic called Coca-Cola](https://www.thebizdom.in/a-brain-tonic-called-coca-cola/)

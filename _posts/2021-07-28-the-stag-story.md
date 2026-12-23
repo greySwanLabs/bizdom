@@ -27,3 +27,9 @@ Two centuries ago, there were no umbrellas in India—people mostly used palm le
 Around the same time, in 1860, Ebrahim Currim started a small workshop at Bazar Gate in Mumbai’s Fort area to deal in umbrellas imported from England. Over time, he learnt the art of mending the umbrellas. As Ebrahim mended umbrellas, he also learnt to make them. He started making the black umbrellas that could be also be used as walking sticks. He named it Stag and after becoming popular in Mumbai, it slowly made its way to Madras and Calicut. 
 
 Today, they claim, no matter what umbrella you buy, you'll be buying into something that has been carefully designed to make it easy for you.
+
+## Further reading
+
+- [Origin of Asian Paints](https://www.thebizdom.in/origin-of-asian-paints/)
+- [Stag: From Sialkot to Meerut](https://www.thebizdom.in/stag-from-sialkot-to-meerut/)
+- [When the Colour Queen sold telephones](https://www.thebizdom.in/when-the-colour-queen-sold-telephones/)

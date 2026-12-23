@@ -22,3 +22,9 @@ Murray designed the books as field manuals rather than essays. Bound in distinct
 The commercial format proved easy to imitate and scale. In Germany, publisher Karl Baedeker admired Murray's books so closely that he adapted their red binding, route structure, and concise style for his own series, eventually introducing the star-rating system that became synonymous with European tourism. Murray, meanwhile, extended his catalogue far beyond Europe, covering North Africa and Asia. In 1859, the firm published its first *Handbook for India*, which later evolved into *Murray's Handbook for India, Burma and Ceylon*, serving British officials, merchants, and visitors navigating the expanding Indian railway network.
 
 By the late nineteenth century, Murray's red handbooks had helped turn leisure travel into a predictable commercial market, feeding business to listed hotels, railway operators, and local guides while creating a secondary market among collectors of early editions. Though Baedeker and later twentieth-century publishers eventually overtook the imprint, the basic architecture of the modern travel guide, built around routes, vetted lodging, local prices, and ranked sights, traces directly back to John Murray's 1836 pocket volumes.
+
+## Further reading
+
+- [Ève Curie, the Writer in a Family of Scientists](https://www.thebizdom.in/eve-curie-the-writer-in-a-family-of-scientists/)
+- [How well do you know about the origins of some Indian Occupational Surnames?](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/)
+- [Lalit Modi: Man of Many Season](https://www.thebizdom.in/lalit-modi-man-of-many-season/)

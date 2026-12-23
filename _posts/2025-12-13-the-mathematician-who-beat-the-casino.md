@@ -47,3 +47,9 @@ In 1969, Thorp and stockbroker Jay Regan started Convertible Hedge Associates, l
 By then, a calculation could be worth keeping in a briefcase. At a dinner in the mid-1970s, Fischer Black asked Thorp about pricing put options that could be exercised before expiry. Thorp had brought charts from a program he and his team had tested. As Black talked through the problem, Thorp thought about what those pages were worth to his investors if other traders had them. He put the charts back in his briefcase and listened.
 
 *Adapted and expanded from [The Master Algorithm of Money Making](https://thegreyswan.substack.com/p/the-master-algorithm-of-money-making), originally published in TheGreySwan.*
+
+## Further reading
+
+- [When Europe Distrusted Zero](https://www.thebizdom.in/when-europe-distrusted-zero/)
+- [Attention Is All You Need](https://www.thebizdom.in/attention-is-all-you-need/)
+- [Samarendra Kumar Mitra and the Making of India's First Computer](https://www.thebizdom.in/samarendra-kumar-mitra-and-the-making-of-indias-first-computer/)

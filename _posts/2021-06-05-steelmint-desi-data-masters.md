@@ -90,3 +90,9 @@ The growth of SteelMint also explain how business information is a combination o
 
 SteelMint is one such example of a Data Company coming from Raipur. 
 Profit Seeking & Making!!
+
+## Further reading
+
+- [The Motel Chain That Sold Intel Its Name](https://www.thebizdom.in/the-motel-chain-that-sold-intel-its-name/)
+- [The man who bet on bandwidth](https://www.thebizdom.in/the-man-who-bet-on-bandwidth/)
+- [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)

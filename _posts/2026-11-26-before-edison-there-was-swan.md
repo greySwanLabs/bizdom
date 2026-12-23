@@ -44,3 +44,9 @@ Patent disputes brought the British lamp businesses together in 1883 as the Edis
 Before carbonisation, that thread could be used as a fibre. Swan's wife, Hannah, crocheted some of it into a handkerchief border for London's 1885 Inventions Exhibition. The handkerchief survives in the Science Museum's collection, labelled as an early specimen of artificial silk.
 
 *Adapted and expanded from [Doing the Same Things Differently](https://thegreyswan.substack.com/p/doing-the-same-things-differently), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
+- [Rediff and Sify: India's First Dot-Com Bubble](https://www.thebizdom.in/rediff-and-sify-indias-first-dot-com-bubble/)
+- [Jio 2016: The Price War That Ended Indian Telecom's Crowd](https://www.thebizdom.in/jio-2016-the-price-war-that-ended-indian-telecoms-crowd/)

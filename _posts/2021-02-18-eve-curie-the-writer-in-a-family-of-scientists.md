@@ -23,3 +23,9 @@ Curie had already written a bestseller. A concert pianist and the younger daught
 The family's Nobel record spanned two generations. Marie and Pierre shared the 1903 Physics prize with Henri Becquerel. Marie won the Chemistry prize in 1911, and Ève's sister Irène and brother-in-law Frédéric Joliot-Curie shared the Chemistry prize in 1935.
 
 In 1965, Ève's husband, Henry Labouisse, went to Oslo to accept the Nobel Peace Prize on behalf of UNICEF, which he headed. Ève travelled with him to countries where UNICEF was working. Within the agency, she became known as the "First Lady of UNICEF".
+
+## Further reading
+
+- [How well do you know about the origins of some Indian Occupational Surnames?](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/)
+- [Mr. Parry of Parry's Cornerwale](https://www.thebizdom.in/mr-parry-of-parrys-cornerwale/)
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)

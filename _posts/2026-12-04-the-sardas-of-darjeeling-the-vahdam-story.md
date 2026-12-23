@@ -33,3 +33,9 @@ Vahdam subsequently expanded into Indian spices and wellness products, with endo
 The company recorded revenues of Rs 350 crore in FY26, with nearly 90% coming from North America, Britain and Europe.
 
 ITC is now reportedly in talks to acquire Vahdam at a valuation of around Rs 1,200 crore. The family's original business, Nathmulls, continues to sell tea on Laden La Road in Darjeeling.
+
+## Further reading
+
+- [Indian Coffee House: The Caf\u00e9 Run by Its Waiters](https://www.thebizdom.in/indian-coffee-house-the-caf-run-by-its-waiters/)
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)

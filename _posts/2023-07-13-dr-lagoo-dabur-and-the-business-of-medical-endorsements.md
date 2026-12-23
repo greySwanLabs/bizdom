@@ -31,3 +31,9 @@ Nearly three decades after the Lagoo episode, the Indian Medical Association (IM
 Following a complaint by Kerala-based ophthalmologist Dr. K.V. Babu, the Medical Council of India's ethics committee ordered a six-month suspension of the medical registrations of two IMA office-bearers in 2010. The Delhi High Court subsequently granted an interim stay on the suspension of its secretary-general.
 
 Incidentally, Dabur had acquired Odomos in 2005 through its acquisition of the Balsara group's consumer products businesses. That transaction also brought the toothpaste brands Babool, Promise and Meswak into the Dabur fold.
+
+## Further reading
+
+- [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)
+- [Butto Kristo Paul & Co.: The Counter Before the Factory](https://www.thebizdom.in/butto-kristo-paul-co-the-counter-before-the-factory/)
+- [Bengal Chemical: The Business of Swadeshi](https://www.thebizdom.in/bengal-chemical-the-business-of-swadeshi/)

@@ -29,3 +29,9 @@ Mateschitz adapted the original formulation for European tastes, introducing car
 The company's association with sports eventually extended beyond sponsorship. In November 2004, Red Bull acquired the Jaguar Formula One racing team from Ford.
 
 Interestingly, the original Thai drink continues to be sold separately under the Krating Daeng brand, retaining its distinctive glass bottle and the familiar emblem of two charging bulls.
+
+## Further reading
+
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+- [The wartime origins of Fanta](https://www.thebizdom.in/the-wartime-origins-of-fanta/)
+- [Ratna Cafe: From Mathura to Madras](https://www.thebizdom.in/ratna-cafe-from-mathura-to-madras/)

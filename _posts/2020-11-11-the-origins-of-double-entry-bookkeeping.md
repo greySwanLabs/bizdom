@@ -27,3 +27,9 @@ Unlike conventional Western accounting, the credit entries (*Jama*) appeared on 
 In September 1986, B.M. Lall Nigam, a professor at the Delhi School of Economics, published a paper in the accounting journal *Abacus*, arguing that the Indian Bahi-Khata predated Pacioli and may have reached Italy through Indian merchants. The hypothesis was challenged a year later by British accounting historian Christopher Nobes, who questioned the adequacy of the historical evidence.
 
 The precise origins of the Indian system remain uncertain. However, the tradition of opening new account books during Diwali, accompanied by the worship of Lakshmi and Ganesha, continues among several Indian trading communities.
+
+## Further reading
+
+- [The curious history of the one-rupee note](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/)
+- [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
+- [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)

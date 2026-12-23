@@ -130,3 +130,9 @@ By FY2025-26, its consolidated total income had reached Rs 38,981 crore.
 Meanwhile, the Digboi Refinery continues to process crude oil with a high wax content, producing paraffin wax alongside conventional petroleum products.
 
 Commissioned several years before Ford introduced the Model T, it remains India's oldest operating oil refinery.
+
+## Further reading
+
+- [The Agricultural Origins of Culture](https://www.thebizdom.in/the-agricultural-origins-of-culture/)
+- [The Dark Origins of Nursery Rhymes](https://www.thebizdom.in/the-dark-origins-of-nursery-rhymes/)
+- [The Indian Jungle Book Written in Vermont](https://www.thebizdom.in/the-indian-jungle-book-written-in-vermont/)

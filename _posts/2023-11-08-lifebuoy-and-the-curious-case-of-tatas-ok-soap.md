@@ -55,3 +55,9 @@ Under its *Swasthya Chetna* programme, Lifebuoy representatives visited villages
 By then, Lifebuoy and its former rivals belonged to the same company. The 1993–94 merger of TOMCO with Hindustan Lever had brought Hamam, Moti and OK into the latter's portfolio, with TOMCO shareholders receiving two Hindustan Lever shares for every fifteen shares they held.
 
 While OK gradually disappeared, Hamam and Moti survived under their erstwhile competitor's ownership.
+
+## Further reading
+
+- [Sticky beginnings](https://www.thebizdom.in/sticky-beginnings/)
+- [The Making of Lakme](https://www.thebizdom.in/the-making-of-lakme/)
+- [The Making of Marico](https://www.thebizdom.in/the-making-of-marico/)

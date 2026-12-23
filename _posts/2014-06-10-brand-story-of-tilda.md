@@ -21,3 +21,9 @@ Then, he settled in England and shifted to trading Basmati Rice, by importing fr
 By 1980s with another change of government, rice export was fully decanalised and United Riceland (URL) was established in 1982, and ‘Tilda’ was chosen as the name.
 
 Recently in the month of Jan, 2014, the Tilda was bought by US food group Hain Celestial. However, Narsi Bhai will still credited with bringing Basmati rice to the Western World.
+
+## Further reading
+
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+- [Before Nivea turned blue](https://www.thebizdom.in/before-nivea-turned-blue/)
+- [The Mini story](https://www.thebizdom.in/the-mini-story/)

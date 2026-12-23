@@ -29,3 +29,9 @@ In 1977, Onitsuka merged with two other Japanese sporting goods manufacturers, G
 ASICS revived the Onitsuka Tiger brand in 2002, catering to the growing European market for retro sneakers. The following year, Uma Thurman wore a pair of yellow Onitsuka Tiger shoes in Quentin Tarantino's *Kill Bill*.
 
 In India, the brand was initially sold through The Collective, before its first exclusive store opened at Mumbai's Palladium Mall in Lower Parel in September 2017.
+
+## Further reading
+
+- [Why Scotch Tape is called Scotch](https://www.thebizdom.in/why-scotch-tape-is-called-scotch/)
+- [Origin of Asian Paints](https://www.thebizdom.in/origin-of-asian-paints/)
+- [Stag: From Sialkot to Meerut](https://www.thebizdom.in/stag-from-sialkot-to-meerut/)

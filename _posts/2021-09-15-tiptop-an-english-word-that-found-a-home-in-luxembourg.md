@@ -29,3 +29,9 @@ Luxembourg provides an interesting setting for such linguistic exchanges. Luxemb
 In June 2018, Luxembourg introduced a collection of 120 customised emojis called *Emoxies* (the letter X being borrowed from Luxembourg's national branding) to promote its language and cultural identity.
 
 Among the expressions chosen for this digital representation of Luxembourgish culture was the centuries-old English word, *Tipptopp*.
+
+## Further reading
+
+- [The IIT That Began in a Prison](https://www.thebizdom.in/the-iit-that-began-in-a-prison/)
+- [The mystery of MCC colours](https://www.thebizdom.in/the-mystery-of-mcc-colours/)
+- [18th June in Goa](https://www.thebizdom.in/18th-june-in-goa/)

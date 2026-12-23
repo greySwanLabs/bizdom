@@ -69,3 +69,9 @@ It also diversifying into the manufacturing of organic fertilizers, bio-pesticid
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1623079732/coro1_wckuoo.png)
 Their fertilizers business is under Coromandel International. It is the India's Second largest Phosphatic fertilizer player(~constituting ~22% of the domestic capacity) and largest NPK player in India. 
 It produced ~4.5 million tons of fertilizer in FY20. It Clocked revenue of Rs. 142 billion Cr. in FY21, with ~4500 employees & ~7500 contract staff.
+
+## Further reading
+
+- [Tarachand Ghanshyamdas: The Great Marwari Firm](https://www.thebizdom.in/tarachand-ghanshyamdas-the-great-marwari-firm/)
+- [Thomas Lipton: The Man Who Invented Himself](https://www.thebizdom.in/thomas-lipton-the-man-who-invented-himself/)
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)

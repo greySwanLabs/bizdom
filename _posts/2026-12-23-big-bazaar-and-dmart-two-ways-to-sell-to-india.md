@@ -114,3 +114,9 @@ Its main operations, however, remained concentrated in brick-and-mortar stores.
 Today, a consumer can stand outside a Smart Bazaar that formerly carried the Big Bazaar name and find many of the same products, perhaps even displayed in the same building.
 
 The significant change is elsewhere in the business: the company holding the premises, financing the inventory and paying the suppliers.
+
+## Further reading
+
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)
+- [Cadbury Dairy Milk: The Chocolate That Grew Up](https://www.thebizdom.in/cadbury-dairy-milk-the-chocolate-that-grew-up/)
+- [The Fountain Pen Gandhi Asked For](https://www.thebizdom.in/the-fountain-pen-gandhi-asked-for/)

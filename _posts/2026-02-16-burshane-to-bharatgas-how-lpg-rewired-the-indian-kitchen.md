@@ -86,3 +86,9 @@ By March 2025, India's public-sector oil companies collectively served nearly 33
 Seventy years earlier, Burmah-Shell had struggled to find even 25 households willing to adopt bottled cooking gas in Solapur.
 
 Its pioneering dealership there, Navbharat Motor Agency, once required a truckload of cylinders every ten to twelve days. By 2025, it needed three truckloads every day.
+
+## Further reading
+
+- [Computer Point: The Department Store That Introduced India to Personal Computers](https://www.thebizdom.in/computer-point-the-department-store-that-introduced-india-to-personal-computers/)
+- [CESC: The London Company That Switched On Calcutta](https://www.thebizdom.in/cesc-the-london-company-that-switched-on-calcutta/)
+- [The Jungle Origins of Indian Petroleum](https://www.thebizdom.in/the-jungle-origins-of-indian-petroleum/)

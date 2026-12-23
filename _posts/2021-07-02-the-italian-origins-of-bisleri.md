@@ -31,3 +31,9 @@ It was only after selling his soft drink brands to Coca-Cola in 1993 that Chauha
 Incidentally, the original Ferro-China Bisleri brand had passed into the hands of Cinzano and subsequently Diageo. In June 2020, the Italian liquor manufacturer Gruppo Caffo 1915 acquired the brand from Diageo.
 
 Nearly a century after Felice Bisleri's death, his surname is associated with two rather different drinks: an alcoholic tonic in Italy and bottled drinking water in India.
+
+## Further reading
+
+- [Red Bull: The Thai Origins of an Austrian Brand](https://www.thebizdom.in/red-bull-the-thai-origins-of-an-austrian-brand/)
+- [The wartime origins of Fanta](https://www.thebizdom.in/the-wartime-origins-of-fanta/)
+- [The iconic Indian dark rum](https://www.thebizdom.in/the-iconic-indian-dark-rum/)

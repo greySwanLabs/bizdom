@@ -38,3 +38,9 @@ Staying independent allowed Zoho to experiment with hiring and geography in ways
 The same scepticism toward metro bottlenecks shaped Zoho's footprint. Rather than packing all 19,000-plus employees into expensive Bengaluru or Chennai glass parks, Zoho built spoke offices in smaller towns across Tamil Nadu, including Tenkasi and Renigunta. In 2019, Vembu himself moved permanently to a village near Tenkasi, riding a bicycle to his rural office and advocating "transnational localism", building global software while keeping talent rooted in villages. Just as [The company that IBM left behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/) showed how domestic engineering capability in India often grew when firms had to solve hardware and talent constraints on their own, Zoho built its own proprietary data centres and software stack instead of renting expensive third-party cloud infrastructure.
 
 By 2025, Zoho served more than 120 million users across over a million organisations worldwide, including 1.2 million central government employees in India after New Delhi selected Zoho Mail in 2023. Vembu received the Padma Shri in 2021 and joined India's National Security Advisory Board the same year. On 27 January 2025, he stepped down as chief executive to become Chief Scientist focusing on deep research and artificial intelligence, handing the CEO role to co-founder Shailesh Kumar Davey. Nearly three decades after turning down venture capital during the dot-com boom, Zoho remains 100 per cent privately owned, writing enterprise software for the world from Chennai and Tenkasi.
+
+## Further reading
+
+- [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
+- [Tiruppur: The Making of India's Banian Town](https://www.thebizdom.in/tiruppur-the-making-of-indias-banian-town/)
+- [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)

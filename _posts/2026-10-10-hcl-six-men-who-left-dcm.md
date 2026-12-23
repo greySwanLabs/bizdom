@@ -48,3 +48,9 @@ HCL Technologies was incorporated in 1991 to house the software and engineering 
 HCL had meanwhile evolved into two separate listed businesses, HCL Infosystems and HCL Technologies. The former retained much of the hardware and distribution lineage, while the latter specialised in software and technology services. As margins on domestic computers diminished, HCL Technologies developed relationships with clients whose engineering work included hardware, telecommunications networks and industrial systems.
 
 In 2018, HCL agreed to acquire several IBM software products for $1.8 billion, including Notes, Domino and the Commerce platform. The company that had found its first hardware customers around the time of IBM's departure was, forty years later, buying part of IBM's own enterprise software portfolio.
+
+## Further reading
+
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
+- [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)

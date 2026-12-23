@@ -27,3 +27,9 @@ A story traceable to the medieval scholar Sacrobosco says Augustus took a day fr
 Augustus did cut days from the calendar. Caesar's rule called for a leap day every four years. Roman priests had been adding one every three. Augustus suspended leap days until the calendar caught up. The days he cut were extra days that would otherwise have been added to February.
 
 There's another story about the Caesars and a cut. Pliny used one to explain how the family got its name, as told in [*To Decide Is to Cut Off*](https://www.thebizdom.in/to-decide-is-to-cut-off/).
+
+## Further reading
+
+- [To Decide Is to Cut Off](https://www.thebizdom.in/to-decide-is-to-cut-off/)
+- [The Story of Swag](https://www.thebizdom.in/the-story-of-swag/)
+- [The Agricultural Origins of Culture](https://www.thebizdom.in/the-agricultural-origins-of-culture/)

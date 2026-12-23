@@ -60,3 +60,9 @@ Government policies favouring dairy cooperatives subsequently restricted private
 Polson suspended its dairy operations in 1978, finally exiting dairying in 1985.
 
 Polson Limited, incorporated in 1938 and listed on the Bombay Stock Exchange, survives today. Its manufacturing operations in Maharashtra's Kolhapur district produce chemicals for the leather industry.
+
+## Further reading
+
+- [Fair & Lovely: The Science Behind a ₹2,000-Crore Brand](https://www.thebizdom.in/fair-and-lovely-the-science-behind-a-2000-crore-brand/)
+- [Bandar Chhap: India's Original Charcoal Tooth Powder](https://www.thebizdom.in/bandar-chhap-indias-original-charcoal-tooth-powder/)
+- [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)

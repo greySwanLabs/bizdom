@@ -119,3 +119,9 @@ By FY2025-26, Somany Ceramics, Hindware Home Innovation and Cera had recorded co
 In a May 2023 investor conference, Abhishek Somany, managing director of Somany Ceramics, made a rather candid observation about the difficulties of selling sanitaryware against established competitors such as Hindware.
 
 His family already knew how to manufacture sanitaryware. The difficulty was persuading customers to buy it under another brand belonging to the same family.
+
+## Further reading
+
+- [Metro Shoes: The Shoe Shop Named After a Bombay Cinema](https://www.thebizdom.in/metro-shoes-the-shoe-shop-named-after-a-bombay-cinema/)
+- [Arvind: The Ahmedabad Mill That Bet on Denim](https://www.thebizdom.in/arvind-the-ahmedabad-mill-that-bet-on-denim/)
+- [The couple behind Barbie and Hot Wheels](https://www.thebizdom.in/the-couple-behind-barbie-and-hot-wheels/)

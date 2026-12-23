@@ -74,3 +74,9 @@ Also, between 2019 and 2020, they disposed off 17 estates for around R764 crore.
 
 McLeod Russel Today the estimated total loans and advances at R2,900 crore in March 2021 is more than the net worth of the company around R1,800 crore. Thus, a great fall of an entity that used to be among the top business houses of this country. 
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1630097388/table_yzbgdw.jpg)
+
+## Further reading
+
+- [Dunlopillo: From Tyres to Mattresses](https://www.thebizdom.in/dunlopillo-from-tyres-to-mattresses/)
+- [The Making of an Agrochemical giant from india](https://www.thebizdom.in/the-making-of-an-agrochemical-giant-from-india/)
+- [Bengal Chemical: The Business of Swadeshi](https://www.thebizdom.in/bengal-chemical-the-business-of-swadeshi/)

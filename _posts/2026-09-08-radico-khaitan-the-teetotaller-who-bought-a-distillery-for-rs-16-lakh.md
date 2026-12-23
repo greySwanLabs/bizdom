@@ -123,3 +123,9 @@ By FY2025-26, Radico Khaitan's net revenue had reached Rs 6,050 crore, with eigh
 Magic Moments alone accounted for approximately Rs 1,500 crore in sales during the year. By December 2026, it had acquired an estimated 60 per cent share of India's vodka market.
 
 The distillery acquired for Rs 16 lakh continues to operate at its original location in Rampur, more than eight decades after it was established.
+
+## Further reading
+
+- [The House of Allana: Since 1865](https://www.thebizdom.in/the-house-of-allana-since-1865/)
+- [The Khodays: From Silk to Peter Scot](https://www.thebizdom.in/the-khodays-from-silk-to-peter-scot/)
+- [The Desais: From Beedis to Mother's Recipe](https://www.thebizdom.in/the-desais-from-beedis-to-mothers-recipe/)

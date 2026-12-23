@@ -31,3 +31,9 @@ Tesco took a 53% stake in dunnhumby in 2001. It paid £30 million for another 31
 Tesco's stake reached 90% by February 2010. That June it bought the last 10% for £44 million in cash, with a further £16 million payable if certain conditions were met.
 
 Dunnhumby also set up a joint venture with Kroger in the US. When the two unwound it in 2015, more than 500 employees moved to a new Kroger subsidiary, 84.51°, named for the longitude of its Cincinnati headquarters. Kroger kept a perpetual licence for dunnhumby's tools. Dunnhumby lost access to Kroger's shopping data.
+
+## Further reading
+
+- [The couple behind Barbie and Hot Wheels](https://www.thebizdom.in/the-couple-behind-barbie-and-hot-wheels/)
+- [Before Bubble Wrap Was Packaging](https://www.thebizdom.in/before-bubble-wrap-was-packaging/)
+- [C-DOT and the Yellow PCO Booth: How India Connected Before Mobile Phones](https://www.thebizdom.in/c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones/)

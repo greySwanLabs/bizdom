@@ -33,3 +33,9 @@ The food itself was hardly a revolutionary invention. Various Mediterranean and 
 India developed its own adaptations, notably the Bombay sandwich. Its origins are uncertain, though one theory connects its popularity with migrant textile workers in Bombay during the 1960s. Inexpensive sliced bread, boiled potatoes, vegetables and coriander-mint chutney made it an accessible street food.
 
 While the Earl supposedly wanted something convenient to eat without interrupting his game, Bombay's workers needed an affordable meal during their working day. Both requirements were served remarkably well by the arrangement of food between slices of bread.
+
+## Further reading
+
+- [The Business of Manufacturing Doubt](https://www.thebizdom.in/the-business-of-manufacturing-doubt/)
+- [Why Stationery and Stationary Sound Alike](https://www.thebizdom.in/why-stationery-and-stationary-sound-alike/)
+- [Swadeshi Movement](https://www.thebizdom.in/swadeshi-movement/)

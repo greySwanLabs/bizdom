@@ -103,3 +103,9 @@ LT Boosey was a national triple jump champion in British India and had appeared 
 Stuart Clark, an Australian cricketer who played for New South Wales and the Australian group. While his dad Bruce Clark was from Madras,  his mom Mary Clark was from the Kolar Gold Fields.
 
 Bezwada Wilson, who won a Magsaysay Award in 2016 for his work to eliminate manual scavenging, is a Dalit born in 1966 into a family that lived by manual scavenging. He also grew up in the Kolar Gold Fields.
+
+## Further reading
+
+- [Operation Fish: When Britain's gold went to Canada](https://www.thebizdom.in/operation-fish/)
+- [Behind the Phrase: Guns and Butter](https://www.thebizdom.in/behind-the-phrase-guns-and-butter/)
+- [The Origins of PEP](https://www.thebizdom.in/the-origins-of-pep/)

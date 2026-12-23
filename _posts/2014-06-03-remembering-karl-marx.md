@@ -49,3 +49,7 @@ He then immigrated to London and settled there in 1849, till his death. In Londo
 In 1867 the first volume of Das Kapital was published, a work which analysed the capitalist process of production. Here Marx elaborated his labour theory of value, which had been influenced by Thomas Hodgskin.
  
 Throughout the 1850s and 1860s, when not confined to bed by illness, Marx regularly spent ten hours in the library of the British museum studying and writing. He was also a fellow of the Royal Society for the Encouragement of Arts, Manufactures and Commerce.
+
+## Further reading
+
+- [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)

@@ -104,3 +104,9 @@ An interesting feature of both businesses is that their original products become
 Yet replacing a faulty concealed pipe or wire can cost considerably more than the original material.
 
 For Astral and Polycab, decades of relationships with the people responsible for installing these products have consequently become one of their most durable competitive advantages. Polycab's digital loyalty platform alone now connects more than 2.5 lakh electricians and retailers.
+
+## Further reading
+
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+- [The Sindhi Trading Routes: From Lagos to Manila](https://www.thebizdom.in/the-sindhi-trading-routes-from-lagos-to-manila/)
+- [Garware Wall Ropes: The Pune Company That Cast Its Nets Across the World](https://www.thebizdom.in/garware-wall-ropes-the-pune-company-that-cast-its-nets-across-the-world/)

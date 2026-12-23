@@ -54,3 +54,9 @@ Companies registered under the STP scheme could also benefit from simplified cus
 That shared infrastructure arrived as India's 1991 economic liberalisation eased imports of workstations and servers, ahead of the global Y2K contracting wave of the late 1990s. Motorola, Intel and many other companies subsequently established engineering operations in Bangalore. Domestic firms also moved from dispatching programmers abroad to undertaking substantial parts of projects in their Indian offices.
 
 In 2004, Texas Instruments opened a new seven-acre design facility in Bangalore. By FY2019-20, software exports reported by units registered under the STP scheme had reached approximately Rs 4.67 lakh crore. The old Sona Towers on Millers Road continued to house other technology businesses. Its place in the city's history is preserved by a story that the building's owners still tell visitors: the first satellite dish arrived on a bullock cart.
+
+## Further reading
+
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
+- [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)
+- [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)

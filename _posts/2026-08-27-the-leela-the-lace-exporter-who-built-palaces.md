@@ -40,3 +40,9 @@ Captain Nair died in May 2014 at the age of 92. Six weeks later, on 30 June 2014
 That rescue left behind a strange corporate split on Indian stock exchanges. Brookfield placed its acquired portfolio into Schloss Bangalore Limited, incorporated in March 2019 and operating as Leela Palaces Hotels & Resorts Limited. In May 2025, Schloss Bangalore launched a Rs 3,500 crore initial public offering at Rs 435 a share, listing on 2 June 2025 with a market capitalisation of Rs 14,545 crore across five owned palaces and seven managed or franchised properties, though the stock subsequently traded below its issue price.
 
 Meanwhile, the original listed company founded by Captain Nair was renamed HLV Limited in January 2020. Still controlled by the Nair family promoters with a 39 per cent stake alongside JM Financial ARC and ITC, HLV Limited owns only one asset: the original 394-room Mumbai airport hotel, operating under a brand name it no longer owns, generating Rs 203.31 crore in FY25 revenue. Even that last foothold is under legal threat. On 12 June 2025, ten days after Brookfield's Leela listed on the stock exchange, the Bombay High Court upheld the Airports Authority of India's right to evict the Mumbai hotel from its leased airport land.
+
+## Further reading
+
+- [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+- [Cello: The Rathods of Sadri](https://www.thebizdom.in/cello-the-rathods-of-sadri/)

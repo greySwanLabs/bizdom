@@ -31,3 +31,9 @@ Regional variations of the Indian almanac include the Panjika in Bengal and Odis
 In 1952, the Government of India constituted a Calendar Reform Committee under the chairmanship of physicist Meghnad Saha to study the various calendar systems in use across India. Its recommendations led to the adoption of the Indian National Calendar in 1957.
 
 The Positional Astronomy Centre in Kolkata also began publishing the *Rashtriya Panchang*, using modern astronomical calculations to prepare the traditional Indian almanac.
+
+## Further reading
+
+- [Alcohol: From Cosmetics to Chemistry](https://www.thebizdom.in/alcohol-from-cosmetics-to-chemistry/)
+- [The Bomb They Called the Gadget](https://www.thebizdom.in/the-bomb-they-called-the-gadget/)
+- [The Invention of Glass and its Hummingbird Effect.](https://www.thebizdom.in/the-invention-of-glass-and-its-hummingbird-effect/)

@@ -27,3 +27,9 @@ However, producing penicillin in commercially viable quantities remained a probl
 They also found that corn steep liquor, a by-product of the corn-milling industry, provided an inexpensive medium for growing the mould.
 
 These developments, along with industrial-scale fermentation, brought down the price of penicillin in America from $20 per dose in July 1943 to just 55 cents three years later.
+
+## Further reading
+
+- [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)
+- [Miasma: When Bad Air Was Blamed for Disease](https://www.thebizdom.in/miasma-when-bad-air-was-blamed-for-disease/)
+- [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)

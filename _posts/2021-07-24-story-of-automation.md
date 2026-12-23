@@ -60,3 +60,9 @@ Charles Babbage needs to be rediscovered for his contribution to the understandi
 This phenomenon, known as the Babbage Principle, not surprisingly was highly criticized by Karl Marx, who argued in his Das Kapital that it resulted in labour segregation and contributed to alienation.
 
 The Post is heavily influenced by book "Wonderland: How Play Made the Modern World -Steven Johnson"
+
+## Further reading
+
+- [SteelMint: Desi Data Masters](https://www.thebizdom.in/steelmint-desi-data-masters/)
+- [The Motel Chain That Sold Intel Its Name](https://www.thebizdom.in/the-motel-chain-that-sold-intel-its-name/)
+- [The man who bet on bandwidth](https://www.thebizdom.in/the-man-who-bet-on-bandwidth/)

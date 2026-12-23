@@ -57,3 +57,9 @@ Not every Sindhi firm built its flagship overseas. On 27 September 1943, four ye
 Even older was a quiet Calcutta landmark with a misleadingly British name. In 1920, the Primlani family opened Oxford Book & Stationery Co., better known as Oxford Bookstore, on Park Street in Calcutta. Despite the name on its awning, the shop had no connection to Oxford University; it was a Sindhi family bookselling enterprise that became a cultural fixture of Park Street before later passing to the Apeejay Surrendra Group.
 
 The companies did not all follow the same commercial model. Olam traded and processed commodities. Murjani knew how to introduce branded apparel to US department stores, while the Genomals secured geographically defined manufacturing and selling rights for Jockey. Blue Star developed the engineering expertise required to service imported machines. These skills had value independent of the place in which their owners were born.
+
+## Further reading
+
+- [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
+- [H.D. Vasudeva & Hawkins: Starting a Pressure Cooker Empire at Age 54 After Partition](https://www.thebizdom.in/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition/)
+- [The Hotels That Housed the Making of New Delhi](https://www.thebizdom.in/the-hotels-that-housed-the-making-of-new-delhi/)

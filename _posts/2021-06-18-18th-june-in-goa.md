@@ -64,3 +64,9 @@ After Independence, it became his dream to dismantle the Congress hold on Indian
 B.R. Ambedkar tried to build a political platform for the Dalits; Rammanohar Lohia attempted to do the same for the OBCs. Their successes were limited; however, in the 1980s and 1990s their ideas were revived and amplified by a new generation of caste-based parties Kanshi Ram (and later led by Mayawati) and so-called Socialist- Mulayam Singh Yadav's Samajwadi Party and Lalu Prasad Yadav's Rashtriya Janata Dal.
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1623953285/Goa_History2_cwphvn.jpg)
 Ram Manohar Lohia,  passed away in 1967.
+
+## Further reading
+
+- [Gama and the Rise of Yoga](https://www.thebizdom.in/gama-and-the-rise-of-yoga/)
+- [Bad luck to any man](https://www.thebizdom.in/bad-luck-to-any-man/)
+- [How a Failed Siege Funded a Wonder of the World](https://www.thebizdom.in/how-a-failed-siege-funded-a-wonder-of-the-world/)

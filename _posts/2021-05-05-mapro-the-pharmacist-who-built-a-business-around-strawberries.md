@@ -47,3 +47,9 @@ In 2008, Mapro introduced a fruit chew priced at Re 1, under the brand name **Fa
 Meanwhile, the farmers had begun organising themselves to protect the commercial identity of their produce. On 3 September 2010, Mahabaleshwar Strawberry received its Geographical Indication (GI) registration. The applicant was the Shriram Fruit Processing Co-operative Society of Bhilar, another village in the Mahabaleshwar-Panchgani belt.
 
 Bhilar has since acquired another identity. In 2017, the Maharashtra government developed it as *Pustakanche Gaav*, or the Village of Books, where visitors could read Marathi literature in local homes and other establishments. The strawberry-growing village thus found another way of participating in the region's tourism economy.
+
+## Further reading
+
+- [The fairytale success of Lijjat Papad](https://www.thebizdom.in/the-fairytale-success-of-lijjat-papad/)
+- [Double Seven: India's Sarkari Cola](https://www.thebizdom.in/double-seven-indias-sarkari-cola/)
+- [Origin of Asian Paints](https://www.thebizdom.in/origin-of-asian-paints/)

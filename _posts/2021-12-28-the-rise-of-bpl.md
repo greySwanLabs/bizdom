@@ -21,3 +21,9 @@ The turning point in BPL’s history came in 1982, when India hosted the Asian G
 By the 1990s, BPL had become one of India’s leading consumer electronics brands, with a product range that included televisions, refrigerators, washing machines and audio systems. Its other business interests extended to telecommunications equipment, batteries and electronic components.
 
 The entry of South Korean manufacturers Samsung and LG in the latter half of the 1990s, however, gradually altered the competitive landscape of the Indian consumer electronics industry.
+
+## Further reading
+
+- [Konica and the Cherry Blossom](https://www.thebizdom.in/konica-and-the-cherry-blossom/)
+- [Before Electrolux](https://www.thebizdom.in/before-electrolux/)
+- [The Stag story](https://www.thebizdom.in/the-stag-story/)

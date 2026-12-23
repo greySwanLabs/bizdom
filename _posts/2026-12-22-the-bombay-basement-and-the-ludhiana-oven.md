@@ -57,3 +57,9 @@ Two of India's most recognisable packaged biscuit brands share a similarly modes
 In Hyderabad, fellow Partition migrant Khanchand Ramnani opened Karachi Bakery in Moazzam Jahi Market in 1953, pairing his colourful tutti-frutti fruit biscuits with the city's beloved sweet-and-salty Osmania biscuits, long eaten alongside Irani chai across the old city. Like Frontier in Delhi, Karachi Bakery began as a single counter baking for neighbours before its distinctive boxes travelled home in train luggage and flight cabin bags across India.
 
 The five brands began with selling things to neighbours, wedding guests and local shopkeepers. Their later business problems were those of modern food manufacturers: reliable raw materials, standardised recipes, food-safety controls, and distribution of perishable products. Joy made ice cream from a basement below a record shop. The Khorakiwalas, already involved in retailing, found an opportunity in selling cakes through neighbourhood counters. Rajni Bector built the business that supplied a global hamburger chain. Each had started without the distribution and manufacturing machinery that later became central to its success.
+
+## Further reading
+
+- [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+- [The Dalda Tin That Went to the Movies](https://www.thebizdom.in/the-dalda-tin-that-went-to-the-movies/)

@@ -25,3 +25,9 @@ The word entered English in the early eighteenth century, initially referring to
 It was during the First World War that propaganda became a familiar expression among the general public, as governments extensively employed newspapers, posters, pamphlets and cinema to influence public opinion. Gradually, the word acquired its present, largely negative connotation.
 
 Interestingly, the original botanical usage survives in gardening, where growing new plants from cuttings is still referred to as vegetative propagation.
+
+## Further reading
+
+- [Why Stationery and Stationary Sound Alike](https://www.thebizdom.in/why-stationery-and-stationary-sound-alike/)
+- [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)

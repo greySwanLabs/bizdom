@@ -115,3 +115,9 @@ Greaves Cotton continues under the Thapar family's ownership and has entered ele
 In the old commercial district of Madras, Dare House, named after John William Dare, the business partner of Thomas Parry, survives as the headquarters of the Murugappa Group. The family occupying this building today also controls the industrial business descended from Crompton's nineteenth-century electrical engineering enterprise.
 
 The McDowell's headquarters on Moore Street and the Best & Co. building on Beach Road have both disappeared, although their founders' names survive in very different circumstances.
+
+## Further reading
+
+- [The Dadhas of Madras](https://www.thebizdom.in/the-dadhas-of-madras/)
+- [How a self-taught CA developed popular investing platforms?](https://www.thebizdom.in/how-a-self-taught-ca-developed-popular-investing-platforms/)
+- [Power of Information](https://www.thebizdom.in/power-of-information/)

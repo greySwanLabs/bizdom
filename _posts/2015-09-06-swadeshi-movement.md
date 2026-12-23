@@ -91,3 +91,9 @@ Mohanlal Dayal's family were primarily traders of silk and embroidery imported f
 The movement also inspired Abanindranath to incorporate elements of Chinese and Japanese calligraphy into his Mughal-inspired paintings of epic stories, and produced one of his most famous pieces—a depiction of Bharat Mata, or Mother India. The Swadeshi war cry thus had multiple meanings. For some it essentially signified our capacity to become a self-sufficient industrial nation; for others, like Gandhi, it was more about rejecting foreign machines and unpatriotic lifestyles and returning to traditional goods & tastes. 
 
 Let me end with an interesting point. Motilal Nehru, was among the first Indian to own an automobile in 1907. Criticized for purchasing a foreign vehicle, he wrote to his son, “Would you advise me to wait till motor cars are manufactured in India.”
+
+## Further reading
+
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
+- [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)
+- [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)

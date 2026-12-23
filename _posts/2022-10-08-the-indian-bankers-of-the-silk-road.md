@@ -29,3 +29,9 @@ In January 1723, an Indian merchant named Anbu Ram Mulin petitioned Peter the Gr
 When the German naturalist Peter Simon Pallas visited Astrakhan in the 1790s, he documented a Hindu shrine inside the Indian merchants' residential and commercial complex, known as the *Indeiskoi Dvor*. The shrine housed images of Rama, Lakshmi and Hanuman, besides three sacred stones reportedly brought from the Ganges. Marriages between Indian merchants and local Turkic women had also given rise to a distinct Indo-Tatar community in Astrakhan's Agrizhan suburb.
 
 Much like the [Chettiars of southern India](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/), these merchants had developed extensive overseas credit networks. Following the Russian conquest of Tashkent in 1865, colonial regulations progressively undermined their moneylending businesses. By the Bolshevik Revolution of 1917, this centuries-old Indian commercial diaspora had virtually disappeared from Central Asia.
+
+## Further reading
+
+- [The Indian Monsoon Story](https://www.thebizdom.in/the-indian-monsoon-story/)
+- [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
+- [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)

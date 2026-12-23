@@ -46,3 +46,9 @@ Babbage considered using a drum to direct his Analytical Engine before turning t
 In 1843, Ada Lovelace translated Luigi Menabrea's account of the engine and added notes of her own. The machine, she wrote, "weaves algebraical patterns just as the Jacquard-loom weaves flowers and leaves". She also thought it might compose music, provided the relationships between pitches and harmonies could be expressed as rules the engine could follow. The Banū Mūsā had described how to make a machine repeat a tune played by a person. Lovelace was asking what a machine might do with the rules for making one.
 
 Babbage had less patience for the mechanical music he actually heard. In his 1864 memoir he devoted a chapter to London's street noise. Organs headed his list of offending instruments. Many played from pinned barrels, turned by hand on the pavement outside. Babbage reckoned street noise had cost him a quarter of his working power.
+
+## Further reading
+
+- [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)
+- [The Japanese Origins of the Rickshaw](https://www.thebizdom.in/the-japanese-origins-of-the-rickshaw/)
+- [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)

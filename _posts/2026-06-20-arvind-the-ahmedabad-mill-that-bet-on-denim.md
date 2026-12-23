@@ -115,3 +115,9 @@ The manufacturing group now sells fabrics and materials to other companies, whil
 Both evolved from investments the Lalbhais made as Ahmedabad's conventional cotton mills struggled to remain economically viable.
 
 The old mill chimney at Naroda remains associated with Arvind. Much of the cloth manufactured there, however, was selected precisely because thousands of newer power-loom operators could not easily replicate its production process.
+
+## Further reading
+
+- [Dhara and Operation Golden Flow: How NDDB Took On India's Edible Oil Cartel](https://www.thebizdom.in/dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel/)
+- [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)
+- [Calico Mills: The Making of the Sarabhai Empire](https://www.thebizdom.in/calico-mills-the-making-of-the-sarabhai-empire/)

@@ -25,3 +25,9 @@ The Horlick Mountain was discovered by an expedition team in the 1930s.
 Another fun fact: While the exact date of its India launch is not known, some of its commercials date back to the early 1900s.  During World War I—they took it as a diet supplement for British soldiers. Soon, it was marketed as ‘the great family nourisher’. 
 
 In some international markets like Hong Kong, it is a popular beverage in restaurants and cafes. In a recent music video by Hong Kong-born rapper and K-pop singer, Jackson Wang, seated with his posse, orders two glasses of it in a restaurant.
+
+## Further reading
+
+- [Two ACTs](https://www.thebizdom.in/two-acts/)
+- [A brain tonic called Coca-Cola](https://www.thebizdom.in/a-brain-tonic-called-coca-cola/)
+- [The Italian Origins of Bisleri](https://www.thebizdom.in/the-italian-origins-of-bisleri/)

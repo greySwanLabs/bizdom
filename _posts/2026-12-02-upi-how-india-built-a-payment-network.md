@@ -49,3 +49,9 @@ PhonePe and Google Pay together accounted for a substantial majority of UPI tran
 The cost of maintaining the network also became a subject of policy debate. Banks, app providers and acquiring institutions had to finance systems that processed the payment, answer complaints and combat fraud even when the merchant was paying no transaction fee. In September 2026, NPCI published a framework for an MDR on selected merchant payments above Rs 2,000. The proposal envisaged retaining zero MDR on smaller payments, which NPCI said represented more than 95 per cent of person-to-merchant payment volume. Its intended October implementation was deferred and remained pending at the beginning of December. Under the framework, the fee was to be shared among participants in the payment system. The September 2026 FAQ also envisaged a fund to help smaller merchants in Tier 3 to Tier 6 centres and specified areas procure digital payment infrastructure.
 
 The familiar laminated QR code at a tea stall requires neither a card reader nor a full-fledged cash register. For the customer paying Rs 10 for a cutting chai, the merchant's bank account can be reached through an app from an entirely different provider.
+
+## Further reading
+
+- [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
+- [How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly](https://www.thebizdom.in/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/)
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)

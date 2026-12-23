@@ -101,3 +101,9 @@ The location itself offered a rather interesting piece of business trivia.
 The American fast-food giant had opened its first Indian outlet right next door to a Nirula's restaurant.
 
 A contemporary United Press International report described a Delhi doctor and his twelve-year-old daughter trying McDonald's on its opening day. They subsequently left the shopping complex carrying McDonald's balloons and a pizza purchased from Nirula's.
+
+## Further reading
+
+- [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
+- [Nilkamal: How a Bombay Button Maker Built India's Plastic Chair Empire](https://www.thebizdom.in/nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire/)
+- [Woodland: How the Collapse of the Soviet Union Created an Indian Footwear Brand](https://www.thebizdom.in/woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand/)

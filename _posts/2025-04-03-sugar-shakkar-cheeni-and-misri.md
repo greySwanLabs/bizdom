@@ -52,3 +52,9 @@ Misri (मिश्री), the large crystalline form of sugar commonly distrib
 In 1981, researcher S. Mahdihassan proposed an alternative theory in the *American Journal of Chinese Medicine*, tracing Sharkara to the Chinese *Sha-Che*, Misri to *Mi-Sha-Li*, and Cheeni to the porcelain-like whiteness of refined sugar. His proposed etymologies, however, differ from those accepted by most historical dictionaries.
 
 Incidentally, John T. Platts's Hindustani dictionary of 1884 records three meanings of Cheeni: something belonging to China, porcelain, and white sugar.
+
+## Further reading
+
+- [Surajmull Nagarmull: The Marwari Acquisition Empire](https://www.thebizdom.in/surajmull-nagarmull-the-marwari-acquisition-empire/)
+- [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
+- [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)

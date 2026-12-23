@@ -98,3 +98,9 @@ In January 2017, the couple, along with Infosys co-founder Kris Gopalakrishnan, 
 Twenty years have passed since the extraordinary stock market valuations of optical networking companies. This year, with offices, educational institutions and several other commercial establishments operating remotely on account of the coronavirus pandemic, the demand for telecommunications bandwidth has once again become a subject of considerable commercial interest.
 
 For Deshpande, whose businesses were once dependent on the expenditure of American telecom operators, there is now an Indian connection to that demand. Among the applications of Tejas Networks' optical equipment is BharatNet, the government's programme to extend broadband connectivity to India's gram panchayats.
+
+## Further reading
+
+- [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)
+- [The company that IBM left behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/)
+- [Days of Missed call](https://www.thebizdom.in/days-of-missed-call/)

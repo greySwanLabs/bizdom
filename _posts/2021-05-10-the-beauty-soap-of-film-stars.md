@@ -24,3 +24,9 @@ The Lever Brothers, whose company in England merged with the Dutch Margarine Uni
 The brand's typography has seen more than one complete overhaul.
 
 The brand had used male actors only twice in its advertisements – Shahrukh Khan was featured on the completion of the 75th years of Lux soap brand in 2005.
+
+## Further reading
+
+- [The Making of Mysore Sandal Soap](https://www.thebizdom.in/the-making-of-mysore-sandal-soap/)
+- [Before Nivea turned blue](https://www.thebizdom.in/before-nivea-turned-blue/)
+- [The origins of Garnier](https://www.thebizdom.in/the-origins-of-garnier/)

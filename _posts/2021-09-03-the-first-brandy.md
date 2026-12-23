@@ -28,3 +28,9 @@ Distilled alcohol was referred to as aqua vitae by 1350. Later, spirits such as 
 
 
 Different styles of spirit — derived from different sources — require different methods of aging. The longer the maturation period, the more refined and smooth the resulting spirit will be in taste and aroma.
+
+## Further reading
+
+- [The origins of alcohol proof](https://www.thebizdom.in/the-origins-of-alcohol-proof/)
+- [Making of  Tea: Capitalism, Culture, and More](https://www.thebizdom.in/making-of-tea-capitalism-culture-and-more/)
+- [Alcohol and the Business of War](https://www.thebizdom.in/alcohol-and-the-business-of-war/)

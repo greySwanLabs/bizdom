@@ -53,3 +53,9 @@ Other Karachi migrants carried recipes rather than agencies. Tarachand Chawla ha
 Not every Partition story moved in one direction. Hamdard Dawakhana had been founded in Old Delhi in 1906 by Hakim Hafiz Abdul Majeed, who formulated the rose-and-herb syrup Rooh Afza in 1907, a tale told earlier in [Rooh Afza: A Princess, a Newspaper and a Sharbat](https://www.thebizdom.in/rooh-afza-a-princess-a-newspaper-and-a-sharbat/). After Partition, his two sons divided their lives across the border. The elder son, Hakim Abdul Hameed, remained in Delhi and converted the Indian business into a waqf charitable trust in 1948. His younger brother, Hakim Mohammed Said, migrated to Karachi and founded Hamdard Laboratories Pakistan the same year, with a separate Bangladesh entity emerging later. All three continue to bottle Rooh Afza under separate legal roofs.
 
 Karachi Bakery still carries a city’s name on biscuit boxes made in India. MDH retained the identity of a Sialkot shop, while Radio Lamp Works eventually adopted the Bajaj name. Perhaps PNB had the most delicate task of all: it had to carry not only the reputation of its Lahore predecessors across the Radcliffe Line, but also the liabilities in its depositors’ ledgers.
+
+## Further reading
+
+- [The Hotels That Housed the Making of New Delhi](https://www.thebizdom.in/the-hotels-that-housed-the-making-of-new-delhi/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+- [The Sindhi Trading Routes: From Lagos to Manila](https://www.thebizdom.in/the-sindhi-trading-routes-from-lagos-to-manila/)

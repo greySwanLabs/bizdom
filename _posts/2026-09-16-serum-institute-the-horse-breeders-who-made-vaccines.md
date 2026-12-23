@@ -48,3 +48,9 @@ Even after the pandemic emergency subsided, Serum Institute expanded its pipelin
 In another international collaboration, Serum Institute partnered with the University of Oxford and its research collaborators to produce R21/Matrix-M, a vaccine against malaria. The WHO recommended the vaccine in October 2023 and prequalified it later that year. Côte d'Ivoire became the first country to introduce R21 into its routine immunisation programme in July 2024. The vaccine's production and eventual procurement reflected a manufacturing relationship between university researchers, international health organisations and a privately owned Indian company.
 
 The most striking detail about the company's history is not hidden in a corporate archive; it is printed on its letterhead. Nearly sixty years after Cyrus Poonawalla kept his retired thoroughbreds at home instead of sending them to Haffkine, Serum Institute's address still includes Soli Poonawalla Road in Hadapsar, Pune, near the family's old stud farm. An enterprise created because of the biological properties of horse serum has grown into a very different kind of manufacturing establishment.
+
+## Further reading
+
+- [Infosys: Seven Engineers and Rs 10,000](https://www.thebizdom.in/infosys-seven-engineers-and-rs-10000/)
+- [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
+- [Wipro: The Vanaspati Company That Wrote Software](https://www.thebizdom.in/wipro-the-vanaspati-company-that-wrote-software/)

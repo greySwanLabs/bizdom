@@ -28,3 +28,9 @@ To run the factory, the fund recruited Ishwar Das Varshnei, who had studied glas
 The factory doubled up as a technical training institution. Though its initial commercial performance was disappointing, by 1922, people trained at Talegaon had reportedly established a dozen other glass factories across India.
 
 Varshnei himself subsequently established U.P. Glass Works at Bahjoi, which pioneered the successful domestic manufacture of window glass in India.
+
+## Further reading
+
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)
+- [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)

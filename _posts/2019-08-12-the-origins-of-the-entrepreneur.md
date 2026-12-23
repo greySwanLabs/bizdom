@@ -25,3 +25,9 @@ In his book *Essai sur la nature du commerce en général*, published posthumous
 He illustrated this through the example of a farmer who agreed to pay a fixed rent to a landowner without knowing how much his agricultural produce would fetch in the market.
 
 The French economist Jean-Baptiste Say subsequently expanded the concept in his 1803 treatise on political economy, giving greater importance to the entrepreneur's role in organising production and combining land, labour and capital.
+
+## Further reading
+
+- [The Origin of Humour](https://www.thebizdom.in/the-origin-of-humour/)
+- [When Calculation Meant Counting Pebbles](https://www.thebizdom.in/when-calculation-meant-counting-pebbles/)
+- [The Origin of Propaganda](https://www.thebizdom.in/the-origin-of-propaganda/)

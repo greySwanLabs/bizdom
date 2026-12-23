@@ -31,3 +31,9 @@ The company's diversification reflected the changing food preparation habits of 
 The growing Malayali diaspora, particularly in the Gulf countries, provided an overseas market for these products.
 
 In 2013, the company entered the Tamil Nadu market, establishing a processing facility spread across six acres in Pollachi at an investment of ₹20 crore. The factory was designed to process 1,500 tonnes of broken wheat and pack three lakh packets of rice sevai every month, a considerable expansion from John's original rice milling enterprise in Thrissur.
+
+## Further reading
+
+- [Double Seven: India's Sarkari Cola](https://www.thebizdom.in/double-seven-indias-sarkari-cola/)
+- [Hokey Pokey: The Origins of Epigamia](https://www.thebizdom.in/hokey-pokey-the-origins-of-epigamia/)
+- [Gin, Tonic and the British Empire](https://www.thebizdom.in/gin-tonic-and-the-british-empire/)

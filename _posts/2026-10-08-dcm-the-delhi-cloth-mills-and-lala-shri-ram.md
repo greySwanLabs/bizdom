@@ -48,3 +48,9 @@ Surviving Swraj Paul, however, did not save the family from itself. Tensions amo
 ## What Became of the Mill Land
 
 Even before the split, DCM had tried in 1985 to close its loss-making Bara Hindu Rao textile mill, triggering fierce political opposition because the factory sat on prime Old Delhi real estate. Years of litigation and urban redevelopment followed. The Bara Hindu Rao mill land was eventually redeveloped into Central Square, a commercial and office complex involving Purearth Infrastructure Limited, while another separate DCM-group mill site across town, Swatantra Bharat Mills on Shivaji Marg in Moti Nagar, became the setting for large-scale residential development by DLF and GIC (DLF One Midtown). Today, SRF, DCM Shriram, Usha International, and SRCC all carry pieces of Lala Shri Ram's name, while the cotton looms of 1889 have vanished beneath concrete and glass.
+
+## Further reading
+
+- [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)
+- [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
+- [Hero: The Munjals of Kamalia](https://www.thebizdom.in/hero-the-munjals-of-kamalia/)

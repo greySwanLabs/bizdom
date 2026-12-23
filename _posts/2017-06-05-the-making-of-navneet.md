@@ -26,3 +26,9 @@ The family ventured into children's books in 1990 and school stationery in 1993.
 By 2017, Navneet had over 5,000 titles and a network of more than 225 authors, with an estimated 2.5 crore students using its products.
 
 In December 2016, the family business that had started with an examination guide acquired the Indian school curriculum business of Encyclopaedia Britannica, giving it a wider presence in the CBSE textbook market.
+
+## Further reading
+
+- [The Business of Singing Happy Birthday](https://www.thebizdom.in/the-business-of-singing-happy-birthday/)
+- [Why Sneakers Are Called Sneakers](https://www.thebizdom.in/why-sneakers-are-called-sneakers/)
+- [Brand Story of Tilda](https://www.thebizdom.in/brand-story-of-tilda/)

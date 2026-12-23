@@ -129,3 +129,7 @@ Among his posthumous appearances was *Smoke*, a crime series filmed in Goa and r
 Another of his final films, *Hamari Paltan*, released earlier that year, featured him as a retired professor mentoring a group of schoolchildren.
 
 Nearly five decades after leaving a school in Jagadhri to become Rajesh Khanna, Tom Alter had returned to playing a teacher.
+
+## Further reading
+
+- [How Two Trapeze Artistes Bought a Circus on Instalments](https://www.thebizdom.in/how-two-trapeze-artistes-bought-a-circus-on-instalments/)

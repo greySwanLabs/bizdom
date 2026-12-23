@@ -51,3 +51,9 @@ The industry was left with three large private mobile operators alongside the st
 In 2024, all three large private operators increased their tariffs after several years of competition on low-cost data. Vodafone Idea also received government support through the conversion of certain dues into equity. On 28 October 2026, Jio Platforms completed a Rs 30,188 crore initial public offering, according to Reliance Industries' quarterly results. Its reported subscriber base had exceeded 542 million by September 2026.
 
 In 1994, eight licences had been awarded for private cellular services in four metros: Modi Telstra and Usha Martin Telekom in Calcutta, BPL Mobile and Hutchison Max in Bombay, Bharti Cellular and Sterling Cellular in Delhi, and Skycell and RPG Cellular in Madras. Their services went live during the following years. Of these original operators, Bharti remains identifiable as a major nationwide operator under its own brand, Airtel. Several of the other licences and subscriber bases eventually disappeared into its rivals.
+
+## Further reading
+
+- [NIIT and Aptech: When India Went to Computer Class](https://www.thebizdom.in/niit-and-aptech-when-india-went-to-computer-class/)
+- [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)

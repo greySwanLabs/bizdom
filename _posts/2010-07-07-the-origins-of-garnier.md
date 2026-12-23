@@ -27,3 +27,9 @@ Under L'Oréal, Garnier gradually developed a portfolio of sub-brands. Fructis, 
 In 2005, Garnier introduced Nutritioniste, a skincare range marketed around the nutritional requirements of the skin.
 
 By the time Garnier completed a century of its existence, the plant-based hair lotion introduced by Alfred Garnier had grown into an international cosmetics business covering hair colouring, styling, skincare and sun protection. Its original association with natural ingredients continued to feature prominently in its packaging and advertising.
+
+## Further reading
+
+- [The wartime origins of Fanta](https://www.thebizdom.in/the-wartime-origins-of-fanta/)
+- [The Post-it Notes story](https://www.thebizdom.in/the-post-it-notes-story/)
+- [Before Michelin made tyres](https://www.thebizdom.in/before-michelin-made-tyres/)

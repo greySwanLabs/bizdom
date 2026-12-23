@@ -47,3 +47,9 @@ The first Docklands Light Railway had opened in 1987 on a **£77 million budget*
 Across the water, Number One Warehouse opened as a museum in 2003. It is one of two survivors of the original nine North Quay warehouses. On one side of the dock, the builders had worked out how many tiers of sugar barrels a floor could bear. On the other, they had to work out how many people could come up from a train at once.
 
 *Adapted and expanded from [The Price of Speed](https://thegreyswan.substack.com/p/the-price-of-speed), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The Mineral Sands of Travancore](https://www.thebizdom.in/the-mineral-sands-of-travancore/)
+- [The Forgotten Silk Mills of Bombay](https://www.thebizdom.in/the-forgotten-silk-mills-of-bombay/)
+- [The Map Underneath](https://www.thebizdom.in/the-map-underneath/)

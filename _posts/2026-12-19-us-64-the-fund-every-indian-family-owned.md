@@ -39,3 +39,9 @@ To protect two crore small investors holding a Rs 15,993 crore capital base, the
 More than two decades later, India's mutual fund industry has grown to Rs 87.22 lakh crore in quarterly average assets under management (July-September 2026) across 28.62 crore folios. UTI Mutual Fund itself survived the crisis to remain India's seventh-largest fund house at roughly Rs 4 lakh crore, while its first 1987 challenger, SBI Funds Management, completed a $1.03 billion IPO in July 2026 at a valuation near $13 billion.
 
 Yet the structure of the 2026 rankings echoes the exact force that once made US-64 unstoppable: distribution reach. The top five asset managers, led by bank-sponsored giants SBI, ICICI Prudential, HDFC, Nippon India, and Kotak Mahindra, control 55.44 per cent of industry assets. Meanwhile, Tata Mutual Fund, carrying India's most trusted corporate name, sits near Rs 2.28 lakh crore around ninth or tenth place, and high-profile new entrants Jio BlackRock Mutual Fund (Rs 22,467 crore) and Zerodha Mutual Fund (Rs 13,793 crore) are still fighting for scale. In Indian household finance, from US-64's postal-era agents to today's bank branches, who sits closest to the saver's cheque book still outweighs brand prestige alone.
+
+## Further reading
+
+- [Keynes, the Fund Manager](https://www.thebizdom.in/keynes-the-fund-manager/)
+- [Kerb Markets and Vanishing Companies: Why SEBI Keeps Fighting India's Parallel Stock Market](https://www.thebizdom.in/kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market/)
+- [The 57-Year Pendulum: Bank Nationalisation and the Return of Foreign Capital](https://www.thebizdom.in/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/)

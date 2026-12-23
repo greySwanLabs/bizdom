@@ -112,3 +112,9 @@ The *Hanuman Chalisa*, sung by Hariharan, composed by Lalit Sen and featuring Gu
 By November 2025, it had crossed five billion views, becoming the first Indian YouTube video to reach that milestone.
 
 More than a quarter-century after his death, one of India's most-watched digital music recordings continued to feature the man who had built his business selling inexpensive devotional cassettes.
+
+## Further reading
+
+- [J.F. Madan: The Parsi Theatre Impresario Who Built India's First Cinema Chain](https://www.thebizdom.in/jf-madan-the-parsi-theatre-impresario-who-built-indias-first-cinema-chain/)
+- [Tom Alter: The Cricket Coach Who Came to Bombay to Become Rajesh Khanna](https://www.thebizdom.in/tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna/)
+- [How Two Trapeze Artistes Bought a Circus on Instalments](https://www.thebizdom.in/how-two-trapeze-artistes-bought-a-circus-on-instalments/)

@@ -58,3 +58,9 @@ Their logo during that time and the pun on that.
 ### Zomato in their Present Avatar 
 ![](http://)
 By Sep, 2015. Zomato, then active in 14 cities, decided to give a fight to online food delivery players. They joined hands with Wendy’s and Domino’s, and for the first time brought these Global brands. And, the rest they say is [HISTORY](https://www.thebizdom.in/the-narrative-of-zomatos-ipo/)!
+
+## Further reading
+
+- [The colours of Technicolor](https://www.thebizdom.in/the-colours-of-technicolor/)
+- [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)
+- [SteelMint: Desi Data Masters](https://www.thebizdom.in/steelmint-desi-data-masters/)

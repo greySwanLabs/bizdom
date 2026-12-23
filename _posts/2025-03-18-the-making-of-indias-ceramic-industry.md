@@ -72,3 +72,9 @@ However, the current financial year has brought some difficulties for exporters.
 A further complication for Morbi's manufacturers is the price of natural gas. Ceramic kilns operate at extremely high temperatures, making fuel one of the major components of manufacturing costs.
 
 A century ago, Parshuram Kanpule was manufacturing clay tiles for Indian rooftops. Today, the economics of the industry he helped establish in Morbi are increasingly determined by international gas prices, freight rates and the fortunes of the American and European housing markets.
+
+## Further reading
+
+- [The Railway Contractors of Kutch](https://www.thebizdom.in/the-railway-contractors-of-kutch/)
+- [The Man who talked to machines.](https://www.thebizdom.in/how-jindals-mastered-steel/)
+- [Garden Reach: From River Steamers to Warships](https://www.thebizdom.in/garden-reach-from-river-steamers-to-warships/)

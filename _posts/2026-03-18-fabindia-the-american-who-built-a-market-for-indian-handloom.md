@@ -122,3 +122,9 @@ By March 2025, CRISIL estimated that Fabindia operated 338 stores in India, comp
 Terence Conran's firm had once accounted for the majority of its business.
 
 Today, hundreds of Fabindia outlets sell the work of Indian weavers and artisans directly to the Indian households that John Bissell's original export business had barely served.
+
+## Further reading
+
+- [A Frankie, a Fudge and a Military Mess: India Before McDonald's](https://www.thebizdom.in/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds/)
+- [Woodland: How the Collapse of the Soviet Union Created an Indian Footwear Brand](https://www.thebizdom.in/woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand/)
+- [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)

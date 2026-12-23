@@ -29,3 +29,9 @@ One suspected reason was the interference caused by the metal springs in the pre
 Garfield died on 19 September 1881.
 
 Bell continued refining the instrument and presented his research at a scientific conference in Montreal in 1882. By 1887, American surgeon John Harvey Girdner was demonstrating its application in surgical diagnosis.
+
+## Further reading
+
+- [The company that IBM left behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/)
+- [Days of Missed call](https://www.thebizdom.in/days-of-missed-call/)
+- [Einstein's Nobel Prize and the Physics of a Leaf](https://www.thebizdom.in/einsteins-nobel-prize-and-the-physics-of-a-leaf/)

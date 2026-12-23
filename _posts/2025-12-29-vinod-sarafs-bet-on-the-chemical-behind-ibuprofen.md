@@ -41,3 +41,9 @@ By then Saraf had opened a second plant, at Lote Parshuram in Ratnagiri. In 2002
 Vinati Saraf Mutreja, the daughter whose name was on the company, joined in 2006 after studying finance and engineering at the University of Pennsylvania. She brought in a retired executive from Lubrizol to help fix the quality problems and won BASF's American unit as an IBB customer.
 
 In 2010, Vinati began making isobutylene at Lote, giving the ATBS plant its own source of a key raw material. The new unit could make 12,000 tonnes annually. In 2018, Lubrizol itself stopped making ATBS, leaving buyers looking for another source. The Lote plant had started out with an annual ATBS capacity of 1,000 tonnes. In 2026, Mutreja, by then managing director, told investors that Vinati could make 50,000 tonnes a year of its higher-grade ATBS alone.
+
+## Further reading
+
+- [The Bachchans Bought Ipca in the Year of Sholay. Their Accountant Stayed for Half a Century.](https://www.thebizdom.in/the-bachchans-bought-ipca-in-the-year-of-sholay-their-accountant-stayed-for-half-a-century/)
+- [The Chemist Who Took on the Multinationals](https://www.thebizdom.in/the-chemist-who-took-on-the-multinationals/)
+- [Charak: The Shroff Brothers and Ayurveda](https://www.thebizdom.in/charak-the-shroff-brothers-and-ayurveda/)

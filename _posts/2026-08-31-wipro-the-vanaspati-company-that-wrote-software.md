@@ -52,3 +52,9 @@ As Wipro's market value climbed through repeated bonus issues and stock splits, 
 Premji himself made the largest philanthropic commitment in Indian corporate history. On 13 March 2019, he earmarked an additional 34 per cent of Wipro's shares, worth roughly Rs 52,750 crore at the time, to the Azim Premji Foundation. Combined with earlier transfers, he placed 67 per cent of the economic ownership of Wipro, valued at Rs 1.45 lakh crore, into an irrevocable endowment funding public education and Azim Premji University.
 
 Wipro Limited and Wipro Enterprises now operate as separate businesses. The former is listed, while the latter continues to sell Santoor and Chandrika and manufactures hydraulic cylinders and industrial equipment. Rishad Premji succeeded his father as chairman of Wipro Limited in 2019. Amalner, meanwhile, is still associated with the original consumer-products business and the long-standing shareholders whose certificates once represented ownership of a vegetable oil mill.
+
+## Further reading
+
+- [Infosys: Seven Engineers and Rs 10,000](https://www.thebizdom.in/infosys-seven-engineers-and-rs-10000/)
+- [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
+- [The Leela: The Lace Exporter Who Built Palaces](https://www.thebizdom.in/the-leela-the-lace-exporter-who-built-palaces/)

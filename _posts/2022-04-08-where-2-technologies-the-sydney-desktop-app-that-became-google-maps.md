@@ -22,3 +22,9 @@ Google moved quickly to assemble the missing pieces around that idea. In Septemb
 Using JavaScript, XML, and asynchronous web requests (a technique soon known as Ajax), the team converted Where 2's desktop code into a browser map that fetched square image tiles in the background as a user dragged the cursor. Google Maps launched in beta on 8 February 2005. Users could grab a map with a mouse and slide it across the screen without page reloads, and soon Google opened an application programming interface that let outside websites embed its maps for real estate listings, store locators, and local directories.
 
 Making the service work reliably on slower connections and mobile networks required further engineering. In 2006, Google engineer Sanjay Mavinkurve developed a method to reduce the colour depth of map tiles, cutting download times by 20 percent. In November 2007, Google introduced "My Location" for mobile phones, estimating a user's position through nearby cellular towers and wireless networks even without GPS hardware. Google Maps launched in India in 2008, the same year its first Android app shipped, and by October 2009 Google had replaced third-party supplier Tele Atlas with its own geospatial data in the United States. The Sydney startup that struggled to sell a downloadable C++ program became the default navigation layer for smartphones and local commerce worldwide.
+
+## Further reading
+
+- [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)
+- [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)
+- [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)

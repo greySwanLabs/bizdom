@@ -48,3 +48,9 @@ Every generation of investors seems to have to relearn this lesson. Nifty Fifty 
 > “We have all these people telling you to buy a quality company. That's really bad advice. If you buy a quality company that everybody else recognizes as a quality company, you're going to pay through the roof. Good companies can be bad investments….”
 
 END NOTE: Just because someone is stating something as if it’s a fact doesn’t make it so. Do your research before you invest or take action based on opinions. Avoid the trap of making assumptions about people’s opinions. I still go for GARP (Growth-at-reasonable-price), Not BAAP.
+
+## Further reading
+
+- [Power of Information](https://www.thebizdom.in/power-of-information/)
+- [Money, Metals and Gresham's Law](https://www.thebizdom.in/money-metals-and-greshams-law/)
+- [Penny Universities: The Coffeehouses of London](https://www.thebizdom.in/penny-universities-the-coffeehouses-of-london/)

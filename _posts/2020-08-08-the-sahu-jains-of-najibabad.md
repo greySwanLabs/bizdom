@@ -34,3 +34,9 @@ Shriyans Prasad developed his industrial interests around Dhrangadhra Chemical W
 Shanti Prasad and Rama had established Bharatiya Jnanpith in 1944, originally to research and publish rare Sanskrit, Prakrit, Pali and Apabhramsha manuscripts. The literary award came much later, following a gathering of writers, including Harivansh Rai Bachchan and Ramdhari Singh Dinkar, at Rama Jain's Calcutta residence in November 1961. Another literary honour, the Moortidevi Award, was instituted in 1982 in memory of the Jain brothers' mother.
 
 The initials of Shriyans Prasad survive in two distinct business schools: Mumbai's S.P. Jain Institute of Management and Research, established by Bharatiya Vidya Bhavan in 1981, and S.P. Jain School of Global Management, founded by his grandson Nitish Jain in Dubai in 2004.
+
+## Further reading
+
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [Haldiram: Their Men and Women](https://www.thebizdom.in/haldiram-their-man-and-women/)
+- [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)

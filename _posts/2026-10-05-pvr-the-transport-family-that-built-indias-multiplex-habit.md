@@ -40,3 +40,9 @@ Expanding without a foreign partner required heavy capital. In March 2003, priva
 Over the next decade, PVR consolidated the fragmented exhibition market through aggressive acquisitions. It bought a 69.27 per cent controlling stake in Kanakia Group's Cinemax India in late 2012 (completed January 2013) for Rs 395 crore all-cash, adding 138 screens; acquired DLF's DT Cinemas in May 2016 for Rs 500 crore; and bought Chennai's beloved SPI Cinemas (home of the iconic Sathyam Cinemas) in August 2018 for Rs 850 crore.
 
 When Covid-19 lockdowns shut theatres nationwide in 2020 and streaming platforms kept viewers at home, India's two largest chains chose scale over rivalry. Announced on 27 March 2022 and effective 6 February 2023 (renamed PVR INOX Limited in April 2023), the all-stock merger swapped three PVR shares for every ten INOX shares, leaving INOX promoters with roughly 16.66 per cent and PVR promoters with 10.62 per cent. By May 2025, PVR INOX operated roughly 1,743 screens across 352 properties. A South Delhi cinema bought as a side investment by a trucking family in 1978 ended up rewriting how urban India watches films and buys popcorn.
+
+## Further reading
+
+- [Gulshan Kumar and T-Series: The Juice Seller Who Broke HMV's Monopoly](https://www.thebizdom.in/gulshan-kumar-and-t-series-the-juice-seller-who-broke-hmvs-monopoly/)
+- [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)

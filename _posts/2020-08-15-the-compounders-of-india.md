@@ -33,3 +33,9 @@ In 1920, compounders of the United Provinces formed an association which held it
 In Calcutta, Karuna Kumar Acharjee established the All Bengal Compounders' Association in 1929, which became the Bengal Pharmaceutical Association in January 1934.
 
 At the time of Independence, India had an estimated 27,000 compounders against fewer than a hundred qualified pharmacists. The Pharmacy Act of 1948 laid the foundations for a regulated pharmacy profession. However, in popular Indian usage, particularly in smaller towns, the doctor's assistant continued to be known as the compounder.
+
+## Further reading
+
+- [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)
+- [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)
+- [Maritime Trade History of Kalinga](https://www.thebizdom.in/maritime-trade-orissa/)

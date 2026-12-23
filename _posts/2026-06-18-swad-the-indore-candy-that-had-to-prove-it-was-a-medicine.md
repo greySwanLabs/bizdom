@@ -124,3 +124,9 @@ Its annual revenue from operations increased from Rs 12.55 crore in FY2024 to Rs
 As of September 2026, the promoter group retained a 56.69 per cent stake.
 
 The company's registered office continues to be Panjon Farm House on Indore's Airport Road. It even operates its own online retail store, named after the little digestive candy that once took its manufacturers to the High Court: SwadBazaar.
+
+## Further reading
+
+- [How the Indus Valley Script Led to Titan](https://www.thebizdom.in/how-the-indus-valley-script-led-to-titan/)
+- [Chitale Bandhu: The Dairy Farmer Who Put Bakarwadi on India's Retail Shelves](https://www.thebizdom.in/chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves/)
+- [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)

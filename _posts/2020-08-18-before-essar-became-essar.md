@@ -97,3 +97,9 @@ In December 2019, ArcelorMittal and Japan's Nippon Steel completed the ₹42,000
 There is an interesting historical connection in the latter transaction. The Japanese steel industry, which had once provided a market for the iron ore shipped out of India's western coast, would eventually become part-owner of the steel manufacturing complex that the Ruias had built on the same coast.
 
 In the fifty years since their first major contract at Madras Port, the two brothers had built businesses that attracted some of the largest industrial groups of Britain, Russia and Japan.
+
+## Further reading
+
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [The Sahu Jains of Najibabad](https://www.thebizdom.in/the-sahu-jains-of-najibabad/)
+- [Haldiram: Their Men and Women](https://www.thebizdom.in/haldiram-their-man-and-women/)

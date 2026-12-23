@@ -68,3 +68,9 @@ Marx's Partner in Crime (Friedrich Engels) came to Manchester to manage the fami
 By the 1920s all U.S. cotton-growing regions were infested with pests. This leap bound the development of Pesticides for Crop Protections. The global cotton industry still relies on fertilizers & insecticides.
 Cotton also helped in the development of rainproof garments< Charles Macintosh >and Velcro < Mestral’s first hook-and-loop fasteners were made of cotton>
 In Japan, the Toyota story is also linked with Cotton. They started as manufacturers of cotton hand looms to solve the problem of labor-dependency & thus supporting the family income from rice farming.
+
+## Further reading
+
+- [The Business of Manufacturing Doubt](https://www.thebizdom.in/the-business-of-manufacturing-doubt/)
+- [How a Failed Siege Funded a Wonder of the World](https://www.thebizdom.in/how-a-failed-siege-funded-a-wonder-of-the-world/)
+- [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)

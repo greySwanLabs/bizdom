@@ -35,3 +35,9 @@ PepsiCo subsequently discontinued several Duke's beverages in 2004, although som
 In 2018, the giant cement Duke's bottle outside its former Chembur factory, erected during the company's centenary year in 1989, was demolished to make way for a residential complex.
 
 Incidentally, the original English cricket ball business that inspired Pandole was acquired in 1987 by another Indian businessman, Dilip Jajodia. His company continues to manufacture the famous Dukes cricket balls used in international cricket.
+
+## Further reading
+
+- [Parle: The Great Indian Fizz](https://www.thebizdom.in/parle-the-great-indian-fizz/)
+- [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)
+- [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)

@@ -187,3 +187,8 @@ Da Silva came  name from Portuguese /silva/‘wood, thicket, bramble’.  Pinto 
 #### End
 But remember this topic has its own complexibility and one can perhaps argue for another origin, Remember a Modi surname can be a Hindu bania (Lalit Modi) or OBC (PM Modi), Jain, Muslim (Syed Modi, the 8-time National Badminton champ, but for him it was a mistake done by his school teacher) or even a Parsi (Rusi Mody). So, Modi can be a merchants, traders, or shopkeepers.
 Another example is Gandhi which is also an occupational name used by  Hindu (Bania, Arora, Jat), Jain, and Parsi (they used it as Gandy).
+
+## Further reading
+
+- [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)
+- [Lalit Modi: Man of Many Season](https://www.thebizdom.in/lalit-modi-man-of-many-season/)

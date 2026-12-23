@@ -99,3 +99,9 @@ Some of this educational content has recently found a new set of buyers: global 
 S. Chand has entered into content-licensing arrangements for training generative AI systems. Within three years, this business has grown to account for approximately 5% of its revenues.
 
 The textbooks that Indian teachers have spent decades writing for schoolchildren and university students are now being licensed for use in training machines.
+
+## Further reading
+
+- [The Making of Delhi Press](https://www.thebizdom.in/the-making-of-delhi-press/)
+- [The Comic Books That Raised a Generation](https://www.thebizdom.in/the-comic-books-that-raised-a-generation/)
+- [Mayapuri: The Press That Gave Us Motu Patlu](https://www.thebizdom.in/mayapuri-the-press-that-gave-us-motu-patlu/)

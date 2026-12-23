@@ -33,3 +33,9 @@ After the Bombay opening, Shapoorji enlisted his son-in-law Jimmy Mehta to help 
 The 1960 print was mostly in black and white, with the Sheesh Mahal sequence shot in colour. Asif wanted to reshoot the rest in colour too. His distributors had waited years and insisted on releasing it. Shapoorji Pallonji brought a fully colourised version back to Indian cinemas in 2004. That version finally reached Lahore, the city where Taj had written the play. Its premiere at the Gulistan cinema, nearly 46 years after the Bombay opening, fell on Saturday, 22 April 2006.
 
 From the TheBizdom archive, [*Mughal-E-Azam: The surrounding drama*](https://www.thebizdom.in/mughal-e-azam-the-drama-around-it/).
+
+## Further reading
+
+- [Mughal-E-Azam: The surrounding drama](https://www.thebizdom.in/mughal-e-azam-the-drama-around-it/)
+- [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)
+- [When the Colour Queen sold telephones](https://www.thebizdom.in/when-the-colour-queen-sold-telephones/)

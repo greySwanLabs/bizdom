@@ -57,3 +57,9 @@ The business of examining the purity of precious metals also survives in Indian 
 During the First World War, shortages of silver forced British India to introduce paper currency in denominations of one rupee and two-and-a-half rupees.
 
 Another interesting legacy: even today, India's one-rupee note carries the signature of the Finance Secretary rather than that of the Governor of the Reserve Bank of India.
+
+## Further reading
+
+- [Indian Life Insurance Sector](https://www.thebizdom.in/indian-life-insurance-sector/)
+- [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/)
+- [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)

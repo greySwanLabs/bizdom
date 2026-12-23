@@ -24,3 +24,9 @@ Ginger was known in England even before the Norman Conquest of 1066. The Old Eng
 For a long time, scholars traced its origin to the Sanskrit *shringavera*, where *shringam* meant horn and *vera* meant body, presumably referring to the peculiar shape of ginger's underground stem. However, another possible origin lies in the Dravidian languages, particularly the Tamil *inji-ver*, meaning ginger root.
 
 The same Indian linguistic ancestry survives in several European languages, including the French *gingembre*, German *Ingwer* and Italian *zenzero*.
+
+## Further reading
+
+- [Tobacco as a cure](https://www.thebizdom.in/tobacco-as-a-cure/)
+- [Agricultural Subsidies and the Growth of the Drug](https://www.thebizdom.in/agricultural-subsidies-and-the-growth-of-the-drug/)
+- [The magical mineral](https://www.thebizdom.in/the-magical-mineral/)

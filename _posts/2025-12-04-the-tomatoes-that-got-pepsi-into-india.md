@@ -39,3 +39,9 @@ Hoshiarpur had another business growing out of changes on Punjab's farms. The Mi
 The export plan had a rough start. In 1991, *India Today* reported that a trial batch of 300 tonnes of paste fell short of international specifications and was sold within India. Basmati rice was doing more to pay the export bill. It brought in ₹5.46 crore of the venture's ₹9.62 crore in exports in 1990–91.
 
 Pepsi eventually sold the tomato operation to Hindustan Lever. A World Bank study found that the plant had only one local tomato crop a year and struggled to compete on cost with paste from southern India and China. Hindustan Lever stopped processing there in 2001. Pepsi kept using the procurement method it had developed in Punjab, this time contracting for the potatoes its snack factories needed to make Lay's chips.
+
+## Further reading
+
+- [Double Seven: India's Sarkari Cola](https://www.thebizdom.in/double-seven-indias-sarkari-cola/)
+- [Woodlands and Dasaprakash: The Making of the Udupi Hotel](https://www.thebizdom.in/woodlands-and-dasaprakash-the-making-of-the-udupi-hotel/)
+- [Double Horse: From the Rice Bazaars of Thrissur](https://www.thebizdom.in/double-horse-from-the-rice-bazaars-of-thrissur/)

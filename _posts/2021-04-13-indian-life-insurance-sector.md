@@ -36,3 +36,9 @@ The next significant landmark is the opening up of the sector for private partic
 
 ### The Axis Connection
 UTI bank was the first of the new private banks to have begun operations in 1994, after the Government of India allowed new private banks to be established. The bank was promoted jointly by the Administrator of the specified undertaking of the Unit Trust of India, Life Insurance Corporation of India (LIC) and General Insurance Corporation Ltd. and other four PSU companies, i.e. National Insurance Company Ltd., The New India Assurance Company, The Oriental Insurance Corporation and United Insurance Company Ltd. It was renamed to **Axis Bank** on July 30 2007.
+
+## Further reading
+
+- [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)
+- [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
+- [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/)

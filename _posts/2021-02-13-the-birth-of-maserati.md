@@ -26,3 +26,9 @@ The famous Maserati trident was designed by another brother, Mario, an artist. H
 Alfieri died in 1932, aged 44. In 1937, the surviving brothers sold Maserati to Italian industrialist Adolfo Orsi but continued working with the company for another decade.
 
 In 1947, they established another racing car manufacturing business in Bologna called OSCA, short for Officine Specializzate Costruzione Automobili.
+
+## Further reading
+
+- [The Spirit of Ecstasy](https://www.thebizdom.in/the-spirit-of-ecstasy/)
+- [Before Michelin made tyres](https://www.thebizdom.in/before-michelin-made-tyres/)
+- [Levi Strauss and the Birth of Blue Jeans](https://www.thebizdom.in/levi-strauss-and-the-birth-of-blue-jeans/)

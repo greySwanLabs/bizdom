@@ -64,3 +64,9 @@ It is one of history's ironies that chilli eclipses pepper during the subsequent
 ### What before chilli, was used in India as preservatives?
 Capsaicin, the active ingredient in chili, has been implicated as a detrimental agent to the gastric problems. Along with that Chilli was also used as a preservative agent. But given that Portuguese introduced it in India. So, the question remains: what before the Chilli? 
 While Chilli and its principal component, capsaicin does the role of preservatives. Today India is the largest producer, consumer and exporter of dry chillies in the world. But, ancient India has been using other spices also for this. The three alternatives before Chilli were:  Cumin,, Ginger and Coriander (Chinese parsley or dhania). Clove, garlic, cinnamon, and their essential oils were also used as preservative agents. And then we have over master all-rounder: we also use Turmeric as a cosmetic, a medicine, and a food preservative.
+
+## Further reading
+
+- [How Cotton Shaped our World?](https://www.thebizdom.in/how-cotton-shaped-our-world/)
+- [The Business of Manufacturing Doubt](https://www.thebizdom.in/the-business-of-manufacturing-doubt/)
+- [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)

@@ -31,3 +31,9 @@ The first products manufactured at Godrej's new Vikhroli factory were, interesti
 Of the nearly 26 lakh ballot boxes used in those elections, around 12.84 lakh were of the Godrej design.
 
 Over the next few years, the Godrejs extended their expertise in precision engineering and sheet metal fabrication to other products, introducing an indigenous typewriter in 1955 and their first refrigerator in 1958.
+
+## Further reading
+
+- [Dharamsi Morarji: From Cotton Mills to Sulphur Chemistry](https://www.thebizdom.in/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry/)
+- [The Battle for L&T: The Chhabrias, Ambanis and Birlas](https://www.thebizdom.in/the-battle-for-lt-the-chhabrias-ambanis-and-birlas/)
+- [Great Eastern Shipping: The Sugar Traders Who Bought a Ship](https://www.thebizdom.in/great-eastern-shipping-the-sugar-traders-who-bought-a-ship/)

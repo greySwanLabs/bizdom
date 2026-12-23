@@ -116,3 +116,9 @@ In 2001–02, radial tyres accounted for approximately 70 per cent of India's pa
 In 2008, JK Tyre acquired Mexican tyre manufacturer Tornel, taking the business that had begun by examining India's import lists into another of the world's major automobile manufacturing markets.
 
 The original Kankroli factory continues to operate in the industrial township of Jaykaygram, Rajasthan.
+
+## Further reading
+
+- [Maruti 800: The People's Car That Took Two Attempts](https://www.thebizdom.in/maruti-800-the-peoples-car-that-took-two-attempts/)
+- [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)
+- [Walchand Hirachand: The Contractor Who Built Ships, Aircraft and Motor Cars](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/)

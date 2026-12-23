@@ -89,3 +89,9 @@ The Vespa LX 125, developed specifically for India, was introduced through 50 ex
 According to CRISIL, Piaggio Vehicles Private Limited reported revenues of Rs 3,701 crore in FY2025. Despite the international recognition enjoyed by Vespa, approximately 72 per cent of Piaggio's Indian revenues continued to come from its three-wheeler business.
 
 The Italian bee had become a considerably larger business in India than the Italian wasp.
+
+## Further reading
+
+- [Lambretta: From Milan to Lucknow](https://www.thebizdom.in/lambretta-from-milan-to-lucknow/)
+- [Why Is It Called Portland Cement?](https://www.thebizdom.in/why-is-it-called-portland-cement/)
+- [Before Tata Steel](https://www.thebizdom.in/before-tata-steel/)

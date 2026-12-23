@@ -25,3 +25,9 @@ As demand grew, Patel gave up his government job and devoted himself to the dete
 The growing popularity of Nirma forced Hindustan Lever to reconsider its own pricing and product strategy. In 1988, it introduced Wheel, a detergent aimed at the mass market.
 
 By then, Nirma's television advertisement, featuring a little girl in a white dress and the familiar ‘Washing Powder Nirma’ jingle, had become part of Indian popular culture. The image of the girl also became the brand's enduring visual identity.
+
+## Further reading
+
+- [The Soap War of India](https://www.thebizdom.in/the-soap-war-of-india/)
+- [A Radio Brand: Binaca](https://www.thebizdom.in/a-radio-brand-binaca/)
+- [From Tagore to the Cinthol man](https://www.thebizdom.in/from-tagore-to-the-cinthol-man/)

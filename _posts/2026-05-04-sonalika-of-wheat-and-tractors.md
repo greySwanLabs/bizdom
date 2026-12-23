@@ -24,3 +24,9 @@ Lachhman Dass Mittal, a postgraduate in English and Urdu literature, was employe
 After several years of experimentation and with technical assistance from government institutions, the family entered tractor manufacturing in 1996 under International Tractors Limited (ITL), setting up its manufacturing facility in Hoshiarpur.
 
 Thus, a variety of wheat developed in the 1960s lent its name to what eventually became India's third-largest tractor manufacturer.
+
+## Further reading
+
+- [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)
+- [Walchand Hirachand: The Contractor Who Built Ships, Aircraft and Motor Cars](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/)
+- [Ashok Leyland: The Legacy of Raghunandan Saran](https://www.thebizdom.in/ashok-leyland-the-legacy-of-raghunandan-saran/)

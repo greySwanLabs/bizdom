@@ -27,3 +27,9 @@ Some 120 retired financial professionals were recruited to assist with the admin
 By the end of Operation Fish, more than 1,500 tonnes of gold bars and coins had been deposited in Ottawa. Despite the dangers posed by German submarines, none of the operation's gold-carrying vessels was lost.
 
 According to the Bank of Canada Museum, the combined shipments were worth approximately $160 billion in 2017 dollars.
+
+## Further reading
+
+- [BAAP (Buy-at-any-price)](https://www.thebizdom.in/baap-buy-at-any-price/)
+- [Power of Information](https://www.thebizdom.in/power-of-information/)
+- [Money, Metals and Gresham's Law](https://www.thebizdom.in/money-metals-and-greshams-law/)

@@ -27,3 +27,9 @@ Priced at Rs 20,000, it was considerably more expensive than conventional purifi
 Coming from an industrial equipment business, Gupta had limited experience in consumer marketing. Around 2005–06, he approached Hema Malini to endorse Kent. The actress reportedly used the purifier at her Mumbai residence for several months before accepting the offer. Her daughters, Esha and Ahana Deol, subsequently joined the advertising campaigns.
 
 By 2010, Kent's annual turnover had reached Rs 250 crore.
+
+## Further reading
+
+- [The rise of BPL](https://www.thebizdom.in/the-rise-of-bpl/)
+- [Konica and the Cherry Blossom](https://www.thebizdom.in/konica-and-the-cherry-blossom/)
+- [Before Electrolux](https://www.thebizdom.in/before-electrolux/)

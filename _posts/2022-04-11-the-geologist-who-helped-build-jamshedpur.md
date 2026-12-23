@@ -43,3 +43,9 @@ In Mayurbhanj, the 1905 prospecting licence set a surface rent of Rs 100 a year 
 The 1908 Chota Nagpur Tenancy Act restricted land transfers and recognised certain rights of village headmen. At Sakchi, the headman argued that his long-standing possession entitled him to compensation. At nearby Beldih, Tata sued the headman over buildings and subleases on common land that the company wanted for an extension of the European residential quarter. As the township grew, Tata concluded that acquiring the disputed land and paying compensation would cost less than continuing the lawsuits.
 
 In 1919, Viceroy Lord Chelmsford renamed Sakchi as Jamshedpur and Kalimati station as Tatanagar. That same year, town engineer F. C. Temple drew up a road plan that followed some of the old village cart tracks. Tata's directors acknowledged an awkward feature of the new steel city. To reach the courts, the government hospital, the police stations or even the jail, residents had to use roads the company treated as private and closed once a year.
+
+## Further reading
+
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)
+- [The Shroffs: A Family That Shaped India's Chemical Industry](https://www.thebizdom.in/the-shroffs-a-family-that-shaped-indias-chemical-industry/)
+- [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)

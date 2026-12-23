@@ -25,3 +25,9 @@ Newton also spent decades working through biblical prophecy and the history of t
 Three years after the guinea was revalued, Newton sold his South Sea Company shares at a profit, bought back in as prices climbed, and lost heavily in the crash.
 
 Read [Newton and the Bubble](https://www.thebizdom.in/newton-and-the-bubble/).
+
+## Further reading
+
+- [Newton and the bubble](https://www.thebizdom.in/newton-and-the-bubble/)
+- [The Narrative of Zomato's IPO](https://www.thebizdom.in/the-narrative-of-zomatos-ipo/)
+- [The wall in Wall Street](https://www.thebizdom.in/the-wall-in-wall-street/)

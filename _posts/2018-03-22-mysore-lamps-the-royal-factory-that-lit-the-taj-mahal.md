@@ -109,3 +109,9 @@ The Karnataka budget of 2026 subsequently proposed developing an international c
 An RTI disclosure reported in November 2026 identified approximately 2,800 trees on the premises, bringing the proposed redevelopment into conflict with citizens campaigning to preserve Bengaluru's dwindling green spaces.
 
 Ninety years after the Maharaja of Mysore established a factory to manufacture electric bulbs, the city's residents are fighting to preserve something the factory had never intended to produce: an urban forest.
+
+## Further reading
+
+- [Red Bull: The Thai Origins of an Austrian Brand](https://www.thebizdom.in/red-bull-the-thai-origins-of-an-austrian-brand/)
+- [Ratna Cafe: From Mathura to Madras](https://www.thebizdom.in/ratna-cafe-from-mathura-to-madras/)
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)

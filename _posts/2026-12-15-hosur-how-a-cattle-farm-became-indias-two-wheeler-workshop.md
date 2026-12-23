@@ -44,3 +44,9 @@ Industrial clusters, however, eventually collide with their own success. By 2025
 Sambhajinagar had a familiar advantage: an older two-wheeler anchor. Since the 1980s, Bajaj Auto's massive Waluj plant (rated for 27 lakh motorcycles and 10.2 lakh three-wheelers a year) had nurtured tier-one component giants such as Endurance Technologies and Varroc, especially after 1990s labour unrest pushed Bajaj to outsource more sub-assemblies locally. Maharashtra paired that supplier base with the 10,000-acre Aurangabad Industrial City (AURIC) at Shendra and Bidkin, offering ready plug-and-play land and state subsidies.
 
 The shift accelerated in 2025. JSW Group committed to Bidkin in January 2025, Toyota Kirloskar Motor followed in July 2025, Uno Minda added die-casting capacity mid-year, and Ather Energy itself chose Bidkin for its new factory, designed to add 5 lakh scooters a year from January 2027. Even with local bottlenecks in Sambhajinagar, including periodic water stress from the Jayakwadi dam and higher power tariffs in older estates, the contest between Hosur and Sambhajinagar replays the exact border arithmetic Tamil Nadu used in 1975: factories follow whichever state puts cheaper land and ready infrastructure next to an existing supplier base.
+
+## Further reading
+
+- [TVS: The Bus Company of Madurai](https://www.thebizdom.in/tvs-the-bus-company-of-madurai/)
+- [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+- [MRF: From Toy Balloons to India's Tyre Giant](https://www.thebizdom.in/mrf-from-toy-balloons-to-indias-tyre-giant/)

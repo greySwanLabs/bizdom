@@ -99,3 +99,9 @@ In the mid-1940s, he established a school at Abdullapur (now Yamunanagar) and a 
 Following his death in 1952, his son Seth Jai Parkash continued these activities.
 
 Today, the Mukand name has two distinct associations. For the automobile and engineering industries, it is a manufacturer of speciality steel. For many families in Haryana and western Uttar Pradesh, the same name is associated with schools, colleges and hospitals established by the original founder's family.
+
+## Further reading
+
+- [Before Essar became Essar](https://www.thebizdom.in/before-essar-became-essar/)
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [The Sahu Jains of Najibabad](https://www.thebizdom.in/the-sahu-jains-of-najibabad/)

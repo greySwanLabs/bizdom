@@ -67,3 +67,9 @@ Meanwhile, Gillette had acquired Sharpedge from Hindustan Lever and Escorts, fol
 The Malhotra family continued its own legal battles over the ownership and usage rights of Topaz, Panama, Prince and Ashok.
 
 By the late 1990s, the brand name suggested by Suman Malhotra after reading a spy novel had become the subject of trademark litigation involving different branches of her own family.
+
+## Further reading
+
+- [Apeejay: From Jalandhar to Park Street](https://www.thebizdom.in/apeejay-from-jalandhar-to-park-street/)
+- [The Geologist Who Helped Build Jamshedpur](https://www.thebizdom.in/the-geologist-who-helped-build-jamshedpur/)
+- [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)

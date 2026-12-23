@@ -122,3 +122,9 @@ The founder died in 1993, and Brahm passed away in 2020.
 Meanwhile, the company they built has sold more than 14 crore pressure cookers and cookware products worldwide.
 
 The Thane factory inaugurated in 1967 still manufactures pressure cookers, carrying forward a business whose original manufacturing economics were worked out by a 54-year-old Partition survivor on scraps of paper.
+
+## Further reading
+
+- [Metro Shoes: The Shoe Shop Named After a Bombay Cinema](https://www.thebizdom.in/metro-shoes-the-shoe-shop-named-after-a-bombay-cinema/)
+- [The Leela: The Lace Exporter Who Built Palaces](https://www.thebizdom.in/the-leela-the-lace-exporter-who-built-palaces/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)

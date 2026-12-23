@@ -64,3 +64,9 @@ And when Tata had to give up their hold on the company, the Maharajah was roped 
 JRD agreed solely because his love for Air India would not let him see the airline suffer. His disappointment was further deepened as he believed his own friend Nehru had let him down. JRD continued as chairman of Air India till 1977.
 
  Hopefully Maharaja will smile back!
+
+## Further reading
+
+- [Butto Kristo Paul & Co.: The Counter Before the Factory](https://www.thebizdom.in/butto-kristo-paul-co-the-counter-before-the-factory/)
+- [The Dadhas of Madras](https://www.thebizdom.in/the-dadhas-of-madras/)
+- [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)

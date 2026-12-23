@@ -50,3 +50,9 @@ Six days later, on 24 August 2017, Chairman R. Seshasayee stepped down, Sikka le
 Infosys crossed $100 million in annual revenue in 1999 and doubled that figure the following year. It subsequently moved its American listing to the New York Stock Exchange in December 2012. By FY2025, it recorded revenues of Rs 1,62,990 crore, with more than three lakh employees worldwide. The Pune firm had become large enough to require professional managers and extensive employee training; its Mysore campus, inaugurated in 2005, became one of its principal training centres.
 
 One of the less remarked consequences of Infosys's rise was the wealth created outside the seven founding families. The company had listed in India six years before its American debut, at a time when few investors could value software contracts. The shares that Morgan Stanley had been persuaded to buy in 1993 became the basis of a much wider employee and retail shareholder culture.
+
+## Further reading
+
+- [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
+- [Faqir Chand Kohli and his role in India’s IT revolution](https://www.thebizdom.in/faqir-chand-kohli-and-his-role-in-indias-it-revolution/)
+- [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)

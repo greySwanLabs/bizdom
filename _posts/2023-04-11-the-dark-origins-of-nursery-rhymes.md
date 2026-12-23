@@ -35,3 +35,9 @@ Its melody first appeared in print in France in 1761. An early lyrical version, 
 The English words were written by Jane Taylor, whose five-stanza poem, *The Star*, appeared in *Rhymes for the Nursery* in 1806. The poem and the French melody were apparently first published together in 1838.
 
 Incidentally, the same melody is used for Baa Baa Black Sheep and the English alphabet song. By 1865, it was familiar enough for Lewis Carroll to parody it in *Alice's Adventures in Wonderland*, where the Mad Hatter sang about a little bat flying like a tea tray in the sky.
+
+## Further reading
+
+- [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)
+- [How the Coconut Got Its Name](https://www.thebizdom.in/how-the-coconut-got-its-name/)
+- [The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament](https://www.thebizdom.in/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament/)

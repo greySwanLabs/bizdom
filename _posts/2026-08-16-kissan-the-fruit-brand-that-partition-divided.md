@@ -70,3 +70,9 @@ Mitchell's diversified into confectionery in 1980. To commemorate its golden jub
 In 1996, Mitchell's was listed on the Pakistani stock exchange.
 
 While Kissan became synonymous with jams and ketchup in India, Mitchell's continued manufacturing many of the same products at Renala Khurd, close to the citrus orchards where the two brands began their journey.
+
+## Further reading
+
+- [Nivia: The Football from Jalandhar](https://www.thebizdom.in/nivia-the-football-from-jalandhar/)
+- [BAS: The Bat Makers of Jalandhar](https://www.thebizdom.in/bas-the-bat-makers-of-jalandhar/)
+- [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)

@@ -24,3 +24,9 @@ Eventually, in September 1271, Gregory X was elected Pope. Three years later, he
 The word ‘conclave’ has its origins in the Latin *conclave*, meaning a room that could be locked, derived from *cum* (with) and *clavis* (key). The word entered the English language in the late 14th century, through French, and was used in connection with the election of a Pope. By the 1560s, its usage had extended to other private gatherings.
 
 Over the years, the word found its way into the vocabulary of the corporate world. We now have banking conclaves, leadership conclaves and investment conclaves, many of which are attended by hundreds of delegates and extensively covered by the media!
+
+## Further reading
+
+- [Tiptop: An English Word That Found a Home in Luxembourg](https://www.thebizdom.in/tiptop-an-english-word-that-found-a-home-in-luxembourg/)
+- [The foot soldiers](https://www.thebizdom.in/the-foot-soldiers/)
+- [The IIT That Began in a Prison](https://www.thebizdom.in/the-iit-that-began-in-a-prison/)

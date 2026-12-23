@@ -24,3 +24,9 @@ His wife, Ruth Handler, had already given Mattel its most famous product. In 195
 However, the couple's association with the company they had helped establish in 1945 came to an end in the mid-1970s, following a controversy over Mattel's financial reporting. In 1978, Ruth was indicted on charges related to false financial statements, to which she subsequently pleaded no contest.
 
 The two toy brands created by the Handlers continue to be among Mattel's biggest commercial properties.
+
+## Further reading
+
+- [Will Maharaja smile back?](https://www.thebizdom.in/will-maharaja-smile-back/)
+- [Butto Kristo Paul & Co.: The Counter Before the Factory](https://www.thebizdom.in/butto-kristo-paul-co-the-counter-before-the-factory/)
+- [The Dadhas of Madras](https://www.thebizdom.in/the-dadhas-of-madras/)

@@ -57,3 +57,9 @@ The company also began revisiting its original business of rum. In 2013, it intr
 A new distillery commissioned in Bangalore in 2018 increased its production capacity to a million litres annually. By 2019, Amrut's global malt whisky sales had reportedly reached around 70,000 cases.
 
 Following Neelakanta Jagdale's death in 2019, the management passed to the third generation of the family, Rakshit Jagdale and his brother-in-law Vikram Nigam.
+
+## Further reading
+
+- [Kokum: The Souring Agent of the Western Ghats](https://www.thebizdom.in/kokum-the-souring-agent-of-the-western-ghats/)
+- [Duke's: The Soft Drink Named After a Cricket Ball](https://www.thebizdom.in/dukes-the-soft-drink-named-after-a-cricket-ball/)
+- [Parle: The Great Indian Fizz](https://www.thebizdom.in/parle-the-great-indian-fizz/)

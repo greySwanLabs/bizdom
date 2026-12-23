@@ -46,3 +46,9 @@ As per this book, Bruce Lee was an avid follower of Gama's training routine.
 ### Political Connection
 Kulsoom Nawaz, wife of Nawaz Sharif, was the granddaughter of The Great Gama. Kulsoom’s maternal family had played a pivotal role in her husband Nawaz Sharif’s political success from the very outset.
 > When Mian Nawaz Sharif had first entered politics in early 1980s, Gama Pehlwan’s globally- renowned wrestler sons and Kulsoom’s maternal uncles—Manzoor Hussain alias Bholu Pehlwan, Akram alias Akki, Azam Pehlwan, Moazzam alias Goga Pehlwan and late wrestling sensation Zubair Jhara’s father, Aslam Pehlwan alias Accha (World Heavyweight Champion), had taken an active part in his electoral campaign in Walled City, where they held immense sway and influence to muster support for the budding industrialist-cum-politician.
+
+## Further reading
+
+- [Bad luck to any man](https://www.thebizdom.in/bad-luck-to-any-man/)
+- [How a Failed Siege Funded a Wonder of the World](https://www.thebizdom.in/how-a-failed-siege-funded-a-wonder-of-the-world/)
+- [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)

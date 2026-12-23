@@ -43,3 +43,9 @@ GESCO Corporation subsequently evolved into Mahindra Lifespace Developers.
 Great Eastern's offshore services division was similarly demerged into Great Offshore Limited in 2006, under Vijay K. Sheth. The parent company subsequently expanded its offshore operations through Greatship (India) Limited.
 
 The initials 'AHB', honouring its first chairman, continue to adorn the funnels of Great Eastern's ships, alongside the 'Jag' prefix commemorating the sugar trader.
+
+## Further reading
+
+- [Sumati Morarjee: The Lioness of Indian Shipping](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/)
+- [The Shroffs: A Family That Shaped India's Chemical Industry](https://www.thebizdom.in/the-shroffs-a-family-that-shaped-indias-chemical-industry/)
+- [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)

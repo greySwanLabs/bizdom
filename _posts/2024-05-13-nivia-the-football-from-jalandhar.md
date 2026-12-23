@@ -28,3 +28,9 @@ In those days, according to Vijay's son Rajesh Kharbanda, dealers would advise h
 Among the company's early innovations was a laceless football fitted with an inflation valve. In 1980, Nivia ventured into manufacturing leather football shoes with just two craftsmen, subsequently introducing shoes with moulded soles.
 
 For the Argentina-Venezuela match, Nivia supplied 50 footballs to each team and another 1,000 for distribution among spectators. By 2018, its Ashtang football had replaced Puma and Nike as the official match ball of the Indian Super League and India's national football team, respectively.
+
+## Further reading
+
+- [BAS: The Bat Makers of Jalandhar](https://www.thebizdom.in/bas-the-bat-makers-of-jalandhar/)
+- [Vijay Sales: The 40-Square-Foot Shop](https://www.thebizdom.in/vijay-sales-the-40-square-foot-shop/)
+- [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)

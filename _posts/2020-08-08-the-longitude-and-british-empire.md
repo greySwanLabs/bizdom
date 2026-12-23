@@ -84,3 +84,9 @@ Along with that Greenwich was firmly fixed as the meridian of origin for all the
 British dominance in submarine cables practically reinforced its astronomical and navigational importance, allowing their connection for longitude measurements to the Continent, the Americas, and across the World.
 
 Want to read more? Read this [book](https://www.amazon.in/Longitude-Dava-Sobel/dp/0007214227)
+
+## Further reading
+
+- [The Bomb They Called the Gadget](https://www.thebizdom.in/the-bomb-they-called-the-gadget/)
+- [The Invention of Glass and its Hummingbird Effect.](https://www.thebizdom.in/the-invention-of-glass-and-its-hummingbird-effect/)
+- [Days of Missed call](https://www.thebizdom.in/days-of-missed-call/)

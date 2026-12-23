@@ -58,3 +58,9 @@ Engines need periodic removal and extensive maintenance. An aircraft awaiting an
 SpiceJet's prospective rescuers face a rather different set of negotiations: settling liabilities, restoring grounded aircraft to service and persuading suppliers and investors to extend fresh credit. No revival is assured by an offer made to the aviation ministry.
 
 In the corporate records the entity still operating under the name SpiceJet dates back to the ModiLuft era. Thirty years after ModiLuft ran out of usable aircraft, SpiceJet's proposed revival once again depends on obtaining the capital needed to make its aircraft available for service.
+
+## Further reading
+
+- [How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly](https://www.thebizdom.in/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/)
+- [US-64: The Fund Every Indian Family Owned](https://www.thebizdom.in/us-64-the-fund-every-indian-family-owned/)
+- [From Reverse-Engineering to Novel Molecules: The Making of Wockhardt's Zaynich](https://www.thebizdom.in/from-reverse-engineering-to-novel-molecules-the-making-of-wockhardts-zaynich/)

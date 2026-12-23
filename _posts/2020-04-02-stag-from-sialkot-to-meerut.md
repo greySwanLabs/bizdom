@@ -26,3 +26,9 @@ At the 1991 World Table Tennis Championships in Japan, Vivek Kohli offered to su
 The Kohli brothers also discovered that while their tables were relatively expensive internationally, their net sets, priced at $2 against the prevailing $5, were highly competitive. They began selling the two products together.
 
 By 2011, Stag was exporting sporting equipment to 152 countries. The business founded by Arjan Das and carried forward by his son Tilak Raj had by then entered its fourth generation, with Pranav Kohli joining the family enterprise.
+
+## Further reading
+
+- [Why Sneakers Are Called Sneakers](https://www.thebizdom.in/why-sneakers-are-called-sneakers/)
+- [The Post-it Notes story](https://www.thebizdom.in/the-post-it-notes-story/)
+- [Germany's Biggest Business Family War](https://www.thebizdom.in/germanys-biggest-business-family-war/)

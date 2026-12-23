@@ -102,3 +102,9 @@ The corporate entity survives as a publicly listed company, now registered in Ko
 Its fortieth annual report, for FY2024-25, recorded no revenue from operations and an income of approximately Rs 1.40 crore, generated almost entirely through interest.
 
 The company that had once introduced thousands of Indians to personal computing survived long enough to witness computers becoming ubiquitous across the country, although its pioneering computer department stores had largely disappeared from India's commercial landscape.
+
+## Further reading
+
+- [Cotton, Railways and the Making of Bombay](https://www.thebizdom.in/cotton-railways-and-the-making-of-bombay/)
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)
+- [Who Financed India's Early Cinema?](https://www.thebizdom.in/who-financed-indias-early-cinema/)

@@ -83,3 +83,9 @@ With the assistance of fellow merchants in Gorakhpur, Gita Press was established
 The institution completed its centenary this year. According to figures released by the Ministry of Culture in June 2023, Gita Press has published 41.7 crore books in fourteen languages, including over 16 crore copies of the Bhagavad Gita.
 
 An institution that began through the personal and commercial acquaintances of a merchant from Churu is today among the world's largest publishers of religious literature.
+
+## Further reading
+
+- [How a self-taught CA developed popular investing platforms?](https://www.thebizdom.in/how-a-self-taught-ca-developed-popular-investing-platforms/)
+- [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/)
+- [Shekhawati region: Hub of Army & Traders](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/)

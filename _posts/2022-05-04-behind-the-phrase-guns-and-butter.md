@@ -26,3 +26,9 @@ The expression gained popularity in Germany during the 1930s, when Hitler's rear
 In 1948, American economist Paul Samuelson used guns and butter in his widely read textbook *Economics* to explain the concept of opportunity cost.
 
 Incidentally, in his April 1953 speech, *The Chance for Peace*, US President Dwight Eisenhower put the economics of military expenditure in more familiar terms. According to his calculations, the money spent on a single heavy bomber could build modern schools in more than 30 cities.
+
+## Further reading
+
+- [The Origins of PEP](https://www.thebizdom.in/the-origins-of-pep/)
+- [The Gambler Who Became France's Banker](https://www.thebizdom.in/the-gambler-who-became-frances-banker/)
+- [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)

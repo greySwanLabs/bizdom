@@ -31,3 +31,8 @@ In 1891, the brothers patented a detachable pneumatic bicycle tyre, considerably
 Seven years later, an advertisement featuring a rather unusual character assembled from a stack of tyres introduced the world to Bibendum, better known as the Michelin Man.
 
 The origins of the French tire manufacturer thus had an unlikely connection with Scotland's waterproof clothing industry.
+
+## Further reading
+
+- [The wartime origins of Fanta](https://www.thebizdom.in/the-wartime-origins-of-fanta/)
+- [Germany's Biggest Business Family War](https://www.thebizdom.in/germanys-biggest-business-family-war/)

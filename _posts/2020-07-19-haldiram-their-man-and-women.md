@@ -89,3 +89,9 @@ The story of bhujia definitely predates Haldiram, though its alleged original fo
 
 What to read more?
 Read Pavitra Kumar. “Bhujia Barons: [The Untold Story of How Haldiram Built a Rs 5000-crore Empire](https://www.amazon.in/dp/B06XY18V88/)”.
+
+## Further reading
+
+- [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)
+- [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
+- [How well do you know about the origins of some Indian Occupational Surnames?](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/)

@@ -87,3 +87,9 @@ Its manufacturing expertise is now finding customers outside the automobile indu
 In 2024, Vivek Chaand Sehgal was inducted into America's Automotive Hall of Fame.
 
 The Delhi college student who once earned a rupee for every kilogram of silver he carried to the airport had become one of the world's largest suppliers of automotive components.
+
+## Further reading
+
+- [Luna: The Moped That Motorised India](https://www.thebizdom.in/luna-the-moped-that-motorised-india/)
+- [Walchand Hirachand: The Contractor Who Built Ships, Aircraft and Motor Cars](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/)
+- [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)

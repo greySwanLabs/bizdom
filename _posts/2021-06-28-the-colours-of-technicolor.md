@@ -25,3 +25,9 @@ The company experimented with several colour reproduction techniques before intr
 Among the earliest commercial applications of the three-strip process was Walt Disney’s animated short film *Flowers and Trees*, released in 1932. Disney had secured exclusive rights to use the process in animated films for a limited period.
 
 Technicolor’s association with Hollywood eventually extended beyond the name of a photographic process. The word entered the English vocabulary, where it came to describe anything exceptionally colourful or vivid.
+
+## Further reading
+
+- [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)
+- [SteelMint: Desi Data Masters](https://www.thebizdom.in/steelmint-desi-data-masters/)
+- [The Motel Chain That Sold Intel Its Name](https://www.thebizdom.in/the-motel-chain-that-sold-intel-its-name/)

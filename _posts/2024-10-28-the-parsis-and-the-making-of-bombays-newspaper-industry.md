@@ -29,3 +29,9 @@ By 1832, other Parsi-owned newspapers had emerged, including Mumbai Vartaman, Mu
 In 1851, Dadabhai Naoroji established Rast Goftar (meaning ‘Truth Teller’), advocating social and religious reforms within the Parsi community.
 
 Incidentally, the Bombay Courier also survives indirectly. Having merged with the Bombay Telegraph in 1846, the combined newspaper was amalgamated with the Bombay Times and Standard in 1861 to form The Times of India.
+
+## Further reading
+
+- [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)
+- [Mughal-e-Azam and the Friday Release](https://www.thebizdom.in/mughal-e-azam-and-the-friday-release/)
+- [Who Financed India's Early Cinema?](https://www.thebizdom.in/who-financed-indias-early-cinema/)

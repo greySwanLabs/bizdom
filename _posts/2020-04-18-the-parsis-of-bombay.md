@@ -88,3 +88,9 @@ Other famous: S R Batliboi had a long association with Arthur Young. And, for ye
 They also had a very strong presence in legal circle... from Seervai to Kanga , Daphtry to Nariman, Sorabjee et al. Each considered a luminaire.
 
 One key reason for their success was due to their role as the interlopers. Post 1947, many talked about their love for the British and a popular joke was that the Parsi still referred Royal Queen as “our Queen” and “your President/PM”.
+
+## Further reading
+
+- [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
+- [How well do you know about the origins of some Indian Occupational Surnames?](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/)
+- [Lalit Modi: Man of Many Season](https://www.thebizdom.in/lalit-modi-man-of-many-season/)

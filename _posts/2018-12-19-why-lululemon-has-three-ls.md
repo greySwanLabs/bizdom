@@ -23,3 +23,9 @@ Japanese does not distinguish the English *l* and *r* sounds in the same way Eng
 A 2004 profile quoted Wilson joking about hearing Japanese people try to say Lululemon. He later denied making the remark. In his own account, the three Ls were a marketing bet based on what he thought he had learnt from selling skatewear in Japan.
 
 The logo came from a different candidate. Wilson recalled asking about 100 women to look at possible names and logos. They picked *Lululemon* as the name and a stylised A designed for *Athletically Hip* as the logo. The company still wears the first letter of a name it passed over.
+
+## Further reading
+
+- [Levi Strauss and the Birth of Blue Jeans](https://www.thebizdom.in/levi-strauss-and-the-birth-of-blue-jeans/)
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)
+- [The Mini story](https://www.thebizdom.in/the-mini-story/)

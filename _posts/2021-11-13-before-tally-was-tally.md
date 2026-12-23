@@ -23,3 +23,9 @@ Among the early products developed by Bharat was an accounting package called Th
 Peutronics was subsequently renamed Tally Solutions in 1999. Over the following decades, Tally expanded its capabilities beyond bookkeeping to include inventory management, payroll and taxation. The introduction of VAT and subsequently GST created further demand for its products among small and medium enterprises.
 
 In 2021, Tally Solutions applied to the Reserve Bank of India for a small finance bank licence, seeking to enter the banking business that served much of its existing software customer base.
+
+## Further reading
+
+- [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)
+- [When “Computer” Was a Job Title](https://www.thebizdom.in/when-computer-was-a-job-title/)
+- [Story of Automation](https://www.thebizdom.in/story-of-automation/)

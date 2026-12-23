@@ -28,3 +28,9 @@ On 9 April 1990, Surrendra Paul, then chairman of Assam Frontier Tea Limited (su
 Following the division of the family business in 1989 and Surrendra Paul's death the following year, his wife Shirin assumed the chairmanship. Surrendra's name was added to Apeejay in his memory.
 
 The group's entry into tea plantations in Assam in 1980 eventually led to its acquisition of Britain's Typhoo tea business from Premier Foods for £80 million in 2005. The Pauls sold their interest in the British business in 2021, sixteen years after acquiring the century-old tea brand.
+
+## Further reading
+
+- [The Geologist Who Helped Build Jamshedpur](https://www.thebizdom.in/the-geologist-who-helped-build-jamshedpur/)
+- [Great Eastern Shipping: The Sugar Traders Who Bought a Ship](https://www.thebizdom.in/great-eastern-shipping-the-sugar-traders-who-bought-a-ship/)
+- [The Shroffs: A Family That Shaped India's Chemical Industry](https://www.thebizdom.in/the-shroffs-a-family-that-shaped-indias-chemical-industry/)

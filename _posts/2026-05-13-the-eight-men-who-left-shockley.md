@@ -65,3 +65,9 @@ Intel also thought people might wear its electronics. It bought the digital watc
 In 1971, trade journalist Don Hoefler published a series in *Electronic News* under the heading **Silicon Valley U.S.A.** By 1977, the semiconductor equipment trade association SEMI was publishing a chart that showed where the region's companies had come from. In a later edition, the tally of spin-outs reached 125. The chart needed regular revision. A line that once ended at Fairchild could be drawn through Intel to a chip designer, through Amelco to an Indian manufacturer, or through Kleiner to the people financing the next company.
 
 *Adapted and expanded from [The Third Order](https://thegreyswan.substack.com/p/the-third-order), originally published in TheGreySwan.*
+
+## Further reading
+
+- [The company that IBM left behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/)
+- [The Millennium Bug That Built an Industry](https://www.thebizdom.in/the-millennium-bug-that-built-an-industry/)
+- [The Rise of India's Business Directories](https://www.thebizdom.in/the-rise-of-indias-business-directories/)

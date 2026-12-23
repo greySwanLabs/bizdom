@@ -23,3 +23,9 @@ Their entry into the music recording business coincided with the growing popular
 In 1988, the brothers established Tips Cassettes and Records Company and ventured into acquiring Hindi film music rights. Their first acquisition was the soundtrack of *Gunahon Ka Devta*, a film released in 1990, starring Mithun Chakraborty.
 
 Over the next decade, TIPS built a substantial catalogue of Hindi film music, including the soundtracks of *Raja Hindustani*, *Pardes*, *Rangeela* and *Taal*, some of the biggest musical successes of the 1990s.
+
+## Further reading
+
+- [When the Colour Queen sold telephones](https://www.thebizdom.in/when-the-colour-queen-sold-telephones/)
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)
+- [The lyricist who hit the jackpot](https://www.thebizdom.in/the-lyricist-who-hit-the-jackpot/)

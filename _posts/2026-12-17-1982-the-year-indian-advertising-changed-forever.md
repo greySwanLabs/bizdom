@@ -72,3 +72,9 @@ By 1987, advertisers reportedly faced a waiting period of up to twelve months to
 The government's television broadcasting monopoly was eventually challenged by satellite television, with Zee TV launching in October 1992.
 
 But by then, Doordarshan had already created an entire generation of national consumer brands, nearly a decade before India's economic liberalisation.
+
+## Further reading
+
+- [The Fountain Pen Gandhi Asked For](https://www.thebizdom.in/the-fountain-pen-gandhi-asked-for/)
+- [Woodland: How the Collapse of the Soviet Union Created an Indian Footwear Brand](https://www.thebizdom.in/woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand/)
+- [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)

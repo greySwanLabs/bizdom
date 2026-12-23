@@ -30,3 +30,9 @@ One grandson of Farooqui-Arshad Ayub played for Indian National team. He then st
 ### Today
 ![](https://pbs.twimg.com/media/E3Hvzy9VoAs2OUf?format=jpg&name=small)
 They have expanded their offering: Farooky Tooth Powder,  Zint Throat Soothers  and even a Tilismathi Chai, which they claim gives soothing relief from cold, cough & throat pain.
+
+## Further reading
+
+- [The three entrepreneurial lives of Anji Reddy](https://www.thebizdom.in/the-three-entrepreneurial-lives-of-anji-reddy/)
+- [Baidyanath: The Legacy of Ayurveda](https://www.thebizdom.in/baidyanath-the-legacy-of-ayurveda/)
+- [The ENO Story](https://www.thebizdom.in/the-eno-story/)

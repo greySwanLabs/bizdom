@@ -27,3 +27,9 @@ By 1930, there were around 1,650 Chettiar banking offices in Burma. However, the
 Several Chettiar families subsequently redirected their capital towards Indian industry. One such family was the [Murugappas](https://www.thebizdom.in/murugappa-from-burma-to-madras/), whose banking enterprise in Moulmein eventually gave way to businesses in engineering, bicycles, sugar and fertilisers.
 
 The overseas commercial history of the Chettiars can still be read through the architecture of Chettinad. Their enormous mansions, built largely between the 1850s and 1940s, incorporated teak from Burma, satinwood from Ceylon, marble from Italy, chandeliers from Belgium and decorative tiles imported from Japan.
+
+## Further reading
+
+- [The Indian Bankers of the Silk Road](https://www.thebizdom.in/the-indian-bankers-of-the-silk-road/)
+- [The Parsi Merchant Who Owned Powai](https://www.thebizdom.in/the-parsi-merchant-who-owned-powai/)
+- [Of Banias, Agarwals and Marwaris](https://www.thebizdom.in/of-banias-agarwals-and-marwaris/)

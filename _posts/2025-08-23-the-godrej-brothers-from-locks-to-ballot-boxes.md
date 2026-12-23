@@ -101,3 +101,9 @@ Godrej No. 1, however, had a rather different commercial trajectory. Relaunched 
 In July 2024, the Godrej family's ownership realignment was completed, formally separating its businesses into the Godrej Industries Group and the Godrej Enterprises Group.
 
 The two principal manufacturing businesses established by Ardeshir, soaps and locks, thus found themselves under separate branches of the same family, 127 years after he opened his first factory in Lalbaug.
+
+## Further reading
+
+- [Godrej: From Anchor Locks to Ballot Boxes](https://www.thebizdom.in/godrej-from-anchor-locks-to-ballot-boxes/)
+- [Dharamsi Morarji: From Cotton Mills to Sulphur Chemistry](https://www.thebizdom.in/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry/)
+- [The Battle for L&T: The Chhabrias, Ambanis and Birlas](https://www.thebizdom.in/the-battle-for-lt-the-chhabrias-ambanis-and-birlas/)

@@ -76,3 +76,9 @@ The company subsequently diversified into packaged curd, ghee, butter, milk powd
 By FY2025-26, Hatsun's annual revenue had reached Rs 9,959 crore. It was procuring milk daily from over five lakh farmers, operating bulk milk coolers at more than 1,550 locations.
 
 The little Royapuram factory that once depended on pushcart vendors had become India's largest private-sector dairy company, built around the ability to collect, chill, transport and sell a perishable commodity every single day.
+
+## Further reading
+
+- [Ashok Leyland: The Legacy of Raghunandan Saran](https://www.thebizdom.in/ashok-leyland-the-legacy-of-raghunandan-saran/)
+- [Murugappa: From Burma to Madras](https://www.thebizdom.in/murugappa-from-burma-to-madras/)
+- [Of Whisky, Pumps and Power: The Merchant Houses of Madras](https://www.thebizdom.in/of-whisky-pumps-and-power-the-merchant-houses-of-madras/)

@@ -27,3 +27,7 @@ Within months of the discovery, hospitals began experimenting with X-rays to loc
 Nikola Tesla was among the early investigators who documented the harmful biological effects of prolonged exposure to X-rays. The enthusiasm surrounding the discovery had initially led many researchers and medical practitioners to underestimate these dangers.
 
 In 1901, Röntgen became the first recipient of the Nobel Prize in Physics. He donated the prize money to the University of Würzburg and chose not to patent his discovery, allowing researchers and manufacturers across the world to develop their own X-ray equipment.
+
+## Further reading
+
+- [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)

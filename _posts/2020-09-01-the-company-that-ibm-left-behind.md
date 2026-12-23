@@ -114,3 +114,9 @@ The Railways are also experimenting with contactless ticket verification using Q
 Nearly thirty-five years have passed since the first computerised railway reservation project was launched in New Delhi. At the time, its proponents had to persuade railway employees that computers could improve their working conditions and convince the public that computerisation had practical benefits.
 
 CMC, the company created to maintain computers abandoned by an American multinational, no longer exists as an independent corporate entity. But the railway reservation system, whose development it helped initiate, remains perhaps one of the most widely used applications of computer technology in India.
+
+## Further reading
+
+- [Days of Missed call](https://www.thebizdom.in/days-of-missed-call/)
+- [Einstein's Nobel Prize and the Physics of a Leaf](https://www.thebizdom.in/einsteins-nobel-prize-and-the-physics-of-a-leaf/)
+- [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)

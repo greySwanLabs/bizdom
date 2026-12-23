@@ -132,3 +132,9 @@ Bombay's cotton mills, which we touched upon in our earlier post on [The Parsis 
 In April 2017, the Karvath Kati sari of Maharashtra received its Geographical Indication registration. Named after its saw-toothed border (*karvat* being the Marathi word for a saw), the sari continues to be woven in the Vidarbha region.
 
 The nineteenth-century gazetteer of Nagpur had described the weaving of silk-bordered cotton fabrics as the district's principal handicraft. More than a century later, its association with bordered handloom fabrics survives in the products of the region's weavers.
+
+## Further reading
+
+- [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)
+- [Maritime Trade History of Kalinga](https://www.thebizdom.in/maritime-trade-orissa/)
+- [The Vespa Story: Bajaj, LML and the Italian Connection](https://www.thebizdom.in/the-vespa-story-bajaj-lml-and-the-italian-connection/)

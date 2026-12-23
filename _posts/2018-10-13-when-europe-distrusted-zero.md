@@ -39,3 +39,9 @@ An inscription dating to 876 AD at the Chaturbhuj Temple in Gwalior contains two
 The Sanskrit word for zero, *śūnya*, meaning empty, was translated into Arabic as *ṣifr*. In the language of the counting frame, it represented an empty position. This Arabic word subsequently entered European languages through two different routes, giving English both 'cipher' and 'zero'.
 
 Thus, two seemingly unrelated words in modern English, one associated with mathematics and the other with secret codes, can trace their linguistic ancestry to the same Indian mathematical concept.
+
+## Further reading
+
+- [Alcohol: From Cosmetics to Chemistry](https://www.thebizdom.in/alcohol-from-cosmetics-to-chemistry/)
+- [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)
+- [Discovering X-rays](https://www.thebizdom.in/discovering-x-rays/)

@@ -90,3 +90,9 @@ In 1980, the total market capitalisation on the Indian stock markets as a propor
 
 ### A lot more needs to change
 The second wave of the pandemic may have receded a bit, but it is still upon us. We are on the brink of breakthroughs that will profoundly change the way we live, work, and relate to one another. India needs critical reforms in health, labor, land, skills and agriculture.
+
+## Further reading
+
+- [The Narrative of Zomato's IPO](https://www.thebizdom.in/the-narrative-of-zomatos-ipo/)
+- [The wall in Wall Street](https://www.thebizdom.in/the-wall-in-wall-street/)
+- [Operation Fish: When Britain's gold went to Canada](https://www.thebizdom.in/operation-fish/)

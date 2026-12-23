@@ -22,3 +22,9 @@ When soldiers returned to the United States after the war, they brought their su
 Apparel manufacturers noticed the shift from barracks to campuses. Brands catering to American college students and suburban commuters began producing commercial versions of the military trouser, keeping the twill weave and flat-front silhouette while expanding colours beyond olive and tan. By the 1950s and 1960s, chinos had moved from army surplus stores into department-store menswear and, later, into global office attire under the "business casual" dress code.
 
 Although people today often use "khaki" and "chino" interchangeably, the two words record different parts of the same colonial supply chain. Khaki came from the Urdu and Persian word for dust, describing the colour adopted by British Indian regiments; chino came from the Spanish word for China, naming the country where the cotton twill worn by American troops in Manila had been woven. The everyday office trouser still carries the trade route of an 1898 military contract in its name.
+
+## Further reading
+
+- [Rupa: The Agarwalas and the Business of Baniyans](https://www.thebizdom.in/rupa-the-agarwalas-and-the-business-of-baniyans/)
+- [Burberry and the Trench Coat](https://www.thebizdom.in/burberry-and-the-trench-coat/)
+- [Dungarees: The Bombay Connection](https://www.thebizdom.in/dungarees-the-bombay-connection/)

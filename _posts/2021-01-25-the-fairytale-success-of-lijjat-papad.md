@@ -42,3 +42,9 @@ kurram-karram, mazedaar lazzatdaar saat swaad mein Lijjat Lijjat papad…’
 Today, Jaswantiben Jamnadas Popat is the sole survivor of the 'seven sisters'. They employs 45,000 women across India, offering them a job for life as "co-owners" of the enterprise.  
 
 Once you start accumulating advantages in one place, other opportunities open up that wouldn't otherwise be there. So, now they have also added more products in their basket, including khakhra, masalas, vadi, wheat atta and bakery products.
+
+## Further reading
+
+- [Double Seven: India's Sarkari Cola](https://www.thebizdom.in/double-seven-indias-sarkari-cola/)
+- [Origin of Asian Paints](https://www.thebizdom.in/origin-of-asian-paints/)
+- [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)

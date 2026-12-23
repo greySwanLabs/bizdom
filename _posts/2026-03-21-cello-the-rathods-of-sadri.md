@@ -175,3 +175,9 @@ The Rathods made the trademark available to Cello World on a zero-royalty basis,
 In May 2026, the group also completed the integration of Wim Plast into Cello World, ending the independent corporate existence of its first listed company.
 
 More than thirty years after Pankaj Rathod ventured into manufacturing pens, the family is once again in the business of selling Cello pens, alongside the Unomax brand it developed during its absence.
+
+## Further reading
+
+- [A Frankie, a Fudge and a Military Mess: India Before McDonald's](https://www.thebizdom.in/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds/)
+- [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
+- [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)

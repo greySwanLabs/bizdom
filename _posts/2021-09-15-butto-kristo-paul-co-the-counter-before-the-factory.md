@@ -64,3 +64,9 @@ After Butto Krishna's death in 1914, Bhutnath took charge of the business. His b
 The business gradually lost much of its former commercial prominence. Its name, however, survives in Kolkata's B.K. Paul Avenue and at the family's ancestral premises in Sovabazar.
 
 A 2022 account of the heritage pharmacy mentioned that the manufacture of Edward's Tonic, which had been discontinued at one point, was revived by Arun Paul, a third-generation member of the family. Customers from Bihar continued to visit the old pharmacy for the tonic, popularly known among them as *battis bimari ki dawa*.
+
+## Further reading
+
+- [Bengal Chemical: The Business of Swadeshi](https://www.thebizdom.in/bengal-chemical-the-business-of-swadeshi/)
+- [The Compounders of India](https://www.thebizdom.in/the-compounders-of-india/)
+- [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)

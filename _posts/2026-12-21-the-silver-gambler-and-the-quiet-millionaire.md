@@ -57,3 +57,9 @@ While speculators battled over badla rates and Rs 500 crore mega issues, a soft-
 That filter led him straight into multinational consumer subsidiaries listed in India during the 1960s and 1970s, notably Hindustan Lever and Indian Shaving Products, the maker of Gillette blades. He held them for decades, influencing a generation of Indian investors until his death in 2015.
 
 Sampat’s interest in Hindustan Lever and Indian Shaving Products reflected the economics of their products. A factory producing soap or shaving blades could sell modestly priced goods to the same customers repeatedly. The contrast with Oswal’s fertiliser plant was instructive: a very large industrial project needed enormous financing before it could produce its first saleable tonne. On Dalal Street, the headline figures were often the size of issues, trading positions and investments. Sampat was more interested in how much cash a business could generate after making those investments.
+
+## Further reading
+
+- [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)
+- [Kerb Markets and Vanishing Companies: Why SEBI Keeps Fighting India's Parallel Stock Market](https://www.thebizdom.in/kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market/)
+- [The 57-Year Pendulum: Bank Nationalisation and the Return of Foreign Capital](https://www.thebizdom.in/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/)

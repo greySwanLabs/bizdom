@@ -94,3 +94,9 @@ By FY2024-25, the company's consolidated annual revenue exceeded ₹3,300 crore.
 There is an interesting commercial continuity running through the Parekh family's nine-decade manufacturing journey. Buttons, milk crates and monoblock chairs appear to have little in common, but each benefited from standardisation, specialised machinery and large-volume production.
 
 And long before millions of Indians began sitting on Nilkamal chairs, the company was helping India's factories, dairies and bottling plants move their products from one place to another.
+
+## Further reading
+
+- [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
+- [Vijay Sales: The 40-Square-Foot Shop](https://www.thebizdom.in/vijay-sales-the-40-square-foot-shop/)
+- [The Stag story](https://www.thebizdom.in/the-stag-story/)

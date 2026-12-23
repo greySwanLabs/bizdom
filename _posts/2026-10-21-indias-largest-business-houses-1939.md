@@ -188,3 +188,9 @@ The steel plant at Burnpur, however, continues to manufacture steel.
 - *Liquidators, Begg Dunlop & Co. Ltd. v. Commissioner of Income Tax*, 1962.
 - *Rameshwar Prasad Bagla v. Commissioner of Income Tax*, Supreme Court.
 - [SAIL, IISCO Steel Plant historical account](https://www.sail.co.in/en/sail-news/pm-inaugurate-25-mt-expansion-programme-iisco-steel-plant).
+
+## Further reading
+
+- [Of Whisky, Pumps and Power: The Merchant Houses of Madras](https://www.thebizdom.in/of-whisky-pumps-and-power-the-merchant-houses-of-madras/)
+- [The Chettiars: Bankers Across the Bay of Bengal](https://www.thebizdom.in/the-chettiars-bankers-across-the-bay-of-bengal/)
+- [The Parsi Merchant Who Owned Powai](https://www.thebizdom.in/the-parsi-merchant-who-owned-powai/)

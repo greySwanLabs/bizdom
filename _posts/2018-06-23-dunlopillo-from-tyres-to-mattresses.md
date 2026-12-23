@@ -28,3 +28,9 @@ In India, the brand enlisted Ashok Kumar and Meena Kumari for an advertisement c
 The Indian tyre company, which had begun manufacturing at Sahaganj near Calcutta in 1936, passed from the Chhabria family's Jumbo Group to Kolkata-based industrialist Pawan Kumar Ruia in December 2005. The transaction also included Falcon Tyres.
 
 Indian trademark records subsequently documented the transfer of a Dunlopillo registration to Ruia Sons in 2016. The brand that once represented luxury in Indian bedrooms had, rather curiously, originated from a scientist borrowing an idea from his wife's kitchen.
+
+## Further reading
+
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)
+- [Brand Story of Tilda](https://www.thebizdom.in/brand-story-of-tilda/)
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)

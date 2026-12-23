@@ -29,3 +29,9 @@ In 1963, Sainik School Tilaiya was established in the mineral-rich Koderma distr
 By 2021, India had 33 Sainik Schools under the original model. Sixty years after their establishment, all these schools opened their doors to girl cadets.
 
 The Union Budget of 2021 also proposed establishing 100 additional Sainik Schools in partnership with private institutions, NGOs and state governments.
+
+## Further reading
+
+- [Four Inventors, a Matchbox and a Civil War Hospital: The Tangled History of Foosball](https://www.thebizdom.in/four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball/)
+- [How Much Is a Buttload?](https://www.thebizdom.in/how-much-is-a-buttload/)
+- [An apple called Rambo](https://www.thebizdom.in/an-apple-called-rambo/)

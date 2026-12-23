@@ -35,3 +35,9 @@ In March 2016, Noida-based Paytm entered movie ticketing through partnerships wi
 Paytm acquired Insider and TicketNew during 2017–18 for a combined ₹268 crore. In August 2024, it sold its entire entertainment ticketing business to Zomato for ₹2,048 crore.
 
 When we covered [Zomato's IPO in 2021](https://www.thebizdom.in/the-narrative-of-zomatos-ipo/), its origins lay in restaurant discovery. In November 2024, Zomato launched District, combining restaurant reservations with cinema and live-event ticketing.
+
+## Further reading
+
+- [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)
+- [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)
+- [Mughal-e-Azam and the Friday Release](https://www.thebizdom.in/mughal-e-azam-and-the-friday-release/)

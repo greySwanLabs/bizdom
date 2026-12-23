@@ -33,3 +33,9 @@ In June 2000, writing in *The New Yorker* about his return to India after a prol
 Indian consumers evidently had different preferences. Coca-Cola's acquisition of Thums Up had given it a domestic brand that would continue to compete successfully with its own flagship cola.
 
 As for Modern Food Industries, the government sold a controlling stake in the company to Hindustan Lever in 2000.
+
+## Further reading
+
+- [Red Bull: The Thai Origins of an Austrian Brand](https://www.thebizdom.in/red-bull-the-thai-origins-of-an-austrian-brand/)
+- [Ratna Cafe: From Mathura to Madras](https://www.thebizdom.in/ratna-cafe-from-mathura-to-madras/)
+- [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)

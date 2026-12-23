@@ -28,3 +28,9 @@ The Second World War brought further changes to the liquor industry. In August 1
 In October 1942, America's whiskey distilleries were instructed to divert their entire production towards industrial alcohol, particularly for manufacturing synthetic rubber. The resulting whiskey shortage eventually forced the government to permit periodic breaks in industrial production to replenish commercial stocks.
 
 One of the longest surviving military drinking traditions belonged to the British Royal Navy. On 31 July 1970, subsequently remembered as ‘Black Tot Day’, British sailors received their last daily rum ration, ending a practice dating back more than three centuries.
+
+## Further reading
+
+- [Sandwich: A Gambler's Meal](https://www.thebizdom.in/sandwich-a-gamblers-meal/)
+- [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)
+- [The Origin of Humour](https://www.thebizdom.in/the-origin-of-humour/)

@@ -74,3 +74,9 @@ They followed with a sort of revolutionary fabrics in the women’s category cal
 After a year, they were getting ready for their IPO. On Feb, 07. They raised ~100cr. and 28 lakh equity shares were subscribed by 1.44 times (issue price of Rs 395). The rest of the story is often told, so let me end it here only. 
 ![](https://pbs.twimg.com/media/EunFX5OU4AEu9If?format=png&name=900x900)
 Wished I had spent those 271 in a better manner!!
+
+## Further reading
+
+- [Why Lululemon Has Three Ls](https://www.thebizdom.in/why-lululemon-has-three-ls/)
+- [Levi Strauss and the Birth of Blue Jeans](https://www.thebizdom.in/levi-strauss-and-the-birth-of-blue-jeans/)
+- [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)

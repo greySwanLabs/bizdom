@@ -21,3 +21,9 @@ Yet the Smithsonian's own catalogue notes that the handwriting in the logbook is
 Documentary records trace the technical use of the word back nearly seven decades earlier, to Thomas Edison's workshops in New Jersey. In his 1876 laboratory notes, Edison complained of an "awful lot of bugs still" in his experimental apparatus. In March 1878, while working on telephone improvements, he wrote to William Orton, president of Western Union, noting that he had found a "bug" in his apparatus, though not in the telephone proper. Later that year, in a letter to his business associate Theodore Puskas, Edison explained the term explicitly, describing "'Bugs' - as such little faults and difficulties are called" that show themselves during months of testing before an invention achieves commercial success or failure.
 
 By 1892, the word had crossed from workshop slang into formal reference books: engineer Thomas Sloane's *Standard Electrical Dictionary* defined a bug as any fault or trouble in the connections or working of electrical apparatus. Hopper and her Harvard colleagues did not coin the word in 1947, but by taping a moth into a Navy logbook, they gave nineteenth-century electrical slang a permanent home in computer science.
+
+## Further reading
+
+- [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)
+- [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)
+- [Bit and Byte](https://www.thebizdom.in/bit-and-byte/)

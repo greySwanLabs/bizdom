@@ -29,3 +29,9 @@ Hughes's contribution was an early experiment in electrically controlled patient
 By November 1947, Hughes had recovered sufficiently to pilot another of his experimental aircraft, the enormous wooden H-4 Hercules, popularly known as the 'Spruce Goose'. It was the aircraft's only flight.
 
 Meanwhile, American hospital equipment manufacturer Hill-Rom developed its first motorised bed in 1952 and introduced a fully electric commercial hospital bed in 1956.
+
+## Further reading
+
+- [From Insulin to Ozempic: A Century of Injectable Medicine](https://www.thebizdom.in/from-insulin-to-ozempic-a-century-of-injectable-medicine/)
+- [The Pencil and Penicillin](https://www.thebizdom.in/the-pencil-and-penicillin/)
+- [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)

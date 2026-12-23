@@ -30,3 +30,9 @@ The subsequent entry of Korean consumer electronics brands, particularly Samsung
 Vijay Sales remained largely a Mumbai-based business for nearly four decades. Its geographical expansion accelerated after 2007, with stores coming up in Gujarat, Pune and Delhi.
 
 In April 2019, the Guptas made their first-ever acquisition, buying Hyderabad-based TMC Electronics from the Nangunuri family. The transaction gave Vijay Sales an additional 19 outlets across Telangana and Andhra Pradesh.
+
+## Further reading
+
+- [The Stag story](https://www.thebizdom.in/the-stag-story/)
+- [Origin of Asian Paints](https://www.thebizdom.in/origin-of-asian-paints/)
+- [Parle: The Great Indian Fizz](https://www.thebizdom.in/parle-the-great-indian-fizz/)

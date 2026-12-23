@@ -43,3 +43,9 @@ Despite their relatively open intellectual culture, British coffeehouses remaine
 India developed its own coffeehouse culture. The India Coffee House chain began in Bombay in 1936. When the Coffee Board started closing outlets, workers, supported by A.K. Gopalan, formed cooperatives in 1957.
 
 Kolkata's College Street Coffee House became famous for its *adda*, attracting generations of intellectuals, students and political activists. Among its celebrated patrons were Satyajit Ray, Mrinal Sen and Sunil Gangopadhyay.
+
+## Further reading
+
+- [Indian Life Insurance Sector](https://www.thebizdom.in/indian-life-insurance-sector/)
+- [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/)
+- [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)

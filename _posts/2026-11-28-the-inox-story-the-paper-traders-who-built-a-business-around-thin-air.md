@@ -211,3 +211,9 @@ Its proposed IPO would therefore mark a return to the Indian stock market after 
 Among the shareholders proposing to sell shares in that offering are two family entities bearing particularly familiar names: Siddho Mal Trading LLP and Siddhomal Air Products Private Limited.
 
 A hundred years after Siddhomal Jain began trading paper and newsprint, his name survives in the ownership records of one of India's largest industrial gas manufacturers.
+
+## Further reading
+
+- [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
+- [Arvind: The Ahmedabad Mill That Bet on Denim](https://www.thebizdom.in/arvind-the-ahmedabad-mill-that-bet-on-denim/)
+- [Dhara and Operation Golden Flow: How NDDB Took On India's Edible Oil Cartel](https://www.thebizdom.in/dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel/)

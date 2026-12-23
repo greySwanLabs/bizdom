@@ -141,3 +141,9 @@ There is an interesting commercial paradox here.
 An Indian-born cosmetics brand, Lakmé, borrowed its name from France and eventually became part of a multinational. Meanwhile, Royal Enfield and Bisleri, both genuinely European in origin, acquired distinctly Indian commercial identities.
 
 And somewhere between them are brands like Nivia, Jaquar and Havells, where seemingly foreign names have been preserving the names of Indian parents and grandparents for generations.
+
+## Further reading
+
+- [Polson: The Butter Brand That Led to the Birth of Amul](https://www.thebizdom.in/polson-the-butter-brand-that-led-to-the-birth-of-amul/)
+- [Boroline: The Elephant That Became a Household Brand](https://www.thebizdom.in/boroline-the-elephant-that-became-a-household-brand/)
+- [Kissan: The Fruit Brand That Partition Divided](https://www.thebizdom.in/kissan-the-fruit-brand-that-partition-divided/)

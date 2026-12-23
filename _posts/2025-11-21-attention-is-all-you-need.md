@@ -37,3 +37,9 @@ Earlier systems typically processed a sentence in sequence, carrying information
 OpenAI used a Transformer in 2018 to learn from large amounts of text by predicting what came next. It could then adapt the same pretrained model to several language tasks. By 2020, GPT-3 could pick up some tasks from a few examples typed into the prompt, without another round of training. The same 175-billion-parameter model could translate and unscramble words. It struggled, though, on tests of whether one statement logically followed from another.
 
 OpenAI's 2018 charter defined AGI in terms of systems that could work largely on their own and outperform people at most economically valuable work. In 2023, Legg and his colleagues at Google DeepMind proposed scoring the range of tasks a system could handle separately from how well it performed them. In their scheme, a competent AGI would have to match at least the median skilled adult across most cognitive tasks. They placed ChatGPT and Bard in the emerging category at the time. Even an English writing test came with a condition. The human comparison group would consist of adults who were already literate and fluent in English. A benchmark for general intelligence would have to make that choice again for every skill it included.
+
+## Further reading
+
+- [Syrma SGS: The Tandons and India's Floppy Disk Business](https://www.thebizdom.in/syrma-sgs-the-tandons-and-indias-floppy-disk-business/)
+- [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
+- [Bit and Byte](https://www.thebizdom.in/bit-and-byte/)

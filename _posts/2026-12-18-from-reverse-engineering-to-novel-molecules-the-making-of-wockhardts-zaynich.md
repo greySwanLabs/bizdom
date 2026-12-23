@@ -64,3 +64,9 @@ Wockhardt continued to maintain its discovery programme even through periods of 
 Zaynich addresses a different and difficult category of infections. Some bacteria produce an enzyme known as New Delhi metallo-beta-lactamase (NDM), which makes many established antibiotics ineffective. Zidebactam can bind to a bacterial target involved in cell-wall formation and enhance cefepime's activity. In a published Indian Phase 2 study, 43 of 45 evaluable patients with NDM-producing infections achieved clinical cure (95.6%). It was a single-arm study without a comparison group; broader indications still require appropriate clinical evidence and approval.
 
 Wockhardt is now assembling its own American commercial organisation and negotiating access to hospital formularies. In 1959 its route to the medicine buyer ran through the Khorakiwalas' department store. Today, the registered office still bears the address of the Chikalthana industrial estate where the family committed to manufacturing in the 1970s. The scientists there spent a substantial part of their working lives getting a medicine ready for those hospital purchasing committees.
+
+## Further reading
+
+- [The Sample Bags That Built India's Drugmakers](https://www.thebizdom.in/the-sample-bags-that-built-indias-drugmakers/)
+- [Vinod Saraf's Bet on the Chemical Behind Ibuprofen](https://www.thebizdom.in/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen/)
+- [The Bachchans Bought Ipca in the Year of Sholay. Their Accountant Stayed for Half a Century.](https://www.thebizdom.in/the-bachchans-bought-ipca-in-the-year-of-sholay-their-accountant-stayed-for-half-a-century/)

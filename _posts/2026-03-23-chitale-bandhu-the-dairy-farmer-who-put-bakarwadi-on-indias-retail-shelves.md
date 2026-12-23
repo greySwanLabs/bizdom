@@ -58,3 +58,9 @@ Chitale Bandhu has been associated with Pune's Sainik Sneh initiative, distribut
 By 2023, the initiative had completed 28 years, distributing around 7,000 boxes accompanied by handmade greeting cards from Pune's schoolchildren.
 
 For a family whose products had become an integral part of Maharashtra's festive celebrations, the initiative ensured that thousands of soldiers spending Diwali away from their homes could receive a little something from Pune.
+
+## Further reading
+
+- [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)
+- [Luna: The Moped That Motorised India](https://www.thebizdom.in/luna-the-moped-that-motorised-india/)
+- [Nilkamal: How a Bombay Button Maker Built India's Plastic Chair Empire](https://www.thebizdom.in/nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire/)

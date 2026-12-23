@@ -110,3 +110,9 @@ They started acquiring few more brands, one of the key pick was Mediker. The bra
 From commodities oil to 2 key brands: Parachute and Saffola. Today, Marico has many brands offering Set Wet, Hair & Care, Nihar, Shanti, Mediker, Revive, Kaya, Sundar, and SIL. 
 ![](https://pbs.twimg.com/media/ErS5zojU0AE7yM1?format=jpg&name=medium)
 Today, Market Size of Value-added Hair oil as per Marico is Rs. 82 bn.
+
+## Further reading
+
+- [From Tagore to the Cinthol man](https://www.thebizdom.in/from-tagore-to-the-cinthol-man/)
+- [History of face cream](https://www.thebizdom.in/history-of-face-cream/)
+- [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)

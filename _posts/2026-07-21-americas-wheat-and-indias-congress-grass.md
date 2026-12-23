@@ -83,3 +83,9 @@ The weed believed to have travelled with some of those shipments, however, becam
 ---
 
 *Adapted and expanded from [The Crop That Became Fuel](https://thegreyswan.substack.com/p/the-crop-that-became-fuel), originally published in TheGreySwan.*
+
+## Further reading
+
+- [Cotton, Railways and the Making of Bombay](https://www.thebizdom.in/cotton-railways-and-the-making-of-bombay/)
+- [Sugar, Shakkar, Cheeni and Misri](https://www.thebizdom.in/sugar-shakkar-cheeni-and-misri/)
+- [The long journey of ‘ginger’](https://www.thebizdom.in/the-long-journey-of-ginger/)

@@ -33,3 +33,8 @@ Even after the transfer of power from the Company to the British Crown in 1858, 
 In April 1895, the three Presidency Armies were amalgamated into a single Indian Army, initially divided into four commands: Punjab, Bengal, Madras and Bombay.
 
 Further reforms under Lord Kitchener in the early twentieth century reorganised its command structure and regimental system. Several regiments of the present-day Indian Army trace their institutional ancestry to these former armies of a trading company.
+
+## Further reading
+
+- [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)
+- [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)
