@@ -205,6 +205,8 @@ function watch() {
  */
 exports.default = gulp.series(gulp.parallel(js, theme, images), config, jekyll, gulp.parallel(server, watch));
 
+exports.js = js;
+
 /**
  * Build Task
  * 

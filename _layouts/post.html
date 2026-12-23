@@ -8,8 +8,14 @@
         <div class="bd-read-progress" aria-hidden="true"></div>
 
         <section class="post one-column">
-            <article role="article" class="post-content">
-                <p class="post-info">
+            <article role="article" class="post-content" data-pagefind-body>
+                <span hidden data-pagefind-meta="date:{{ page.date | date: '%d %B %Y' }}"></span>
+                <span hidden data-pagefind-filter="category:{{ page.category }}" data-pagefind-meta="category:{{ page.category }}"></span>
+                {% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
+                {% for t in page.tags %}{% if bd_era_vals contains t %}
+                <span hidden data-pagefind-filter="era:{{ t }}"></span>
+                {% endif %}{% endfor %}
+                <p class="post-info" data-pagefind-ignore>
                     {% if page.date %}
                         <svg class="icon-calendar" id="date"><use xlink:href="#icon-calendar"></use></svg>
                         <time class="date" datetime="{{ page.date | date_to_xmlschema }}">
@@ -19,11 +25,10 @@
                     <svg id="clock" class="icon-clock"><use xlink:href="#icon-clock"></use></svg>
                     <span>{{ minutesText }}</span>
                 </p>
-                <h1 class="post-title">{{ page.title }}</h1>
+                <h1 class="post-title" data-pagefind-weight="10">{{ page.title }}</h1>
                 <p class="post-subtitle">{{ page.subtitle }}</p>
 
                 {% if page.category %}
-                    {% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
                     {% assign bd_era = nil %}
                     {% assign bd_sector = nil %}
                     {% assign bd_geo = nil %}
@@ -38,7 +43,7 @@
                     {% endfor %}
                     {% assign bd_cat_short = page.category %}
                     {% for p in site.data.pillars %}{% if p.slug == page.category %}{% assign bd_cat_short = p.short %}{% endif %}{% endfor %}
-                    <nav class="bd-taxonomy" aria-label="Story taxonomy">
+                    <nav class="bd-taxonomy" aria-label="Story taxonomy" data-pagefind-ignore>
                         <a class="bd-tax" href="{{ site.baseurl }}/category/{{ page.category }}/">{{ bd_cat_short }}</a>
                         {% if bd_era %}<a class="bd-tax" href="{{ site.baseurl }}/era/{{ bd_era | slugify }}/">{{ bd_era }}</a>{% endif %}
                         {% if bd_sector %}<a class="bd-tax" href="{{ site.baseurl }}/tags/#{{ bd_sector | slugify }}">{{ bd_sector }}</a>{% endif %}
@@ -47,7 +52,7 @@
                 {% endif %}
 
                 {% if page.image and paginator.activated == nil %}
-                    <img src="{{ page.image }}" alt="{{ page.title | strip_html | escape }}" class="post-cover">
+                    <img src="{{ page.image }}" alt="{{ page.title | strip_html | escape }}" class="post-cover" data-pagefind-meta="image[src]">
                 {% endif %}
 
                 {% include toc.html %}

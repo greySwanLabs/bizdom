@@ -80,7 +80,7 @@
   });
 
   /* ------------------------------------------------------------------ */
-  /* Search: observe toggle, aria, empty state, starter queries         */
+  /* Full-text search: Pagefind loads only when the overlay is opened   */
   /* ------------------------------------------------------------------ */
   var PILLARS = [
     {% for pillar in site.data.pillars %}
@@ -94,6 +94,10 @@
     ["Current era", "/era/current-era/"]
   ];
   var STARTERS = ["Tata", "Licence Raj", "Bombay", "Advertising"];
+  var categoryFilter = document.getElementById("bd-search-category");
+  var eraFilter = document.getElementById("bd-search-era");
+  var pagefindPromise = null;
+  var searchSerial = 0;
 
   function chipsRow() {
     var html = '<div class="bd-search-chips">';
@@ -109,10 +113,7 @@
     return html + "</div>";
   }
 
-  function fillHost(host) {
-    if (!host || host.getAttribute("data-bd-filled")) return;
-    host.setAttribute("data-bd-filled", "1");
-    host.innerHTML = chipsRow();
+  function wireQueryButtons(host) {
     Array.prototype.forEach.call(host.querySelectorAll("[data-bd-query]"), function (btn) {
       btn.addEventListener("click", function () {
         runQuery(btn.getAttribute("data-bd-query"));
@@ -124,38 +125,128 @@
     if (!searchInput) return;
     searchInput.value = text;
     searchInput.dispatchEvent(new Event("input", { bubbles: true }));
-    searchInput.dispatchEvent(new KeyboardEvent("keyup", { bubbles: true }));
     searchInput.focus();
   }
 
   function showEmptyState() {
     if (!results) return;
-    if (results.querySelector(".bd-search-empty")) return;
+    results.innerHTML = "";
     var div = document.createElement("div");
     div.className = "bd-search-empty";
-    div.innerHTML =
-      "<p>Browse by shelf or era, or try one of these:</p>" + chipsRow();
+    div.innerHTML = "<p>Browse by shelf or era, or try one of these:</p>" + chipsRow();
     results.appendChild(div);
-    Array.prototype.forEach.call(div.querySelectorAll("[data-bd-query]"), function (btn) {
-      btn.addEventListener("click", function () {
-        runQuery(btn.getAttribute("data-bd-query"));
+    wireQueryButtons(div);
+  }
+
+  function showStatus(text) {
+    results.innerHTML = "";
+    var status = document.createElement("p");
+    status.className = "bd-search-status";
+    status.textContent = text;
+    results.appendChild(status);
+  }
+
+  function showNoResults(query) {
+    results.innerHTML = "";
+    var div = document.createElement("div");
+    div.className = "bd-search-empty";
+    div.innerHTML = "<p>No stories match that. Try a company, a city or an era.</p>" + chipsRow();
+    var ask = document.createElement("button");
+    ask.type = "button";
+    ask.className = "bd-search-ask";
+    ask.textContent = "Ask the archive";
+    ask.addEventListener("click", function () {
+      if (searchBtn && wrapper && wrapper.classList.contains("active")) searchBtn.click();
+      if (window.BizdomAssistant && window.BizdomAssistant.ask) {
+        window.BizdomAssistant.ask(query);
+      }
+    });
+    div.appendChild(ask);
+    results.appendChild(div);
+    wireQueryButtons(div);
+  }
+
+  function loadPagefind() {
+    if (!pagefindPromise) {
+      pagefindPromise = import("/pagefind/pagefind.js").then(function (pf) {
+        return pf.init().then(function () { return pf; });
+      }).catch(function (error) {
+        pagefindPromise = null;
+        throw error;
       });
+    }
+    return pagefindPromise;
+  }
+
+  function activeFilters() {
+    var filters = {};
+    if (categoryFilter && categoryFilter.value) filters.category = categoryFilter.value;
+    if (eraFilter && eraFilter.value) filters.era = eraFilter.value;
+    return filters;
+  }
+
+  function renderResults(items, total) {
+    results.innerHTML = "";
+    var summary = document.createElement("p");
+    summary.className = "bd-search-summary";
+    summary.textContent = total + (total === 1 ? " story found" : " stories found");
+    results.appendChild(summary);
+    items.forEach(function (data) {
+      var card = document.createElement("article");
+      card.className = "bd-search-result";
+      var link = document.createElement("a");
+      link.href = data.url;
+      var meta = document.createElement("p");
+      meta.className = "bd-search-result-meta";
+      meta.textContent = [data.meta.category || "", data.meta.date || ""].filter(Boolean).join(" · ");
+      var title = document.createElement("h3");
+      title.textContent = data.meta.title || "Untitled story";
+      var excerpt = document.createElement("p");
+      excerpt.className = "bd-search-excerpt";
+      excerpt.innerHTML = data.excerpt;
+      link.appendChild(meta);
+      link.appendChild(title);
+      link.appendChild(excerpt);
+      card.appendChild(link);
+      results.appendChild(card);
     });
   }
 
-  function removeEmptyState() {
-    if (!results) return;
-    var el = results.querySelector(".bd-search-empty");
-    if (el) el.remove();
+  async function performSearch() {
+    if (!results || !searchInput) return;
+    var query = searchInput.value.trim();
+    if (!query) {
+      searchSerial += 1;
+      showEmptyState();
+      return;
+    }
+    var serial = ++searchSerial;
+    showStatus("Searching the full archive...");
+    try {
+      var pf = await loadPagefind();
+      var response = await pf.debouncedSearch(query, { filters: activeFilters() }, 250);
+      if (!response || serial !== searchSerial) return;
+      if (!response.results.length) {
+        showNoResults(query);
+        return;
+      }
+      var items = await Promise.all(response.results.slice(0, 8).map(function (result) {
+        return result.data();
+      }));
+      if (serial === searchSerial) renderResults(items, response.results.length);
+    } catch (error) {
+      if (serial === searchSerial) showStatus("Search could not load. Please try again in a moment.");
+    }
   }
 
   function onSearchChange(open) {
     if (searchBtn) searchBtn.setAttribute("aria-expanded", open ? "true" : "false");
     if (open) {
+      loadPagefind().catch(function () { /* performSearch displays the error */ });
       if (searchInput && !searchInput.value) showEmptyState();
       if (searchInput) searchInput.focus();
     } else {
-      removeEmptyState();
+      searchSerial += 1;
     }
   }
 
@@ -165,21 +256,9 @@
     }).observe(wrapper, { attributes: true, attributeFilter: ["class"] });
   }
 
-  if (searchInput) {
-    ["input", "keyup"].forEach(function (evt) {
-      searchInput.addEventListener(evt, function () {
-        if (searchInput.value) removeEmptyState();
-        else if (wrapper && wrapper.classList.contains("active")) showEmptyState();
-      });
-    });
-  }
-
-  /* No-results chips: the theme renders a .bd-search-chips-host on zero hits */
-  if (results) {
-    new MutationObserver(function () {
-      fillHost(results.querySelector(".bd-search-chips-host"));
-    }).observe(results, { childList: true, subtree: true });
-  }
+  if (searchInput) searchInput.addEventListener("input", performSearch);
+  if (categoryFilter) categoryFilter.addEventListener("change", performSearch);
+  if (eraFilter) eraFilter.addEventListener("change", performSearch);
 
   if (searchClose && searchBtn) {
     searchClose.addEventListener("click", function () {

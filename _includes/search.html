@@ -1,8 +1,25 @@
 <div class="search-wrapper" id="search-wrapper">
     <div class="search-form">
-        <input type="text" class="search-field" placeholder="{{ site.translations.text.search | default: 'Search' }}" aria-label="Search stories">
+        <input type="search" class="search-field" placeholder="Search every story" aria-label="Search stories" autocomplete="off" enterkeyhint="search">
         <button type="button" class="bd-search-close" aria-label="Close search">&times;</button>
         <svg class="icon-remove-sign"><use xlink:href="#icon-close"></use></svg>
-        <ul class="search-results search-list"></ul>
+        <div class="bd-search-controls" aria-label="Search filters">
+            <label for="bd-search-category">Category
+                <select id="bd-search-category">
+                    <option value="">All categories</option>
+                    {% for pillar in site.data.pillars %}<option value="{{ pillar.slug }}">{{ pillar.short }}</option>{% endfor %}
+                </select>
+            </label>
+            <label for="bd-search-era">Era
+                <select id="bd-search-era">
+                    <option value="">All eras</option>
+                    <option value="Pre-1947">Pre-1947</option>
+                    <option value="Licence Raj">Licence Raj</option>
+                    <option value="LPG era">LPG era</option>
+                    <option value="Current era">Current era</option>
+                </select>
+            </label>
+        </div>
+        <div class="search-results search-list bd-search-results" aria-live="polite"></div>
     </div>
 </div>

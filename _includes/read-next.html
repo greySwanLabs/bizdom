@@ -8,7 +8,7 @@
 {% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
 
 {% if bd_entries %}
-<section class="bd-read-next" aria-label="Read next">
+<section class="bd-read-next" aria-label="Read next" data-pagefind-ignore>
     <h2>Read Next</h2>
     <div class="bd-rn-grid">
         {% for entry in bd_entries limit: 3 %}

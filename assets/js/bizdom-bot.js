@@ -218,7 +218,14 @@
     if (returnFocus) fab.focus();
   }
 
-  window.BizdomAssistant = { open: openPanel, close: function () { closePanel(false); } };
+  window.BizdomAssistant = {
+    open: openPanel,
+    close: function () { closePanel(false); },
+    ask: function (text) {
+      openPanel();
+      ask(text);
+    }
+  };
 
   fab.addEventListener("click", function () {
     if (root.classList.contains("open")) {
