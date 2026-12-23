@@ -8,10 +8,22 @@ image: /assets/img/uploads/the-indian-bankers-of-the-silk-road.jpg
 optimized_image: /assets/img/uploads/the-indian-bankers-of-the-silk-road.jpg
 category: founders
 tags:
-  - Commodities
-  - Indian Ocean
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Indian Ocean"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Before 1757"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Sindhi"
+  - "Marwari"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Global: China & East Asia"
 ---
 
 In 1832, while travelling through Afghanistan, the Scottish explorer Alexander Burnes carried a letter of credit for Rs 5,000, payable at the government treasuries of Ludhiana or Delhi. The merchants of Kabul offered to settle it in gold or issue bills of exchange payable in Bukhara, Astrakhan or even Nizhny Novgorod in Russia. Burnes opted for Bukhara.

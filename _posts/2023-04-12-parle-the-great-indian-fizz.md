@@ -8,10 +8,23 @@ image: /assets/img/uploads/parle-the-great-indian-fizz.jpg
 optimized_image: /assets/img/uploads/parle-the-great-indian-fizz.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Bombay"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Parle (Chauhan)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
 ---
 ---
 

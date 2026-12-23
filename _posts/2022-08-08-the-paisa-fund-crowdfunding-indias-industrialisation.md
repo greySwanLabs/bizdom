@@ -8,11 +8,21 @@ image: /assets/img/uploads/the-paisa-fund-crowdfunding-indias-industrialisation.
 optimized_image: /assets/img/uploads/the-paisa-fund-crowdfunding-indias-industrialisation.jpg
 category: founders
 tags:
-  - Finance & Markets
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Crafts & Small Industry"
+  - "Capital Markets"
+regions:
+  - "Maharashtra"
 ---
 
 In 1865, Tarapada Banerjee of Raniganj, Bengal, wrote in the *Indian Mirror* proposing a fund that would mobilise the small savings of ordinary Indians to finance indigenous industries.

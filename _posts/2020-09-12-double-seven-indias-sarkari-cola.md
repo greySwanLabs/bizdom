@@ -8,9 +8,18 @@ image: /assets/img/uploads/double-seven-cola.jpg
 optimized_image: /assets/img/uploads/double-seven-cola.jpg
 description: When Coca-Cola left India in 1977, CFTRI Mysore brewed a sarkari cola named after the year the Emergency ended — Double Seven lost out to Campa Cola and Thums Up, but its story runs from FERA to Rushdie's New Yorker essay.
 tags:
-  - Food & Beverage
-  - Punjab
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Punjab"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Food & Beverage"
+  - "Policy & Regulation"
+regions:
+  - "Punjab & Haryana"
 ---
 ---
 

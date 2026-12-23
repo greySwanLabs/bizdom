@@ -12,9 +12,17 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623324336/Jockey_u
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623324336/Jockey_uzwge7.png
 category: brands
 tags:
-  - Textiles
-  - South India
-  - LPG era
+  - "LPG era"
+  - "Textiles"
+  - "South India"
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Global: Americas"
 ---
 ---
 

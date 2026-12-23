@@ -6,11 +6,24 @@ description: "From selling HMV records to owning the world's most-subscribed You
 image: /assets/img/uploads/gulshan-kumar-and-the-t-series-revolution.jpg
 category: culture
 tags:
-  - Licence Raj
-  - Cinema
-  - Delhi
+  - "Licence Raj"
+  - "Cinema"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "T-Series (Kumar)"
+communities:
+  - "Punjabi"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Delhi NCR"
+  - "Maharashtra"
 ---
 
 The 'T' in T-Series stands for Trishul, the three-pronged weapon of Lord Shiva. Gulshan Kumar, the founder of India's largest homegrown music label, was a deeply religious man who would eventually turn devotional music into one of the most commercially successful segments of the Indian recording industry.

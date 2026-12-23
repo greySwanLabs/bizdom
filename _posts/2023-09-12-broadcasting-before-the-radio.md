@@ -8,11 +8,20 @@ image: /assets/img/uploads/broadcasting-before-the-radio.jpg
 optimized_image: /assets/img/uploads/broadcasting-before-the-radio.jpg
 category: tech
 tags:
-  - Publishing & Media
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Global: UK & Europe"
 ---
 
 The word *broadcast* has its origins in agriculture. Its earliest recorded usage dates to 1767, when it described a method of sowing seeds by scattering them by hand across a field, as opposed to planting them in individual rows.

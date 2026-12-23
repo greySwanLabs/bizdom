@@ -8,10 +8,20 @@ image: /assets/img/uploads/before-jiosaavn-there-was-bodvod.jpg
 optimized_image: /assets/img/uploads/before-jiosaavn-there-was-bodvod.jpg
 category: tech
 tags:
-  - Publishing & Media
-  - Bombay
-  - LPG era
+  - "Current era"
+  - "Publishing & Media"
+  - "Bombay"
 author: sidart
+main_era: "Current (2010-)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
+  - "Global: Americas"
 ---
 ---
 *How a group of Indian-American entrepreneurs built a business around Bollywood movies on American cable television, which eventually became JioSaavn.*

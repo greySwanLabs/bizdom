@@ -8,11 +8,20 @@ image: /assets/img/uploads/levi-strauss-and-the-birth-of-blue-jeans.jpg
 optimized_image: /assets/img/uploads/levi-strauss-and-the-birth-of-blue-jeans.jpg
 category: brands
 tags:
-  - Textiles
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Textiles"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Global: Americas"
 ---
 
 In 1853, four years after news of the California Gold Rush had spread across America, a Bavarian immigrant named Levi Strauss moved from New York to San Francisco. His brothers ran a wholesale dry goods business in New York, and Levi established a similar enterprise on the West Coast, supplying clothing, blankets, umbrellas and fabrics to small stores serving the mining settlements.

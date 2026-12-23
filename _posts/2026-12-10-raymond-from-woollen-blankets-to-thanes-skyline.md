@@ -8,15 +8,27 @@ image: "/assets/img/uploads/raymond-from-woollen-blankets-to-thanes-skyline.jpg"
 optimized_image: "/assets/img/uploads/raymond-from-woollen-blankets-to-thanes-skyline.jpg"
 category: "founders"
 tags:
-  - "Pre-1947"
-  - "Licence Raj"
-  - "LPG era"
   - "Current era"
   - "Textiles"
   - "Consumer & Retail"
   - "Bombay"
 author: "sidart"
 paginate: False
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Raymond (Singhania)"
+  - "Singhania (JK)"
+communities:
+  - "Marwari"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 
 On 1 July 2025, a real estate company named Raymond Realty was listed on India's stock exchanges.

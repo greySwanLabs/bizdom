@@ -7,19 +7,35 @@ description: "How a bank, spice shops, engineering agencies and refugee bakeries
 image: /assets/img/uploads/the-businesses-that-crossed-the-radcliffe-line.jpg
 category: founders
 tags:
-  - India
-  - Consumer & Retail
-  - Finance & Markets
-  - Punjab
-  - Delhi
-  - Bombay
-  - Food & Beverage
-  - Culture & History
-  - Pre-1947
-  - Licence Raj
-  - Current era
+  - "Pre-1947"
+  - "India"
+  - "Consumer & Retail"
+  - "Finance & Markets"
+  - "Punjab"
+  - "Delhi"
+  - "Bombay"
+  - "Food & Beverage"
+  - "Culture & History"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Escorts (Nanda)"
+  - "Bajaj"
+communities:
+  - "Punjabi"
+  - "Sindhi"
+business_types:
+  - "Food & Beverage"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Punjab & Haryana"
+  - "Delhi NCR"
+  - "Global: Pakistan & Bangladesh"
 ---
 
 On 31 March 1947, the board of Punjab National Bank took an unusually early decision. Founded in Lahore in 1894 by Indian promoters including Dyal Singh Majithia and Lala Lajpat Rai, the bank had started operations on 12 April 1895. The directors applied to the Lahore High Court for permission to move its registered office to India and obtained approval on 20 June 1947. Despite shifting its headquarters to Delhi before Partition, PNB closed 92 offices in West Pakistan, a third of its network, accounting for about 40 per cent of its deposits. Its official history records an unusual concession: it honoured the deposit claims of refugees on the strength of whatever evidence they could produce. The bank had chosen Stability as its telegraphic address in 1895.

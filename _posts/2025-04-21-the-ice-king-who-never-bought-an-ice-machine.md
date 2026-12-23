@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
 optimized_image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
 category: founders
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+business_types:
+  - "Engineering & Machinery"
+regions:
+  - "Kolkata & Bengal"
+  - "Global: Americas"
 ---
 ---
 

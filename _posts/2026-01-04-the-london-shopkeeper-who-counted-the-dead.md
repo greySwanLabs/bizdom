@@ -8,11 +8,22 @@ image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
 optimized_image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Capital Markets"
+  - "Media & Publishing"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

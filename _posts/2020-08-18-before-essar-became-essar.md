@@ -3,9 +3,9 @@ title: Before Essar became Essar
 author: sidart
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bombay"
 date: '2020-08-18 09:00:00'
 layout: post
 image: /assets/img/uploads/essar-ledgers.jpg
@@ -15,6 +15,22 @@ description: "The Ruias started at a gaddhi in Zaveri Bazaar, built marine
   construction berths at Madras Port, and named their company after themselves:
   S for Shashi, R for Ravi. Fifty years later, Essar's steel was owned by the
   Japanese and its refinery by the Russians."
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Ruia (Essar)"
+communities:
+  - "Marwari"
+business_types:
+  - "Engineering & Machinery"
+  - "Steel, Metals & Mining"
+regions:
+  - "Tamil Nadu"
+  - "Maharashtra"
+  - "Global: China & East Asia"
 ---
 ---
 

@@ -8,11 +8,24 @@ image: /assets/img/uploads/carona-the-forgotten-rival-of-bata.jpg
 optimized_image: /assets/img/uploads/carona-the-forgotten-rival-of-bata.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Bata"
+communities:
+  - "Czech"
+  - "Jain"
+business_types:
+  - "Crafts & Small Industry"
+regions:
+  - "Maharashtra"
 ---
 
 In 1992, a consumer dispute in Goa concerned a pair of Puma Invader sports shoes that had cost the buyer Rs 895. The manufacturer of these German-branded shoes was Carona Limited, the Bombay company better known to Indian families for its inexpensive canvas shoes and chappals.

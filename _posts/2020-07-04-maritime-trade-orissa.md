@@ -8,11 +8,20 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593883255/Orissa_v
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593883255/Orissa_mini_w6nio1.png
 category: clusters
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 date: '2020-06-20 23:11:01'
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Transport & Logistics"
+regions:
+  - "Odisha"
 ---
 
 Indian western coast was trading with Arabs, Greeks & Romans, the eastern coast was doing this with South East Asia & China. A good maritime trade requires (a) inland water transport (b) coastal transport (c) overseas transport. From Maurya rule in 4th century B.C. till 15th C.  

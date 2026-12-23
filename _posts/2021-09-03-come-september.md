@@ -9,9 +9,17 @@ image: /assets/img/uploads/come-september.jpg
 optimized_image: /assets/img/uploads/come-september.jpg
 description: The journey of the 1961 film Come September — from Rock Hudson's Italian villa to Shammi Kapoor's Kashmir Ki Kali, MGR's Anbe Vaa, and a tune that kept resurfacing in Hindi film music for four decades.
 tags:
-  - Publishing & Media
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Global"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Global: Americas"
 ---
 ---
 

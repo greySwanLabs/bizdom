@@ -6,11 +6,22 @@ description: "From a Grant Road salesman's shop acquired during Partition to a R
 image: /assets/img/uploads/metro-shoes-the-shop-that-outsold-the-mall.jpg
 category: founders
 tags:
-  - Consumer & Retail
-  - Current era
-  - Bombay
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Bata"
+business_types:
+  - "Crafts & Small Industry"
+regions:
+  - "Maharashtra"
 ---
 
 In 1938, American film studio Metro-Goldwyn-Mayer (MGM) opened the Metro Cinema near Bombay's Dhobi Talao. The Art Deco building became one of the city's fashionable entertainment destinations, attracting Bombay's affluent residents and, subsequently, personalities from the Hindi film industry.

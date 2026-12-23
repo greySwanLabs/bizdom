@@ -8,11 +8,27 @@ image: /assets/img/uploads/walchand-hirachand-the-contractor-who-built-ships-air
 optimized_image: /assets/img/uploads/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Auto & Mobility"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Walchand"
+  - "Tata"
+  - "Premier (Walchand)"
+communities:
+  - "Gujarati Jain"
+  - "Parsi"
+business_types:
+  - "Automobiles"
+  - "Transport & Logistics"
+regions:
+  - "Maharashtra"
 ---
 
 In February 1919, while travelling by train from Delhi to Bombay, Walchand Hirachand learnt from a British engineer that the Maharaja of Gwalior was looking to sell a ship for Rs 25 lakh.

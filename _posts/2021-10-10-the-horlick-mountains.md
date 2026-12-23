@@ -5,14 +5,22 @@ layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633858405/Black_White_Dark_Simple_Presentation_jc5b70.png
 category: brands
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
 subtitle: Horlicks is a sweet malted milk hot drink powder developed by founders James
   and William Horlick.
 description: Horlicks is a nutritional drink made from wheat, malted barley and milk.
   It is a famous global malt beverage fortified with iron and essential vitamins.
 date: '2021-10-07 15:14:33'
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

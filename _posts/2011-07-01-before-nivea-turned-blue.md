@@ -8,9 +8,18 @@ image: /assets/img/uploads/before-nivea-blue.jpg
 optimized_image: /assets/img/uploads/before-nivea-blue.jpg
 description: How Oscar Troplowitz turned a Hamburg plaster business into Beiersdorf, launched a snow-white cream named Nivea in 1911, and swapped its Art Nouveau yellow tin for the now-iconic blue in 1925.
 tags:
-  - FMCG
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "FMCG"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

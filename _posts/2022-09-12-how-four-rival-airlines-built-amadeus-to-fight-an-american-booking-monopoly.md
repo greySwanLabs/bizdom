@@ -6,11 +6,20 @@ description: "Why Air France, Lufthansa, Iberia, and SAS pooled their reservatio
 image: /assets/img/uploads/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly.jpg
 category: markets
 tags:
-  - Airlines
-  - Technology
-  - Global
+  - "Licence Raj"
+  - "Airlines"
+  - "Technology"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Aviation"
+regions:
+  - "Global: UK & Europe"
 ---
 
 In the 1980s, selling an airline seat was no longer decided only by routes or ticket prices. It was decided on the green-screen terminals sitting on travel agents' desks. In the United States, American Airlines had built Sabre, a computerised reservation system that let travel agencies search schedules, compare fares, and issue tickets in seconds. As Sabre expanded internationally, European flag carriers faced a commercial threat: whoever controlled the booking terminal controlled which flights appeared at the top of the screen, and collected a fee on every ticket booked through it.

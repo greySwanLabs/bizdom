@@ -6,15 +6,22 @@ description: "An American chipmaker's 1985 Bangalore experiment helped establish
 image: /assets/img/uploads/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore.jpg
 category: tech
 tags:
-  - Technology
-  - Communication
-  - India
-  - Karnataka
-  - Engineering
-  - Licence Raj
-  - LPG era
+  - "Licence Raj"
+  - "Technology"
+  - "Communication"
+  - "India"
+  - "Karnataka"
+  - "Engineering"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Karnataka"
 ---
 
 In 1985, a large satellite dish arrived at Sona Towers on Millers Road in Bangalore. According to the building's owner, the Sona Group, it made the final journey on a bullock cart. The equipment was required by an American semiconductor company, Texas Instruments (TI), to transmit the work of Indian engineers to its offices abroad.

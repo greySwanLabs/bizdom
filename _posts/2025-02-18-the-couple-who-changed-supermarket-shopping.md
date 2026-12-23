@@ -8,11 +8,18 @@ image: /assets/img/uploads/the-couple-who-changed-supermarket-shopping.jpg
 optimized_image: /assets/img/uploads/the-couple-who-changed-supermarket-shopping.jpg
 category: tech
 tags:
-  - Consumer & Retail
-  - Global
-  - LPG era
+  - "LPG era"
+  - "Consumer & Retail"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+business_types:
+  - "Retail & E-commerce"
+regions:
+  - "Global"
 ---
 ---
 

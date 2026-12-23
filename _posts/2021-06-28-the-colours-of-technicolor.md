@@ -8,9 +8,19 @@ image: /assets/img/uploads/colours-of-technicolor.jpg
 optimized_image: /assets/img/uploads/colours-of-technicolor.jpg
 description: From Kinemacolor's red-green filters to the three-strip process behind The Wizard of Oz and Gone with the Wind — how Technicolor, named as a tribute to MIT, came to dominate Hollywood colour film production.
 tags:
-  - Publishing & Media
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Global"
 ---
 ---
 

@@ -8,11 +8,18 @@ image: /assets/img/uploads/the-indian-jungle-book-written-in-vermont.jpg
 optimized_image: /assets/img/uploads/the-indian-jungle-book-written-in-vermont.jpg
 category: markets
 tags:
-  - Publishing & Media
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Global: Americas"
 ---
 ---
 

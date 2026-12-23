@@ -8,9 +8,22 @@ image: /assets/img/uploads/dadhas-of-madras.jpg
 optimized_image: /assets/img/uploads/dadhas-of-madras.jpg
 description: From a 1750 haveli in Phalodi to pharmaceutical distribution in Madras — how the Dadha family built Tamil Nadu Dadha Pharmaceuticals, sold it to Sun Pharma, and then saw their Netmeds online pharmacy acquired by Reliance Retail.
 tags:
-  - Pharma & Healthcare
-  - Madras
-  - LPG era
+  - "Current era"
+  - "Pharma & Healthcare"
+  - "Madras"
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Sun Pharma (Shanghvi)"
+communities:
+  - "Gujarati Jain"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Tamil Nadu"
 ---
 ---
 

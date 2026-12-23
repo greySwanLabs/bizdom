@@ -8,11 +8,23 @@ image: /assets/img/uploads/davar-and-chhotalal-the-men-who-built-indias-cotton-m
 optimized_image: /assets/img/uploads/davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry.jpg
 category: founders
 tags:
-  - Textiles
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Textiles"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+communities:
+  - "Parsi"
+  - "Gujarati"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
+  - "Gujarat"
 ---
 
 In 1849, Ranchhodlal Chhotalal, a young civil servant in the Bombay Presidency, circulated a proposal among Ahmedabad's leading merchants and bankers to establish a cotton mill.

@@ -8,11 +8,27 @@ image: "/assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-a
 optimized_image: "/assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock.jpg"
 category: "founders"
 tags:
-  - "Current era"
+  - "Licence Raj"
   - "Engineering"
   - "Technology"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Kirloskar"
+communities:
+  - "Maharashtrian"
+  - "Tamil Brahmin"
+business_types:
+  - "Engineering & Machinery"
+regions:
+  - "Maharashtra"
+  - "Delhi NCR"
+  - "Global: Americas"
 ---
 
 In August 2026, during an investor call of Cummins India, an analyst from Kotak Institutional Equities wanted to know when the company would start making more money from servicing the diesel generators it had been selling to data centres.

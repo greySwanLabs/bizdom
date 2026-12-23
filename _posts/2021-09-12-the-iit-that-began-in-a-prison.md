@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-iit-that-began-in-a-prison.jpg
 optimized_image: /assets/img/uploads/the-iit-that-began-in-a-prison.jpg
 category: markets
 tags:
-  - Culture & History
-  - Bengal
-  - Licence Raj
+  - "Pre-1947"
+  - "Culture & History"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Education"
+  - "Policy & Regulation"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

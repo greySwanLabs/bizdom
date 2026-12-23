@@ -6,11 +6,31 @@ description: "How Indian industrial houses gave their names to entire towns: Jam
 image: /assets/img/uploads/when-indian-industrialists-built-their-own-towns.jpg
 category: clusters
 tags:
-  - Licence Raj
-  - Tata
-  - Bata
+  - "Pre-1947"
+  - "Tata"
+  - "Bata"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Tata"
+  - "Kirloskar"
+  - "Dalmia"
+  - "Bata"
+communities:
+  - "Parsi"
+  - "Maharashtrian"
+  - "Marwari"
+  - "Czech"
+business_types:
+  - "Agriculture & Plantations"
+  - "Steel, Metals & Mining"
+regions:
+  - "Bihar & Jharkhand"
+  - "Uttar Pradesh"
 ---
 
 On 2 January 1919, Lord Chelmsford, the Viceroy of India, visited the Tata Iron and Steel Company's factory at Sakchi. Recognising the company's contribution of steel rails during the First World War, he announced that the settlement would henceforth be known as Jamshedpur, in honour of Jamsetji Tata.

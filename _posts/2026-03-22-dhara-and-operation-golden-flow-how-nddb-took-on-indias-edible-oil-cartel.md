@@ -6,11 +6,22 @@ description: "Operation Golden Flow took on the Telia Rajahs with buffer stocks,
 image: /assets/img/uploads/dhara-and-operation-flood.jpg
 category: founders
 tags:
-  - Licence Raj
-  - Consumer & Retail
-  - Gujarat
+  - "LPG era"
+  - "Consumer & Retail"
+  - "Gujarat"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Amul (GCMMF)"
+business_types:
+  - "Food & Beverage"
+  - "Agriculture & Plantations"
+regions:
+  - "Gujarat"
 ---
 
 In 1977, H.M. Patel, the finance minister in Morarji Desai's government, approached Dr Verghese Kurien with an interesting proposition. Could the cooperative model that had transformed India's dairy industry be replicated in edible oils?

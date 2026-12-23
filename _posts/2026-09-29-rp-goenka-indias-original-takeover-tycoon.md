@@ -8,11 +8,25 @@ image: /assets/img/uploads/rp-goenka-indias-original-takeover-tycoon.jpg
 optimized_image: /assets/img/uploads/rp-goenka-indias-original-takeover-tycoon.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Goenka"
+communities:
+  - "Marwari"
+business_types:
+  - "Automobiles"
+  - "Policy & Regulation"
+regions:
+  - "Kolkata & Bengal"
 ---
 
 It took Rama Prasad Goenka twelve visits to Turin, Italy, to persuade the foreign promoters of CEAT to sell their interest in the Indian tyre company. The acquisition was completed in 1981, barely two years after he had established RPG Enterprises.

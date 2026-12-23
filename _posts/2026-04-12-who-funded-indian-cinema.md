@@ -8,10 +8,25 @@ image: /assets/img/uploads/who-funded-indian-cinema.jpg
 optimized_image: /assets/img/uploads/who-funded-indian-cinema.jpg
 category: markets
 tags:
-  - Publishing & Media
-  - Bombay
-  - Licence Raj
+  - "LPG era"
+  - "Publishing & Media"
+  - "Bombay"
 author: sidart
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Shapoorji Pallonji"
+communities:
+  - "Parsi"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
 ---
 ---
 *The money behind the movies: Bombay's cotton merchants, film distributors, private financiers and the eventual arrival of Indian banks.*

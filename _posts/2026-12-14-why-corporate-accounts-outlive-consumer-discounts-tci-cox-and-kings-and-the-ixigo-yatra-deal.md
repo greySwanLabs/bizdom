@@ -6,11 +6,19 @@ description: "From Jeena & Company and TCI in Fort, Bombay to zero airline commi
 image: /assets/img/uploads/why-corporate-accounts-outlive-consumer-discounts-tci-cox-and-kings-and-the-ixigo-yatra-deal.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Bombay
-  - Current era
+  - "Current era"
+  - "Finance & Markets"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Current (2010-)"
+business_types:
+  - "Transport & Logistics"
+  - "Hotels & Hospitality"
+regions:
+  - "Maharashtra"
 ---
 
 On 14 December 2026, Le Travenues Technology Limited, which operates Ixigo, signed an agreement to acquire a controlling stake in the Indian-listed Yatra Online Limited at ₹110 a share, in an all-cash transaction. The offer values Yatra's equity at approximately ₹1,726 crore. For someone who bought Yatra shares in its 2023 initial public offering (IPO) at ₹142, the offer is about 23% below the issue price.

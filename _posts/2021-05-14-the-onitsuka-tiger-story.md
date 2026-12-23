@@ -8,11 +8,18 @@ image: /assets/img/uploads/the-onitsuka-tiger-story.jpg
 optimized_image: /assets/img/uploads/the-onitsuka-tiger-story.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Crafts & Small Industry"
+regions:
+  - "Global: China & East Asia"
 ---
 ---
 

@@ -8,11 +8,19 @@ image: "/assets/img/uploads/dunlopillo-from-tyres-to-mattresses.jpg"
 optimized_image: "/assets/img/uploads/dunlopillo-from-tyres-to-mattresses.jpg"
 category: brands
 tags:
-  - Commodities
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Consumer Durables & Electronics"
+  - "Agriculture & Plantations"
+regions:
+  - "Kolkata & Bengal"
 ---
 
 In India, there was a time when the neighbourhood cotton mattress maker would periodically visit a household to replenish and fluff up its old mattresses. Against this backdrop, a mattress made of rubber foam was a novelty.

@@ -6,17 +6,29 @@ description: "The Amalner oil mill, the exit of IBM, the Santoor soap business a
 image: /assets/img/uploads/wipro-the-vanaspati-company-that-wrote-software.jpg
 category: founders
 tags:
-  - Technology
-  - Consumer & Retail
-  - FMCG
-  - India
-  - Karnataka
-  - Pre-1947
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Technology"
+  - "Consumer & Retail"
+  - "FMCG"
+  - "India"
+  - "Karnataka"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Premji (Wipro)"
+communities:
+  - "Gujarati"
+business_types:
+  - "FMCG & Personal Care"
+  - "Telecom & IT"
+regions:
+  - "Maharashtra"
+  - "Karnataka"
 ---
 
 Before Wipro became synonymous with Bengaluru software campuses, it was a vegetable oil mill in the Khandesh town of Amalner in northern Maharashtra. The business grew out of an earlier loss. Azim Premji's grandfather had been known in trading circles as "the Rice King of Burma" until nationalisation wiped out the family's rice-export business. His son, Mohamed Husain Hasham Premji, rebuilt in western India and incorporated Western India Vegetable Products Limited on 29 December 1945 in Amalner. Its flagship products were hydrogenated cooking fats sold under the Sunflower and Camel Vanaspati brands, alongside laundry soaps such as 787.

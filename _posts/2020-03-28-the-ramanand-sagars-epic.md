@@ -5,14 +5,22 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594824971/Ramayan_
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594824971/Ramayan_gecsfp.png
 category: brands
 tags:
-  - Publishing & Media
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Bombay"
 date: '2020-03-28 23:16:42'
 subtitle: 'The Making of Ramayan: The Television revolution'
 author: sidart
 description: It is interesting to know how Ramanand Sagar's success presented Ramayan
   through Television when TVs had a very limited presence in India.
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
 ---
 ---
 

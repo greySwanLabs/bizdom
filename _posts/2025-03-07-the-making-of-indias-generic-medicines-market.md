@@ -8,11 +8,24 @@ image: "/assets/img/uploads/the-making-of-indias-generic-medicines-market.jpg"
 optimized_image: "/assets/img/uploads/the-making-of-indias-generic-medicines-market.jpg"
 category: markets
 tags:
-  - Pharma & Healthcare
-  - India
-  - Licence Raj
+  - "Current era"
+  - "Pharma & Healthcare"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Cipla (Hamied)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Punjab & Haryana"
+  - "Maharashtra"
+  - "Andhra & Telangana"
 ---
 ---
 

@@ -8,10 +8,18 @@ image: /assets/img/uploads/bas-the-bat-makers-of-jalandhar.jpg
 optimized_image: /assets/img/uploads/bas-the-bat-makers-of-jalandhar.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Punjab
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Punjab"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Sports Goods & Sport"
+regions:
+  - "Punjab & Haryana"
 ---
 ---
 

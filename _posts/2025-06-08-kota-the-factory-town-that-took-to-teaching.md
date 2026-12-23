@@ -9,12 +9,20 @@ optimized_image: "/assets/img/uploads/kota-the-factory-town-that-took-to-teachin
 category: "clusters"
 tags:
   - "Licence Raj"
-  - "Current era"
   - "Kota"
   - "Industrial Clusters"
   - "Education"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Education"
+regions:
+  - "Rajasthan"
 ---
 
 The headquarters of Bansal Classes in Kota is located at A-10, Road No. 1, IPIA. Another prominent coaching institute, Resonance, operates from plots A-46 and 52 in the same locality.

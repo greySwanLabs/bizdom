@@ -8,10 +8,20 @@ image: /assets/img/uploads/butto-kristo-paul-co-the-counter-before-the-factory.j
 optimized_image: /assets/img/uploads/butto-kristo-paul-co-the-counter-before-the-factory.jpg
 category: founders
 tags:
-  - Pharma & Healthcare
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Bengal"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Bengali"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Kolkata & Bengal"
 ---
 *How a Bengali spice merchant built one of colonial India's largest pharmaceutical businesses and helped Prafulla Chandra Ray establish a market for Indian-made medicines.*
 

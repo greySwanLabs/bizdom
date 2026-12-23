@@ -8,11 +8,24 @@ image: /assets/img/uploads/of-banias-agarwals-and-marwaris.jpg
 optimized_image: /assets/img/uploads/of-banias-agarwals-and-marwaris.jpg
 category: founders
 tags:
-  - Finance & Markets
-  - North India
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "North India"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+communities:
+  - "Marwari"
+  - "Bania"
+business_types:
+  - "Media & Publishing"
+  - "Banking & Finance"
+regions:
+  - "Rajasthan"
+  - "Kolkata & Bengal"
 ---
 ---
 

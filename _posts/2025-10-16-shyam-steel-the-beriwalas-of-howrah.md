@@ -8,10 +8,20 @@ image: /assets/img/uploads/shyam-steel-the-beriwalas-of-howrah.jpg
 optimized_image: /assets/img/uploads/shyam-steel-the-beriwalas-of-howrah.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bengal"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Engineering & Machinery"
+  - "Steel, Metals & Mining"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 *The story of Bengal's private steel manufacturers and how the humble Indian sariya became a consumer brand.*

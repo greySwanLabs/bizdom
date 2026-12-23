@@ -8,11 +8,19 @@ image: /assets/img/uploads/konica-and-the-cherry-blossom.jpg
 optimized_image: /assets/img/uploads/konica-and-the-cherry-blossom.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Global: China & East Asia"
 ---
 ---
 

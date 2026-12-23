@@ -8,9 +8,17 @@ image: /assets/img/uploads/wartime-origins-fanta.jpg
 optimized_image: /assets/img/uploads/wartime-origins-fanta.jpg
 description: Cut off from Coca-Cola concentrate by wartime trade restrictions, Max Keith brewed a soft drink from apple pulp, whey and beet sugar in 1940s Germany — and asked his employees to use their Fantasie to name it.
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

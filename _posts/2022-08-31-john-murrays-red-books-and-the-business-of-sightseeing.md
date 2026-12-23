@@ -6,11 +6,20 @@ description: "How a London publisher's 1836 guidebook turned continental travel 
 image: /assets/img/uploads/john-murrays-red-books-and-the-business-of-sightseeing.jpg
 category: founders
 tags:
-  - Publishing & Media
-  - Culture & History
-  - Global
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Global: UK & Europe"
 ---
 
 Long before modern guidebooks existed, European travellers relied on personal letters, patronage networks, or rare printed travelogues. One of the earliest illustrated examples appeared in 1486, when Bernhard von Breydenbach, a German cathedral dean, and the Dutch artist Erhard Reuwich published *Peregrinatio in Terram Sanctam* (Pilgrimage to the Holy Land), detailing their journey across Europe and the Mediterranean with fold-out woodcut panoramas. For centuries afterward, travel writing remained literary and personal, aimed at aristocrats making the Grand Tour rather than ordinary passengers on a schedule.

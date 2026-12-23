@@ -6,13 +6,25 @@ description: "How a former army captain who sold Bleeding Madras checks to Brook
 image: /assets/img/uploads/the-leela-the-lace-exporter-who-built-palaces.jpg
 category: founders
 tags:
-  - Licence Raj
-  - Current era
-  - Consumer & Retail
-  - Kerala
-  - Bombay
+  - "Current era"
+  - "Consumer & Retail"
+  - "Kerala"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Malayali"
+business_types:
+  - "Hotels & Hospitality"
+  - "Textiles & Apparel"
+regions:
+  - "Tamil Nadu"
+  - "Maharashtra"
 ---
 
 Most Indian luxury hotel chains grew out of established business houses with deep balance sheets. The Taj Group rested on Tata capital, a story we traced in [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/), while Oberoi expanded over decades from colonial hill stations. The Leela took a stranger path. Its founder did not open his first hotel until he was in his mid-sixties, built it on land beside his lace-exporting factory near Bombay's international airport, and financed a nationwide string of marble palaces largely on borrowed money.

@@ -6,13 +6,25 @@ description: "Why Tamil Nadu placed an industrial estate 40 kilometres across th
 image: /assets/img/uploads/hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop.jpg
 category: clusters
 tags:
-  - Pre-1947
-  - Current era
-  - Auto & Mobility
-  - Engineering
-  - Tamil Nadu
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Engineering"
+  - "Tamil Nadu"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "TVS"
+communities:
+  - "Tamil Brahmin"
+business_types:
+  - "Automobiles"
+regions:
+  - "Tamil Nadu"
 ---
 
 Drive forty kilometres southeast from Bengaluru's Electronic City along the national highway, cross an invisible state border into Tamil Nadu, and the landscape changes abruptly from glass software towers to sprawling factory sheds stamping chassis, machining gears, and assembling electric scooters. Hosur sits inside Tamil Nadu's Krishnagiri district, yet its commercial rhythm has always been tied to Bengaluru's engineers and highways. Long before it became India's two-wheeler workshop, however, Hosur was famous in colonial records for horses, cattle, and roses.

@@ -9,9 +9,23 @@ image: /assets/img/uploads/making-of-indias-ceramic-industry.jpg
 optimized_image: /assets/img/uploads/making-of-indias-ceramic-industry.jpg
 description: How a roofing-tile factory in Morbi grew into the world's second-largest ceramic tile industry — tracing Somany Ceramics, Cera Sanitaryware, Kajaria, and the economics that now tie Morbi to global gas prices and housing markets.
 tags:
-  - Heavy Engineering
-  - Gujarat
-  - LPG era
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Gujarat"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Somany"
+communities:
+  - "Marwari"
+business_types:
+  - "Engineering & Machinery"
+  - "Cement, Construction & Real Estate"
+regions:
+  - "Gujarat"
 ---
 ---
 

@@ -8,10 +8,20 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593870655/Swadeshi
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593870651/Swadeshi_mini_rkuimk.png
 category: markets
 tags:
-  - Publishing & Media
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Bengal"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Policy & Regulation"
+  - "Textiles & Apparel"
+regions:
+  - "Kolkata & Bengal"
+  - "Maharashtra"
 ---
 
 Swami Dayanand (founder of Arya Samaj) in 1873 made Swadeshi as an article of Faith. Post that #AtmaNirbhar Bharat campaign had three phases (Before our Indendence), each resulting in some Hits and misses. But in totality, it did shape a few things which we see today in things around us. 

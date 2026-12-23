@@ -8,9 +8,20 @@ image: /assets/img/uploads/havmor-karachi.jpg
 optimized_image: /assets/img/uploads/havmor-karachi.jpg
 description: How Satish Chandra Chona started Havmor in Karachi in 1944, lost it all at Partition, rebuilt the ice cream brand from a handcart in Ahmedabad, and saw it acquired by Lotte for ₹1,020 crore seven decades later.
 tags:
-  - Food & Beverage
-  - Gujarat
-  - Licence Raj
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Gujarat"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+  - "Policy & Regulation"
+regions:
+  - "Gujarat"
+  - "Global: Pakistan & Bangladesh"
 ---
 ---
 

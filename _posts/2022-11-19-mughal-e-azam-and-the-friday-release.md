@@ -8,11 +8,24 @@ image: /assets/img/uploads/mughal-e-azam-and-the-friday-release.jpg
 optimized_image: /assets/img/uploads/mughal-e-azam-and-the-friday-release.jpg
 category: brands
 tags:
-  - Publishing & Media
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Shapoorji Pallonji"
+communities:
+  - "Parsi"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
 ---
 ---
 

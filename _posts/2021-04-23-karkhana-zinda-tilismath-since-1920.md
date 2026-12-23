@@ -6,12 +6,21 @@ author: sidart
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625945975/Zinda_kp26vj.jpg
 category: brands
 tags:
-  - Pharma & Healthcare
-  - South India
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "South India"
 subtitle: Made during the Nizams rule in Hyderabad.
 description: Har Ghar Ki Dawa, Zinda Tilismath! One of the most trusted remedy passed
   on by generations (in Hyderabad) to treat many household ailments.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Advertising & Brands"
+regions:
+  - "Andhra & Telangana"
+  - "Karnataka"
 ---
 ---
 

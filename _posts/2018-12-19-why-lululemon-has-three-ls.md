@@ -8,11 +8,21 @@ image: /assets/img/uploads/why-lululemon-has-three-ls.jpg
 optimized_image: /assets/img/uploads/why-lululemon-has-three-ls.jpg
 category: brands
 tags:
-  - Textiles
-  - Global
-  - LPG era
+  - "LPG era"
+  - "Textiles"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+  - "Advertising & Brands"
+regions:
+  - "Global: Americas"
 ---
 ---
 

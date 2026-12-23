@@ -8,11 +8,19 @@ image: /assets/img/uploads/tiptop-an-english-word-that-found-a-home-in-luxembour
 optimized_image: /assets/img/uploads/tiptop-an-english-word-that-found-a-home-in-luxembourg.jpg
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

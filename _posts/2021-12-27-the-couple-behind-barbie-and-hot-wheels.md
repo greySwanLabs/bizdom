@@ -3,9 +3,9 @@ title: The couple behind Barbie and Hot Wheels
 author: sidart
 category: founders
 tags:
-  - Consumer & Retail
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Global"
 date: '2021-12-27 09:00:00'
 layout: post
 image: /assets/img/uploads/barbie-hot-wheels.jpg
@@ -14,6 +14,14 @@ subtitle: How Elliot and Ruth Handler gave Mattel its two most famous toys
 description: "Ruth Handler named Barbie after her daughter. Elliot Handler
   invented Hot Wheels after watching his son play with Matchbox cars. The toys
   survived the scandal that ended the couple's time at Mattel."
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Crafts & Small Industry"
+  - "Automobiles"
+regions:
+  - "Global"
 ---
 ---
 

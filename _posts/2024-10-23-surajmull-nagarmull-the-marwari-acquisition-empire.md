@@ -8,11 +8,24 @@ image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire.jp
 optimized_image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire.jpg
 category: founders
 tags:
-  - Commodities
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Surajmull Nagarmull"
+communities:
+  - "Marwari"
+business_types:
+  - "Textiles & Apparel"
+  - "Transport & Logistics"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

@@ -8,9 +8,18 @@ image: /assets/img/uploads/alcohol-proof.jpg
 optimized_image: /assets/img/uploads/alcohol-proof.jpg
 description: Why alcoholic strength is measured in ‘proof’ — from gunpowder tests for English liquor taxes and British sailors’ rum rations to the 1816 specific gravity standard and the American doubling of ABV.
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+  - "Policy & Regulation"
+regions:
+  - "Global: Americas"
 ---
 ---
 

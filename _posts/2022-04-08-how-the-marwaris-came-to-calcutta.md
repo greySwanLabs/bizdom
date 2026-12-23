@@ -8,11 +8,26 @@ image: /assets/img/uploads/how-the-marwaris-came-to-calcutta.jpg
 optimized_image: /assets/img/uploads/how-the-marwaris-came-to-calcutta.jpg
 category: founders
 tags:
-  - Commodities
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Birla"
+  - "Ruia (Essar)"
+communities:
+  - "Marwari"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Kolkata & Bengal"
+  - "Rajasthan"
 ---
 
 Krishna Kumar Birla, in his autobiography *Brushes with History*, traces the geographical expansion of the Rajasthani trading communities to the military campaigns of the Mughals.

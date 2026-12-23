@@ -8,11 +8,19 @@ image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
 optimized_image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
 category: clusters
 tags:
-  - Commodities
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Transport & Logistics"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

@@ -6,17 +6,26 @@ description: "How a Madurai bus fleet used a magnetic road roller, survived wart
 image: /assets/img/uploads/tvs-the-bus-company-of-madurai.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Engineering
-  - Tamil Nadu
-  - Madras
-  - South India
-  - Pre-1947
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Engineering"
+  - "Tamil Nadu"
+  - "Madras"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "TVS"
+communities:
+  - "Tamil Brahmin"
+business_types:
+  - "Automobiles"
+regions:
+  - "Tamil Nadu"
 ---
 
 Thirukkurungudi Vengaram Sundaram Iyengar (1877-1955) did not start out as an industrialist. After working as a clerk in the South Indian Railway and later the Imperial Bank in Madurai, he resigned after a British superior refused to believe his explanation for arriving late while tending to his ailing father. In 1911, Iyengar registered T. V. Sundram Iyengar & Sons in Madurai, and in 1912 he launched one of the Madras Presidency's early passenger bus services in the Madurai region.

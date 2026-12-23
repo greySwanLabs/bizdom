@@ -8,11 +8,21 @@ image: /assets/img/uploads/the-first-chatbot-and-its-reluctant-creator.jpg
 optimized_image: /assets/img/uploads/the-first-chatbot-and-its-reluctant-creator.jpg
 category: tech
 tags:
-  - Technology
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Technology"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Engineering & Machinery"
+regions:
+  - "Global: Americas"
 ---
 ---
 

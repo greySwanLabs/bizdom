@@ -11,10 +11,21 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmin
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmint_pa2wd1.png
 category: tech
 tags:
-  - Technology
-  - India
-  - LPG era
+  - "Current era"
+  - "Technology"
+  - "India"
 author: sidart
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Steel, Metals & Mining"
+regions:
+  - "Rajasthan"
+  - "Odisha"
 ---
 ---
 

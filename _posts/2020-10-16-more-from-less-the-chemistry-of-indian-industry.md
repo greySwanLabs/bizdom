@@ -8,11 +8,23 @@ image: /assets/img/uploads/more-from-less-the-chemistry-of-indian-industry.jpg
 optimized_image: /assets/img/uploads/more-from-less-the-chemistry-of-indian-industry.jpg
 category: founders
 tags:
-  - Textiles
-  - Global
-  - LPG era
+  - "LPG era"
+  - "Textiles"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
+  - "Global: UK & Europe"
 ---
 ---
 

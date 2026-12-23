@@ -8,10 +8,22 @@ image: /assets/img/uploads/dharamsi-morarji-from-cotton-mills-to-sulphur-chemist
 optimized_image: /assets/img/uploads/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+communities:
+  - "Bhatia"
+business_types:
+  - "Engineering & Machinery"
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 ---
 Among the earliest Bhatias to settle in Bombay was Jivraj Balu, who, according to the community's oral history, arrived from Kutch in 1784 aboard a vessel carrying cotton. Having initially worked at the docks, he accumulated enough wealth to become a financier. By the second half of the nineteenth century, several Bhatia merchant families had ventured into textile manufacturing, including the Khataus, Thackerseys and Morarjis.

@@ -8,11 +8,20 @@ optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v163142963
 subtitle: The original colour was blue, and it changed during Victorian times.
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 description: The Marylebone Cricket Club (MCC) is the world's most famous cricket
   club. Know more about their GIN connection.
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Sports Goods & Sport"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

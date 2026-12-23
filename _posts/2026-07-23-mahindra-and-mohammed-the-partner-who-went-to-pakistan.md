@@ -6,17 +6,30 @@ description: "The steel-trading partnership founded in 1945, the finance ministe
 image: /assets/img/uploads/mahindra-and-mohammed-the-partner-who-went-to-pakistan.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Heavy Engineering
-  - India
-  - Punjab
-  - Bombay
-  - Pre-1947
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Heavy Engineering"
+  - "India"
+  - "Punjab"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Mahindra"
+communities:
+  - "Punjabi"
+business_types:
+  - "Automobiles"
+  - "Engineering & Machinery"
+regions:
+  - "Punjab & Haryana"
+  - "Maharashtra"
+  - "Global: Pakistan & Bangladesh"
 ---
 
 On 2 October 1945, three men registered a steel-trading company in Ludhiana, Punjab, under the name Mahindra & Mohammed. Two of them were brothers: Jagdish Chandra (J. C.) Mahindra and Kailash Chandra (K. C.) Mahindra, both experienced in steel procurement and industrial trade. The third partner was Malik Ghulam Muhammad, a chartered accountant and graduate of Aligarh Muslim University (AMU) who had served in the Indian Railway Accounts Service, represented the Nawab of Bahawalpur at the Round Table Conferences in London, and advised the Nizam of Hyderabad on state finance.

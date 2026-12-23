@@ -9,10 +9,24 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595685377/BSE_rxki
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595685377/BSE_rxkiow.png
 category: markets
 tags:
-  - Finance & Markets
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Bombay"
 author: sidart
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+communities:
+  - "Parsi"
+  - "Gujarati Jain"
+business_types:
+  - "Capital Markets"
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 
 ## Bombay of 18th century

@@ -8,9 +8,17 @@ image: https://d2cbg94ubxgsnp.cloudfront.net/Pictures/1024x536/9/1/2/132912_shut
 subtitle: From Maize to Haze
 description: How US's agricultural Subsidies were/are Fueling the Drug Trade?
 tags:
-  - Commodities
-  - Global
-  - LPG era
+  - "Licence Raj"
+  - "Commodities"
+  - "Global"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Agriculture & Plantations"
+  - "Pharma & Healthcare"
+regions:
+  - "Global: Americas"
 ---
 ---
 

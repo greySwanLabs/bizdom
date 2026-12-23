@@ -8,9 +8,19 @@ image: /assets/img/uploads/spirit-of-ecstasy.jpg
 optimized_image: /assets/img/uploads/spirit-of-ecstasy.jpg
 description: From a secret love affair between a motoring pioneer and his secretary to the bonnet of every Rolls-Royce — how Charles Sykes' Spirit of Ecstasy, modelled on Eleanor Thornton, was registered in 1911.
 tags:
-  - Auto & Mobility
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Auto & Mobility"
+  - "Global"
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Automobiles"
+  - "Advertising & Brands"
+regions:
+  - "Global: UK & Europe"
 ---
 
 In the early years of motoring, when the radiator cap was prominently positioned on the bonnet of a car, wealthy motorists took to decorating it with personalised mascots. Some of these ornaments were rather eccentric, much to the displeasure of the management of Rolls-Royce. The company eventually decided to commission a mascot of its own.

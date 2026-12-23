@@ -8,11 +8,20 @@ image: "/assets/img/uploads/money-metals-and-greshams-law.jpg"
 optimized_image: "/assets/img/uploads/money-metals-and-greshams-law.jpg"
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+business_types:
+  - "Steel, Metals & Mining"
+  - "Gems & Jewellery"
+regions:
+  - "Global: UK & Europe"
 ---
 
 In his 1776 book, *The Wealth of Nations*, Adam Smith discussed the various commodities that had historically served as money. Salt was used in Abyssinia (Ethiopia), tobacco in Virginia, dried cod in Newfoundland, sugar in the West Indies and shells in parts of coastal India. Smith even mentioned a Scottish village where workers reportedly used iron nails to pay for bread and beer.

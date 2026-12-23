@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-origins-of-the-entrepreneur.jpg
 optimized_image: /assets/img/uploads/the-origins-of-the-entrepreneur.jpg
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Telecom & IT"
+  - "Media & Publishing"
+regions:
+  - "Global: Americas"
 ---
 ---
 

@@ -9,11 +9,24 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_fgezuh.png
 category: founders
 tags:
-  - Culture & History
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "India"
 date: '2020-02-22 21:46:16'
 subtitle: Know more about the Origin of some famous Indian Mercantile Surname.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Parsi"
+  - "Gujarati"
+  - "Gujarati Jain"
+  - "Chettiar"
+  - "Bania"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Gujarat"
 ---
 ---
 

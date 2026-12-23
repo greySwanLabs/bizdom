@@ -8,11 +8,19 @@ image: /assets/img/uploads/the-agricultural-origins-of-culture.jpg
 optimized_image: /assets/img/uploads/the-agricultural-origins-of-culture.jpg
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Agriculture & Plantations"
+regions:
+  - "Global"
 ---
 ---
 

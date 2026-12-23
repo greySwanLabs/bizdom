@@ -8,11 +8,25 @@ image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
 optimized_image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
 category: markets
 tags:
-  - Technology
-  - South India
-  - LPG era
+  - "Current era"
+  - "Technology"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Mahindra"
+communities:
+  - "Telugu"
+business_types:
+  - "Telecom & IT"
+  - "Capital Markets"
+regions:
+  - "Andhra & Telangana"
 ---
 ---
 

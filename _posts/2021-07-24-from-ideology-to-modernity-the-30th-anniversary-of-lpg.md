@@ -12,9 +12,17 @@ description: In 1991, a tumultuous year of failing monsoons, chaotic politics, a
   Rao introduced a New Economic Policy (NEP).
 category: markets
 tags:
-  - Finance & Markets
-  - India
-  - LPG era
+  - "LPG era"
+  - "Finance & Markets"
+  - "India"
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Policy & Regulation"
+regions:
+  - "All India"
 ---
 ---
 

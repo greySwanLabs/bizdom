@@ -8,10 +8,7 @@ image: "/assets/img/uploads/indian-coffee-house-the-caf-run-by-its-waiters.jpg"
 optimized_image: "/assets/img/uploads/indian-coffee-house-the-caf-run-by-its-waiters.jpg"
 category: "markets"
 tags:
-  - "Pre-1947"
   - "Licence Raj"
-  - "LPG era"
-  - "Current era"
   - "Food & Beverage"
   - "Consumer & Retail"
   - "Culture & History"
@@ -19,6 +16,14 @@ tags:
   - "Kerala"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Kerala"
+  - "Kolkata & Bengal"
 ---
 
 Rs 2,100. That was reportedly the initial capital with which the India Coffee Board Workers' Cooperative Society was formed in Thrissur in February 1958.

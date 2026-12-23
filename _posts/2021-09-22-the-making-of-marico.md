@@ -11,9 +11,24 @@ description: Mariwala were once just an oils traders. Today, one of their offsho
   (Marico) is an FMCG giant.
 category: brands
 tags:
-  - FMCG
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Marico (Mariwala)"
+communities:
+  - "Kutchi"
+business_types:
+  - "FMCG & Personal Care"
+  - "Energy & Oil"
+regions:
+  - "Maharashtra"
+  - "Kerala"
 ---
 ---
 

@@ -6,10 +6,21 @@ description: "What really happened to the Harvard Mark II in 1947, and why Thoma
 image: /assets/img/uploads/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault.jpg
 category: tech
 tags:
-  - Technology
-  - Communication
+  - "Pre-1947"
+  - "Technology"
+  - "Communication"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Global: Americas"
 ---
 
 At 3:45 pm on 9 September 1947, technicians operating the Mark II electromechanical calculator at Harvard University stopped a test run to trace an unexplained calculation error. Built for the United States Navy, the Mark II filled a large room with thousands of mechanical relays and switches. Inside Panel F, jammed between the electrical contacts of Relay 70, the operators found a dead moth. They removed the insect, taped it into the machine's daily logbook, and wrote a brief line beside it: "First actual case of bug being found."

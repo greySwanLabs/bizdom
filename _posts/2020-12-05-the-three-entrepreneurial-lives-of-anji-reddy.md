@@ -3,9 +3,9 @@ title: The three entrepreneurial lives of Anji Reddy
 author: sidart
 category: founders
 tags:
-  - Pharma & Healthcare
-  - South India
-  - Licence Raj
+  - "LPG era"
+  - "Pharma & Healthcare"
+  - "South India"
 date: '2020-12-05 09:00:00'
 layout: post
 image: /assets/img/uploads/dr-reddys.jpg
@@ -14,6 +14,18 @@ subtitle: How a government-owned pharmaceutical factory helped lay the foundatio
 description: "Anji Reddy spent years learning bulk-drug chemistry at IDPL Hyderabad,
   then founded three companies in fourteen years. Dr Reddy's Laboratories went on to
   license its own molecules to Novartis and Novo Nordisk."
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Dr. Reddy's"
+communities:
+  - "Telugu"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Andhra & Telangana"
 ---
 ---
 

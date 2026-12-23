@@ -6,10 +6,21 @@ description: "How James Darragh built Alleppey's coir industry in 1859, why the 
 image: /assets/img/uploads/alleppey-coir-how-kerala-floated-an-industry-on-coconut-fibre.jpg
 category: clusters
 tags:
-  - Pre-1947
-  - Kerala
+  - "Pre-1947"
+  - "Kerala"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+  - "Crafts & Small Industry"
+regions:
+  - "Kerala"
 ---
 
 In 1890, the coir merchants of Alleppey were racing against an American tariff. The United States was preparing to introduce the McKinley Tariff, imposing protective duties on imported manufactured coir products. Factories worked overtime, warehouses were emptied, and consignments were hurried across the Atlantic.

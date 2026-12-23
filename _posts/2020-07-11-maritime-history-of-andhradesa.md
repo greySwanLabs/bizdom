@@ -9,12 +9,23 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594475176/Andhra_r
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594475176/Andhra_r1a52e.png
 category: clusters
 tags:
-  - Commodities
-  - South India
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "South India"
 date: '2020-07-11 19:52:47'
 subtitle: The present-day Andhra Pradesh has about 600 km long coastline and it would
   be very hard to ignore their maritime history.
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Telugu"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Andhra & Telangana"
 ---
 
 Andhras as a people were mentioned as early as the fifth century B.C. The Jataka stories talk about Andhakapura and Andhradesa. The inscriptions of Asoka mention Andhras as border peoples.  

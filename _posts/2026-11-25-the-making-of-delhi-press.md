@@ -3,9 +3,9 @@ title: The Making of Delhi Press
 author: sidart
 category: founders
 tags:
-  - Publishing & Media
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Delhi"
 date: '2026-11-25 09:00:00'
 layout: post
 image: /assets/img/uploads/delhi-press.jpg
@@ -15,6 +15,14 @@ description: "In 1945, Vishwa Nath launched Sarita, a one-rupee Hindi monthly th
   became the backbone of Delhi Press and helped build a market for Hindi reading in
   Independent India. From Champak to The Caravan, the story of the one-rupee
   publishing industry."
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Delhi NCR"
 ---
 ---
 

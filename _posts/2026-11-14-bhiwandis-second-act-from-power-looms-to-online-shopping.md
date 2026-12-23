@@ -6,11 +6,19 @@ description: "The story of Bhiwandi: from Samad Seth's first power loom in 1927 
 image: /assets/img/uploads/bhiwandis-second-act-from-power-looms-to-online-shopping.jpg
 category: clusters
 tags:
-  - Textiles
-  - Bombay
-  - Current era
+  - "Licence Raj"
+  - "Textiles"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 
 In 1991, when India was opening up its economy, Blue Dart established a ground transportation hub in Purna, a village near Bhiwandi. Electricity supply was so unreliable that the company had to install its own generators. Purna, however, offered a commercial advantage. It lay outside the municipal octroi limits, allowing transporters to store goods without immediately incurring the entry tax applicable in Bombay.

@@ -15,6 +15,18 @@ tags:
   - "Assam"
 author: "sidart"
 paginate: False
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Burmah Shell"
+communities:
+  - "British"
+business_types:
+  - "Energy & Oil"
+regions:
+  - "North East"
 ---
 
 In 1828, Charles Alexander Bruce came across natural petroleum seepages in Upper Assam. A few years later, Bruce would be appointed superintendent of the East India Company's experimental tea gardens in Assam, on a monthly salary of Rs 400.

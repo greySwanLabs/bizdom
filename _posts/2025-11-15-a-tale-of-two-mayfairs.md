@@ -8,11 +8,19 @@ image: /assets/img/uploads/a-tale-of-two-mayfairs.jpg
 optimized_image: /assets/img/uploads/a-tale-of-two-mayfairs.jpg
 category: clusters
 tags:
-  - Publishing & Media
-  - North India
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "North India"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 

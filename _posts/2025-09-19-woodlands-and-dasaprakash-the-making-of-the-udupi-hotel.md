@@ -8,11 +8,21 @@ image: /assets/img/uploads/woodlands-and-dasaprakash-the-making-of-the-udupi-hot
 optimized_image: /assets/img/uploads/woodlands-and-dasaprakash-the-making-of-the-udupi-hotel.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Madras
-  - Licence Raj
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Madras"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Food & Beverage"
+  - "Hotels & Hospitality"
+regions:
+  - "Karnataka"
+  - "Tamil Nadu"
 ---
 
 In 1925, a young kitchen worker in Madras named Kadandale Krishna Rao was offered the opportunity to take over one of his employer's restaurants. The price was ₹700, payable in monthly instalments.

@@ -2,9 +2,9 @@
 title: How a self-taught CA developed popular investing platforms?
 category: founders
 tags:
-  - Finance & Markets
-  - North India
-  - LPG era
+  - "LPG era"
+  - "Finance & Markets"
+  - "North India"
 layout: post
 date: '2021-03-26 16:41:31'
 author: sidart
@@ -15,6 +15,15 @@ description: Stock trading has become more complicated and overwhelming than eve
   make sense of it all can be a daunting task.
 subtitle: Today, thousands of investors use Screener. But do you know who the folks
   are, running this for people like us?
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 

@@ -9,9 +9,19 @@ image: /assets/img/uploads/rooh-afza.jpg
 optimized_image: /assets/img/uploads/rooh-afza.jpg
 description: The story of Rooh Afza — Hakim Hafiz Abdul Majeed's 1906 Hamdard Dawakhana, the mystery of its name in Urdu poetry, Mirza Noor Ahmad's 1910 label, and a brand that came to be made in three countries.
 tags:
-  - Pharma & Healthcare
-  - Delhi
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Delhi"
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Food & Beverage"
+  - "Pharma & Healthcare"
+regions:
+  - "Delhi NCR"
+  - "Global: Pakistan & Bangladesh"
 ---
 
 In 1906, Hakim Hafiz Abdul Majeed established Hamdard Dawakhana, a small Unani medicine establishment in Delhi. A year later, he developed Rooh Afza, a preparation intended to provide relief from the scorching summers of northern India.

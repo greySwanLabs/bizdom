@@ -8,11 +8,19 @@ image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 optimized_image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 category: tech
 tags:
-  - Heavy Engineering
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Engineering & Machinery"
+  - "Defence & Public Institutions"
+regions:
+  - "Global: Americas"
 ---
 ---
 

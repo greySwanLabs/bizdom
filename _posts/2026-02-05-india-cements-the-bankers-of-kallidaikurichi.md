@@ -8,10 +8,23 @@ image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
 optimized_image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Madras
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Madras"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Tamil Brahmin"
+business_types:
+  - "Engineering & Machinery"
+  - "Cement, Construction & Real Estate"
+regions:
+  - "Tamil Nadu"
 ---
 ---
 *The story of two banking families from southern India, the origins of the Sanmar Group, the business of cricket and the eventual acquisition of India Cements by the Birlas.*

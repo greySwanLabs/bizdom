@@ -8,11 +8,21 @@ image: "/assets/img/uploads/the-business-of-singing-happy-birthday.jpg"
 optimized_image: "/assets/img/uploads/the-business-of-singing-happy-birthday.jpg"
 category: brands
 tags:
-  - Publishing & Media
-  - Global
-  - Licence Raj
+  - "Current era"
+  - "Publishing & Media"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Global: Americas"
 ---
 ---
 

@@ -6,11 +6,19 @@ description: "How Samarendra Kumar Mitra built an analogue computer from wartime
 image: /assets/img/uploads/samarendra-kumar-mitra-and-the-making-of-indias-first-computer.jpg
 category: tech
 tags:
-  - Licence Raj
-  - Tata
-  - Calcutta
+  - "Licence Raj"
+  - "Tata"
+  - "Calcutta"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Telecom & IT"
+  - "Engineering & Machinery"
+regions:
+  - "Kolkata & Bengal"
 ---
 
 In July 1955, an electronic computer arrived in Calcutta from England. There was one unusual complication. The machine came without an instruction manual, and its British manufacturer had agreed to sell it only on the condition that the Indian scientists would undertake its installation and maintenance themselves.

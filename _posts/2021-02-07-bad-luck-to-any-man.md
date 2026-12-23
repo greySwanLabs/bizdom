@@ -2,9 +2,9 @@
 title: Bad luck to any man
 category: markets
 tags:
-  - Culture & History
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "India"
 date: '2021-02-07 18:21:22'
 author: sidart
 layout: post
@@ -12,6 +12,15 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2t
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2ti1.png
 description: Four nations have all claimed rightful ownership of it, while it in another
   country now. The story of its movement.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Gems & Jewellery"
+  - "Crafts & Small Industry"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

@@ -8,11 +8,19 @@ image: /assets/img/uploads/kokum-the-souring-agent-of-the-western-ghats.jpg
 optimized_image: /assets/img/uploads/kokum-the-souring-agent-of-the-western-ghats.jpg
 category: clusters
 tags:
-  - Food & Beverage
-  - South India
-  - Pre-1947
+  - "Current era"
+  - "Food & Beverage"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "All India"
 ---
 ---
 

@@ -8,11 +8,22 @@ image: /assets/img/uploads/dukes-the-soft-drink-named-after-a-cricket-ball.jpg
 optimized_image: /assets/img/uploads/dukes-the-soft-drink-named-after-a-cricket-ball.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Parsi"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
 ---
 ---
 

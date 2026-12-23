@@ -6,11 +6,19 @@ description: "How Sam Pitroda's C-DOT built a digital exchange for Indian villag
 image: /assets/img/uploads/c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones.jpg
 category: tech
 tags:
-  - Communication
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Communication"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Delhi NCR"
 ---
 
 In 1987, a resident of Delhi could pay Rs 8,000 to register under the government's Own Your Telephone (OYT) scheme. The payment merely improved one's chances of getting a telephone connection earlier. Meanwhile, a local call from a Public Call Office (PCO) cost just 50 paise.

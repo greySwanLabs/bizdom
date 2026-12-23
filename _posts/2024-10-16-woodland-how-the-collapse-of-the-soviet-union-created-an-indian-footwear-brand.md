@@ -8,11 +8,22 @@ image: /assets/img/uploads/woodland-how-the-collapse-of-the-soviet-union-created
 optimized_image: /assets/img/uploads/woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Delhi
-  - LPG era
+  - "Current era"
+  - "Consumer & Retail"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Crafts & Small Industry"
+  - "Retail & E-commerce"
+regions:
+  - "Delhi NCR"
+  - "Tamil Nadu"
 ---
 
 One of Woodland's earliest advertisements featured two strikingly similar leather shoes. One was a Timberland shoe available at Macy's in New York for $110. The other was a Woodland shoe available in India for Rs 890.

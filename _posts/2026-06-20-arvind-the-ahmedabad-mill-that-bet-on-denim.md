@@ -8,16 +8,26 @@ image: "/assets/img/uploads/arvind-the-ahmedabad-mill-that-bet-on-denim.jpg"
 optimized_image: "/assets/img/uploads/arvind-the-ahmedabad-mill-that-bet-on-denim.jpg"
 category: "founders"
 tags:
-  - "Pre-1947"
-  - "Licence Raj"
   - "LPG era"
-  - "Current era"
   - "Textiles"
   - "Gujarat"
   - "Consumer & Retail"
   - "Global"
 author: "sidart"
 paginate: False
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Lalbhai"
+  - "Sarabhai"
+communities:
+  - "Gujarati Jain"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Gujarat"
 ---
 
 By 2001, the Ahmedabad textile company Arvind Mills reportedly owed approximately Rs 2,700 crore to around eighty domestic and international lenders.

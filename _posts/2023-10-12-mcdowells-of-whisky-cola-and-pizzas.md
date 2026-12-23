@@ -8,10 +8,24 @@ image: /assets/img/uploads/mcdowells-of-whisky-cola-and-pizzas.jpg
 optimized_image: /assets/img/uploads/mcdowells-of-whisky-cola-and-pizzas.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Madras
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Madras"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "UB (Mallya)"
+communities:
+  - "Konkani"
+business_types:
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
+regions:
+  - "Tamil Nadu"
+  - "Karnataka"
 ---
 ---
 In 1826, a Scotsman named Angus McDowell established a trading business in Madras, supplying imported wines, spirits, tea and other provisions to the British community. In 1850, James George Coleman, an Anglo-Indian who had served as a ship's captain, joined the firm and subsequently became its proprietor. Under Coleman, the business diversified into manufacturing cigars at George Town, Madras.

@@ -10,10 +10,19 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596910632/Longitud
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596910632/Longitude_xkvmpg.png
 category: tech
 tags:
-  - Heavy Engineering
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Global"
 author: sidart
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Engineering & Machinery"
+  - "Crafts & Small Industry"
+regions:
+  - "Global: UK & Europe"
 ---
 
 Lines of latitude and longitude began crisscrossing our worldview in ancient times. By A.D. 150, the cartographer and astronomer Ptolemy had plotted them on the twenty-seven maps of his first world atlas.

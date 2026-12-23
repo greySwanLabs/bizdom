@@ -8,9 +8,18 @@ image: /assets/img/uploads/rajendra-krishan-jackpot.jpg
 optimized_image: /assets/img/uploads/rajendra-krishan-jackpot.jpg
 description: How Rajendra Krishan, one of Hindi cinema's most prolific lyricists, won a near-₹49-lakh jackpot at Bombay's Mahalaxmi Racecourse — and how the taxman eventually followed him there with Section 194BB.
 tags:
-  - Publishing & Media
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+  - "Policy & Regulation"
+regions:
+  - "Maharashtra"
 ---
 ---
 

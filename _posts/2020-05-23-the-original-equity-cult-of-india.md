@@ -7,11 +7,22 @@ subtitle: The Making of Reliance.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624485991/1977_glpwxb.png
 category: markets
 tags:
-  - Finance & Markets
-  - Gujarat
-  - Licence Raj
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "Gujarat"
 description: Dhirubhai Ambani floated Reliance Industries on the stock market in 1977,
   becoming an icon to India’s first generation of retail investors.
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Reliance (Ambani)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Capital Markets"
+regions:
+  - "Gujarat"
 ---
 ---
 

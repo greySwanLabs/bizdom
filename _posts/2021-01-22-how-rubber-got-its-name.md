@@ -8,11 +8,20 @@ image: /assets/img/uploads/how-rubber-got-its-name.jpg
 optimized_image: /assets/img/uploads/how-rubber-got-its-name.jpg
 category: tech
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Agriculture & Plantations"
+regions:
+  - "Global: UK & Europe"
 ---
 
 Before the invention of the eraser, people commonly used pieces of soft bread to remove pencil marks from paper.

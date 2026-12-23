@@ -9,9 +9,18 @@ image: /assets/img/uploads/bit-and-byte.jpg
 optimized_image: /assets/img/uploads/bit-and-byte.jpg
 description: The origins of 'bit' and 'byte' — Shannon's 1948 paper, Tukey's contraction of binary digit, Buchholz's spelling change at IBM, and Shannon's other life as the builder of the world's first wearable computer.
 tags:
-  - Technology
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Technology"
+  - "Global"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Telecom & IT"
+  - "Media & Publishing"
+regions:
+  - "Global: Americas"
 ---
 ---
 

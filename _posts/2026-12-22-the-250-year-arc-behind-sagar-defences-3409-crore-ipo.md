@@ -13,6 +13,22 @@ tags:
   - "Defence"
 author: "sidart"
 paginate: False
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Wadia"
+  - "Walchand"
+communities:
+  - "Parsi"
+  - "Gujarati Jain"
+business_types:
+  - "Engineering & Machinery"
+  - "Cement, Construction & Real Estate"
+regions:
+  - "Maharashtra"
 ---
 
 Of the ₹4,089 crore worth of initial public offerings scheduled to open in India during Christmas week of 2026, one company accounts for more than 83%.

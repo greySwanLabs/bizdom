@@ -8,9 +8,18 @@ image: /assets/img/uploads/post-it-notes-story.jpg
 optimized_image: /assets/img/uploads/post-it-notes-story.jpg
 description: How Spencer Silver's 'failed' low-tack adhesive at 3M became Arthur Fry's reusable hymn-book bookmark, survived the disappointing Press 'n Peel launch, and turned yellow by accident on its way to becoming Post-it Notes.
 tags:
-  - Consumer & Retail
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Global"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Media & Publishing"
+  - "Chemicals & Paints"
+regions:
+  - "Global: Americas"
 ---
 ---
 

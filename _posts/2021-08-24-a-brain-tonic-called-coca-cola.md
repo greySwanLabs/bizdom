@@ -8,9 +8,17 @@ image: /assets/img/uploads/coca-cola-tonic.jpg
 optimized_image: /assets/img/uploads/coca-cola-tonic.jpg
 description: How John Stith Pemberton’s coca-based ‘brain tonic’, first sold at Jacobs’ Pharmacy in Atlanta on 8 May 1886, became Coca-Cola — with a name and Spencerian script logo devised by bookkeeper Frank Mason Robinson.
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: Americas"
 ---
 
 In April 1865, John Stith Pemberton, an American pharmacist serving in the Confederate army, was wounded during the Battle of Columbus. He was administered morphine to relieve the pain and subsequently developed an addiction to the drug.

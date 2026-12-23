@@ -10,9 +10,23 @@ description: The film has exceptional production value and grand sets. But, this
   is about the incident when it was to be released in Pakistan.
 category: markets
 tags:
-  - Publishing & Media
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Shapoorji Pallonji"
+communities:
+  - "Parsi"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
+  - "Global: Pakistan & Bangladesh"
 ---
 ---
 

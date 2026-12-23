@@ -9,9 +9,18 @@ image: /assets/img/uploads/one-rupee-book.jpg
 optimized_image: /assets/img/uploads/one-rupee-book.jpg
 description: The story of Hind Pocket Books — Dina Nath Malhotra's one-rupee Hindi paperbacks, the Gharelu Library Yojana, Gulshan Nanda's five-lakh print runs, and the 2018 acquisition by Penguin Random House India.
 tags:
-  - Publishing & Media
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Delhi"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "All India"
 ---
 ---
 

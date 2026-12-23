@@ -8,16 +8,26 @@ image: "/assets/img/uploads/mrf-from-toy-balloons-to-indias-tyre-giant.jpg"
 optimized_image: "/assets/img/uploads/mrf-from-toy-balloons-to-indias-tyre-giant.jpg"
 category: "founders"
 tags:
-  - "Pre-1947"
   - "Licence Raj"
-  - "LPG era"
-  - "Current era"
   - "Auto & Mobility"
   - "Engineering"
   - "Madras"
   - "South India"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Mammen Mappillai (MRF)"
+communities:
+  - "Syrian Christian"
+business_types:
+  - "Automobiles"
+regions:
+  - "Tamil Nadu"
+  - "Kerala"
 ---
 
 On 13 June 2023, MRF became India's first listed company whose quoted share price crossed Rs 1 lakh. The milestone made an unusual kind of news. Investors who could afford shares in considerably larger Indian companies suddenly found that a single MRF share required six figures.

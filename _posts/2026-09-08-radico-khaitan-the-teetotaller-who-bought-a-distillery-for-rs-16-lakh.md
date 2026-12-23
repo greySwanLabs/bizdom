@@ -8,14 +8,26 @@ image: "/assets/img/uploads/radico-khaitan-the-teetotaller-who-bought-a-distille
 optimized_image: "/assets/img/uploads/radico-khaitan-the-teetotaller-who-bought-a-distillery-for-rs-16-lakh.jpg"
 category: "founders"
 tags:
-  - "Licence Raj"
   - "LPG era"
-  - "Current era"
   - "Food & Beverage"
   - "Liquor"
   - "Uttar Pradesh"
 author: "sidart"
 paginate: False
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Khaitan"
+communities:
+  - "Marwari"
+business_types:
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
+regions:
+  - "Uttar Pradesh"
 ---
 
 In 1972, Gajanand Khaitan, a Marwari businessman from Calcutta, acquired a loss-making distillery in Rampur, Uttar Pradesh, for Rs 16 lakh.

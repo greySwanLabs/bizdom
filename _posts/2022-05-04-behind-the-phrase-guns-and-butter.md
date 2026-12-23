@@ -9,9 +9,18 @@ image: /assets/img/uploads/guns-and-butter.jpg
 optimized_image: /assets/img/uploads/guns-and-butter.jpg
 description: The uncertain origins of the phrase 'guns and butter' — tracing it from First World War nitrate factories at Muscle Shoals and Goering's famous remark to Samuelson's textbook and Eisenhower's Chance for Peace speech.
 tags:
-  - Finance & Markets
-  - Global
-  - Licence Raj
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Policy & Regulation"
+regions:
+  - "Global: Americas"
 ---
 ---
 

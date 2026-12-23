@@ -7,18 +7,27 @@ description: "How a cooking-fat brand used travelling cinema, radio and jingles 
 image: /assets/img/uploads/the-dalda-tin-that-went-to-the-movies.jpg
 category: culture
 tags:
-  - India
-  - Consumer & Retail
-  - FMCG
-  - Food & Beverage
-  - Publishing & Media
-  - Cinema
-  - Bombay
-  - Pre-1947
-  - Licence Raj
-  - LPG era
+  - "Licence Raj"
+  - "India"
+  - "Consumer & Retail"
+  - "FMCG"
+  - "Food & Beverage"
+  - "Publishing & Media"
+  - "Cinema"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Hindustan Lever (Unilever)"
+business_types:
+  - "Advertising & Brands"
+  - "Entertainment & Cinema"
+regions:
+  - "All India"
 ---
 
 In 1939, Harvey Duncan of Lintas, Lever Brothers’ in-house advertising agency, faced a problem. Dalda, a hydrogenated vegetable oil intended as an affordable substitute for ghee, needed customers who did not necessarily read newspapers. As I covered in [How Dada Became Dalda](https://www.thebizdom.in/how-dada-became-dalda/), the name was formed by adding the L of Lever to the Dutch Dada brand. Duncan turned to Bombay Talkies and commissioned an advertising film reportedly running to 1,200 feet. But instead of relying exclusively on cinema halls, Lintas put its publicity on wheels. Its vans carried giant replicas of the yellow-and-green Dalda tin, screens, sound equipment and mobile demonstration facilities.

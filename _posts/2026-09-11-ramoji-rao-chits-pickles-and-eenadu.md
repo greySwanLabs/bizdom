@@ -6,17 +6,30 @@ description: "How a chit-fund entrepreneur reinvented Telugu journalism with dis
 image: /assets/img/uploads/ramoji-rao-chits-pickles-and-eenadu.jpg
 category: culture
 tags:
-  - Publishing & Media
-  - Cinema
-  - Food & Beverage
-  - Finance & Markets
-  - South India
-  - India
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Cinema"
+  - "Food & Beverage"
+  - "Finance & Markets"
+  - "South India"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Ramoji"
+communities:
+  - "Telugu"
+business_types:
+  - "Food & Beverage"
+  - "Entertainment & Cinema"
+regions:
+  - "Andhra & Telangana"
 ---
 
 Cherukuri Ramoji Rao (1936-2024) was born on 16 November 1936 into an agricultural family in Pedaparupudi in Andhra Pradesh's Krishna district. Unlike legacy industrialists who inherited textile mills or trading houses, Rao built one of South India's most powerful media and consumer conglomerates from a retail savings business. After an early stint in advertising in Delhi, he returned south and in 1962, twelve years before he ever printed a newspaper, founded Margadarsi Chit Fund in Hyderabad.

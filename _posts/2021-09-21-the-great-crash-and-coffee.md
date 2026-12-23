@@ -9,9 +9,16 @@ image: /assets/img/uploads/great-crash-and-coffee.jpg
 optimized_image: /assets/img/uploads/great-crash-and-coffee.jpg
 description: How the Wall Street Crash of 1929 left Brazil with warehouses of unsold coffee, prompting a bank to ask Nestlé for a soluble coffee cube — and how Max Morgenthaler's persistence produced Nescafé in 1938.
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: Americas"
 ---
 
 After the horrors of the First World War, a period of economic prosperity and growing consumer demand followed in America. The Roaring Twenties came to an abrupt end in October 1929. On 29 October, a day that came to be known as Black Tuesday, the Dow Jones Industrial Average fell by nearly 12%, deepening an economic downturn that would become the Great Depression.

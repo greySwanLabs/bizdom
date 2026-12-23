@@ -8,10 +8,21 @@ image: /assets/img/uploads/the-map-underneath.jpg
 optimized_image: /assets/img/uploads/the-map-underneath.jpg
 category: clusters
 tags:
-  - Commodities
-  - Punjab
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Punjab"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Before 1757"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Punjab & Haryana"
+  - "Maharashtra"
 ---
 *What India was manufacturing before the mills, and what happened to its old industrial towns.*
 

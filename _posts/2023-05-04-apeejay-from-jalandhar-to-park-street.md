@@ -8,10 +8,24 @@ image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
 optimized_image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bengal"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Apeejay"
+communities:
+  - "Punjabi"
+business_types:
+  - "Steel, Metals & Mining"
+  - "Hotels & Hospitality"
+regions:
+  - "Punjab & Haryana"
+  - "Kolkata & Bengal"
 ---
 ---
 

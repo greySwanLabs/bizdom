@@ -8,7 +8,6 @@ image: "/assets/img/uploads/singur-to-sanand-the-car-factory-that-changed-states
 optimized_image: "/assets/img/uploads/singur-to-sanand-the-car-factory-that-changed-states.jpg"
 category: "clusters"
 tags:
-  - "LPG era"
   - "Current era"
   - "Auto & Mobility"
   - "Engineering"
@@ -16,6 +15,19 @@ tags:
   - "Gujarat"
 author: "sidart"
 paginate: False
+main_era: "Current (2010-)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Automobiles"
+regions:
+  - "Kolkata & Bengal"
+  - "Gujarat"
 ---
 
 In May 2009, Tata Motors reported receiving 2.03 lakh fully paid bookings for its Nano passenger car.

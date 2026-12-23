@@ -8,11 +8,25 @@ image: /assets/img/uploads/the-vespa-story-bajaj-lml-and-the-italian-connection.
 optimized_image: /assets/img/uploads/the-vespa-story-bajaj-lml-and-the-italian-connection.jpg
 category: clusters
 tags:
-  - Auto & Mobility
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Bajaj"
+communities:
+  - "Marwari"
+business_types:
+  - "Automobiles"
+regions:
+  - "Uttar Pradesh"
+  - "Maharashtra"
+  - "Global: UK & Europe"
 ---
 ---
 

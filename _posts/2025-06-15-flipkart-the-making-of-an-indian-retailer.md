@@ -8,11 +8,23 @@ image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer.jpg
 optimized_image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer.jpg
 category: tech
 tags:
-  - Consumer & Retail
-  - South India
-  - LPG era
+  - "Current era"
+  - "Consumer & Retail"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Flipkart"
+business_types:
+  - "Retail & E-commerce"
+  - "Media & Publishing"
+regions:
+  - "Karnataka"
+  - "Global: Americas"
 ---
 ---
 

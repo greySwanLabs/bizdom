@@ -7,12 +7,21 @@ image: https://pbs.twimg.com/media/EvadvRhVIAIo2ED?format=jpg&name=medium
 optimized_image: https://pbs.twimg.com/media/EvadvRhVIAIo2ED?format=jpg&name=medium
 category: brands
 tags:
-  - Pharma & Healthcare
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Global"
 author: sidart
 description: The brand ENO began in the 19th century in the port city of Newcastle,
   England, when young pharmacist James Crossley Eno wanted to solve digestive problems.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

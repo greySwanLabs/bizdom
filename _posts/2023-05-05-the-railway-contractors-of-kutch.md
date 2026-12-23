@@ -8,10 +8,20 @@ image: /assets/img/uploads/railway-contractors-of-kutch.jpg
 optimized_image: /assets/img/uploads/railway-contractors-of-kutch.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Gujarat
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Gujarat"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Kutchi"
+business_types:
+  - "Engineering & Machinery"
+  - "Cement, Construction & Real Estate"
+regions:
+  - "Gujarat"
 ---
 
 In my earlier post on the [origins of Indian occupational surnames](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/), I had mentioned that the word Mistri (or Mistry) comes from the Portuguese *mestre*, meaning master or expert. One community that came to be particularly associated with this occupational title was the Kutch Gurjar Kshatriyas, also known as the Mistris of Kutch.

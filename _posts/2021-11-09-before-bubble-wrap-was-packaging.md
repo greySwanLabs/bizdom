@@ -8,11 +8,19 @@ image: /assets/img/uploads/before-bubble-wrap-was-packaging.jpg
 optimized_image: /assets/img/uploads/before-bubble-wrap-was-packaging.jpg
 category: tech
 tags:
-  - Consumer & Retail
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Chemicals & Paints"
+regions:
+  - "Global: Americas"
 ---
 ---
 

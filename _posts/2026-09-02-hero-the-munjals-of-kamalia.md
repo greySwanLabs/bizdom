@@ -6,17 +6,27 @@ description: "How four brothers displaced by Partition built a bicycle-parts wor
 image: /assets/img/uploads/hero-the-munjals-of-kamalia.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Engineering
-  - Punjab
-  - North India
-  - India
-  - Pre-1947
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Engineering"
+  - "Punjab"
+  - "North India"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Munjal (Hero)"
+communities:
+  - "Punjabi"
+business_types:
+  - "Automobiles"
+regions:
+  - "Punjab & Haryana"
+  - "Global: Pakistan & Bangladesh"
 ---
 
 The four Munjal brothers, Brijmohan Lall, Dayanand, Satyanand, and Om Prakash, were born in Kamalia in undivided Punjab, now in Pakistan. In 1944, three years before Partition, they began trading bicycle components in Amritsar. When Partition redrew the border in 1947, the family eventually settled in Ludhiana, joining a wave of displaced Punjabi entrepreneurs who were rebuilding from scratch without ancestral factories or bank collateral.

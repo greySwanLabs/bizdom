@@ -8,9 +8,7 @@ image: "/assets/img/uploads/cadbury-dairy-milk-the-chocolate-that-grew-up.jpg"
 optimized_image: "/assets/img/uploads/cadbury-dairy-milk-the-chocolate-that-grew-up.jpg"
 category: "brands"
 tags:
-  - "Licence Raj"
   - "LPG era"
-  - "Current era"
   - "Food & Beverage"
   - "FMCG"
   - "Consumer & Retail"
@@ -18,6 +16,14 @@ tags:
   - "Global"
 author: "sidart"
 paginate: False
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
 ---
 
 Sixty chocolate bars. That was the size of the bulk packet Cadbury had been supplying to shopkeepers until October 2003. Following reports of infestation in Dairy Milk bars, the company reduced it to 22 and introduced additional shrink-wrapping.

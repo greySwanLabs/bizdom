@@ -8,11 +8,20 @@ image: /assets/img/uploads/alcohol-from-cosmetics-to-chemistry.jpg
 optimized_image: /assets/img/uploads/alcohol-from-cosmetics-to-chemistry.jpg
 category: tech
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Tobacco & Liquor"
+  - "Chemicals & Paints"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

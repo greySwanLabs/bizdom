@@ -8,11 +8,19 @@ image: /assets/img/uploads/the-gambler-who-became-frances-banker.jpg
 optimized_image: /assets/img/uploads/the-gambler-who-became-frances-banker.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+business_types:
+  - "Banking & Finance"
+  - "Capital Markets"
+regions:
+  - "Global: UK & Europe"
 ---
 
 John Law persuaded France to pay its bills with paper. Then he used the same paper to support the price of its most sought-after shares.

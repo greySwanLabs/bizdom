@@ -8,10 +8,19 @@ image: /assets/img/uploads/the-dark-origins-of-nursery-rhymes.jpg
 optimized_image: /assets/img/uploads/the-dark-origins-of-nursery-rhymes.jpg
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 *How much of the history behind our childhood rhymes is actually true?*

@@ -6,11 +6,20 @@ description: "How Thaddeus Cahill built a 200-ton live-music subscription networ
 image: /assets/img/uploads/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906.jpg
 category: tech
 tags:
-  - Technology
-  - Communication
-  - Global
+  - "Pre-1947"
+  - "Technology"
+  - "Communication"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+business_types:
+  - "Telecom & IT"
+  - "Entertainment & Cinema"
+regions:
+  - "Global: Americas"
 ---
 
 More than a century before Spotify or Apple Music, an American inventor tried to sell live, on-demand electronic music by subscription, piped directly into restaurants, hotels, and private homes over city telephone wires. In 1897, Thaddeus Cahill, a lawyer and inventor trained in Washington, D.C., received a United States patent for an electrical instrument he called the Telharmonium, also known as the Dynamophone.

@@ -6,11 +6,24 @@ description: "IndiGo's 1,000-engine CFM order, SpiceJet's proposed rescue, and h
 image: /assets/img/uploads/two-faces-of-indian-aviation-indigos-1000-engine-bet-and-the-ghost-of-modiluft.jpg
 category: markets
 tags:
-  - Airlines
-  - Delhi
-  - Current era
+  - "LPG era"
+  - "Airlines"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "IndiGo"
+  - "Modi"
+communities:
+  - "Marwari"
+business_types:
+  - "Aviation"
+regions:
+  - "Delhi NCR"
 ---
 
 On 19 December 2026, InterGlobe Aviation, the listed company operating IndiGo, announced that its board had approved agreements with CFM International for the acquisition and maintenance of over 1,000 aircraft engines. CFM, the joint venture of GE Aerospace and France's Safran Aircraft Engines, would supply its LEAP-1A engines for 510 aircraft of the Airbus A320neo family. The arrangement, first outlined in July at the Farnborough International Airshow, represents the manufacturer's largest single LEAP engine order and includes support for a dedicated engine repair facility in Bengaluru.

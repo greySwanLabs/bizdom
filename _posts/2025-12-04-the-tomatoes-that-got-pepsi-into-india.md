@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-tomatoes-that-got-pepsi-into-india.jpg
 optimized_image: /assets/img/uploads/the-tomatoes-that-got-pepsi-into-india.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Punjab
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Punjab"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Food & Beverage"
+  - "Agriculture & Plantations"
+regions:
+  - "Punjab & Haryana"
 ---
 ---
 

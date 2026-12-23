@@ -5,14 +5,26 @@ date: '2020-11-21 03:24:26'
 layout: post
 category: founders
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 image: https://pbs.twimg.com/media/EnU9_LqWEAIlDdg?format=jpg&name=small
 subtitle: Businesses are the babies of the promoter, raised with their blood and sweat.
 description: Post WW1, Tata’s launched many companies, including a Bank. Given their
   reputation, and brief post-war economic boom, investors fought to subscribe to these
   new issues.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Global: UK & Europe"
 ---
 
 The years of World War I was highly successful for Tata Steel. Wartime economies are rapacious entities. And it is a commonplace of economic and military history that, as valuable as steel is in peace, it is vital during the war.

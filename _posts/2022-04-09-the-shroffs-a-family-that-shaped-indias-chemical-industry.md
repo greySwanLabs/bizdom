@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-shroffs-a-family-that-shaped-indias-chemical-indu
 optimized_image: /assets/img/uploads/the-shroffs-a-family-that-shaped-indias-chemical-industry.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Chemicals & Paints"
+regions:
+  - "Gujarat"
+  - "Maharashtra"
 ---
 ---
 

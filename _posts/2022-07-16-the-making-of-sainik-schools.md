@@ -8,11 +8,21 @@ image: /assets/img/uploads/the-making-of-sainik-schools.jpg
 optimized_image: /assets/img/uploads/the-making-of-sainik-schools.jpg
 category: markets
 tags:
-  - Culture & History
-  - India
-  - Licence Raj
+  - "Licence Raj"
+  - "Culture & History"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Education"
+  - "Policy & Regulation"
+  - "Defence & Public Institutions"
+regions:
+  - "All India"
 ---
 ---
 

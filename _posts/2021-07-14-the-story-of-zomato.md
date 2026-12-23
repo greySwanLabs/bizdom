@@ -10,9 +10,17 @@ description: Burrp was the first food tech company in India followed by Zomato; 
   tried to bring technology to the restaurant search and discovery space.
 category: tech
 tags:
-  - Food & Beverage
-  - Delhi
-  - LPG era
+  - "Current era"
+  - "Food & Beverage"
+  - "Delhi"
+main_era: "Current (2010-)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Delhi NCR"
 ---
 ---
 

@@ -8,9 +8,18 @@ image: /assets/img/uploads/operation-fish.jpg
 optimized_image: /assets/img/uploads/operation-fish.jpg
 description: In 1940, over 1,500 tonnes of British gold crossed the U-boat-infested Atlantic to Ottawa's vaults under the secret mission codenamed Operation Fish — not a single gold-carrying vessel was lost.
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Gems & Jewellery"
+  - "Banking & Finance"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

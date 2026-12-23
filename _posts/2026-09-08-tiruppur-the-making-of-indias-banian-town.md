@@ -6,13 +6,22 @@ description: "How a Tamil Nadu cotton market moved from domestic vests to Europe
 image: /assets/img/uploads/tiruppur-the-making-of-indias-banian-town.jpg
 category: clusters
 tags:
-  - Pre-1947
-  - Current era
-  - Textiles
-  - Tamil Nadu
-  - South India
+  - "Current era"
+  - "Textiles"
+  - "Tamil Nadu"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Tamil Nadu"
 ---
 
 In [The Map Underneath](https://www.thebizdom.in/the-map-underneath/), we looked at how India's oldest industrial towns rarely appeared by government decree; they grew out of local crops, railway junctions, and artisan networks. Few places illustrate that pattern better than Tiruppur, a town on the banks of the Noyyal river in western Tamil Nadu. Today, Tiruppur accounts for 55 to 60 per cent of India's overall knitwear exports and roughly 90 per cent of its cotton knitwear exports, generating Rs 40,000 crore to Rs 45,000 crore in overseas sales alongside Rs 27,000 crore in domestic turnover. A century ago, it was simply a railway cotton market where farmers brought raw bolls to be ginned.

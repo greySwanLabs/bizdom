@@ -6,11 +6,26 @@ description: "The story of Modi Telstra's MobileNet, India's first cellular call
 image: /assets/img/uploads/when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story.jpg
 category: tech
 tags:
-  - Communication
-  - Delhi
-  - Licence Raj
+  - "LPG era"
+  - "Communication"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+business_houses:
+  - "Modi"
+  - "Bharti"
+communities:
+  - "Marwari"
+  - "Punjabi"
+business_types:
+  - "Telecom & IT"
+  - "Policy & Regulation"
+regions:
+  - "Kolkata & Bengal"
+  - "Delhi NCR"
 ---
 
 On 31 July 1995, West Bengal Chief Minister Jyoti Basu spoke to Union Communications Minister Sukh Ram over a mobile telephone. The conversation connected Writers' Building in Calcutta with Sanchar Bhavan in New Delhi and marked the ceremonial launch of India's first cellular telephone service.

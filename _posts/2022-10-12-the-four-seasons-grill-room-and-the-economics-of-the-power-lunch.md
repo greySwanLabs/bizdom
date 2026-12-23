@@ -6,10 +6,20 @@ description: "How a 1979 magazine feature and a Manhattan dining room turned the
 image: /assets/img/uploads/the-four-seasons-grill-room-and-the-economics-of-the-power-lunch.jpg
 category: markets
 tags:
-  - Food & Beverage
-  - Global
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+  - "Media & Publishing"
+regions:
+  - "Global: Americas"
 ---
 
 Mixing business with a midday meal was not invented in twentieth-century New York. Commercial dining rooms serving merchants, stockbrokers, and shipping agents in London and Manhattan had hosted working lunches since at least the 1830s. What changed in postwar America was the tax code and corporate expense account: companies could deduct business meals as an operating expense, giving rise to the leisurely, alcohol-heavy "three-martini lunch" of the 1960s and 1970s.

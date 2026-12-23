@@ -8,11 +8,20 @@ image: /assets/img/uploads/power-of-information.jpg
 optimized_image: /assets/img/uploads/power-of-information.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Capital Markets"
+  - "Textiles & Apparel"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

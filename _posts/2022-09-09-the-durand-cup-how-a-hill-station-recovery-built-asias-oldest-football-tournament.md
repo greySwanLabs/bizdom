@@ -6,10 +6,21 @@ description: "How an 1888 regimental football contest in Shimla, started by a re
 image: /assets/img/uploads/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament.jpg
 category: markets
 tags:
-  - Culture & History
-  - North India
+  - "Pre-1947"
+  - "Culture & History"
+  - "North India"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Sports Goods & Sport"
+regions:
+  - "Himachal & Uttarakhand"
+  - "Kolkata & Bengal"
 ---
 
 In 1888, Sir Henry Mortimer Durand, then Foreign Secretary of British India, was recuperating from an illness in Shimla, the summer capital of the colonial administration. Convinced that organised sport was essential for keeping soldiers and civil officers fit in hill stations and cantonments, Durand put up a prize for an inter-regimental football competition. The first final was played later that year at Annadale, a flat meadow surrounded by deodar trees in Shimla, where the Royal Scots Fusiliers defeated the Highland Light Infantry.

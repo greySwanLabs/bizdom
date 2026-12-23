@@ -8,10 +8,24 @@ image: /assets/img/uploads/the-forgotten-silk-mills-of-bombay.jpg
 optimized_image: /assets/img/uploads/the-forgotten-silk-mills-of-bombay.jpg
 category: clusters
 tags:
-  - Commodities
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Bombay"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Sassoon"
+communities:
+  - "Baghdadi Jewish"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
+  - "Gujarat"
 ---
 
 In 1874, under the leadership of Albert Sassoon, the Jewish merchant house of David Sassoon & Co. established the Sassoon Spinning and Weaving Company. The following year, the family established a silk mill near Victoria Gardens in Byculla, Bombay. It subsequently became the largest silk mill in the Bombay Presidency, manufacturing yarn and fabrics for the Indian and Burmese markets.

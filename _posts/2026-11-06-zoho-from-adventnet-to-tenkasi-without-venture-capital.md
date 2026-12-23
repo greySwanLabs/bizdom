@@ -6,13 +6,22 @@ description: "How a 1996 telecom-software firm turned down Silicon Valley invest
 image: /assets/img/uploads/zoho-from-adventnet-to-tenkasi-without-venture-capital.jpg
 category: tech
 tags:
-  - LPG era
-  - Current era
-  - Technology
-  - Tamil Nadu
-  - South India
+  - "LPG era"
+  - "Technology"
+  - "Tamil Nadu"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Zoho (Vembu)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Tamil Nadu"
 ---
 
 Indian software history is usually told in two chapters: the giant IT services exporters that grew out of Y2K maintenance, and the venture-funded consumer startups of Bengaluru. Sitting quietly outside both lanes is a small club of profitable, bootstrapped product companies. In [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/), we saw how Bharat Goenka built India's default accounting software without Silicon Valley capital. A decade later, a Chennai-anchored company called AdventNet took that bootstrapped model global, eventually becoming Zoho Corporation, a privately held cloud-software giant generating Rs 12,313 crore ($1.5 billion) in FY25 revenue and Rs 3,191 crore ($380 million) in net profit without raising a single rupee of venture capital.

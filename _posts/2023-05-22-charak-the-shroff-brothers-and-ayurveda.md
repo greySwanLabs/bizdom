@@ -8,11 +8,21 @@ image: /assets/img/uploads/charak-the-shroff-brothers-and-ayurveda.jpg
 optimized_image: /assets/img/uploads/charak-the-shroff-brothers-and-ayurveda.jpg
 category: brands
 tags:
-  - Pharma & Healthcare
-  - Bombay
-  - Licence Raj
+  - "Current era"
+  - "Pharma & Healthcare"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Maharashtra"
+  - "Tamil Nadu"
 ---
 ---
 

@@ -5,15 +5,27 @@ author: sidart
 layout: post
 category: markets
 tags:
-  - Finance & Markets
-  - Bengal
-  - LPG era
+  - "LPG era"
+  - "Finance & Markets"
+  - "Bengal"
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624025881/Sahara_v81fdz.png
 description: Almost all the entrepreneurs are gamblers, but then most of them gamble
   with their blood, sweat, and money. A post about a Man who wanted to be the next
   Dhirubhai Ambani of India.
 subtitle: Trust is critical to the economy, business, our daily lives. It is a huge
   part of who we are and how we do business.
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Sahara"
+business_types:
+  - "Capital Markets"
+regions:
+  - "Uttar Pradesh"
+  - "Kolkata & Bengal"
 ---
 ---
 

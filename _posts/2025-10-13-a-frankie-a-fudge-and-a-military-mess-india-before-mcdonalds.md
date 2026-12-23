@@ -6,12 +6,21 @@ description: "How Amarjit Tibb's Rs 2 mutton roll in Bombay, Nirula's Hot Chocol
 image: /assets/img/uploads/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds.jpg
 category: founders
 tags:
-  - LPG era
-  - Bombay
-  - Consumer & Retail
-  - Delhi
+  - "Licence Raj"
+  - "Bombay"
+  - "Consumer & Retail"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
+  - "Delhi NCR"
 ---
 
 ## A mutton roll for two rupees

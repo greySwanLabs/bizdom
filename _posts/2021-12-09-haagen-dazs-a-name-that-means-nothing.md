@@ -8,11 +8,21 @@ image: /assets/img/uploads/haagen-dazs-a-name-that-means-nothing.jpg
 optimized_image: /assets/img/uploads/haagen-dazs-a-name-that-means-nothing.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: Americas"
 ---
 ---
 

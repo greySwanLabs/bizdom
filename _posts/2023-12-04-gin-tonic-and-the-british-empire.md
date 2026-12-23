@@ -8,11 +8,20 @@ image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 optimized_image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+  - "Pharma & Healthcare"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

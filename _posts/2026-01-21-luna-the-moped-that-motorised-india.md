@@ -9,13 +9,26 @@ optimized_image: "/assets/img/uploads/luna-the-moped-that-motorised-india.jpg"
 category: "brands"
 tags:
   - "Licence Raj"
-  - "LPG era"
-  - "Current era"
   - "Auto & Mobility"
   - "Engineering"
   - "Consumer & Retail"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Firodia"
+  - "Bajaj"
+communities:
+  - "Maharashtrian Jain"
+  - "Marwari"
+business_types:
+  - "Automobiles"
+regions:
+  - "All India"
 ---
 
 Rs 2,000. That was the upper limit Hastimal Kundanmal Firodia set for the price of a vehicle he wanted his son Arun to develop. It would weigh less than 50 kilograms, be made using indigenous manufacturing equipment as far as possible and require an investment of around Rs 15 lakh.

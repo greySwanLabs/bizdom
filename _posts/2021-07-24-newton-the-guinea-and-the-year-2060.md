@@ -8,11 +8,21 @@ image: /assets/img/uploads/newton-the-guinea-and-the-year-2060.jpg
 optimized_image: /assets/img/uploads/newton-the-guinea-and-the-year-2060.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Gems & Jewellery"
+  - "Capital Markets"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

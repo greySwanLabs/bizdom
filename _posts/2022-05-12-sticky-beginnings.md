@@ -3,9 +3,9 @@ title: Sticky beginnings
 author: sidart
 category: brands
 tags:
-  - FMCG
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Bombay"
 date: '2022-05-12 09:00:00'
 layout: post
 image: /assets/img/uploads/sticky-beginnings.jpg
@@ -14,6 +14,19 @@ subtitle: How Fevicol became the glue that entered everyday Indian vocabulary
 description: "In 1959, the Parekh brothers replaced hot animal glue with a white
   synthetic resin called Fevicol, selling it carpenter to carpenter. Six decades
   on, the brand had its own Bollywood song."
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Pidilite (Parekh)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Chemicals & Paints"
+  - "Advertising & Brands"
+regions:
+  - "Maharashtra"
 ---
 ---
 

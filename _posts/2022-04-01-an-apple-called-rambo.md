@@ -3,9 +3,9 @@ title: An apple called Rambo
 author: sidart
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Culture & History"
+  - "Global"
 date: '2022-04-01 09:00:00'
 layout: post
 image: /assets/img/uploads/rambo-apple.jpg
@@ -14,6 +14,15 @@ subtitle: How an obscure American apple variety became an icon of popular cultur
 description: "David Morrell needed a name for his Vietnam veteran. His wife came
   home with apples of an old variety called Rambo. A decade later, Sylvester
   Stallone made the name immortal."
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Agriculture & Plantations"
+  - "Entertainment & Cinema"
+regions:
+  - "Global: Americas"
 ---
 ---
 

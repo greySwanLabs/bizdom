@@ -8,11 +8,21 @@ image: /assets/img/uploads/the-sardas-of-darjeeling-the-vahdam-story.jpg
 optimized_image: /assets/img/uploads/the-sardas-of-darjeeling-the-vahdam-story.jpg
 category: founders
 tags:
-  - Food & Beverage
-  - Bengal
-  - LPG era
+  - "Current era"
+  - "Food & Beverage"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Marwari"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

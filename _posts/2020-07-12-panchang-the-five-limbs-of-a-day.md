@@ -8,11 +8,21 @@ image: /assets/img/uploads/panchang-the-five-limbs-of-a-day.jpg
 optimized_image: /assets/img/uploads/panchang-the-five-limbs-of-a-day.jpg
 category: tech
 tags:
-  - Culture & History
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "All India"
 ---
 ---
 

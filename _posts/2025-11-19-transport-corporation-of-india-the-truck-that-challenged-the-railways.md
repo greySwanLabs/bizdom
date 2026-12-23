@@ -6,11 +6,23 @@ description: "The story of Prabhu Dayal Agarwal's Transport Corporation of India
 image: /assets/img/uploads/transport-corporation-of-india-the-truck-that-challenged-the-railways.jpg
 category: founders
 tags:
-  - Logistics
-  - Calcutta
-  - LPG era
+  - "Licence Raj"
+  - "Logistics"
+  - "Calcutta"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Bania"
+business_types:
+  - "Transport & Logistics"
+regions:
+  - "Kolkata & Bengal"
+  - "Maharashtra"
 ---
 
 Prabhu Dayal Agarwal's first truck caught fire. For a businessman who had entered the road transport industry with modest resources, the accident could have ended his entrepreneurial career.

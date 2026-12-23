@@ -6,11 +6,23 @@ description: "From Indira Gandhi's 1969 ordinance nationalising fourteen banks t
 image: /assets/img/uploads/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Bombay
-  - Current era
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Banking & Finance"
+  - "Policy & Regulation"
+regions:
+  - "Maharashtra"
+  - "Karnataka"
 ---
 
 When Parliament assembles for its Winter Session from 21 to 30 December 2026, one of the proposed pieces of legislation on its agenda is the Banking Corporate Governance Reforms Bill, 2026. Among its provisions is the power to raise the ceiling on foreign investment in public sector banks (PSBs) from 20% to as much as 49%. The government would retain a minimum 51% ownership. The existing 10% ceiling on an individual non-government shareholder's voting rights is expected to continue.

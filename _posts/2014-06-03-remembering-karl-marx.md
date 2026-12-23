@@ -11,10 +11,18 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon7dv.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+business_types:
+  - "Media & Publishing"
+  - "Capital Markets"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

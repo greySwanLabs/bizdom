@@ -11,9 +11,18 @@ optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v162308351
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623083515/Baap_dhxd16.png
 category: markets
 tags:
-  - Finance & Markets
-  - India
-  - Current era
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "India"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Capital Markets"
+regions:
+  - "All India"
 ---
 ---
 

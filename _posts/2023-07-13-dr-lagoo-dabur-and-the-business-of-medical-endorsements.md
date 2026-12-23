@@ -8,10 +8,23 @@ image: /assets/img/uploads/dr-lagoo-dabur-and-the-business-of-medical-endorsemen
 optimized_image: /assets/img/uploads/dr-lagoo-dabur-and-the-business-of-medical-endorsements.jpg
 category: brands
 tags:
-  - Pharma & Healthcare
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "Bengal"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Burman (Dabur)"
+communities:
+  - "Bengali"
+business_types:
+  - "Pharma & Healthcare"
+  - "Advertising & Brands"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 In 1969, at the age of 42, Shriram Lagoo gave up a flourishing career as an ENT surgeon to become a full-time theatre actor. Having studied at B.J. Medical College in Pune, Lagoo had practised medicine in India and Tanzania. His first eight professional plays were commercially unsuccessful, before he found recognition with V.V. Shirwadkar's *Natsamrat* in 1970.

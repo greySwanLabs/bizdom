@@ -8,10 +8,20 @@ image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi.jpg
 optimized_image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi.jpg
 category: clusters
 tags:
-  - Publishing & Media
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Delhi"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Delhi NCR"
 ---
 ---
 *The story of Shyam Lal Gupta, Sultan Chand, the publishing houses of Daryaganj and the business of educating generations of Indians.*

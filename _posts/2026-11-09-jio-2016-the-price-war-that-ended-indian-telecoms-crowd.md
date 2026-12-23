@@ -6,14 +6,25 @@ description: "An all-4G network, free domestic voice calls on Jio plans and the 
 image: /assets/img/uploads/jio-2016-the-price-war-that-ended-indian-telecoms-crowd.jpg
 category: tech
 tags:
-  - Communication
-  - Technology
-  - India
-  - Bombay
-  - LPG era
-  - Current era
+  - "Current era"
+  - "Communication"
+  - "Technology"
+  - "India"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Reliance (Ambani)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "All India"
 ---
 
 In 1995, when private mobile phone services began in India, an incoming call could cost the recipient money. The pioneering Modi Telstra network in Calcutta, covered earlier in [When a Mobile Call Cost Rs 16.80 a Minute: The Modi Telstra Story](https://www.thebizdom.in/when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story/), charged by the minute. Indians gradually developed a vocabulary of [missed calls](https://www.thebizdom.in/days-of-missed-call/) that served as instructions without requiring the recipient to answer.

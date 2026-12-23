@@ -9,9 +9,21 @@ description: Kohli’s out-of-the-box thinking made TCS the first Indian softwar
   services company to set up an overseas unit in New York.
 category: founders
 tags:
-  - Technology
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Technology"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Telecom & IT"
+  - "Education"
+regions:
+  - "Maharashtra"
 ---
 ---
 

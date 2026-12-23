@@ -8,10 +8,20 @@ image: /assets/img/uploads/the-making-of-indias-wine-industry.jpg
 optimized_image: /assets/img/uploads/the-making-of-indias-wine-industry.jpg
 category: clusters
 tags:
-  - Food & Beverage
-  - India
-  - LPG era
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "India"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
+regions:
+  - "Maharashtra"
+  - "Karnataka"
 ---
 ---
 In the first century CE, an anonymous Greek-speaking merchant documented the maritime trade between Egypt and India in a book now known as *The Periplus of the Erythraean Sea*. Among the commodities imported at Barygaza (present-day Bharuch in Gujarat) were Italian, Arabian and Laodicean wines. Finer varieties were imported specifically for the local ruler.

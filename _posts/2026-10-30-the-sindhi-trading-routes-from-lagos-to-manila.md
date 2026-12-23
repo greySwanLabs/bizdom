@@ -7,19 +7,28 @@ description: "How Sindhi merchants used port networks, trade restrictions and br
 image: /assets/img/uploads/the-sindhi-trading-routes-from-lagos-to-manila.jpg
 category: founders
 tags:
-  - India
-  - Global
-  - Consumer & Retail
-  - Textiles
-  - Food & Beverage
-  - Engineering
-  - Bombay
-  - East Africa
-  - Pre-1947
-  - Licence Raj
-  - Current era
+  - "Licence Raj"
+  - "India"
+  - "Global"
+  - "Consumer & Retail"
+  - "Textiles"
+  - "Food & Beverage"
+  - "Engineering"
+  - "Bombay"
+  - "East Africa"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+communities:
+  - "Sindhi"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Global: Gulf & Africa"
 ---
 
 In August 1947, Sindh became part of Pakistan. Unlike Punjabi and Bengali refugees, Sindhis had no corresponding province on the Indian side of the border. Many rebuilt their lives in Bombay, Ulhasnagar, Ahmedabad and elsewhere; others joined well-established overseas trading networks.

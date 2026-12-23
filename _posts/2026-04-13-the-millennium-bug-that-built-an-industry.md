@@ -8,11 +8,23 @@ image: "/assets/img/uploads/the-millennium-bug-that-built-an-industry.jpg"
 optimized_image: "/assets/img/uploads/the-millennium-bug-that-built-an-industry.jpg"
 category: tech
 tags:
-  - Technology
-  - India
-  - LPG era
+  - "LPG era"
+  - "Technology"
+  - "India"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Global: Americas"
 ---
 ---
 

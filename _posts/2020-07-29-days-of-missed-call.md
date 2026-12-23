@@ -9,10 +9,18 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596047451/IndiaMob
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596047451/IndiaMobile_ukoqod.png
 category: tech
 tags:
-  - Technology
-  - India
-  - LPG era
+  - "LPG era"
+  - "Technology"
+  - "India"
 author: sidart
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Maharashtra"
+  - "Delhi NCR"
 ---
 ---
 

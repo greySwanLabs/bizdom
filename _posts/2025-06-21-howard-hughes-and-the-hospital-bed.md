@@ -8,11 +8,19 @@ image: /assets/img/uploads/howard-hughes-and-the-hospital-bed.jpg
 optimized_image: /assets/img/uploads/howard-hughes-and-the-hospital-bed.jpg
 category: tech
 tags:
-  - Pharma & Healthcare
-  - Global
-  - Licence Raj
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Global: Americas"
 ---
 ---
 

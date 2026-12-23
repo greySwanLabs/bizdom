@@ -8,11 +8,21 @@ image: /assets/img/uploads/double-horse-from-the-rice-bazaars-of-thrissur.jpg
 optimized_image: /assets/img/uploads/double-horse-from-the-rice-bazaars-of-thrissur.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Kerala
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Kerala"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Malayali"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Kerala"
 ---
 ---
 

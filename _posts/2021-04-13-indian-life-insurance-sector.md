@@ -9,9 +9,19 @@ description: Let us look at the key milestones that life insurance sector has go
   through in independent India.
 category: markets
 tags:
-  - Finance & Markets
-  - Bengal
-  - Licence Raj
+  - "LPG era"
+  - "Finance & Markets"
+  - "Bengal"
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "All India"
 ---
 ---
 

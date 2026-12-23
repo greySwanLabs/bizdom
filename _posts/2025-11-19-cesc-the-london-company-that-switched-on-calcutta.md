@@ -6,11 +6,26 @@ description: "From a 5.64 square mile licence and a 1,000-kilowatt station on Em
 image: /assets/img/uploads/cesc-the-london-company-that-switched-on-calcutta.jpg
 category: markets
 tags:
-  - Energy
-  - Pre-1947
-  - Calcutta
+  - "Pre-1947"
+  - "Energy"
+  - "Calcutta"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Goenka"
+communities:
+  - "Marwari"
+  - "British"
+business_types:
+  - "Energy & Oil"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Kolkata & Bengal"
 ---
 
 In the summer of 1881, thirty-six electric lights illuminated the premises of Mackinnon & Mackenzie Company's cotton mills at Garden Reach in Calcutta. It was an extraordinary sight in a city accustomed to gas lamps, kerosene lanterns and hand-pulled punkahs.

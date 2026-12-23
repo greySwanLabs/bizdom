@@ -8,9 +8,19 @@ image: /assets/img/uploads/icici-origins.jpg
 optimized_image: /assets/img/uploads/icici-origins.jpg
 description: How a 1953 Reserve Bank committee under Ardeshir Darabshaw Shroff led to the establishment of ICICI in 1955 — and how the name of an industrial financing institution survived as that of a commercial bank.
 tags:
-  - Finance & Markets
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Banking & Finance"
+  - "Policy & Regulation"
+regions:
+  - "Maharashtra"
 ---
 ---
 

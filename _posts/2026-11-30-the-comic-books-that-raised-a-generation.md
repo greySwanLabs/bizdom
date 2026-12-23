@@ -7,18 +7,25 @@ description: "How film producers, Uncle Pai and Hindi pocket-book publishers tur
 image: /assets/img/uploads/the-comic-books-that-raised-a-generation.jpg
 category: culture
 tags:
-  - India
-  - Publishing & Media
-  - Consumer & Retail
-  - Cinema
-  - Bombay
-  - Delhi
-  - Tamil Nadu
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "India"
+  - "Publishing & Media"
+  - "Consumer & Retail"
+  - "Cinema"
+  - "Bombay"
+  - "Delhi"
+  - "Tamil Nadu"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Maharashtra"
+  - "Tamil Nadu"
 ---
 
 In July 1947, a month before India became independent, a slim illustrated children's monthly rolled off a press in Madras in two languages, Telugu and Tamil. Its publishers were not traditional bookmen. B. Nagi Reddi and his partner Aluri Chakrapani were film producers and studio builders who went on to run Vijaya Vauhini Studios in Madras, then the largest film studio in Asia. They called the magazine Chandamama, the Telugu word for the moon, and priced it for middle-class households. Over the following decades, Chandamama expanded into thirteen languages, including English, Sanskrit, Sindhi and Sinhala, carrying the serialised adventures of King Vikramaditya and the ghost Betal across 640 episodes and and reaching a considerable readership across India.

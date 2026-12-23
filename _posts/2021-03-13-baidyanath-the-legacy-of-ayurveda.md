@@ -8,10 +8,20 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda_se52uv.png
 category: brands
 tags:
-  - Pharma & Healthcare
-  - North India
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "North India"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Bihar & Jharkhand"
+  - "Kolkata & Bengal"
 ---
 ---
 

@@ -3,9 +3,9 @@ title: History of face cream
 author: sidart
 category: brands
 tags:
-  - FMCG
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "FMCG"
+  - "Global"
 layout: post
 date: '2021-09-07 22:47:57'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631898990/thewax_lykzot.png
@@ -13,6 +13,15 @@ subtitle: The invention of cold cream is credited to a physician in second-centu
   Greece.
 description: One of the first people who used cold cream was Galen, a physician working
   in second century Greece. He made it by mixing white wax and olive oil.
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Global"
 ---
 ---
 

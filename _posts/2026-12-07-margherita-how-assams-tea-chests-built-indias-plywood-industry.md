@@ -6,10 +6,20 @@ description: "How the Assam Railways and Trading Company started making plywood 
 image: /assets/img/uploads/margherita-how-assams-tea-chests-built-indias-plywood-industry.jpg
 category: clusters
 tags:
-  - Pre-1947
-  - Assam
+  - "Pre-1947"
+  - "Assam"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+  - "Transport & Logistics"
+  - "Wood & Paper Products"
+regions:
+  - "North East"
 ---
 
 On Christmas Day in 1883, railway tracks connecting the coalfields of Makum with Dibrugarh were joined in Upper Assam. The newly established railhead was named Margherita, in honour of Margherita Maria Teresa of Savoy, the Queen of Italy.

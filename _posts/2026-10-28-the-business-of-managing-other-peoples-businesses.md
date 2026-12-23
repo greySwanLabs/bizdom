@@ -8,11 +8,26 @@ image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cov
 optimized_image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cover.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Bengal
-  - Pre-1947
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Sassoon"
+  - "Tata"
+communities:
+  - "Baghdadi Jewish"
+  - "Parsi"
+  - "British"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

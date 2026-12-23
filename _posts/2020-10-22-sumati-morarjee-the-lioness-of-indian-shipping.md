@@ -8,11 +8,21 @@ image: "/assets/img/uploads/sumati-morarjee-the-lioness-of-indian-shipping.jpg"
 optimized_image: "/assets/img/uploads/sumati-morarjee-the-lioness-of-indian-shipping.jpg"
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Transport & Logistics"
+regions:
+  - "Maharashtra"
 ---
 ---
 

@@ -8,11 +8,20 @@ image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
 optimized_image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Advertising & Brands"
+regions:
+  - "Global: Americas"
 ---
 ---
 

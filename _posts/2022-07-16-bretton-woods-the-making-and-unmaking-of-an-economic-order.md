@@ -8,10 +8,19 @@ image: /assets/img/uploads/bretton-woods-the-making-and-unmaking-of-an-economic-
 optimized_image: /assets/img/uploads/bretton-woods-the-making-and-unmaking-of-an-economic-order.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Banking & Finance"
+  - "Gems & Jewellery"
+regions:
+  - "Global: Americas"
 ---
 ---
 On 1 July 1944, while the Second World War was still raging, 730 delegates from 44 countries assembled at the Mount Washington Hotel in Bretton Woods, New Hampshire. The intention was to avoid a recurrence of the competitive currency devaluations and trade restrictions that had characterised the years between the two world wars.

@@ -3,15 +3,24 @@ title: The magical mineral
 author: sidart
 category: markets
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 layout: post
 date: '2021-09-06 22:19:25'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631897416/diamond_hheybr.png
 subtitle: Diamond is a precious gemstone that has been prized for thousands of years.
 description: '" Diamond " is a recent loanword that replaces the earlier traditional
   term " adamantine ."'
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Gems & Jewellery"
+regions:
+  - "Global"
 ---
 ---
 

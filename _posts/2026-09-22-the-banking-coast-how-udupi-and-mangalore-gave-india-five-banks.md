@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-
 optimized_image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks.jpg
 category: clusters
 tags:
-  - Finance
-  - Udupi
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance"
+  - "Udupi"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Karnataka"
 ---
 
 On 8 October 1928, a bank in Udupi began sending agents to collect savings at people's doorsteps. They would accept as little as two annas, an eighth of a rupee.

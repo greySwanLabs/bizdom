@@ -8,10 +8,21 @@ image: /assets/img/uploads/the-chettiars-bankers-across-the-bay-of-bengal.jpg
 optimized_image: /assets/img/uploads/the-chettiars-bankers-across-the-bay-of-bengal.jpg
 category: founders
 tags:
-  - Finance & Markets
-  - Indian Ocean
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Indian Ocean"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Chettiar"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Kolkata & Bengal"
+  - "Tamil Nadu"
+  - "Global: Burma & SE Asia"
 ---
 
 In February 1937, when M. Ct. M. Chidambaram Chettiar established the Indian Overseas Bank, it commenced operations simultaneously in Madras, Karaikudi and Rangoon, followed by a branch in Penang. The choice of these cities had much to do with the commercial history of the Nattukottai Chettiars, also known as Nagarathars.

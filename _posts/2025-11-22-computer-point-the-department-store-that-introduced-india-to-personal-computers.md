@@ -6,11 +6,18 @@ description: "How Computer Point, India's first computer department store, rode 
 image: /assets/img/uploads/computer-point-the-licence-raj-computer-store.jpg
 category: markets
 tags:
-  - Tech
-  - Licence Raj
-  - Bombay
+  - "Licence Raj"
+  - "Tech"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Maharashtra"
 ---
 
 On 31 December 1984, an unusual retail store opened in Bombay. Its shelves were stocked with personal computers, floppy disks, printers, software packages and computer accessories.

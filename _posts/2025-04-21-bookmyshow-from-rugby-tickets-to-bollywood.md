@@ -8,11 +8,21 @@ image: "/assets/img/uploads/bookmyshow-from-rugby-tickets-to-bollywood.jpg"
 optimized_image: "/assets/img/uploads/bookmyshow-from-rugby-tickets-to-bollywood.jpg"
 category: tech
 tags:
-  - Publishing & Media
-  - Bombay
-  - LPG era
+  - "Current era"
+  - "Publishing & Media"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
+  - "Delhi NCR"
 ---
 ---
 

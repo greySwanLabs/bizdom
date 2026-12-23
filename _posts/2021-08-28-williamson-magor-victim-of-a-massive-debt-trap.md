@@ -11,9 +11,26 @@ description: Entrepreneurship is both admirable and dangerous. At times “high 
   ones.
 category: founders
 tags:
-  - Commodities
-  - Bengal
-  - LPG era
+  - "Current era"
+  - "Commodities"
+  - "Bengal"
+main_era: "Current (2010-)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Williamson Magor"
+  - "Khaitan"
+communities:
+  - "Marwari"
+  - "British"
+business_types:
+  - "Agriculture & Plantations"
+  - "Food & Beverage"
+regions:
+  - "Kolkata & Bengal"
+  - "North East"
 ---
 ---
 

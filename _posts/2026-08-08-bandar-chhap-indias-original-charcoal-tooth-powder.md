@@ -8,11 +8,20 @@ image: /assets/img/uploads/bandar-chhap-indias-original-charcoal-tooth-powder.jp
 optimized_image: /assets/img/uploads/bandar-chhap-indias-original-charcoal-tooth-powder.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Maharashtra"
 ---
 
 In 1911, a young man named Ganesh Balkrishna Vader established Nogi & Company in Bombay. According to the company's account, Vader had approached his spiritual teacher, Satam Maharaj, seeking advice on how he could contribute to the Indian independence movement.

@@ -6,16 +6,24 @@ description: "How a cardiologist returning from America financed a 150-bed hospi
 image: /assets/img/uploads/apollo-the-hospital-that-needed-an-import-licence.jpg
 category: founders
 tags:
-  - Pharma & Healthcare
-  - Madras
-  - Tamil Nadu
-  - South India
-  - India
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "Madras"
+  - "Tamil Nadu"
+  - "South India"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+communities:
+  - "Telugu"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Tamil Nadu"
 ---
 
 Dr. Prathap C. Reddy had spent nearly a decade building a cardiology career in the United States, serving as chief resident at Worcester City Hospital in Massachusetts, training at Massachusetts General Hospital in Boston, and leading research at Missouri State Chest Hospital. In 1971, he returned to India and opened a private cardiology nursing home in Madras, where he resumed his medical practice.

@@ -9,14 +9,26 @@ optimized_image: "/assets/img/uploads/maruti-800-the-peoples-car-that-took-two-a
 category: "founders"
 tags:
   - "Licence Raj"
-  - "LPG era"
-  - "Current era"
   - "Auto & Mobility"
   - "Engineering"
   - "North India"
   - "Delhi"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Maruti Suzuki"
+  - "Shri Ram (DCM)"
+communities:
+  - "Punjabi"
+business_types:
+  - "Automobiles"
+regions:
+  - "Delhi NCR"
 ---
 
 DIA 6479. That was the registration number of the white Maruti 800 that Prime Minister Indira Gandhi handed to Harpal Singh, an Indian Airlines employee, on 14 December 1983. Singh had secured his position in the queue through a computerised draw. The car cost Rs 47,500.

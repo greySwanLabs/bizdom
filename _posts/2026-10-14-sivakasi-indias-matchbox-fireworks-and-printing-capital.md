@@ -6,11 +6,21 @@ description: "The story of Sivakasi: from Ayya Nadar and Shanmuga Nadar's handma
 image: /assets/img/uploads/sivakasi-indias-matchbox-fireworks-and-printing-capital.jpg
 category: clusters
 tags:
-  - Consumer & Retail
-  - Tamil Nadu
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Tamil Nadu"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "LPG (1991-2010)"
+communities:
+  - "Nadar"
+business_types:
+  - "Crafts & Small Industry"
+regions:
+  - "Tamil Nadu"
 ---
 
 In 1922, two young cousins from Sivakasi, Palaniappan Ayya Nadar and Arumugam Shanmuga Nadar, travelled to Calcutta to learn how matchsticks were manufactured. Ayya was seventeen and Shanmugam nineteen. Neither could have anticipated that their eight-month stay would eventually shape the economic geography of an entire district in southern India.

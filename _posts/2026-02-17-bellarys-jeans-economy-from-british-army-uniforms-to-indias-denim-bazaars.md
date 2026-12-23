@@ -6,11 +6,21 @@ description: "Bellary stitches two crore jeans a year across hundreds of homes. 
 image: /assets/img/uploads/bellarys-jeans-economy.jpg
 category: clusters
 tags:
-  - Pre-1947
-  - Textiles
-  - Karnataka
+  - "Current era"
+  - "Textiles"
+  - "Karnataka"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Karnataka"
+  - "Gujarat"
 ---
 
 In 1800, the Nizam of Hyderabad ceded several territories in the Deccan to the East India Company. These territories subsequently became known as the Ceded Districts of the Madras Presidency.

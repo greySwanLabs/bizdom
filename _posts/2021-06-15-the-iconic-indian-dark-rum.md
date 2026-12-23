@@ -8,10 +8,20 @@ description: How we define an iconic brand? One which outlives their creators. A
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623771189/oldMonk_ck78zi.png
 category: brands
 tags:
-  - Food & Beverage
-  - North India
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "North India"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
+regions:
+  - "Himachal & Uttarakhand"
+  - "Uttar Pradesh"
 ---
 ---
 

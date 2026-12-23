@@ -8,11 +8,21 @@ image: /assets/img/uploads/the-malhotras-and-the-making-of-topaz.jpg
 optimized_image: /assets/img/uploads/the-malhotras-and-the-making-of-topaz.jpg
 category: founders
 tags:
-  - FMCG
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+communities:
+  - "Punjabi"
+business_types:
+  - "Crafts & Small Industry"
+  - "FMCG & Personal Care"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

@@ -3,9 +3,9 @@ title: Germany's Biggest Business Family War
 author: sidart
 category: brands
 tags:
-  - Consumer & Retail
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Global"
 date: '2010-01-14 00:00:00'
 layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1634249087/Business_war_Adidas_Puma_udjszn.png
@@ -14,6 +14,15 @@ subtitle: The rivalry that helped the two brothers to establish two major sports
 description: One of the most famous stories in the history of business is the feud
   between the Dassler brothers, Adolf and Rudolf. The brothers had co-founded a company
   before World War II and had split it up afterwards.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Sports Goods & Sport"
+  - "Crafts & Small Industry"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

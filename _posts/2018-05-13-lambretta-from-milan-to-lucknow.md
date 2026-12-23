@@ -8,11 +8,20 @@ image: "/assets/img/uploads/lambretta-from-milan-to-lucknow.jpg"
 optimized_image: "/assets/img/uploads/lambretta-from-milan-to-lucknow.jpg"
 category: clusters
 tags:
-  - Auto & Mobility
-  - North India
-  - Licence Raj
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "North India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Automobiles"
+  - "Policy & Regulation"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 

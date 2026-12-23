@@ -11,9 +11,24 @@ description: How Parsis laid the foundation of the modern Bombay. Earliest to en
   War I.
 category: founders
 tags:
-  - Finance & Markets
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Bombay"
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Wadia"
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Textiles & Apparel"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
 ---
 ---
 

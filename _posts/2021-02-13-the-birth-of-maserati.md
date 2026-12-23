@@ -8,11 +8,18 @@ image: /assets/img/uploads/the-birth-of-maserati.jpg
 optimized_image: /assets/img/uploads/the-birth-of-maserati.jpg
 category: brands
 tags:
-  - Auto & Mobility
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Auto & Mobility"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Automobiles"
+regions:
+  - "Global: UK & Europe"
 ---
 
 In 1914, Alfieri Maserati and his brothers Ettore and Ernesto established an engineering workshop in Bologna, Italy. The brothers initially specialised in preparing and modifying cars for motor racing.

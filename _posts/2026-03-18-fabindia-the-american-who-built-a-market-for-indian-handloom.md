@@ -9,14 +9,23 @@ optimized_image: "/assets/img/uploads/fabindia-the-american-who-built-a-market-f
 category: "founders"
 tags:
   - "Licence Raj"
-  - "LPG era"
-  - "Current era"
   - "Textiles"
   - "Consumer & Retail"
   - "Delhi"
   - "Global"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+  - "Crafts & Small Industry"
+regions:
+  - "Delhi NCR"
+  - "Global: Americas"
 ---
 
 In 1992, the British furnishing chain Habitat changed ownership and reorganised its sourcing operations. For one of its Indian suppliers, the consequences were particularly severe.

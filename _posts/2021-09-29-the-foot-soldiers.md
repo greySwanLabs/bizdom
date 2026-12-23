@@ -4,14 +4,23 @@ layout: post
 date: '2021-09-29 11:30:00'
 category: markets
 tags:
-  - Culture & History
-  - Madras
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Madras"
 author: sidart
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633024794/Cigarettes_cure_Asthma_2_ibzd8n.png
 subtitle: One who goes before to prepare or open up the way for others to follow.
 description: In the advance guard of every reform movement are enthusiasts who work
   with untiring zeal. And they are known as 'The Pioneer'.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Defence & Public Institutions"
+regions:
+  - "Tamil Nadu"
 ---
 ---
 

@@ -8,11 +8,20 @@ image: /assets/img/uploads/to-decide-is-to-cut-off.jpg
 optimized_image: /assets/img/uploads/to-decide-is-to-cut-off.jpg
 category: markets
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Policy & Regulation"
+regions:
+  - "Global"
 ---
 ---
 

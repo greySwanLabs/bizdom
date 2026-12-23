@@ -8,10 +8,22 @@ image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
 optimized_image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
 category: founders
 tags:
-  - Commodities
-  - Bombay
-  - LPG era
+  - "Licence Raj"
+  - "Commodities"
+  - "Bombay"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Gujarati Jain"
+business_types:
+  - "Agriculture & Plantations"
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
 ---
 ---
 In 1887, the ancestors of Bhavarlal Hiralal Jain migrated from Rajasthan to Wakod, a small village near the Ajanta Caves in Maharashtra, where they took up farming. Having graduated in commerce and law from Bombay University, Bhavarlal qualified for the Maharashtra state civil services. However, persuaded by his mother, Gaurabai, he decided to enter business.

@@ -8,11 +8,25 @@ image: /assets/img/uploads/the-godrej-brothers-from-locks-to-ballot-boxes.jpg
 optimized_image: /assets/img/uploads/the-godrej-brothers-from-locks-to-ballot-boxes.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Godrej"
+communities:
+  - "Parsi"
+business_types:
+  - "Engineering & Machinery"
+  - "FMCG & Personal Care"
+regions:
+  - "Maharashtra"
 ---
 ---
 

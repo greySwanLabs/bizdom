@@ -9,9 +9,17 @@ image: /assets/img/uploads/sonalika-tractors.jpg
 optimized_image: /assets/img/uploads/sonalika-tractors.jpg
 description: The story of Sonalika — from the RR-21 wheat variety that fed India's Green Revolution to the Mittal family's threshers, and an LIC officer's second act building International Tractors in Hoshiarpur.
 tags:
-  - Auto & Mobility
-  - Punjab
-  - LPG era
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Punjab"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Automobiles"
+  - "Engineering & Machinery"
+regions:
+  - "Punjab & Haryana"
 ---
 ---
 

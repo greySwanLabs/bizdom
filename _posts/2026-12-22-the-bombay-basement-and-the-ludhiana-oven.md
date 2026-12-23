@@ -7,19 +7,30 @@ description: "How Monginis, Joy, Mrs Bector's Cremica and two refugee bakeries b
 image: /assets/img/uploads/the-bombay-basement-and-the-ludhiana-oven.jpg
 category: founders
 tags:
-  - India
-  - Consumer & Retail
-  - FMCG
-  - Food & Beverage
-  - Bombay
-  - Punjab
-  - Delhi
-  - South India
-  - Pre-1947
-  - Licence Raj
-  - Current era
+  - "Licence Raj"
+  - "India"
+  - "Consumer & Retail"
+  - "FMCG"
+  - "Food & Beverage"
+  - "Bombay"
+  - "Punjab"
+  - "Delhi"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Wockhardt (Khorakiwala)"
+communities:
+  - "Bohra"
+  - "Punjabi"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
+  - "Punjab & Haryana"
 ---
 
 In 1948, a mining graduate returning from Britain rented a basement below Bombay’s Rhythm House for Rs 12 a month. Rather than selling music, the business he established there made ice cream. Around the same period, another Bombay establishment, a European-style confectionery shop called Monginis, was finding a new set of Indian owners. Both would help develop the market for factory-made desserts.

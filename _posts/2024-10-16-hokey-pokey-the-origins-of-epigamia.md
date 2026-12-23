@@ -8,10 +8,19 @@ image: /assets/img/uploads/hokey-pokey-the-origins-of-epigamia.jpg
 optimized_image: /assets/img/uploads/hokey-pokey-the-origins-of-epigamia.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Bombay
-  - LPG era
+  - "Current era"
+  - "Food & Beverage"
+  - "Bombay"
 author: sidart
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "All India"
 ---
 ---
 In 2008, childhood friends opened their first Hokey Pokey ice cream parlour in Bandra, Mumbai, with chef Ganesh Krishnamoorthy, who specialised in Italian gelato. Their earlier business idea, incidentally, involved recycling IT equipment.

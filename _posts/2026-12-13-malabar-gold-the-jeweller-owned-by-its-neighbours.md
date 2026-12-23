@@ -6,13 +6,25 @@ description: "How a spice trader in Kozhikode bypassed banks and private equity 
 image: /assets/img/uploads/malabar-gold-the-jeweller-owned-by-its-neighbours.jpg
 category: founders
 tags:
-  - LPG era
-  - Current era
-  - Consumer & Retail
-  - Commodities
-  - Kerala
+  - "LPG era"
+  - "Consumer & Retail"
+  - "Commodities"
+  - "Kerala"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Kalyan / Malabar"
+communities:
+  - "Malayali"
+business_types:
+  - "Gems & Jewellery"
+regions:
+  - "Kerala"
 ---
 
 For decades, the organised gold jewellery business in India belonged to corporate balance sheets. Titan Company, backed by the Tata Group, built Tanishq by applying watchmaking discipline and national advertising to a fragmented market, a corporate lineage we touched on in [The Making of India's Watch Industry](https://www.thebizdom.in/the-making-of-indias-watch-industry/). Yet by FY25, India's largest jewellery retailer by turnover was not backed by a Mumbai conglomerate or a Silicon Valley venture fund. It was a Kozhikode-based company started in a 200-square-foot shop by a former spice trader who raised capital one showroom at a time from relatives, neighbours, employees, and Gulf migrants.

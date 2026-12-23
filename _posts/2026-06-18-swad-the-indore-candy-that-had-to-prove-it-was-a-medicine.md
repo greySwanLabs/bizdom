@@ -8,13 +8,22 @@ image: "/assets/img/uploads/swad-the-indore-candy-that-had-to-prove-it-was-a-med
 optimized_image: "/assets/img/uploads/swad-the-indore-candy-that-had-to-prove-it-was-a-medicine.jpg"
 category: "brands"
 tags:
-  - "Licence Raj"
-  - "Current era"
+  - "LPG era"
   - "Consumer & Retail"
   - "Confectionery"
   - "Indore"
 author: "sidart"
 paginate: False
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+  - "Pharma & Healthcare"
+regions:
+  - "Madhya Pradesh"
 ---
 
 In July 1992, the Madhya Pradesh High Court was called upon to settle a rather unusual commercial dispute. Was Swad, the popular sweet-and-sour digestive drop manufactured in Indore, an Ayurvedic medicine or simply a sugar confectionery?

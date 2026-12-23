@@ -5,13 +5,25 @@ layout: post
 image: https://pbs.twimg.com/media/FBMjlI2UUAcRNS3?format=jpg&name=large
 category: founders
 tags:
-  - Auto & Mobility
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Auto & Mobility"
+  - "Global"
 subtitle: Air India story goes back to pre-independent India in the 1930s, all driven
   by a passionaied JRD Tata.
 description: In 1953, the government passed the Air Corporations Act, giving birth
   to two corporations. Now after 68 years Tata Group will get back their Air India.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Aviation"
+regions:
+  - "Maharashtra"
 ---
 
 Success is a word tagged with different meanings to many. It could mean success in life, professional career or personal life. It could also mean the attainment of personal fulfillment through gain and achievement. 

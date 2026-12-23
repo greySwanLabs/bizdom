@@ -5,14 +5,26 @@ author: sidart
 layout: post
 category: clusters
 tags:
-  - Finance & Markets
-  - North India
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "North India"
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595097377/Shekhwati_hyzihk.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595097377/Shekhwati_hyzihk.png
 subtitle: Army, Marwaris and their Colourful Havelis
 description: How a Bunch of Firangi Trader in their pursuit of economical gain will
   trigger two-family occupations in the Shekhawati region of Rajasthan.
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+communities:
+  - "Marwari"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Rajasthan"
 ---
 ---
 

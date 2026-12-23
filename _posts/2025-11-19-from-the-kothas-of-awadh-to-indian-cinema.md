@@ -8,10 +8,21 @@ image: /assets/img/uploads/from-the-kothas-of-awadh-to-indian-cinema.jpg
 optimized_image: /assets/img/uploads/from-the-kothas-of-awadh-to-indian-cinema.jpg
 category: culture
 tags:
-  - Publishing & Media
-  - North India
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "North India"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 *How the courtesans of northern India shaped the country's music, theatre, gramophone and film industries.*

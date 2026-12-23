@@ -6,11 +6,19 @@ description: "From Arun ice candies sold on pushcarts to Arokya Milk's four-and-
 image: /assets/img/uploads/hatsun-agro-the-ice-cream-vendor-who-bested-amul-in-the-south.jpg
 category: founders
 tags:
-  - Licence Raj
-  - Madras
-  - Milk
+  - "Licence Raj"
+  - "Madras"
+  - "Milk"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Tamil Nadu"
 ---
 
 In 1970, R.G. Chandramogan's father sold a piece of ancestral property for Rs 13,000 to help his son start a business. The 21-year-old considered several possibilities, including running a cinema theatre and exporting dehydrated onions. Neither fitted his limited capital. He eventually settled on manufacturing ice candies.

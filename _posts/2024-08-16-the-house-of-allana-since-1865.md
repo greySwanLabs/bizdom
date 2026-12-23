@@ -8,10 +8,20 @@ image: /assets/img/uploads/the-house-of-allana-since-1865.jpg
 optimized_image: /assets/img/uploads/the-house-of-allana-since-1865.jpg
 category: founders
 tags:
-  - Food & Beverage
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Bombay"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
 ---
 ---
 *The history of Muslim entrepreneurship in independent India, and the Bombay trading family that built one of India's largest food export businesses.*

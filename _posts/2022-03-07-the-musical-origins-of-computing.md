@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-musical-origins-of-computing.jpg
 optimized_image: /assets/img/uploads/the-musical-origins-of-computing.jpg
 category: tech
 tags:
-  - Textiles
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Textiles"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Textiles & Apparel"
+  - "Engineering & Machinery"
+regions:
+  - "Global: UK & Europe"
 ---
 
 Before punched cards told a machine how to calculate, cylinders and cards told other machines which note to play and which thread to lift.

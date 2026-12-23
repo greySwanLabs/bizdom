@@ -8,11 +8,20 @@ image: /assets/img/uploads/when-computer-was-a-job-title.jpg
 optimized_image: /assets/img/uploads/when-computer-was-a-job-title.jpg
 category: tech
 tags:
-  - Technology
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Technology"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Telecom & IT"
+  - "Engineering & Machinery"
+regions:
+  - "Global: Americas"
 ---
 
 In 1944, a roomful of women at Los Alamos tested a set of calculations by passing index cards from desk to desk. Los Alamos was the New Mexico laboratory where the United States was developing the atomic bomb during the Second World War. The women had been waiting for equipment from IBM. In the meantime, each took one step of the calculation. One added, another multiplied, and another cubed the number on her card, multiplying it by itself twice before passing it on. At the time, a person paid to do this work was called a computer.

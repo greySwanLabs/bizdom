@@ -6,15 +6,26 @@ description: "The Pune start-up that borrowed household savings, waited years fo
 image: /assets/img/uploads/infosys-seven-engineers-and-rs-10000.jpg
 category: founders
 tags:
-  - Technology
-  - India
-  - Karnataka
-  - Pune
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "LPG era"
+  - "Technology"
+  - "India"
+  - "Karnataka"
+  - "Pune"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Murthy (Infosys)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Karnataka"
+  - "Maharashtra"
+  - "Global: Americas"
 ---
 
 On 2 July 1981, seven engineers from Patni Computer Systems incorporated Infosys Consultants Private Limited in Pune. The name was a straightforward contraction of "Information Systems", and the starting capital was Rs 10,000 borrowed from Sudha Murty, the wife of lead founder N. R. Narayana Murthy. Alongside Murthy stood Nandan Nilekani, Kris Gopalakrishnan, S. D. Shibulal, K. Dinesh, N. S. Raghavan, and Ashok Arora. The founders had worked on software projects at Patni and understood how to sell engineering time to overseas customers. Infosys's first client was New York's Data Basics Corporation.

@@ -3,15 +3,23 @@ title: Tobacco as a cure
 author: sidart
 category: markets
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 layout: post
 date: '2021-09-30 09:34:00'
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633018395/Cigarettes_cure_Asthma_ebisrx.png
 subtitle: When Cigarettes Were Medicine
 description: Believe it or not, smoking was actually touted as a treatment for asthma
   by physicians in the mid-19th century.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Tobacco & Liquor"
+regions:
+  - "Global"
 ---
 ---
 

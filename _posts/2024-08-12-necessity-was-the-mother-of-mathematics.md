@@ -8,11 +8,19 @@ image: /assets/img/uploads/necessity-was-the-mother-of-mathematics.jpg
 optimized_image: /assets/img/uploads/necessity-was-the-mother-of-mathematics.jpg
 category: tech
 tags:
-  - Culture & History
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Agriculture & Plantations"
+regions:
+  - "Global"
 ---
 ---
 

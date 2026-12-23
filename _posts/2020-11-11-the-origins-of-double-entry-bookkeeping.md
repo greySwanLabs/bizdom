@@ -8,9 +8,18 @@ image: /assets/img/uploads/double-entry-bookkeeping.jpg
 optimized_image: /assets/img/uploads/double-entry-bookkeeping.jpg
 description: From Fibonacci's Liber Abaci to Luca Pacioli's 1494 Summa and the Indian Bahi-Khata system of Rokar, Nakal and Khata Bahis — the contested origins of double-entry bookkeeping and the Diwali tradition that survives.
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Global"
 ---
 ---
 

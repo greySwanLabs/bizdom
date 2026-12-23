@@ -6,14 +6,21 @@ description: "How a bank-owned payment utility combined instant transfers, inter
 image: /assets/img/uploads/upi-how-india-built-a-payment-network.jpg
 category: markets
 tags:
-  - Technology
-  - Finance & Markets
-  - Finance
-  - India
-  - LPG era
-  - Current era
+  - "Current era"
+  - "Technology"
+  - "Finance & Markets"
+  - "Finance"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Banking & Finance"
+regions:
+  - "All India"
 ---
 
 In December 2008, the National Payments Corporation of India (NPCI) was incorporated as a not-for-profit company, backed by the Reserve Bank of India (RBI) and the Indian Banks' Association. Its ten founding banks included public-sector lenders such as State Bank of India and Punjab National Bank, private banks ICICI Bank and HDFC Bank, and foreign banks Citibank and HSBC. NPCI was intended to provide shared infrastructure for the country's retail payment systems.

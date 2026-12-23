@@ -8,10 +8,19 @@ image: /assets/img/uploads/mapro-the-pharmacist-who-built-a-business-around-stra
 optimized_image: /assets/img/uploads/mapro-the-pharmacist-who-built-a-business-around-strawberries.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Bombay"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 ---
 *How Mahabaleshwar and Panchgani acquired a commercial identity beyond being hill stations.*

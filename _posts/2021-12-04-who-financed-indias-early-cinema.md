@@ -8,11 +8,19 @@ image: /assets/img/uploads/who-financed-indias-early-cinema.jpg
 optimized_image: /assets/img/uploads/who-financed-indias-early-cinema.jpg
 category: markets
 tags:
-  - Publishing & Media
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
 ---
 ---
 

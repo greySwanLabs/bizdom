@@ -8,11 +8,21 @@ image: /assets/img/uploads/of-lemons-automobiles-and-consumer-rights.jpg
 optimized_image: /assets/img/uploads/of-lemons-automobiles-and-consumer-rights.jpg
 category: markets
 tags:
-  - Consumer & Retail
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Automobiles"
+  - "Advertising & Brands"
+regions:
+  - "Global: Americas"
 ---
 ---
 

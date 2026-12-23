@@ -7,13 +7,21 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595627412/Spices_v
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595627412/Spices_vmr8zf.png
 category: markets
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 author: sidart
 description: Tea and Coffee laid the foundation of today’s consumerism, Cotton made
   Capitalism and changed many things, as we live in. But, what predated all these
   commodities in its global impact?
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

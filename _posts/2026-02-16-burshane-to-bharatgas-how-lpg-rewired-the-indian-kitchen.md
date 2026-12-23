@@ -6,11 +6,23 @@ description: "How Burmah-Shell's Burshane brand, nationalised as Bharatgas in 19
 image: /assets/img/uploads/burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen.jpg
 category: markets
 tags:
-  - Energy
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Energy"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Burmah Shell"
+communities:
+  - "British"
+business_types:
+  - "Energy & Oil"
+regions:
+  - "Maharashtra"
 ---
 
 In 1956, Burmah-Shell approached Satishchandra Shah, who ran a motor vehicle dealership in Solapur, with an unusual business proposition. If he could persuade just 25 households to start cooking with bottled gas, the company would grant him an LPG distributorship.

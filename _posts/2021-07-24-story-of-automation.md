@@ -9,9 +9,18 @@ description: How the early days of computers planted the seed for Mary Shelleyâ€
   and also gave the break to Edgar Allan Poe for his invention of the detective story.
 category: tech
 tags:
-  - Technology
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Technology"
+  - "Global"
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Telecom & IT"
+  - "Engineering & Machinery"
+regions:
+  - "Global: UK & Europe"
 ---
 
 Automation is the technique in which a task is performed in a shorter period of time with reduced human effort. The mordern coinage of the term is attributed to D.S. Harder, an engineering manager at the Ford Motor (in 1940s). But given the term is mostly related to computer, so here is intresting version of it's origin. 

@@ -8,11 +8,19 @@ image: /assets/img/uploads/1982-the-year-indian-advertising-changed-forever.jpg
 optimized_image: /assets/img/uploads/1982-the-year-indian-advertising-changed-forever.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Advertising & Brands"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Delhi NCR"
 ---
 
 In November 1982, New Delhi hosted the ninth Asian Games. For Indian businesses, however, the Games marked the beginning of something far more consequential than an international sporting event.

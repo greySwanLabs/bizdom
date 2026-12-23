@@ -8,11 +8,26 @@ image: /assets/img/uploads/lifebuoy-and-the-curious-case-of-tatas-ok-soap.jpg
 optimized_image: /assets/img/uploads/lifebuoy-and-the-curious-case-of-tatas-ok-soap.jpg
 category: brands
 tags:
-  - FMCG
-  - Bombay
-  - Licence Raj
+  - "LPG era"
+  - "FMCG"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Tata"
+  - "Hindustan Lever (Unilever)"
+communities:
+  - "Parsi"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Global: UK & Europe"
+  - "Maharashtra"
 ---
 ---
 

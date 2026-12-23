@@ -9,10 +9,19 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595029463/SDevi_uh
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595029463/SDevi_uhdhqp.png
 category: founders
 tags:
-  - Technology
-  - South India
-  - Licence Raj
+  - "Licence Raj"
+  - "Technology"
+  - "South India"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Media & Publishing"
+regions:
+  - "Andhra & Telangana"
 ---
 ---
 

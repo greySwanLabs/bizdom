@@ -6,17 +6,28 @@ description: "How an 1889 textile company turned into one of northern India's bi
 image: /assets/img/uploads/dcm-the-delhi-cloth-mills-and-lala-shri-ram.jpg
 category: founders
 tags:
-  - Textiles
-  - Engineering
-  - Consumer & Retail
-  - Delhi
-  - North India
-  - Pre-1947
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Textiles"
+  - "Engineering"
+  - "Consumer & Retail"
+  - "Delhi"
+  - "North India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Shri Ram (DCM)"
+  - "Escorts (Nanda)"
+communities:
+  - "Punjabi"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Delhi NCR"
 ---
 
 On 26 March 1889, a group of Delhi merchants incorporated Delhi Cloth and General Mills Company Limited. Among the merchants associated with the undertaking was Lala Gopal Rai, uncle of the future industrialist Lala Shri Ram. Delhi then had relatively little modern industry; cotton spinning was concentrated in Bombay and Ahmedabad. The company set up its textile mill in Bara Hindu Rao in Old Delhi.

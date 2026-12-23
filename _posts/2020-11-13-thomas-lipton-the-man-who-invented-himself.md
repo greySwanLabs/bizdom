@@ -8,10 +8,18 @@ description: Mr. Lipton created his own currency, expanded the tea market, and p
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1605287581/Lipton_k5896l.jpg
 category: founders
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: UK & Europe"
 ---
 
 His parents were the proprietors of a small retail shop, where they sold ham, butter, and eggs. Thomas Lipton left school at the age of thirteen and found employment as a printers helper boy. Within two years he decided to try his luck in America, where he worked in tobacco plantations of Virginia , then as an accountant bookkeeper at a rice plantation and finally as a grocery assistant in New York. 

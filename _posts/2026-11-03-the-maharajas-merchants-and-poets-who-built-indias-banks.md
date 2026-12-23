@@ -7,18 +7,30 @@ description: "From a Sassoon in Bombay to a Sikh poet in Amritsar, the very diff
 image: /assets/img/uploads/the-maharajas-merchants-and-poets-who-built-indias-banks.jpg
 category: markets
 tags:
-  - India
-  - Finance & Markets
-  - Finance
-  - Bombay
-  - Punjab
-  - Gujarat
-  - Tamil Nadu
-  - Pre-1947
-  - Licence Raj
-  - Current era
+  - "Pre-1947"
+  - "India"
+  - "Finance & Markets"
+  - "Finance"
+  - "Bombay"
+  - "Punjab"
+  - "Gujarat"
+  - "Tamil Nadu"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Sassoon"
+communities:
+  - "Baghdadi Jewish"
+  - "Chettiar"
+business_types:
+  - "Banking & Finance"
+regions:
+  - "Maharashtra"
+  - "Tamil Nadu"
 ---
 
 On 15 August 1907, exactly forty years before Independence, Indian Bank opened for business in Madras. Bank of India had started a year earlier in Bombay, with a prominent member of the Sassoon family among its promoters. These names would eventually stand beside one another on the uniform signboards of public-sector banking. The people who founded them, and the commercial circumstances in which they were created, were remarkably different.

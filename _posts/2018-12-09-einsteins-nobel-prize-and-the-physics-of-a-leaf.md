@@ -8,11 +8,19 @@ image: /assets/img/uploads/einsteins-nobel-prize-and-the-physics-of-a-leaf.jpg
 optimized_image: /assets/img/uploads/einsteins-nobel-prize-and-the-physics-of-a-leaf.jpg
 category: tech
 tags:
-  - Technology
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Technology"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Energy & Oil"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

@@ -6,11 +6,22 @@ description: "Tracing the word fiscal from an imperial Roman tax basket to the b
 image: /assets/img/uploads/fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary.jpg
 category: markets
 tags:
-  - Finance
-  - Culture & History
-  - Global
+  - "Pre-1947"
+  - "Finance"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Policy & Regulation"
+regions:
+  - "Global: UK & Europe"
 ---
 
 Every February in New Delhi, newspapers fill with talk of the fiscal deficit, fiscal policy, and fiscal consolidation. The word sounds technical and abstract, yet it began as a plain household and agricultural object: a woven reed or wicker basket.

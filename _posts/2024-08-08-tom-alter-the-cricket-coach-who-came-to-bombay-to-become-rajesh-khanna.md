@@ -8,10 +8,19 @@ image: "/assets/img/uploads/tom-alter-the-cricket-coach-who-came-to-bombay-to-be
 optimized_image: "/assets/img/uploads/tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna.jpg"
 category: "culture"
 tags:
-  - "LPG era"
+  - "Licence Raj"
   - "Cinema"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
+  - "Gujarat"
 ---
 
 In 1970, Tom Alter and his friend Saleem Bakhtawar went to watch a night show of *Aradhana* at Jamuna Talkies in Jagadhri, Haryana.

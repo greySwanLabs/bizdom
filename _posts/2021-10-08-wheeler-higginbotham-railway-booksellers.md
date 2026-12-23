@@ -8,10 +8,22 @@ image: /assets/img/uploads/wheeler-higginbotham-railway-booksellers.jpg
 optimized_image: /assets/img/uploads/wheeler-higginbotham-railway-booksellers.jpg
 category: clusters
 tags:
-  - Publishing & Media
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "India"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+  - "Transport & Logistics"
+regions:
+  - "Uttar Pradesh"
+  - "Tamil Nadu"
+  - "Global: UK & Europe"
 ---
 
 In 1877, a young Frenchman named Émile Édouard Moreau was working at Allahabad for Bird & Company, a managing agency that supplied labour to the East Indian Railway Company. His friend Arthur Henry Wheeler, who was preparing to return to England, had a large collection of books that he could not carry back with him. Moreau offered to sell them from a wooden almirah at the Allahabad railway station.

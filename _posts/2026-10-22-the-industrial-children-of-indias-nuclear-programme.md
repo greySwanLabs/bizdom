@@ -8,11 +8,28 @@ image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.j
 optimized_image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.jpg
 category: tech
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Larsen & Toubro"
+  - "Walchand"
+communities:
+  - "Danish"
+  - "Gujarati Jain"
+business_types:
+  - "Engineering & Machinery"
+  - "Energy & Oil"
+regions:
+  - "Maharashtra"
 ---
 ---
 

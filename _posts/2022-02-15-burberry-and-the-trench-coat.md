@@ -9,9 +9,18 @@ image: /assets/img/uploads/burberry-trench-coat.jpg
 optimized_image: /assets/img/uploads/burberry-trench-coat.jpg
 description: How Thomas Burberry's gabardine became the trench coat — from polar expeditions and First World War officers who bought their own uniforms to Casablanca, a plane called The Burberry, and Asif Kapadia's 2016 anniversary film.
 tags:
-  - Textiles
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Textiles"
+  - "Global"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Textiles & Apparel"
+  - "Entertainment & Cinema"
+regions:
+  - "Global: UK & Europe"
 ---
 
 In 1856, a 21-year-old Thomas Burberry opened a clothing shop in Basingstoke, Hampshire, England. Inspired by the weather-resistant garments worn by local shepherds, he developed a fabric called gabardine in 1879 and patented it in 1888. Unlike the rubberised raincoats of those days, gabardine allowed ventilation while offering protection against rain.

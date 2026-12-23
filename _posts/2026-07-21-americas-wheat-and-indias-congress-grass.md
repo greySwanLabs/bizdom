@@ -8,11 +8,19 @@ image: "/assets/img/uploads/americas-wheat-and-indias-congress-grass.jpg"
 optimized_image: "/assets/img/uploads/americas-wheat-and-indias-congress-grass.jpg"
 category: markets
 tags:
-  - Commodities
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Agriculture & Plantations"
+  - "Food & Beverage"
+regions:
+  - "Global: Americas"
 ---
 ---
 

@@ -8,11 +8,20 @@ image: "/assets/img/uploads/the-mineral-sands-of-travancore.jpg"
 optimized_image: "/assets/img/uploads/the-mineral-sands-of-travancore.jpg"
 category: clusters
 tags:
-  - Commodities
-  - Kerala
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "Kerala"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Steel, Metals & Mining"
+regions:
+  - "Kerala"
 ---
 ---
 

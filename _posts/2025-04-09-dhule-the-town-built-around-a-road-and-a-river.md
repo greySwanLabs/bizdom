@@ -14,6 +14,15 @@ tags:
   - "Maharashtra"
 author: "sidart"
 paginate: False
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Current (2010-)"
+business_types:
+  - "Engineering & Machinery"
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 
 In 1884, a newly recruited Assistant Engineer in the Bombay Presidency’s Public Works Department received a rather discouraging memorandum from his superior.

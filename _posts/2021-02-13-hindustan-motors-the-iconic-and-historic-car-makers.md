@@ -10,9 +10,22 @@ description: How India's pioneering automobile manufacturing company, that becom
   the most enduring icon of the Licence Raj, is now a part of our history?
 category: brands
 tags:
-  - Auto & Mobility
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Bengal"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Hindustan Motors (Birla)"
+  - "Birla"
+communities:
+  - "Marwari"
+business_types:
+  - "Automobiles"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

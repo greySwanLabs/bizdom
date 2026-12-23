@@ -8,10 +8,22 @@ image: /assets/img/uploads/tarachand-ghanshyamdas-the-great-marwari-firm.jpg
 optimized_image: /assets/img/uploads/tarachand-ghanshyamdas-the-great-marwari-firm.jpg
 category: founders
 tags:
-  - Commodities
-  - Gujarat
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Gujarat"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Marwari"
+business_types:
+  - "Textiles & Apparel"
+  - "Banking & Finance"
+regions:
+  - "Rajasthan"
+  - "Gujarat"
 ---
 
 In my earlier post on [Shekhawati and the rise of the Marwaris](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/), I had written about how the fragmentation of Rajasthan into smaller princely estates created opportunities for merchants to become revenue collectors, moneylenders and suppliers to armies. Their occupations and places of origin also gave us several familiar [Indian business surnames](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/), including Kothari, Bhandari, Jhunjhunwala and Singhania.

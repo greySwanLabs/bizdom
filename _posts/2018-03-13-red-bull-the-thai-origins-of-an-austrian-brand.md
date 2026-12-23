@@ -8,11 +8,21 @@ image: /assets/img/uploads/red-bull-the-thai-origins-of-an-austrian-brand.jpg
 optimized_image: /assets/img/uploads/red-bull-the-thai-origins-of-an-austrian-brand.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Food & Beverage"
+  - "Entertainment & Cinema"
+regions:
+  - "Global: China & East Asia"
+  - "Global: UK & Europe"
 ---
 ---
 

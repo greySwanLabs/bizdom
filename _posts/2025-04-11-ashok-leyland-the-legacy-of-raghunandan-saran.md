@@ -8,10 +8,24 @@ image: /assets/img/uploads/ashok-leyland-the-legacy-of-raghunandan-saran.jpg
 optimized_image: /assets/img/uploads/ashok-leyland-the-legacy-of-raghunandan-saran.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Madras
-  - Licence Raj
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Madras"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Ashok Leyland"
+  - "Hinduja"
+communities:
+  - "Punjabi"
+  - "Sindhi"
+business_types:
+  - "Automobiles"
+regions:
+  - "Tamil Nadu"
 ---
 ---
 In December 1946, Raghunandan Saran led a delegation of Indian automobile dealers to England to negotiate the assembly and eventual manufacture of Austin cars in India. His father, Pyare Lal, popularly known as 'Motorwale', had established Austin dealerships in Lahore and Rawalpindi. Educated at St. Stephen's College and Cambridge, Saran had become a schoolteacher and was imprisoned on several occasions between 1942 and 1945 for his involvement in the freedom movement.

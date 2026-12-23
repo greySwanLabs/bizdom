@@ -8,11 +8,25 @@ image: /assets/img/uploads/from-cambay-to-zanzibar-the-gujarati-merchants-of-the
 optimized_image: /assets/img/uploads/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean.jpg
 category: founders
 tags:
-  - Commodities
-  - Indian Ocean
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Indian Ocean"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Gujarati"
+  - "Bhatia"
+  - "Khoja"
+  - "Bohra"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Gujarat"
+  - "Global: Gulf & Africa"
 ---
 
 Sometime in the early 1760s, a young boy from Diu, an island off the southern coast of Kathiawar, arrived on Mozambique Island to work as an apprentice in his family's trading establishment. He learnt Portuguese, the language of the colonial administration, and Emakhuwa, the language of the local African population.

@@ -6,11 +6,23 @@ description: "From Siddhomal Jain's newsprint shop to INOXCVA's cryogenic repair
 image: /assets/img/uploads/the-inox-story-the-jain-family.jpg
 category: founders
 tags:
-  - Current era
-  - Gujarat
-  - Energy
+  - "Current era"
+  - "Gujarat"
+  - "Energy"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Gujarati Jain"
+business_types:
+  - "Energy & Oil"
+  - "Chemicals & Paints"
+regions:
+  - "Gujarat"
 ---
 
 In November 2021, engineers working on the International Thermonuclear Experimental Reactor (ITER) in southern France discovered microscopic cracks in the cooling pipes attached to three of the reactor's thermal shield assemblies.

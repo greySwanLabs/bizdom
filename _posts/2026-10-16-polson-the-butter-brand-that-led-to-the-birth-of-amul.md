@@ -8,11 +8,25 @@ image: /assets/img/uploads/polson-the-butter-brand-that-led-to-the-birth-of-amul
 optimized_image: /assets/img/uploads/polson-the-butter-brand-that-led-to-the-birth-of-amul.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Amul (GCMMF)"
+communities:
+  - "Parsi"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
+  - "Gujarat"
 ---
 
 Pestonji Edulji Dalal, a Parsi boy from Bombay, was affectionately called Polly. When he decided to give his coffee business a British-sounding name, he adapted his nickname into Polson.

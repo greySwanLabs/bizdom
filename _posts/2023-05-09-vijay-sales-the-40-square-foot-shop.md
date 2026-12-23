@@ -8,10 +8,21 @@ image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
 optimized_image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Sindhi"
+business_types:
+  - "Consumer Durables & Electronics"
+  - "Retail & E-commerce"
+regions:
+  - "Maharashtra"
 ---
 ---
 

@@ -8,11 +8,24 @@ image: /assets/img/uploads/the-desais-from-beedis-to-mothers-recipe.jpg
 optimized_image: /assets/img/uploads/the-desais-from-beedis-to-mothers-recipe.jpg
 category: founders
 tags:
-  - Food & Beverage
-  - Bombay
-  - LPG era
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
+regions:
+  - "Maharashtra"
+  - "Kolkata & Bengal"
 ---
 ---
 

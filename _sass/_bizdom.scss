@@ -1372,3 +1372,82 @@ footer {
     padding: 14px;
   }
 }
+
+
+/* Structured story classifications */
+.post-content .bd-story-atlas {
+  box-sizing: border-box;
+  max-width: rem(800px);
+  margin: rem(46px) auto rem(36px);
+  border-top: 3px solid var(--bd-accent);
+  border-radius: 0 0 10px 10px;
+  background: #fff;
+  color: var(--bd-night);
+  padding: rem(26px) rem(28px) rem(24px);
+  box-shadow: 0 8px 28px rgba(12, 41, 38, 0.08);
+
+  .bd-atlas-kicker {
+    color: var(--bd-meta);
+    font-size: rem(11px);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    margin: rem(5px) 0 rem(5px);
+    color: var(--bd-night);
+    font-size: rem(26px);
+    line-height: 1.2;
+  }
+
+  .bd-atlas-heading p {
+    margin: 0;
+    color: var(--bd-meta);
+    font-size: rem(14px);
+    line-height: 1.5;
+  }
+
+  .bd-atlas-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: rem(20px) rem(28px);
+    margin: rem(24px) 0 0;
+  }
+
+  .bd-atlas-item {
+    min-width: 0;
+    margin: 0;
+  }
+
+  dt {
+    margin: 0 0 rem(5px);
+    color: var(--bd-meta);
+    font-size: rem(11px);
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+
+  dd {
+    margin: 0;
+    color: var(--bd-ink);
+    font-size: rem(15px);
+    font-weight: 500;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+}
+
+@media (max-width: 640px) {
+  .post-content .bd-story-atlas {
+    margin: rem(36px) rem(20px) rem(28px);
+    padding: rem(22px) rem(20px);
+
+    .bd-atlas-grid {
+      grid-template-columns: 1fr;
+      gap: rem(16px);
+      margin-top: rem(20px);
+    }
+  }
+}

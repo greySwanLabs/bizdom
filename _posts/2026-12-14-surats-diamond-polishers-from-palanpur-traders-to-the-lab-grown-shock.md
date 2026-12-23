@@ -6,13 +6,24 @@ description: "How Banaskantha Jain merchants and Saurashtra farmers built a city
 image: /assets/img/uploads/surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock.jpg
 category: clusters
 tags:
-  - Pre-1947
-  - Current era
-  - Commodities
-  - Gujarat
-  - Global
+  - "Current era"
+  - "Commodities"
+  - "Gujarat"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Gujarati"
+  - "Gujarati Jain"
+business_types:
+  - "Gems & Jewellery"
+regions:
+  - "Gujarat"
 ---
 
 India produces almost no rough diamonds of its own, yet eight to nine out of every ten natural diamonds set in rings, earrings, and watches worldwide pass through the workshops of one Gujarati city: Surat. According to Gem and Jewellery Export Promotion Council (GJEPC) figures, India accounts for roughly 92 per cent of the world's polished diamonds by piece count, 85 per cent by carat volume, and over 65 per cent by value. That global monopoly was not built by state subsidies or mining leases. It was assembled across a century by two Gujarati communities, Palanpuri Jain traders and Saurashtra Patel farmers, working a niche that European diamond cutters had written off as worthless.

@@ -8,10 +8,22 @@ image: /assets/img/uploads/cello-the-rathods-of-sadri.jpg
 optimized_image: /assets/img/uploads/cello-the-rathods-of-sadri.jpg
 category: founders
 tags:
-  - Consumer & Retail
-  - Bombay
-  - LPG era
+  - "Current era"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Marwari Jain"
+business_types:
+  - "Crafts & Small Industry"
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
+  - "Rajasthan"
 ---
 ---
 *The story of a Rajasthan-origin business family, the making of India's plastic houseware industry and a pen brand that returned to its original owners after a decade.*

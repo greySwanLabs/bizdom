@@ -8,11 +8,21 @@ image: "/assets/img/uploads/the-rise-of-indias-business-directories.jpg"
 optimized_image: "/assets/img/uploads/the-rise-of-indias-business-directories.jpg"
 category: tech
 tags:
-  - Technology
-  - India
-  - LPG era
+  - "LPG era"
+  - "Technology"
+  - "India"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Media & Publishing"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

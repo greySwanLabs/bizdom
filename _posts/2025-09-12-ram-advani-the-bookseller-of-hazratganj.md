@@ -8,11 +8,21 @@ image: /assets/img/uploads/ram-advani-the-bookseller-of-hazratganj.jpg
 optimized_image: /assets/img/uploads/ram-advani-the-bookseller-of-hazratganj.jpg
 category: founders
 tags:
-  - Publishing & Media
-  - North India
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "North India"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Uttar Pradesh"
+  - "Delhi NCR"
 ---
 
 In 1775, when Nawab Asaf-ud-Daula shifted the capital of Awadh from Faizabad to Lucknow, the city became a destination for poets, scholars and artists. Among those who migrated from Delhi was Mir Taqi Mir, who arrived in Lucknow in 1782.

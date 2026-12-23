@@ -8,11 +8,20 @@ image: /assets/img/uploads/shinobu-ishihara-and-the-colour-blindness-test.jpg
 optimized_image: /assets/img/uploads/shinobu-ishihara-and-the-colour-blindness-test.jpg
 category: tech
 tags:
-  - Pharma & Healthcare
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Media & Publishing"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

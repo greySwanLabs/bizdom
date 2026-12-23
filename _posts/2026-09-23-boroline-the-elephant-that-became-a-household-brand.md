@@ -6,11 +6,23 @@ description: "From Borofax to the green tube with the elephant: how Gour Mohan D
 image: /assets/img/uploads/boroline-the-elephant-that-outlived-the-empire.jpg
 category: brands
 tags:
-  - Pre-1947
-  - Consumer & Retail
-  - Bengal
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Bengali"
+business_types:
+  - "Advertising & Brands"
+  - "Pharma & Healthcare"
+regions:
+  - "Kolkata & Bengal"
 ---
 
 On 15 August 1947, two Calcutta newspapers carried an unusual advertisement. To celebrate India's Independence, G.D. Pharmaceuticals announced that it would distribute one lakh tubes of Boroline free of charge. Readers could claim their share using a coupon published alongside the announcement.

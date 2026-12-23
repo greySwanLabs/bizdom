@@ -6,15 +6,22 @@ description: "An Irish brewing supplier, a Bangalore enzyme factory and the ferm
 image: /assets/img/uploads/biocon-papaya-enzymes-to-insulin.jpg
 category: founders
 tags:
-  - Pharma & Healthcare
-  - Technology
-  - Karnataka
-  - India
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "LPG era"
+  - "Pharma & Healthcare"
+  - "Technology"
+  - "Karnataka"
+  - "India"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Karnataka"
 ---
 
 Kiran Mazumdar had never planned to start a biotechnology company. Trained in fermentation science and brewing in Australia, she was the daughter of the head brewmaster at Vittal Mallya's United Breweries and wanted to follow her father into the brewing floor. Indian breweries in the late 1970s were unwilling to hire a woman as a master brewer. A chance meeting with Leslie Auchincloss, founder of Biocon Biochemicals Limited in Cork, Ireland, changed her direction. Auchincloss needed an Indian partner to supply plant and fish enzymes for his European brewing and food clients.

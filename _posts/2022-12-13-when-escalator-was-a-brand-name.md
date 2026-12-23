@@ -8,11 +8,21 @@ image: /assets/img/uploads/when-escalator-was-a-brand-name.jpg
 optimized_image: /assets/img/uploads/when-escalator-was-a-brand-name.jpg
 category: brands
 tags:
-  - Heavy Engineering
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Engineering & Machinery"
+  - "Advertising & Brands"
+regions:
+  - "Global"
 ---
 
 One of the ads that helped cost Otis a trademark was headed 'The Meaning of the Otis Trademark'. It referred to passengers on 'Otis elevators and escalators'. The words sounded like two kinds of machinery made by one company. At the time, *Escalator* was itself a registered brand name.

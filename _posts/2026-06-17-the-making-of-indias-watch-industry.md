@@ -8,11 +8,20 @@ image: "/assets/img/uploads/the-making-of-indias-watch-industry.jpg"
 optimized_image: "/assets/img/uploads/the-making-of-indias-watch-industry.jpg"
 category: clusters
 tags:
-  - Heavy Engineering
-  - South India
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Engineering & Machinery"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Andhra & Telangana"
+  - "Karnataka"
 ---
 ---
 

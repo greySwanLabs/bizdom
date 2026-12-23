@@ -8,11 +8,22 @@ image: /assets/img/uploads/01-cotton-crisis-1846.jpg
 optimized_image: /assets/img/uploads/01-cotton-crisis-1846.jpg
 category: markets
 tags:
-  - Commodities
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "Current (2010-)"
+communities:
+  - "Parsi"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 
 On [6 May 1847](https://api.parliament.uk/historic-hansard/commons/1847/may/06/the-cultivation-of-cotton-in-india), John Bright, a British parliamentarian whose family owned cotton mills in Rochdale, addressed the House of Commons on Britain's growing dependence on American cotton.

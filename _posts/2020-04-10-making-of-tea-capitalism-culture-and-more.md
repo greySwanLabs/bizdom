@@ -12,9 +12,16 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593954977/Tea_fyqm
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593954977/Tea_mini_p9eiqv.png
 category: markets
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: China & East Asia"
 ---
 ---
 

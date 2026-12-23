@@ -7,17 +7,27 @@ description: "From a banker's silver corner and Reliance's delivery battle to th
 image: /assets/img/uploads/the-silver-gambler-and-the-quiet-millionaire.jpg
 category: markets
 tags:
-  - India
-  - Finance & Markets
-  - Bombay
-  - Commodities
-  - Textiles
-  - FMCG
-  - Pre-1947
-  - Licence Raj
-  - LPG era
+  - "Pre-1947"
+  - "India"
+  - "Finance & Markets"
+  - "Bombay"
+  - "Commodities"
+  - "Textiles"
+  - "FMCG"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Banking & Finance"
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 
 In 1916, a Bombay High Court case involving Indian Specie Bank described a transaction in which 161 bank shares and signed transfer documents had been left with its managing director for sale. The case came after the collapse of the bank in 1913. Decades before Harshad Mehta, the Bombay market was already familiar with the connection between banking, share certificates and commodity speculation. I covered parts of that institutional history in [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/) and [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/).

@@ -8,9 +8,18 @@ image: /assets/img/uploads/microsoft-start-altair.jpg
 optimized_image: /assets/img/uploads/microsoft-start-altair.jpg
 description: How Ed Roberts' Altair 8800 kit on the cover of Popular Electronics set Bill Gates and Paul Allen on the path to founding Micro-Soft in Albuquerque — and how the 'father of the personal computer' became a country doctor in Georgia.
 tags:
-  - Technology
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Technology"
+  - "Global"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Global"
 ---
 ---
 

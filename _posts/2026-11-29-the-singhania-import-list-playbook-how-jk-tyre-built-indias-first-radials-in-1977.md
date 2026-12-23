@@ -8,11 +8,25 @@ image: /assets/img/uploads/the-singhania-import-list-playbook-how-jk-tyre-built-
 optimized_image: /assets/img/uploads/the-singhania-import-list-playbook-how-jk-tyre-built-indias-first-radials-in-1977.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Singhania (JK)"
+communities:
+  - "Marwari"
+business_types:
+  - "Automobiles"
+regions:
+  - "Rajasthan"
+  - "Delhi NCR"
 ---
 
 In the early 1970s, one of India's largest industrial families practised a rather interesting form of market research.

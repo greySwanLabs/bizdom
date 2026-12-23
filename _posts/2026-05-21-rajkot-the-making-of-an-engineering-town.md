@@ -8,11 +8,20 @@ image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town.jpg
 optimized_image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town.jpg
 category: clusters
 tags:
-  - Heavy Engineering
-  - Gujarat
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Gujarat"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Engineering & Machinery"
+regions:
+  - "Gujarat"
 ---
 ---
 

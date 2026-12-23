@@ -8,10 +8,18 @@ image: /assets/img/uploads/bombay-talkies-the-business-behind-early-indian-cinem
 optimized_image: /assets/img/uploads/bombay-talkies-the-business-behind-early-indian-cinema.jpg
 category: founders
 tags:
-  - Publishing & Media
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Bombay"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "Maharashtra"
 ---
 ---
 On 9 August 1934, an advertisement appeared in *The Times of India* and *Bombay Chronicle*, inviting investors to subscribe to the shares of Bombay Talkies Limited. With an authorised capital of Rs 25 lakh, it was among the earliest attempts to organise Indian filmmaking as a professionally managed corporate enterprise.

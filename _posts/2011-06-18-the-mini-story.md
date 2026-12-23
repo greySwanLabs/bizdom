@@ -8,9 +8,17 @@ image: /assets/img/uploads/the-mini-story.jpg
 optimized_image: /assets/img/uploads/the-mini-story.jpg
 description: How Mary Quant's boutique on Chelsea's King's Road gave the world the miniskirt — named, she believed, after her favourite car, the British Mini — and a new market for coloured tights.
 tags:
-  - Textiles
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Textiles"
+  - "Global"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

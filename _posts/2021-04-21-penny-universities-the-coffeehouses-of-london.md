@@ -8,11 +8,19 @@ image: "/assets/img/uploads/penny-universities-the-coffeehouses-of-london.jpg"
 optimized_image: "/assets/img/uploads/penny-universities-the-coffeehouses-of-london.jpg"
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

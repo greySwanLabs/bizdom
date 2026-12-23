@@ -8,11 +8,21 @@ image: /assets/img/uploads/how-hindustan-lever-survived-the-licence-raj.jpg
 optimized_image: /assets/img/uploads/how-hindustan-lever-survived-the-licence-raj.jpg
 category: brands
 tags:
-  - FMCG
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Hindustan Lever (Unilever)"
+business_types:
+  - "FMCG & Personal Care"
+  - "Policy & Regulation"
+regions:
+  - "All India"
 ---
 
 In the first half of 1974, Hindustan Lever Limited (HLL), the Indian subsidiary of Unilever, recorded an overall loss for the first time in its history. Its newly appointed chairman, T. Thomas, had inherited two of the company's most important businesses, soaps and vanaspati, operating under government-imposed price controls.

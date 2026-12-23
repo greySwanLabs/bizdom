@@ -8,11 +8,21 @@ image: /assets/img/uploads/miasma-when-bad-air-was-blamed-for-disease.jpg
 optimized_image: /assets/img/uploads/miasma-when-bad-air-was-blamed-for-disease.jpg
 category: tech
 tags:
-  - Pharma & Healthcare
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Tobacco & Liquor"
+regions:
+  - "Global: UK & Europe"
 ---
 
 In July 1844, Professor H. Booth, writing in the British architectural journal *The Builder*, made a rather unusual observation:

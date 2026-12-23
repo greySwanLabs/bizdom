@@ -8,9 +8,20 @@ image: /assets/img/uploads/tips-name.jpg
 optimized_image: /assets/img/uploads/tips-name.jpg
 description: How the Taurani brothers went from trading gramophone records on Bombay’s Lamington Road to building TIPS — ‘To Introduce Promising Singers’ — one of the biggest catalogues of Hindi film music.
 tags:
-  - Publishing & Media
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+communities:
+  - "Sindhi"
+business_types:
+  - "Media & Publishing"
+  - "Entertainment & Cinema"
+regions:
+  - "All India"
 ---
 ---
 

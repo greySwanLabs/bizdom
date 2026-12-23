@@ -12,9 +12,18 @@ description: 'How Glass changed our world with it''s Hummingbird effect: An inno
   belong to a different domain altogether.'
 category: tech
 tags:
-  - Heavy Engineering
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Global"
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Engineering & Machinery"
+  - "Crafts & Small Industry"
+regions:
+  - "Global"
 ---
 ---
 

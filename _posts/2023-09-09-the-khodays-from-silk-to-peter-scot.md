@@ -8,11 +8,21 @@ image: /assets/img/uploads/the-khodays-from-silk-to-peter-scot.jpg
 optimized_image: /assets/img/uploads/the-khodays-from-silk-to-peter-scot.jpg
 category: founders
 tags:
-  - Food & Beverage
-  - South India
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+communities:
+  - "British"
+business_types:
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
+regions:
+  - "Karnataka"
 ---
 ---
 

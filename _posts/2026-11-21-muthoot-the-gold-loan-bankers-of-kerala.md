@@ -6,16 +6,27 @@ description: "How a Kozhencherry trading house turned household jewellery into a
 image: /assets/img/uploads/muthoot-the-gold-loan-bankers-of-kerala.jpg
 category: founders
 tags:
-  - Finance & Markets
-  - Kerala
-  - South India
-  - India
-  - Pre-1947
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Current era"
+  - "Finance & Markets"
+  - "Kerala"
+  - "South India"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Muthoot"
+communities:
+  - "Syrian Christian"
+business_types:
+  - "Banking & Finance"
+  - "Gems & Jewellery"
+regions:
+  - "Kerala"
 ---
 
 Long before modern banks opened branches in rural Kerala, families in Travancore and Malabar treated gold jewellery as both adornment and emergency savings. In 1887, Ninan Mathai Muthoot started a small wholesale trading business in Kozhencherry, a riverside town in Pathanamthitta district, dealing in timber, grain, and commodities. Half a century later, in 1939, his son M. George Muthoot pivoted the family enterprise into chit funds and secured lending, offering quick cash to local farmers and traders against household gold ornaments.

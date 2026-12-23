@@ -6,12 +6,21 @@ description: "How a statutory mutual fund built in 1964 came to behave like a fi
 image: /assets/img/uploads/us-64-the-fund-every-indian-family-owned.jpg
 category: markets
 tags:
-  - Licence Raj
-  - LPG era
-  - Finance & Markets
-  - India
+  - "LPG era"
+  - "Finance & Markets"
+  - "India"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Banking & Finance"
+  - "Policy & Regulation"
+regions:
+  - "All India"
 ---
 
 Long before systematic investment plans (SIPs) or mutual fund mobile apps existed, middle-class Indian households held one financial instrument alongside bank fixed deposits and Life Insurance Corporation (LIC) policies: Unit Scheme 1964, universally known as US-64. Parents bought US-64 units for daughters' weddings, salaried employees parked retirement gratuities in it, and cooperative banks treated it as near-cash. When the scheme abruptly froze redemptions on 4 July 2001, it shook roughly two crore Indian investors and exposed the danger of running a stock-market fund as if it were a government savings bank.

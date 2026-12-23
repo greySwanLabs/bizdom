@@ -9,9 +9,22 @@ image: /assets/img/uploads/murugappa-dare-house.jpg
 optimized_image: /assets/img/uploads/murugappa-dare-house.jpg
 description: The story of the Murugappa Group — from money-lending in colonial Burma and wartime rebuilding to TI Cycles, Carborundum Universal, Cholamandalam, and the 1981 takeover of EID Parry.
 tags:
-  - Commodities
-  - Madras
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "Madras"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Murugappa"
+communities:
+  - "Chettiar"
+business_types:
+  - "Banking & Finance"
+  - "Transport & Logistics"
+regions:
+  - "Tamil Nadu"
 ---
 ---
 

@@ -9,9 +9,19 @@ image: /assets/img/uploads/ratna-cafe.jpg
 optimized_image: /assets/img/uploads/ratna-cafe.jpg
 description: How a 1948 establishment on Triplicane High Road became Chennai's idli-sambar institution — the Gupta family's Ratna Cafe, its unlimited sambar, and cook Kaliaperumal's 3,500-litre daily ritual.
 tags:
-  - Food & Beverage
-  - Madras
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Madras"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Tamil Nadu"
+  - "Uttar Pradesh"
 ---
 ---
 

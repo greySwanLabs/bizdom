@@ -8,11 +8,22 @@ image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
 optimized_image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - South India
-  - LPG era
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
+regions:
+  - "Karnataka"
+  - "Global: UK & Europe"
 ---
 ---
 

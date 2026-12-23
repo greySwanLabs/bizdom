@@ -7,11 +7,24 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britanni
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britannia_pqrudx.png
 category: brands
 tags:
-  - Food & Beverage
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Bengal"
 author: sidart
 description: Britannia biscuits have a rich heritage of over a century.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Wadia"
+communities:
+  - "Parsi"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

@@ -8,11 +8,27 @@ image: "/assets/img/uploads/before-tata-steel.jpg"
 optimized_image: "/assets/img/uploads/before-tata-steel.jpg"
 category: clusters
 tags:
-  - Heavy Engineering
-  - Madras
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Madras"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Engineering & Machinery"
+  - "Steel, Metals & Mining"
+regions:
+  - "Tamil Nadu"
+  - "Kolkata & Bengal"
+  - "Bihar & Jharkhand"
 ---
 
 In 1837, an iron door was cast at Porto Novo (now Parangipettai), a small coastal town in Tamil Nadu, for the Silver Godown of Parry & Co. The company's history records that the door was subsequently preserved at Dare House in Madras.

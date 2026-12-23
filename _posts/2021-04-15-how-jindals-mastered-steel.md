@@ -10,10 +10,24 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1618507538/JindalSt
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1618507538/JindalSteel_mgreol.png
 category: founders
 tags:
-  - Heavy Engineering
-  - Gujarat
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Gujarat"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Jindal"
+  - "Tata"
+communities:
+  - "Marwari"
+business_types:
+  - "Engineering & Machinery"
+  - "Steel, Metals & Mining"
+regions:
+  - "Punjab & Haryana"
+  - "Gujarat"
 ---
 ---
 

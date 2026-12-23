@@ -8,11 +8,21 @@ image: /assets/img/uploads/the-parsi-merchant-who-owned-powai.jpg
 optimized_image: /assets/img/uploads/the-parsi-merchant-who-owned-powai.jpg
 category: founders
 tags:
-  - Finance & Markets
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+communities:
+  - "Parsi"
+business_types:
+  - "Textiles & Apparel"
+  - "Banking & Finance"
+regions:
+  - "Maharashtra"
 ---
 
 On 18 May 1838, Framji Cowasji Banaji, a Parsi merchant of Bombay, wrote a letter to Queen Victoria accompanying a consignment of Indian mangoes. Improvements in steam navigation, he hoped, would allow the fruit to reach England without spoiling. He even sought advice from British botanists on better methods of preserving fruits during transportation.

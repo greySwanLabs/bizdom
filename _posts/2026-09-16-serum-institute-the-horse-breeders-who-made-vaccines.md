@@ -6,15 +6,26 @@ description: "How the Poonawallas' Pune stud farm supplied the beginnings of an 
 image: /assets/img/uploads/serum-institute-the-horse-breeders-who-made-vaccines.jpg
 category: founders
 tags:
-  - Pharma & Healthcare
-  - Technology
-  - Pune
-  - India
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Current era"
+  - "Pharma & Healthcare"
+  - "Technology"
+  - "Pune"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Serum (Poonawalla)"
+communities:
+  - "Parsi"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Maharashtra"
 ---
 
 In 1946, Soli A. Poonawalla established Poonawalla Stud Farms in Hadapsar on the outskirts of Pune, breeding thoroughbred racehorses for Indian turf clubs. Twenty years later, his son Cyrus S. Poonawalla, born in 1941, faced a practical problem on the farm. Retired racehorses were expensive to maintain and were routinely donated to government laboratories such as Mumbai's Haffkine Institute, where horses were immunised to extract therapeutic serum from their blood.

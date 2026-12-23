@@ -5,15 +5,29 @@ author: sidart
 layout: post
 category: brands
 tags:
-  - FMCG
-  - Gujarat
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Gujarat"
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
 subtitle: From Sarabhai to Karsanbhai to finally a Surfactant maker.
 description: By 1955 more than half of all soap in Britain would consist of synthetic
   detergents. Around the same time, the detergent industry got started in India in
   1957, when the first synthetic detergent was made in Bombay.
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Nirma (Patel)"
+  - "Hindustan Lever (Unilever)"
+communities:
+  - "Gujarati"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Gujarat"
+  - "Uttar Pradesh"
 ---
 ---
 

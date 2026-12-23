@@ -13,6 +13,15 @@ tags:
   - "Cinema"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Kolkata & Bengal"
+  - "Kerala"
 ---
 
 For ₹3,000 in cash and a promise to pay another ₹3,000 in instalments, two circus artistes acquired an elephant, a pair of lions and a rather badly torn tent supported by two poles.

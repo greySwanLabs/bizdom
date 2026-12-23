@@ -8,11 +8,21 @@ image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry.jpg
 optimized_image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry.jpg
 category: clusters
 tags:
-  - Heavy Engineering
-  - North India
-  - Licence Raj
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "North India"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Engineering & Machinery"
+  - "Crafts & Small Industry"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 

@@ -8,10 +8,21 @@ image: /assets/img/uploads/forbes-from-cotton-trading-to-aquaguard.jpg
 optimized_image: /assets/img/uploads/forbes-from-cotton-trading-to-aquaguard.jpg
 category: founders
 tags:
-  - Commodities
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Bombay"
 author: sidart
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Shapoorji Pallonji"
+business_types:
+  - "Textiles & Apparel"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Maharashtra"
 ---
 
 In December 1764, a young Scotsman named John Forbes, originally from Aberdeenshire, arrived in Bombay. His family connections had helped him secure employment as a purser aboard ships of the East India Company. In 1767, he established Forbes & Company, subsequently becoming one of Bombay's select group of ‘Free Merchants’.

@@ -8,11 +8,18 @@ image: /assets/img/uploads/the-mathematician-who-beat-the-casino.jpg
 optimized_image: /assets/img/uploads/the-mathematician-who-beat-the-casino.jpg
 category: tech
 tags:
-  - Finance & Markets
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Global"
 ---
 ---
 

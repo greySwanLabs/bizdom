@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-birth-of-the-typewriter.jpg
 optimized_image: /assets/img/uploads/the-birth-of-the-typewriter.jpg
 category: tech
 tags:
-  - Publishing & Media
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+  - "Engineering & Machinery"
+regions:
+  - "Global: Americas"
 ---
 
 On 7 January 1714, Queen Anne granted English inventor Henry Mill a patent for a machine that could reproduce letters on paper or parchment with the appearance of printed text. Mill envisaged its use in preparing legal documents and public records that would be difficult to alter or counterfeit.

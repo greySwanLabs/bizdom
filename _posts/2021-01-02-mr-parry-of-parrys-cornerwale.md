@@ -9,12 +9,27 @@ image: https://pbs.twimg.com/media/Eqtgy5lUcAYGNYf?format=jpg&name=large
 optimized_image: https://pbs.twimg.com/media/Eqtgy5lUcAYGNYf?format=jpg&name=large
 category: founders
 tags:
-  - Commodities
-  - Madras
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Madras"
 date: '2021-01-02 20:08:17'
 subtitle: Thomas Parry goes the honour of founding the first industrial factory (on
   record) in Madras.
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Murugappa"
+communities:
+  - "Chettiar"
+business_types:
+  - "Banking & Finance"
+  - "Agriculture & Plantations"
+regions:
+  - "Tamil Nadu"
 ---
 
 Parrys as a surname was due to the fact that he belonged to a family that used to once rule, Powys (in Wales). The flat fertile land there was ideal for farming, which ensured his family richness. 

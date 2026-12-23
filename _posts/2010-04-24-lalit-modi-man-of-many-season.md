@@ -6,10 +6,24 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Mo
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Modi_rzk9rf.png
 category: founders
 tags:
-  - Publishing & Media
-  - India
-  - LPG era
+  - "LPG era"
+  - "Publishing & Media"
+  - "India"
 author: sidart
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Modi"
+communities:
+  - "Marwari"
+business_types:
+  - "Sports Goods & Sport"
+  - "Media & Publishing"
+regions:
+  - "Rajasthan"
+  - "Delhi NCR"
 ---
 ---
 

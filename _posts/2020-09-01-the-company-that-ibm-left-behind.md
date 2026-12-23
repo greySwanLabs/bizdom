@@ -3,9 +3,9 @@ title: The company that IBM left behind
 author: sidart
 category: tech
 tags:
-  - Technology
-  - India
-  - Licence Raj
+  - "LPG era"
+  - "Technology"
+  - "India"
 date: '2020-09-01 09:00:00'
 layout: post
 image: /assets/img/uploads/tcs-cmc.jpg
@@ -14,6 +14,16 @@ subtitle: How a company created to maintain IBM's abandoned computers changed th
 description: "When IBM left India in 1978, CMC inherited 800 installations and the
   engineers who knew them. One of its projects, computerised railway reservations,
   became the most widely used piece of software in the country."
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Transport & Logistics"
+regions:
+  - "All India"
 ---
 ---
 

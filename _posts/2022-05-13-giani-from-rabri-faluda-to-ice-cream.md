@@ -8,10 +8,18 @@ image: /assets/img/uploads/giani-from-rabri-faluda-to-ice-cream.jpg
 optimized_image: /assets/img/uploads/giani-from-rabri-faluda-to-ice-cream.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Food & Beverage"
+  - "Delhi"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Food & Beverage"
+  - "FMCG & Personal Care"
+regions:
+  - "Delhi NCR"
 ---
 ---
 

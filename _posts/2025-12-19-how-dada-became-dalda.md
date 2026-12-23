@@ -8,11 +8,22 @@ image: /assets/img/uploads/how-dada-became-dalda.jpg
 optimized_image: /assets/img/uploads/how-dada-became-dalda.jpg
 category: brands
 tags:
-  - FMCG
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "FMCG"
+  - "India"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Hindustan Lever (Unilever)"
+business_types:
+  - "FMCG & Personal Care"
+  - "Advertising & Brands"
+regions:
+  - "All India"
 ---
 ---
 

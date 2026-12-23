@@ -13,6 +13,15 @@ tags:
   - "Army"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Retail & E-commerce"
+regions:
+  - "All India"
 ---
 
 In 1908, Archibald Campbell Murray, a London-born artist and journalist, represented Great Britain in fencing at the Olympic Games. Two decades later, he was organising a wholesale business for army canteens in British India.

@@ -8,10 +8,17 @@ image: /assets/img/uploads/the-compounders-of-india.jpg
 optimized_image: /assets/img/uploads/the-compounders-of-india.jpg
 category: clusters
 tags:
-  - Pharma & Healthcare
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Bengal"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 *The forgotten occupation behind the doctor's prescription.*

@@ -6,11 +6,20 @@ description: "From kerb trading around Dalal Street and badla to M.S. Shoes, van
 image: /assets/img/uploads/kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Bombay
-  - Current era
+  - "LPG era"
+  - "Finance & Markets"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Capital Markets"
+regions:
+  - "Maharashtra"
+  - "Delhi NCR"
 ---
 
 On 16 December 2026, the Securities and Exchange Board of India (SEBI) sent an advisory to stock exchanges, clearing corporations, brokers and other regulated entities. They were asked to stop publishing information about IPO grey market premiums (GMP), including through links, widgets and data feeds that directed investors to third-party sources of such information.

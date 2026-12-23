@@ -8,11 +8,19 @@ image: /assets/img/uploads/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-em
 optimized_image: /assets/img/uploads/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition.jpg
 category: founders
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Consumer Durables & Electronics"
+regions:
+  - "Maharashtra"
 ---
 
 Among the historical documents preserved by Hawkins Cookers Limited are several ordinary scraps of paper containing handwritten calculations of manufacturing costs and material requirements.

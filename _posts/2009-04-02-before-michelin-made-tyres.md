@@ -8,9 +8,19 @@ image: /assets/img/uploads/before-michelin.jpg
 optimized_image: /assets/img/uploads/before-michelin.jpg
 description: From rubber balls in Clermont-Ferrand and a Scottish waterproof-coat connection to the detachable pneumatic tyre and Bibendum — the unlikely prehistory of Michelin, before it made tyres.
 tags:
-  - Auto & Mobility
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Auto & Mobility"
+  - "Global"
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Automobiles"
+  - "Agriculture & Plantations"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

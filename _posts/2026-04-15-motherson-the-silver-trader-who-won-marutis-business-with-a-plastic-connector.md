@@ -8,12 +8,26 @@ image: "/assets/img/uploads/motherson-the-silver-trader-who-won-marutis-business
 optimized_image: "/assets/img/uploads/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector.jpg"
 category: "founders"
 tags:
-  - "Current era"
+  - "LPG era"
   - "Auto & Mobility"
   - "Engineering"
   - "Delhi"
 author: "sidart"
 paginate: False
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Maruti Suzuki"
+communities:
+  - "Punjabi"
+business_types:
+  - "Automobiles"
+regions:
+  - "Delhi NCR"
+  - "Global: China & East Asia"
 ---
 
 In 1983, when Maruti Udyog was looking for Indian component suppliers for its forthcoming small car, a young Delhi entrepreneur named Vivek Chaand Sehgal was given a small plastic electrical connector to reproduce.

@@ -8,11 +8,25 @@ image: /assets/img/uploads/the-price-of-a-barrel-cover.jpg
 optimized_image: /assets/img/uploads/the-price-of-a-barrel-cover.jpg
 category: markets
 tags:
-  - Energy
-  - India
-  - Licence Raj
+  - "Licence Raj"
+  - "Energy"
+  - "India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Burmah Shell"
+  - "Ruia (Essar)"
+communities:
+  - "British"
+  - "Marwari"
+business_types:
+  - "Energy & Oil"
+regions:
+  - "Maharashtra"
 ---
 ---
 

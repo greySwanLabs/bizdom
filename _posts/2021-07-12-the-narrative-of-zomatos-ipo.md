@@ -12,9 +12,16 @@ description: Everyone loves a delightful story. We love to read them and think a
   how good this Zomato’s story is.
 category: markets
 tags:
-  - Finance & Markets
-  - India
-  - Current era
+  - "Current era"
+  - "Finance & Markets"
+  - "India"
+main_era: "Current (2010-)"
+eras_covered:
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Delhi NCR"
 ---
 ---
 

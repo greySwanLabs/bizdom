@@ -8,11 +8,21 @@ image: /assets/img/uploads/garware-wall-ropes-the-pune-company-that-cast-its-net
 optimized_image: /assets/img/uploads/garware-wall-ropes-the-pune-company-that-cast-its-nets-across-the-world.jpg
 category: founders
 tags:
-  - Engineering
-  - Bombay
-  - LPG era
+  - "Licence Raj"
+  - "Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Textiles & Apparel"
+  - "Engineering & Machinery"
+regions:
+  - "Maharashtra"
 ---
 
 A chance encounter aboard a flight in the 1970s between Indian industrialist Bhalchandra Digambar Garware and the owner of an American rope manufacturing business led to the formation of Garware Wall Ropes in 1976.

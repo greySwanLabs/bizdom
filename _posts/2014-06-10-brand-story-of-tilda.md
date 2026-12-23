@@ -7,10 +7,21 @@ image: http://4.bp.blogspot.com/--RqbLq1ItzI/U4pmnJ4KCII/AAAAAAAAEf4/J6Tha9ZM_As
 optimized_image: http://4.bp.blogspot.com/--RqbLq1ItzI/U4pmnJ4KCII/AAAAAAAAEf4/J6Tha9ZM_As/s1600/Tilda-Pouches.jpg
 category: brands
 tags:
-  - Commodities
-  - East Africa
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "East Africa"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: UK & Europe"
+  - "Global: Gulf & Africa"
 ---
 ---
 

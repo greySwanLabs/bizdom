@@ -8,11 +8,18 @@ image: "/assets/img/uploads/the-eight-men-who-left-shockley.jpg"
 optimized_image: "/assets/img/uploads/the-eight-men-who-left-shockley.jpg"
 category: tech
 tags:
-  - Technology
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Technology"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Global: Americas"
 ---
 ---
 

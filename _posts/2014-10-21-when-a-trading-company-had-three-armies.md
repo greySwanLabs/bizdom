@@ -8,11 +8,23 @@ image: "/assets/img/uploads/when-a-trading-company-had-three-armies.jpg"
 optimized_image: "/assets/img/uploads/when-a-trading-company-had-three-armies.jpg"
 category: markets
 tags:
-  - Finance & Markets
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
+business_types:
+  - "Capital Markets"
+regions:
+  - "Kolkata & Bengal"
+  - "Maharashtra"
 ---
 ---
 

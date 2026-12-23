@@ -8,10 +8,17 @@ image: /assets/img/uploads/kalol-kapadia-mills-the-forgotten-origins-of-sintex.j
 optimized_image: /assets/img/uploads/kalol-kapadia-mills-the-forgotten-origins-of-sintex.jpg
 category: clusters
 tags:
-  - Textiles
-  - Gujarat
-  - Pre-1947
+  - "Pre-1947"
+  - "Textiles"
+  - "Gujarat"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Gujarat"
 ---
 
 On 17 October 1919, during the reign of Maharaja Sayajirao Gaekwad III, the Kalol Kapadia Spinning and Weaving Mills Company Limited was registered in the princely state of Baroda. Its managing agents were Messrs C. Nanalal Mangalal & Co., and the company had an authorised capital of Rs 9.25 lakh.

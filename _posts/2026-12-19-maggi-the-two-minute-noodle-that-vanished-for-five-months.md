@@ -8,8 +8,6 @@ image: "/assets/img/uploads/maggi-the-two-minute-noodle-that-vanished-for-five-m
 optimized_image: "/assets/img/uploads/maggi-the-two-minute-noodle-that-vanished-for-five-months.jpg"
 category: "brands"
 tags:
-  - "Licence Raj"
-  - "LPG era"
   - "Current era"
   - "Food & Beverage"
   - "FMCG"
@@ -17,6 +15,14 @@ tags:
   - "Global"
 author: "sidart"
 paginate: False
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "All India"
 ---
 
 Zero. That was Maggi's measured Indian noodle market share on 9 November 2015, the day its manufacturer relaunched the product. Five months earlier, it had reportedly commanded around three-quarters of the category.

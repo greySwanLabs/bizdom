@@ -8,11 +8,24 @@ image: "/assets/img/uploads/how-the-indus-valley-script-led-to-titan.jpg"
 optimized_image: "/assets/img/uploads/how-the-indus-valley-script-led-to-titan.jpg"
 category: brands
 tags:
-  - Consumer & Retail
-  - South India
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Media & Publishing"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Karnataka"
+  - "Tamil Nadu"
 ---
 ---
 

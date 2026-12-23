@@ -8,11 +8,19 @@ image: /assets/img/uploads/the-business-of-remembering.jpg
 optimized_image: /assets/img/uploads/the-business-of-remembering.jpg
 category: clusters
 tags:
-  - Pharma & Healthcare
-  - Gujarat
-  - LPG era
+  - "LPG era"
+  - "Pharma & Healthcare"
+  - "Gujarat"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Gujarat"
 ---
 ---
 

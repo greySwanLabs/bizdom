@@ -11,10 +11,17 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593948112/cotton_y
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593948111/cotton_mini_hve4fu.png
 category: markets
 tags:
-  - Commodities
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Global"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Global: Americas"
 ---
 
 ## Origin

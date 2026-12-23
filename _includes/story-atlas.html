@@ -1,0 +1,51 @@
+{% for value in page.business_houses %}<span hidden data-pagefind-filter="house:{{ value }}"></span>{% endfor %}
+{% for value in page.communities %}<span hidden data-pagefind-filter="community:{{ value }}"></span>{% endfor %}
+{% for value in page.business_types %}<span hidden data-pagefind-filter="business_type:{{ value }}"></span>{% endfor %}
+{% for value in page.regions %}<span hidden data-pagefind-filter="region:{{ value }}"></span>{% endfor %}
+{% if page.main_era or page.business_houses or page.communities or page.business_types or page.regions %}
+<aside class="bd-story-atlas" aria-labelledby="bd-story-atlas-title" data-pagefind-ignore>
+    <div class="bd-atlas-heading">
+        <span class="bd-atlas-kicker">Explore this story</span>
+        <h2 id="bd-story-atlas-title">Story atlas</h2>
+        <p>A guide to the periods, enterprises, communities and places connected to this story.</p>
+    </div>
+    <dl class="bd-atlas-grid">
+        {% if page.main_era %}
+        <div class="bd-atlas-item">
+            <dt>Main era</dt>
+            <dd>{{ page.main_era }}</dd>
+        </div>
+        {% endif %}
+        {% if page.eras_covered.size > 1 %}
+        <div class="bd-atlas-item">
+            <dt>Historical span</dt>
+            <dd>{{ page.eras_covered | join: " · " }}</dd>
+        </div>
+        {% endif %}
+        {% if page.business_houses %}
+        <div class="bd-atlas-item">
+            <dt>Business houses</dt>
+            <dd>{{ page.business_houses | join: " · " }}</dd>
+        </div>
+        {% endif %}
+        {% if page.communities %}
+        <div class="bd-atlas-item">
+            <dt>Communities</dt>
+            <dd>{{ page.communities | join: " · " }}</dd>
+        </div>
+        {% endif %}
+        {% if page.business_types %}
+        <div class="bd-atlas-item">
+            <dt>Business types</dt>
+            <dd>{{ page.business_types | join: " · " }}</dd>
+        </div>
+        {% endif %}
+        {% if page.regions %}
+        <div class="bd-atlas-item">
+            <dt>Regions</dt>
+            <dd>{{ page.regions | join: " · " }}</dd>
+        </div>
+        {% endif %}
+    </dl>
+</aside>
+{% endif %}

@@ -8,11 +8,20 @@ image: /assets/img/uploads/01-royal-enfield-cover.jpg
 optimized_image: /assets/img/uploads/01-royal-enfield-cover.jpg
 category: founders
 tags:
-  - Auto & Mobility
-  - Madras
-  - Licence Raj
+  - "Licence Raj"
+  - "Auto & Mobility"
+  - "Madras"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+communities:
+  - "Tamil Brahmin"
+business_types:
+  - "Automobiles"
+regions:
+  - "Tamil Nadu"
 ---
 ---
 

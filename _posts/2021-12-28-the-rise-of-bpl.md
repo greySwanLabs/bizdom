@@ -8,9 +8,22 @@ image: /assets/img/uploads/bpl-rise.jpg
 optimized_image: /assets/img/uploads/bpl-rise.jpg
 description: How T.P. Gopalan Nambiar’s British Physical Laboratories, founded in 1963 to make precision panel meters for India’s defence forces, became one of the country’s leading consumer electronics brands after the 1982 Asian Games.
 tags:
-  - Consumer & Retail
-  - Kerala
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Kerala"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "BPL (Nambiar)"
+communities:
+  - "Malayali"
+business_types:
+  - "Consumer Durables & Electronics"
+  - "Policy & Regulation"
+regions:
+  - "Kerala"
 ---
 ---
 

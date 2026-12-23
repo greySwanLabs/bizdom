@@ -8,10 +8,18 @@ image: /assets/img/uploads/nawal-kishore-empire-of-books.jpg
 optimized_image: /assets/img/uploads/nawal-kishore-empire-of-books.jpg
 category: founders
 tags:
-  - Publishing & Media
-  - North India
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "North India"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 

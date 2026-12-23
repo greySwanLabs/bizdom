@@ -8,11 +8,20 @@ image: /assets/img/uploads/when-india-pledged-its-gold.jpg
 optimized_image: /assets/img/uploads/when-india-pledged-its-gold.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - India
-  - LPG era
+  - "LPG era"
+  - "Finance & Markets"
+  - "India"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Gems & Jewellery"
+  - "Banking & Finance"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

@@ -8,11 +8,22 @@ image: /assets/img/uploads/medimix-and-chandrika-two-soap-empires-with-kerala-ro
 optimized_image: /assets/img/uploads/medimix-and-chandrika-two-soap-empires-with-kerala-roots.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Kerala
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Kerala"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+communities:
+  - "Malayali"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Kerala"
 ---
 
 On 28 June 1940, C.R. Kesavan Vaidyar (1904–1999) opened a small Siddha medicine dispensary in Irinjalakuda, then part of the princely state of Cochin.

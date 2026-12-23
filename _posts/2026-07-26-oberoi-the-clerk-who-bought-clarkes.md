@@ -6,17 +6,28 @@ description: "How a Shimla hotel clerk bought his employer's property and built 
 image: /assets/img/uploads/oberoi-the-clerk-who-bought-clarkes.jpg
 category: founders
 tags:
-  - Consumer & Retail
-  - India
-  - Punjab
-  - Delhi
-  - Bombay
-  - Pre-1947
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "India"
+  - "Punjab"
+  - "Delhi"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Oberoi"
+communities:
+  - "Punjabi"
+business_types:
+  - "Hotels & Hospitality"
+regions:
+  - "Himachal & Uttarakhand"
+  - "Kolkata & Bengal"
 ---
 
 Mohan Singh Oberoi was born on 15 August 1898 in Bhaun, a small town in undivided Punjab now in Pakistan. His father died while he was an infant, and his early years offered little hint of grand hotels. After struggling to find steady work in Lahore and failing an early clerical examination, Oberoi was forced to leave Bhaun in 1922 when an outbreak of plague hit the district. He travelled to Shimla, then the summer capital of British India, with almost no money. There he landed a job as a front-desk clerk at the Cecil Hotel at a salary of Rs 50 a month.

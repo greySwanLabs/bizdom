@@ -8,9 +8,18 @@ image: /assets/img/uploads/origins-of-garnier.jpg
 optimized_image: /assets/img/uploads/origins-of-garnier.jpg
 description: In 1904, Alfred Amour Garnier launched a plant-extract hair lotion in France — a century later, Laboratoires Garnier had grown into a global hair-colouring, skincare and sun-care business under L'Oréal.
 tags:
-  - FMCG
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "FMCG"
+  - "Global"
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "LPG (1991-2010)"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Global"
 ---
 ---
 

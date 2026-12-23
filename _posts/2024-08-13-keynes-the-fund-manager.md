@@ -8,11 +8,19 @@ image: /assets/img/uploads/keynes-the-fund-manager.jpg
 optimized_image: /assets/img/uploads/keynes-the-fund-manager.jpg
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Capital Markets"
+  - "Education"
+regions:
+  - "Global: UK & Europe"
 ---
 
 In 1906, John Maynard Keynes began his professional career as a junior clerk at the India Office in London. His understanding of the Indian monetary system subsequently led to his first book, *Indian Currency and Finance*, published in 1913.

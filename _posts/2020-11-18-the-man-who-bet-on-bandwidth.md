@@ -9,9 +9,19 @@ optimized_image: /assets/img/uploads/desh-bandwidth.jpg
 subtitle: The entrepreneurial journey of Gururaj ‘Desh’ Deshpande.
 description: From a ₹500-a-month job offer at TELCO to co-founding Sycamore Networks, which touched a $55 billion market capitalisation on Nasdaq — the story of Gururaj ‘Desh’ Deshpande, the optical networking pioneer who kept betting on bandwidth.
 tags:
-  - Technology
-  - Global
-  - LPG era
+  - "LPG era"
+  - "Technology"
+  - "Global"
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Karnataka"
+  - "Global: Americas"
 ---
 ---
 

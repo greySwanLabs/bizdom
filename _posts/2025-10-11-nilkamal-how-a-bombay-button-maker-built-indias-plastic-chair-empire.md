@@ -6,11 +6,19 @@ description: "How Vrajlal Parekh's button business became Nilkamal, the company 
 image: /assets/img/uploads/nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - LPG era
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
 ---
 
 In the early 1980s, Sharad Parekh followed a milk delivery vehicle through the streets of Bombay until it reached the Worli Dairy. He was interested not in the milk but in the crates carrying the bottles. India's dairy industry was expanding rapidly under Operation Flood, and Parekh saw a business opportunity in replacing conventional containers with injection-moulded plastic crates.

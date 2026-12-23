@@ -6,11 +6,21 @@ description: "From a milk collection business at Bhilawadi to polythene pouches,
 image: /assets/img/uploads/chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Current era
-  - Pune
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Pune"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Maharashtrian"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Maharashtra"
 ---
 
 In 1935, Bhaskar Ganesh Chitale, a dairy farmer from Limb Gove, a village near Satara, went bankrupt. Looking for a fresh start, he moved to Bhilawadi in Maharashtra's Sangli district.

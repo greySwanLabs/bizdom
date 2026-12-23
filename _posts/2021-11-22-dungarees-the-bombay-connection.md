@@ -8,11 +8,20 @@ image: /assets/img/uploads/dungarees-the-bombay-connection.jpg
 optimized_image: /assets/img/uploads/dungarees-the-bombay-connection.jpg
 category: brands
 tags:
-  - Textiles
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Textiles"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Before 1757"
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Maharashtra"
 ---
 ---
 

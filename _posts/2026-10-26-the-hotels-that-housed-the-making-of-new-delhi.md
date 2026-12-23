@@ -7,16 +7,27 @@ description: "From Civil Lines verandahs and the Imperial's drawing rooms to the
 image: /assets/img/uploads/the-hotels-that-housed-the-making-of-new-delhi.jpg
 category: founders
 tags:
-  - India
-  - Delhi
-  - Consumer & Retail
-  - Food & Beverage
-  - Culture & History
-  - Pre-1947
-  - Licence Raj
-  - Current era
+  - "Pre-1947"
+  - "India"
+  - "Delhi"
+  - "Consumer & Retail"
+  - "Food & Beverage"
+  - "Culture & History"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Oberoi"
+communities:
+  - "Punjabi"
+business_types:
+  - "Hotels & Hospitality"
+regions:
+  - "Delhi NCR"
 ---
 
 A traveller arriving in Delhi in the years just after the 1911 Durbar would have sought accommodation in Civil Lines. A visitor in 1947 was much more likely to find himself on Queensway or in Connaught Place. Hotels followed the transfer of administrative offices southward, but some of the properties left behind adapted in rather unexpected ways.

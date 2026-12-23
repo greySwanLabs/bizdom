@@ -8,10 +8,22 @@ image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
 optimized_image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+communities:
+  - "Sindhi"
+business_types:
+  - "Engineering & Machinery"
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
 ---
 ---
 *The story of two brothers from Sindh, the German origins of PVC, India's telephone cables and the business of taking water to Indian farms.*

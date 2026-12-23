@@ -9,9 +9,18 @@ image: /assets/img/uploads/origins-of-pep.jpg
 optimized_image: /assets/img/uploads/origins-of-pep.jpg
 description: The history of the term 'politically exposed person' — from Sani Abacha's billions in Swiss banks and a 2000 regulatory investigation to the FATF's 2003 recommendations that made PEP screening a global compliance standard.
 tags:
-  - Finance & Markets
-  - Global
-  - LPG era
+  - "LPG era"
+  - "Finance & Markets"
+  - "Global"
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Banking & Finance"
+  - "Capital Markets"
+regions:
+  - "Global: Gulf & Africa"
 ---
 ---
 

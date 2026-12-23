@@ -8,10 +8,18 @@ image: /assets/img/uploads/mayapuri-the-press-that-gave-us-motu-patlu.jpg
 optimized_image: /assets/img/uploads/mayapuri-the-press-that-gave-us-motu-patlu.jpg
 category: founders
 tags:
-  - Publishing & Media
-  - Delhi
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Delhi"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Delhi NCR"
 ---
 ---
 

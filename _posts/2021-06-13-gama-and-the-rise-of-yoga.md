@@ -9,9 +9,17 @@ description: How the Great Gama is related to the rise of Yoga in India (acciden
 image: https://pbs.twimg.com/media/Eqy--OzU0AEBmp4?format=png&name=small
 category: markets
 tags:
-  - Culture & History
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "India"
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Sports Goods & Sport"
+regions:
+  - "Punjab & Haryana"
 ---
 ---
 

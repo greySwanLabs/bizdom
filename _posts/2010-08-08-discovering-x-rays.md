@@ -8,9 +8,18 @@ image: /assets/img/uploads/discovering-x-rays.jpg
 optimized_image: /assets/img/uploads/discovering-x-rays.jpg
 description: On 8 November 1895, Wilhelm Röntgen noticed a glowing screen near his covered discharge tube — within months hospitals were using his unpattented X-rays to find bullets, and in 1901 he won the first Nobel Prize in Physics.
 tags:
-  - Pharma & Healthcare
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Global"
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Energy & Oil"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

@@ -8,10 +8,21 @@ image: /assets/img/uploads/the-parsis-and-the-making-of-bombays-newspaper-indust
 optimized_image: /assets/img/uploads/the-parsis-and-the-making-of-bombays-newspaper-industry.jpg
 category: clusters
 tags:
-  - Publishing & Media
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Publishing & Media"
+  - "Bombay"
 author: sidart
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Parsi"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Maharashtra"
 ---
 
 In 1670, Bhimji Parekh, a merchant associated with the East India Company, approached its directors in London to procure a printing press. An English printer, Henry Hill, arrived in 1674, but lacked the necessary skills to manufacture types for Indian scripts. A separate type-founder was subsequently sent from England in 1678.

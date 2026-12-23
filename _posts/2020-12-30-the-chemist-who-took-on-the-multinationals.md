@@ -9,9 +9,18 @@ image: /assets/img/uploads/chemist-gharda.jpg
 optimized_image: /assets/img/uploads/chemist-gharda.jpg
 description: How Keki Gharda went from a rented shed in Vakola making 'Gharda Blue' dye to becoming the world's second-largest producer of isoproturon — with Dow itself buying his chlorpyrifos.
 tags:
-  - Pharma & Healthcare
-  - Bombay
-  - Licence Raj
+  - "LPG era"
+  - "Pharma & Healthcare"
+  - "Bombay"
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
 ---
 ---
 

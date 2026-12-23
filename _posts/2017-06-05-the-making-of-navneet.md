@@ -9,9 +9,18 @@ image: /assets/img/uploads/making-of-navneet.jpg
 optimized_image: /assets/img/uploads/making-of-navneet.jpg
 description: The story of Navneet Publications — Dhanjibhai Gala's Dhanlal Brothers bookshop, the 1959 examination guide that started it all, the '21 Most Likely Question Sets', and the 2016 acquisition of Encyclopaedia Britannica's Indian school business.
 tags:
-  - Publishing & Media
-  - Gujarat
-  - Licence Raj
+  - "Licence Raj"
+  - "Publishing & Media"
+  - "Gujarat"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Maharashtra"
+  - "Gujarat"
 ---
 ---
 

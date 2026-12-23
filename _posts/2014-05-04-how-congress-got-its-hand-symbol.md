@@ -8,9 +8,17 @@ image: /assets/img/uploads/congress-hand-symbol.jpg
 optimized_image: /assets/img/uploads/congress-hand-symbol.jpg
 description: From yoked bullocks in 1951 to the cow and calf of 1969 — how a garbled trunk call in which Indira Gandhi confused 'haath' with 'haathi' gave Congress its open-palm symbol in 1978.
 tags:
-  - Culture & History
-  - India
-  - Licence Raj
+  - "Licence Raj"
+  - "Culture & History"
+  - "India"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Advertising & Brands"
+  - "Policy & Regulation"
+regions:
+  - "All India"
 ---
 ---
 

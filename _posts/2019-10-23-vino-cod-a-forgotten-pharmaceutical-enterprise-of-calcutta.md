@@ -8,11 +8,20 @@ image: "/assets/img/uploads/vino-cod-a-forgotten-pharmaceutical-enterprise-of-ca
 optimized_image: "/assets/img/uploads/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta.jpg"
 category: brands
 tags:
-  - Pharma & Healthcare
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

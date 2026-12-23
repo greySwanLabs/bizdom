@@ -11,9 +11,19 @@ optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v162360392
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623603921/UPL_b6hnhv.png
 category: founders
 tags:
-  - Commodities
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
+  - "Global: UK & Europe"
 ---
 ---
 

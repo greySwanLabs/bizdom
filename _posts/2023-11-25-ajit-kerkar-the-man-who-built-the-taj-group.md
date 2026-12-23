@@ -8,11 +8,25 @@ image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
 optimized_image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
 category: founders
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Hotels & Hospitality"
+regions:
+  - "Maharashtra"
+  - "Goa"
 ---
 ---
 

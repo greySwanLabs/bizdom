@@ -8,11 +8,25 @@ image: /assets/img/uploads/parachute-ki-kasam-marico-vs-hindustan-lever.jpg
 optimized_image: /assets/img/uploads/parachute-ki-kasam-marico-vs-hindustan-lever.jpg
 category: brands
 tags:
-  - FMCG
-  - Bombay
-  - LPG era
+  - "LPG era"
+  - "FMCG"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Marico (Mariwala)"
+  - "Hindustan Lever (Unilever)"
+communities:
+  - "Kutchi"
+business_types:
+  - "FMCG & Personal Care"
+  - "Energy & Oil"
+regions:
+  - "All India"
 ---
 ---
 

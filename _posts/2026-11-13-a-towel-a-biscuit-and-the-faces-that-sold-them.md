@@ -7,17 +7,32 @@ description: "From a young Maneka Anand and a Nawab in suitings to Gabbar's bisc
 image: /assets/img/uploads/a-towel-a-biscuit-and-the-faces-that-sold-them.jpg
 category: culture
 tags:
-  - India
-  - Consumer & Retail
-  - FMCG
-  - Publishing & Media
-  - Textiles
-  - Cinema
-  - Bombay
-  - Licence Raj
-  - LPG era
+  - "Licence Raj"
+  - "India"
+  - "Consumer & Retail"
+  - "FMCG"
+  - "Publishing & Media"
+  - "Textiles"
+  - "Cinema"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Shri Ram (DCM)"
+  - "Wadia"
+communities:
+  - "Parsi"
+  - "Punjabi"
+business_types:
+  - "Advertising & Brands"
+  - "FMCG & Personal Care"
+regions:
+  - "All India"
 ---
 
 In 1974, according to Vinod Mehta’s account in *The Sanjay Story*, Lieutenant Colonel Tarlochan Singh Anand asked the Bombay advertising agency Mass Communication and Marketing to return the material from a recent towel campaign featuring his daughter, Maneka Anand. She had signed up to model for Delhi Cloth Mills’ new range of towels in 1973, and had also appeared in advertisements for U-Foam mattresses. A political development changed the trajectory of her modelling career: her engagement to Sanjay Gandhi was announced that July. The couple married in September. Four years later, *India Today* reproduced one of the DCM advertisements.

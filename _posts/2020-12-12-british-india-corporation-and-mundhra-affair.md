@@ -5,13 +5,23 @@ layout: post
 date: '2020-12-12 08:15:46'
 category: markets
 tags:
-  - Finance & Markets
-  - North India
-  - Licence Raj
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "North India"
 image: https://pbs.twimg.com/media/EpC_TxMVoAAxydg?format=jpg&name=small
 description: Once an Iconic company from Kanpur, how this company got involved with
   post-independence first scam.
 subtitle: After the Raj
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Textiles & Apparel"
+  - "Capital Markets"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 

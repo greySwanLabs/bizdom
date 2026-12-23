@@ -9,9 +9,18 @@ image: /assets/img/uploads/stag-sports.jpg
 optimized_image: /assets/img/uploads/stag-sports.jpg
 description: How Lala Arjan Das Kohli's 1922 Sialkot sports goods business became Stag — a family journey through Partition, the 1981 brand named for an animal's agility, and table tennis exports to 152 countries.
 tags:
-  - Consumer & Retail
-  - North India
-  - Licence Raj
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "North India"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Sports Goods & Sport"
+regions:
+  - "Uttar Pradesh"
+  - "Global: Pakistan & Bangladesh"
 ---
 ---
 

@@ -10,9 +10,18 @@ description: The spirit distilled from the fermented juice of fruit, called bran
   is among the most important beverages in the world.
 category: markets
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+  - "Pharma & Healthcare"
+regions:
+  - "Global: Americas"
 ---
 ---
 

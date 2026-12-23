@@ -6,12 +6,23 @@ description: "From the Elphinstone Dramatic Club to Madan Theatres: the story of
 image: /assets/img/uploads/jf-madan-the-parsi-entrepreneur-who-built-indias-first-cinema-empire.jpg
 category: culture
 tags:
-  - Pre-1947
-  - Bombay
-  - Parsi
-  - Cinema
+  - "Pre-1947"
+  - "Bombay"
+  - "Parsi"
+  - "Cinema"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+communities:
+  - "Parsi"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Kolkata & Bengal"
+  - "Maharashtra"
 ---
 
 The spectacular collapse of Bombay's speculative share market in 1865, which followed the end of the American Civil War, ruined several merchant families. Among the speculative ventures popular during this period were schemes to reclaim land from the sea.

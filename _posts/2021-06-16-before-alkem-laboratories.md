@@ -8,9 +8,18 @@ image: /assets/img/uploads/before-alkem.jpg
 optimized_image: /assets/img/uploads/before-alkem.jpg
 description: How Samprada Singh went from selling umbrellas in drought-hit Bihar to opening a medical store on Patna's Ashok Rajpath — and, with his brother, built Alkem Laboratories, whose Taxim became India's first ₹100-crore anti-infective brand.
 tags:
-  - Pharma & Healthcare
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "Bombay"
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Bihar & Jharkhand"
+  - "Maharashtra"
 ---
 ---
 

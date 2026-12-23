@@ -6,11 +6,19 @@ description: "How a struggling Sydney startup and three Google acquisitions rebu
 image: /assets/img/uploads/where-2-technologies-the-sydney-desktop-app-that-became-google-maps.jpg
 category: tech
 tags:
-  - Technology
-  - Communication
-  - Global
+  - "LPG era"
+  - "Technology"
+  - "Communication"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Global"
 ---
 
 In early 2003, two Danish brothers living in Sydney, Lars and Jens Eilstrup Rasmussen, joined forces with Australian engineers Noel Gordon and Stephen Ma to start a small software company called Where 2 Technologies. At the time, online mapping was dominated by services like MapQuest. Searching for an address meant waiting for a static square image to load; moving slightly east or zooming in required clicking an arrow and reloading the entire webpage.

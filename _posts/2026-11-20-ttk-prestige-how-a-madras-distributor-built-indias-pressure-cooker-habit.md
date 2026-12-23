@@ -6,13 +6,25 @@ description: "How T.T. Krishnamachari's 1928 trading agency survived the Mundhra
 image: /assets/img/uploads/ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit.jpg
 category: founders
 tags:
-  - Pre-1947
-  - Current era
-  - Consumer & Retail
-  - Madras
-  - South India
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Madras"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "TTK"
+communities:
+  - "Tamil Brahmin"
+business_types:
+  - "Consumer Durables & Electronics"
+regions:
+  - "Tamil Nadu"
 ---
 
 In [H.D. Vasudeva & Hawkins](https://www.thebizdom.in/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition/), we traced how a Partition-displaced executive licensed a British pressure cooker in 1957 and built Hawkins around an inside-fitting lid. Two years before Vasudeva signed that deal, however, a Madras trading house had already put India's first famous pressure cooker on kitchen shelves: the five-litre "77 Delight", nicknamed after its Rs 77 retail price. The firm behind it was founded by a merchant who went on to serve twice as independent India's Finance Minister, resigned over the country's first major financial scandal, and left behind a kitchenware empire his grandson had to rescue from near-bankruptcy by selling school atlases.

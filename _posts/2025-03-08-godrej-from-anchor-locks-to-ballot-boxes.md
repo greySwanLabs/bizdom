@@ -8,10 +8,23 @@ image: /assets/img/uploads/godrej-from-anchor-locks-to-ballot-boxes.jpg
 optimized_image: /assets/img/uploads/godrej-from-anchor-locks-to-ballot-boxes.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Godrej"
+communities:
+  - "Parsi"
+business_types:
+  - "Engineering & Machinery"
+  - "Crafts & Small Industry"
+regions:
+  - "Maharashtra"
 ---
 ---
 Before venturing into the business of manufacturing locks, Ardeshir Burjorji Godrej had tried his hand at law and manufacturing surgical instruments. The latter venture, financed by a loan of Rs 3,000 from Parsi merchant Merwanji Cama, reportedly failed when Ardeshir refused to market his instruments as British-made products.

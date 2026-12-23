@@ -6,10 +6,20 @@ description: "From a Rs 90-a-month cinema job in Rajkot to a Rs 7,500 crore snac
 image: /assets/img/uploads/balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays.jpg
 category: founders
 tags:
-  - Consumer & Retail
-  - Current era
+  - "Current era"
+  - "Consumer & Retail"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+communities:
+  - "Gujarati"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Gujarat"
 ---
 
 In 1974, following a drought in Saurashtra, the sons of a farmer named Popatbhai Virani left their village, Dhundhoraji, in Gujarat's Jamnagar district, to seek employment in Rajkot.

@@ -8,11 +8,26 @@ image: /assets/img/uploads/kissan-the-fruit-brand-that-partition-divided.jpg
 optimized_image: /assets/img/uploads/kissan-the-fruit-brand-that-partition-divided.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Punjab
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Punjab"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "UB (Mallya)"
+communities:
+  - "British"
+business_types:
+  - "Food & Beverage"
+  - "Transport & Logistics"
+regions:
+  - "Punjab & Haryana"
+  - "Karnataka"
+  - "Global: Pakistan & Bangladesh"
 ---
 
 Towards the end of the First World War, Francis J. Mitchell, a Scotsman from St Andrews, arrived in Bombay in search of a new fortune. Already around 60 years old, Mitchell had reportedly lost much of his wealth in Scotland.

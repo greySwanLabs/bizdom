@@ -7,13 +7,20 @@ subtitle: On a monsoon day, 15 years before Goa was free.
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623953286/Goa_History_e1urdh.jpg
 category: markets
 tags:
-  - Culture & History
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "India"
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623953286/Goa_History_e1urdh.jpg
 description: When a Goan physician called his friend in his home, it sowed an ember
   of HOPE among the people. And, how the narration of the related events on a cinema
   gave us an ICON.
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Policy & Regulation"
+regions:
+  - "Goa"
 ---
 ---
 

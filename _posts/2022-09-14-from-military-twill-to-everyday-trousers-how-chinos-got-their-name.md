@@ -6,11 +6,19 @@ description: "How colonial uniforms in the Philippines turned a cheap cotton twi
 image: /assets/img/uploads/from-military-twill-to-everyday-trousers-how-chinos-got-their-name.jpg
 category: brands
 tags:
-  - Textiles
-  - Culture & History
-  - Global
+  - "Pre-1947"
+  - "Textiles"
+  - "Culture & History"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Global: Americas"
 ---
 
 In the late nineteenth century, armies fighting in tropical climates faced a practical textile problem: heavy wool uniforms were durable in European winters, but unbearable in humid heat and easy targets against dusty terrain. British forces in India had already adopted lightweight, dust-coloured cotton uniforms known as khaki. When the United States sent troops to the Philippines during the Spanish-American War of 1898, American quartermasters looked for a similar light, hard-wearing cotton twill that could be produced cheaply in bulk.

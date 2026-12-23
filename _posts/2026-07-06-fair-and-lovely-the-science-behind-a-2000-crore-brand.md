@@ -8,11 +8,23 @@ image: /assets/img/uploads/fair-and-lovely-the-science-behind-a-2000-crore-brand
 optimized_image: /assets/img/uploads/fair-and-lovely-the-science-behind-a-2000-crore-brand.jpg
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - LPG era
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Hindustan Lever (Unilever)"
+business_types:
+  - "FMCG & Personal Care"
+regions:
+  - "Maharashtra"
+  - "Tamil Nadu"
 ---
 
 On 20 June 1978, the United States Patent Office granted Patent No. 4,096,240 to Lever Brothers Company. The inventor listed on the document was Girish Prasad Mathur, a scientist from Bombay.

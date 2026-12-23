@@ -8,10 +8,19 @@ image: /assets/img/uploads/bengal-chemical-the-business-of-swadeshi.jpg
 optimized_image: /assets/img/uploads/bengal-chemical-the-business-of-swadeshi.jpg
 category: founders
 tags:
-  - Pharma & Healthcare
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Bengal"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Chemicals & Paints"
+regions:
+  - "Kolkata & Bengal"
 ---
 *How a chemistry professor built an Indian pharmaceutical company through two World Wars, economic nationalism and the struggle for tariff protection.*
 

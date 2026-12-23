@@ -6,15 +6,29 @@ description: "How an Amritsar drug distributor bought for Rs 2.5 lakh became an 
 image: /assets/img/uploads/ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational.jpg
 category: founders
 tags:
-  - Pharma & Healthcare
-  - India
-  - Punjab
-  - Delhi
-  - Pre-1947
-  - Licence Raj
-  - LPG era
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "India"
+  - "Punjab"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Ranbaxy (Singh)"
+  - "Sun Pharma (Shanghvi)"
+communities:
+  - "Punjabi"
+  - "Gujarati Jain"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Punjab & Haryana"
+  - "Global: Americas"
 ---
 
 In 1937, two cousins in Amritsar, Ranbir Singh and Gurbax Singh, started a small pharmaceutical distribution firm representing Japanese drugmaker Shionogi. Blending their own names, they called it Ranbaxy. Fifteen years later, the business ran into debt and defaulted on a loan from a wealthier cousin, Bhai Mohan Singh (1917-2006), a businessman from Rawalpindi who had built his fortune in construction and finance before Partition. On 1 August 1952, Bhai Mohan Singh bought Ranbaxy for Rs 2.5 lakh.

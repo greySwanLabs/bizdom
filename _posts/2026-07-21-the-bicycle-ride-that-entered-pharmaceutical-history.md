@@ -8,11 +8,19 @@ image: "/assets/img/uploads/the-bicycle-ride-that-entered-pharmaceutical-history
 optimized_image: "/assets/img/uploads/the-bicycle-ride-that-entered-pharmaceutical-history.jpg"
 category: tech
 tags:
-  - Pharma & Healthcare
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Pharma & Healthcare"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

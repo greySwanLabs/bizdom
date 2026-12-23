@@ -8,11 +8,20 @@ image: /assets/img/uploads/great-eastern-shipping-the-sugar-traders-who-bought-a
 optimized_image: /assets/img/uploads/great-eastern-shipping-the-sugar-traders-who-bought-a-ship.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Engineering & Machinery"
+  - "Transport & Logistics"
+regions:
+  - "Maharashtra"
 ---
 ---
 

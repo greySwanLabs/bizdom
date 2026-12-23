@@ -13,6 +13,18 @@ tags:
   - "Punjab"
 author: "sidart"
 paginate: False
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Munjal (Hero)"
+communities:
+  - "Punjabi"
+business_types:
+  - "Automobiles"
+regions:
+  - "Punjab & Haryana"
 ---
 
 In April 1998, Hero Motors reduced the price of its imported BMW motorcycles from ₹4.5 lakh to ₹1.9 lakh.

@@ -8,11 +8,25 @@ image: /assets/img/uploads/the-geologist-who-helped-build-jamshedpur.jpg
 optimized_image: /assets/img/uploads/the-geologist-who-helped-build-jamshedpur.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Heavy Engineering"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Engineering & Machinery"
+  - "Steel, Metals & Mining"
+regions:
+  - "Kolkata & Bengal"
+  - "Bihar & Jharkhand"
 ---
 ---
 

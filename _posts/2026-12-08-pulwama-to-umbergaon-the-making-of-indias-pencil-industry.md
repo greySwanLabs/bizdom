@@ -6,14 +6,23 @@ description: "How a Kashmiri village replaced German and Chinese cedar, and how 
 image: /assets/img/uploads/pulwama-to-umbergaon-the-making-of-indias-pencil-industry.jpg
 category: clusters
 tags:
-  - Pre-1947
-  - Current era
-  - Consumer & Retail
-  - Engineering
-  - North India
-  - Gujarat
+  - "Current era"
+  - "Consumer & Retail"
+  - "Engineering"
+  - "North India"
+  - "Gujarat"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Crafts & Small Industry"
+regions:
+  - "Jammu & Kashmir"
+  - "Gujarat"
 ---
 
 Almost every Indian who went to school between 1970 and 2010 remembers the red-and-black stripes of a Nataraj 621 HB pencil. Few stop to ask where the wood around the graphite came from. A wooden pencil looks simple, yet it sits at the end of a long industrial supply chain spanning timber plantations, kiln drying, graphite-clay extrusion, and precision lacquering. Before 1947, India imported nearly all of its pencils from Germany, Czechoslovakia, Japan, and Britain. Pre-war imports averaged about Rs 6.5 lakh a year; when the Second World War cut shipping lanes and dropped imports to Rs 2.3 lakh by 1944-45, small domestic workshops sprang up in Calcutta, Bombay, and Madras, only to struggle once foreign brands returned after the war.

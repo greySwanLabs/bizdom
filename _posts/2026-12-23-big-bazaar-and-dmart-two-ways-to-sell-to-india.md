@@ -8,13 +8,26 @@ image: "/assets/img/uploads/big-bazaar-and-dmart-two-ways-to-sell-to-india.jpg"
 optimized_image: "/assets/img/uploads/big-bazaar-and-dmart-two-ways-to-sell-to-india.jpg"
 category: "brands"
 tags:
-  - "LPG era"
   - "Current era"
   - "Consumer & Retail"
   - "Finance & Markets"
   - "Bombay"
 author: "sidart"
 paginate: False
+main_era: "Current (2010-)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Biyani (Future)"
+  - "Damani (DMart)"
+communities:
+  - "Marwari"
+business_types:
+  - "Retail & E-commerce"
+regions:
+  - "Maharashtra"
+  - "Kolkata & Bengal"
 ---
 
 In February 2022, landlords at hundreds of Future Retail properties were dealing with unpaid rents. Reliance, which had already proposed buying Future Group's retail business, entered into arrangements involving many of these premises.

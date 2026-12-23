@@ -5,13 +5,26 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPai
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPaint_myd0vp.png
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Bombay"
 date: '2020-03-05 23:16:42'
 subtitle: Asian Paints was started in the year 1942, when four youthful men started
   manufacturing paints in their garage.
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Asian Paints"
+communities:
+  - "Gujarati"
+business_types:
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
 ---
 ---
 

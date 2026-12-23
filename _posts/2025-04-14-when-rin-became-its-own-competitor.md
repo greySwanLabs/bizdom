@@ -8,11 +8,23 @@ image: /assets/img/uploads/when-rin-became-its-own-competitor.jpg
 optimized_image: /assets/img/uploads/when-rin-became-its-own-competitor.jpg
 category: brands
 tags:
-  - FMCG
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Hindustan Lever (Unilever)"
+business_types:
+  - "FMCG & Personal Care"
+  - "Capital Markets"
+regions:
+  - "All India"
 ---
 ---
 

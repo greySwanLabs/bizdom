@@ -8,11 +8,20 @@ image: /assets/img/uploads/before-edison-there-was-swan.jpg
 optimized_image: /assets/img/uploads/before-edison-there-was-swan.jpg
 category: tech
 tags:
-  - Technology
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Technology"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Telecom & IT"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Global: UK & Europe"
 ---
 
 On 28 December 1881, Richard D'Oyly Carte wrapped a lit bulb in muslin at London's Savoy Theatre and broke the glass. The light went out without singeing the cloth. In a theatre accustomed to open gas flames, that was a useful demonstration. The audience had come to see Gilbert and Sullivan's *Patience*. They also got to see what Joseph Swan's electric lamps did for the colours of the costumes. A later account in *Nature* counted 1,194 Swan lamps in the theatre.

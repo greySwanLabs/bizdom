@@ -10,10 +10,19 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622929560/Monsoon_
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622929560/Monsoon_svhu3v.png
 category: markets
 tags:
-  - Commodities
-  - Indian Ocean
-  - LPG era
+  - "Current era"
+  - "Commodities"
+  - "Indian Ocean"
 author: sidart
+main_era: "Current (2010-)"
+eras_covered:
+  - "Before 1757"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Agriculture & Plantations"
+regions:
+  - "All India"
 ---
 ---
 

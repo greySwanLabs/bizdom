@@ -6,15 +6,29 @@ description: "Six DCM employees, a calculator business in a Delhi barsati, an in
 image: /assets/img/uploads/hcl-six-men-who-left-dcm.jpg
 category: founders
 tags:
-  - Technology
-  - Engineering
-  - India
-  - Delhi
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "Technology"
+  - "Engineering"
+  - "India"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Nadar (HCL)"
+  - "Shri Ram (DCM)"
+communities:
+  - "Nadar"
+  - "Punjabi"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Delhi NCR"
+  - "Uttar Pradesh"
 ---
 
 In the mid-1970s, a small team inside Delhi Cloth and General Mills (DCM) Data Products had built a profitable line of electronic calculators. Six members of that team, Shiv Nadar, then 30, along with Arjun Malhotra, Ajai Chowdhry, D. S. Puri, Yogesh Vaidya, and Subhash Arora, proposed taking the next step: building 8-bit and 16-bit computers. As Arjun Malhotra later recalled, DCM's legal and finance teams vetoed the idea, worried that expansion into a new product category would run foul of the Monopolies and Restrictive Trade Practices (MRTP) Act.

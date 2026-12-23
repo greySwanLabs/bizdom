@@ -8,10 +8,21 @@ image: /assets/img/uploads/syrma-sgs-the-tandons-and-indias-floppy-disk-business
 optimized_image: /assets/img/uploads/syrma-sgs-the-tandons-and-indias-floppy-disk-business.jpg
 category: tech
 tags:
-  - Technology
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Technology"
+  - "Global"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+  - "Consumer Durables & Electronics"
+regions:
+  - "Tamil Nadu"
+  - "Global: Americas"
 ---
 ---
 *The story of an Indian family that supplied floppy disk drives to IBM, the electronics factories of Santacruz and Madras, and an unexpected connection with FreeCharge and CRED.*

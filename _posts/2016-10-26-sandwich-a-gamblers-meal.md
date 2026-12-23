@@ -8,11 +8,19 @@ image: "/assets/img/uploads/sandwich-a-gamblers-meal.jpg"
 optimized_image: "/assets/img/uploads/sandwich-a-gamblers-meal.jpg"
 category: markets
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

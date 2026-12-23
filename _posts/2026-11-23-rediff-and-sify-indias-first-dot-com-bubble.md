@@ -6,15 +6,23 @@ description: "The Rs 499 crore IndiaWorld purchase, cyber cafes, email and the t
 image: /assets/img/uploads/rediff-and-sify-indias-first-dot-com-bubble.jpg
 category: tech
 tags:
-  - Technology
-  - Publishing & Media
-  - Communication
-  - Bombay
-  - India
-  - LPG era
-  - Current era
+  - "LPG era"
+  - "Technology"
+  - "Publishing & Media"
+  - "Communication"
+  - "Bombay"
+  - "India"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Karnataka"
+  - "Global: Americas"
 ---
 
 In the late 1990s, buying internet access in India meant acquiring a dial-up modem and paying for time spent connected through a telephone line. Private mobile networks had only just begun under the licences covered in [When a Mobile Call Cost Rs 16.80 a Minute: The Modi Telstra Story](https://www.thebizdom.in/when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story/), and public internet access remained a monopoly of state-owned Videsh Sanchar Nigam Limited (VSNL). In November 1998, the government opened internet service provision to private operators.

@@ -6,11 +6,24 @@ description: "From Fakhruddin Khorakiwala's Worli Chemical Works to Zaynich, the
 image: /assets/img/uploads/from-reverse-engineering-to-novel-molecules-the-making-of-wockhardts-zaynich.jpg
 category: markets
 tags:
-  - Pharma & Healthcare
-  - Bombay
-  - Current era
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_houses:
+  - "Wockhardt (Khorakiwala)"
+  - "Cipla (Hamied)"
+communities:
+  - "Bohra"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Maharashtra"
 ---
 
 On 15 December 2026, Wockhardt launched Zaynich in India at ₹10,400 a vial. The intravenous antibiotic, a combination of cefepime and zidebactam, is, according to Wockhardt, the first novel antibiotic discovered and developed entirely by an Indian pharmaceutical company to secure US Food and Drug Administration (USFDA) approval. Wockhardt expects its American price, when it launches there in 2027, to be roughly five times the Indian price.

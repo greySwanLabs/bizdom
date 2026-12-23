@@ -7,17 +7,24 @@ description: "How medical representatives, distributors and chemistry graduates 
 image: /assets/img/uploads/the-sample-bags-that-built-indias-drugmakers.jpg
 category: founders
 tags:
-  - India
-  - Pharma & Healthcare
-  - Technology
-  - Bombay
-  - Gujarat
-  - South India
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "India"
+  - "Pharma & Healthcare"
+  - "Technology"
+  - "Bombay"
+  - "Gujarat"
+  - "South India"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_houses:
+  - "Torrent (Mehta)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Maharashtra"
 ---
 
 In 1953, Samprada Singh opened a medical shop in Bihar. Six years later, he started a drug-distribution business, Laxmi Pharma, followed by his own pharmaceutical distributor, Magadh Pharma, in Patna. Singh had grown up in an agricultural family and had tried selling umbrellas before entering pharmaceuticals. His subsequent company was Alkem Laboratories. The route from a chemist’s counter or the sales representative’s office to the manufacturing plant was one followed by several pioneers of Indian pharmaceuticals.

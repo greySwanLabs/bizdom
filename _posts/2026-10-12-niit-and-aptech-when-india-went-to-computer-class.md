@@ -6,15 +6,25 @@ description: "Before computer science seats became commonplace, two franchised t
 image: /assets/img/uploads/niit-and-aptech-when-india-went-to-computer-class.jpg
 category: tech
 tags:
-  - Technology
-  - India
-  - Delhi
-  - Bombay
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "LPG era"
+  - "Technology"
+  - "India"
+  - "Delhi"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Nadar (HCL)"
+business_types:
+  - "Telecom & IT"
+regions:
+  - "Maharashtra"
+  - "Delhi NCR"
 ---
 
 By April 1982, 99 students had enrolled for computer courses at a new institute in Bombay's Nariman Point. The company running the classroom was Pace Education Limited, incorporated on 2 December 1981 and promoted as the National Institute of Information Technology (NIIT). Its founders, Rajendra S. Pawar, Vijay K. Thadani and Parappil Rajendran, saw a market for training computer operators and programmers.

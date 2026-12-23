@@ -7,19 +7,26 @@ description: "How cement companies, banks, scooter makers and a landmark broadca
 image: /assets/img/uploads/the-paycheques-behind-indias-test-cricket.jpg
 category: markets
 tags:
-  - India
-  - Finance & Markets
-  - Publishing & Media
-  - Bombay
-  - Tamil Nadu
-  - Engineering
-  - Auto & Mobility
-  - Culture & History
-  - Licence Raj
-  - LPG era
-  - Current era
+  - "Licence Raj"
+  - "India"
+  - "Finance & Markets"
+  - "Publishing & Media"
+  - "Bombay"
+  - "Tamil Nadu"
+  - "Engineering"
+  - "Auto & Mobility"
+  - "Culture & History"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Sports Goods & Sport"
+regions:
+  - "Maharashtra"
+  - "Tamil Nadu"
 ---
 
 When Madhav Mantri played for India in the early 1950s, professional cricket was rarely a career that could sustain a family. Many Indian cricketers worked for industrial companies, banks, airlines or government departments. The salary often mattered more than the international match fee. The employers, meanwhile, gained a competitive team for local cricket tournaments and considerable goodwill among their employees and customers.

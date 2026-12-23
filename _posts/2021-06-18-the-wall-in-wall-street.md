@@ -8,9 +8,18 @@ image: /assets/img/uploads/wall-in-wall-street.jpg
 optimized_image: /assets/img/uploads/wall-in-wall-street.jpg
 description: In 1653, New Amsterdam built a 2,340-foot wooden wall against English attack. A century later, the Buttonwood Agreement was signed on the street beside its ruins — and a Dutch defensive structure entered the vocabulary of global finance.
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "War & Freedom (1919-1947)"
+business_types:
+  - "Capital Markets"
+regions:
+  - "Global: Americas"
 ---
 ---
 

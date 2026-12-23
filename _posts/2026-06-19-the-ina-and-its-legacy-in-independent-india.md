@@ -8,10 +8,19 @@ image: /assets/img/uploads/the-ina-and-its-legacy-in-independent-india.jpg
 optimized_image: /assets/img/uploads/the-ina-and-its-legacy-in-independent-india.jpg
 category: markets
 tags:
-  - Culture & History
-  - India
-  - Pre-1947
+  - "Pre-1947"
+  - "Culture & History"
+  - "India"
 author: sidart
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Uttar Pradesh"
 ---
 ---
 *From Kadam Kadam Badhaye Ja to Jai Hind — how Subhas Chandra Bose's Indian National Army left its mark on the Army, cinema and politics.*

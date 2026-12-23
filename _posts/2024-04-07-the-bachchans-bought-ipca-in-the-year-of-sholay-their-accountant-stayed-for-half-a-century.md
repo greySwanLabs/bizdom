@@ -13,6 +13,15 @@ tags:
   - "Bombay"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Pharma & Healthcare"
+regions:
+  - "Maharashtra"
 ---
 
 On 15 August 1975, *Sholay* opened in Indian cinemas. Barely eleven weeks later, Amitabh Bachchan, his wife Jaya and his younger brother Ajitabh entered the pharmaceutical business. Their partners were M.R. Chandurkar, a pharmaceutical industry executive, and Premchand (P.C.) Godha, the Bachchan family's chartered accountant.

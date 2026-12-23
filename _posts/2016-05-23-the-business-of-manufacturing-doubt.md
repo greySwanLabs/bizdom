@@ -8,11 +8,19 @@ image: /assets/img/uploads/the-business-of-manufacturing-doubt.jpg
 optimized_image: /assets/img/uploads/the-business-of-manufacturing-doubt.jpg
 category: markets
 tags:
-  - Commodities
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Commodities"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Tobacco & Liquor"
+  - "Media & Publishing"
+regions:
+  - "Global: Americas"
 ---
 ---
 

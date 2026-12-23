@@ -5,14 +5,23 @@ date: '2021-07-28 11:08:48'
 author: sidart
 category: brands
 tags:
-  - Consumer & Retail
-  - Bombay
-  - Pre-1947
+  - "Pre-1947"
+  - "Consumer & Retail"
+  - "Bombay"
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631943457/Stag_iqslxb.png
 subtitle: India's pioneering umbrella maker, Stag.
 description: This is the story of how India’s first umbrella brand came to be. The
   journey started when the Mumbai-based Ebrahim Currim who chose to make a living
   from repairing umbrellas in 1860.
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Crafts & Small Industry"
+regions:
+  - "Maharashtra"
 ---
 ---
 

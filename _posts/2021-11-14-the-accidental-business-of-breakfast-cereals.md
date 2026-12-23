@@ -8,11 +8,20 @@ image: /assets/img/uploads/the-accidental-business-of-breakfast-cereals.jpg
 optimized_image: /assets/img/uploads/the-accidental-business-of-breakfast-cereals.jpg
 category: brands
 tags:
-  - Food & Beverage
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Food & Beverage"
+  - "Global"
 author: sidart
 paginate: false
+main_era: "Crown & Swadeshi (1858-1918)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "LPG (1991-2010)"
+business_types:
+  - "Food & Beverage"
+regions:
+  - "Global"
 ---
 ---
 

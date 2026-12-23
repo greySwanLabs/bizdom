@@ -8,11 +8,22 @@ image: /assets/img/uploads/rupa-the-agarwalas-and-the-business-of-baniyans.jpg
 optimized_image: /assets/img/uploads/rupa-the-agarwalas-and-the-business-of-baniyans.jpg
 category: brands
 tags:
-  - Textiles
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Textiles"
+  - "Bengal"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Bania"
+business_types:
+  - "Textiles & Apparel"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 

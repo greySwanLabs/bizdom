@@ -8,10 +8,21 @@ image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
 optimized_image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
 category: clusters
 tags:
-  - Heavy Engineering
-  - Bengal
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bengal"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "Engineering & Machinery"
+  - "Transport & Logistics"
+regions:
+  - "Kolkata & Bengal"
 ---
 ---
 On 15 July 2022, Dunagiri, the fourth frigate under the Indian Navy's Project 17A, was launched into the Hooghly at Kolkata. It was the second of three frigates being built by Garden Reach Shipbuilders & Engineers (GRSE) under a contract worth over Rs 19,200 crore.

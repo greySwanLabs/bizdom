@@ -8,11 +8,26 @@ image: /assets/img/uploads/the-salt-wars-how-tata-salt-turned-a-commodity-into-a
 optimized_image: /assets/img/uploads/the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand.jpg
 category: brands
 tags:
-  - FMCG
-  - Gujarat
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Gujarat"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Tata"
+  - "Hindustan Lever (Unilever)"
+communities:
+  - "Parsi"
+business_types:
+  - "FMCG & Personal Care"
+  - "Chemicals & Paints"
+regions:
+  - "Gujarat"
 ---
 ---
 

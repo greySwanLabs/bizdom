@@ -6,13 +6,21 @@ description: "How a 1978 cinema purchase in South Delhi, a 1994 warehouse fire a
 image: /assets/img/uploads/pvr-the-transport-family-that-built-indias-multiplex-habit.jpg
 category: culture
 tags:
-  - Licence Raj
-  - Current era
-  - Cinema
-  - Consumer & Retail
-  - Delhi
+  - "LPG era"
+  - "Cinema"
+  - "Consumer & Retail"
+  - "Delhi"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Entertainment & Cinema"
+regions:
+  - "Delhi NCR"
 ---
 
 For most of post-independence India, watching a Hindi film meant queuing outside a cavernous 1,000-seat single-screen theatre with torn upholstery, unpredictable air conditioning, and black-market ticket touts. As we saw in [Mughal-e-Azam and the Friday Release](https://www.thebizdom.in/mughal-e-azam-and-the-friday-release/), the entire economics of Indian cinema revolved around Friday openings at standalone halls, where families had largely stopped going by the late 1980s as video cassette recorders (VCRs) and cable television entered urban living rooms. The chain that brought middle-class audiences back into theatres, and eventually merged its way to more than 1,700 screens, did not begin with film producers at all. It started with a road-freight family in Delhi.

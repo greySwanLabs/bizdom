@@ -5,13 +5,23 @@ layout: post
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625908694/bina1_gsypvm.jpg
 category: brands
 tags:
-  - FMCG
-  - India
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "India"
 subtitle: Binaca got changed to Cibaca, but still lost.
 description: In the 1970s, Hindi music lovers would tune in every week to listen to
   Binaca Geetmala, a popular countdown show of Hindi film songs.
 date: '2021-06-08 15:00:19'
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
+business_types:
+  - "FMCG & Personal Care"
+  - "Advertising & Brands"
+regions:
+  - "Global: Burma & SE Asia"
 ---
 ---
 

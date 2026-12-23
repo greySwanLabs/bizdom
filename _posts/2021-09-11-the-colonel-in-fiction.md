@@ -8,9 +8,16 @@ image: /assets/img/uploads/colonel-sanders-fiction.jpg
 optimized_image: /assets/img/uploads/colonel-sanders-fiction.jpg
 description: How Colonel Sanders, the founder of KFC, escaped the fast-food counter to become a character in Murakami's Kafka on the Shore, DC Comics, a Victorian romance novella and a dating simulator.
 tags:
-  - Publishing & Media
-  - Global
-  - LPG era
+  - "Current era"
+  - "Publishing & Media"
+  - "Global"
+main_era: "Current (2010-)"
+eras_covered:
+  - "Current (2010-)"
+business_types:
+  - "Media & Publishing"
+regions:
+  - "Global: Americas"
 ---
 ---
 

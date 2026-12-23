@@ -8,11 +8,22 @@ image: /assets/img/uploads/the-brands-behind-indias-walls.jpg
 optimized_image: /assets/img/uploads/the-brands-behind-indias-walls.jpg
 category: founders
 tags:
-  - Engineering
-  - Bombay
-  - Current era
+  - "Current era"
+  - "Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Current (2010-)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Cement, Construction & Real Estate"
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
+  - "Gujarat"
 ---
 
 In 2002, Sandeep Engineer, the founder of Astral Poly Technik, sponsored the annual meeting of the Brihanmumbai Licensed Plumbers' Association. He was given an opportunity to address an audience of around 300 people, comprising plumbers, architects and contractors.

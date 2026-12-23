@@ -8,10 +8,24 @@ image: "/assets/img/uploads/the-somanys-the-gun-shop-and-oil-mill-behind-hindwar
 optimized_image: "/assets/img/uploads/the-somanys-the-gun-shop-and-oil-mill-behind-hindware-and-cera.jpg"
 category: "founders"
 tags:
-  - "Current era"
+  - "Licence Raj"
   - "Consumer & Retail"
 author: "sidart"
 paginate: False
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_houses:
+  - "Somany"
+communities:
+  - "Marwari"
+business_types:
+  - "Cement, Construction & Real Estate"
+regions:
+  - "Kolkata & Bengal"
+  - "Rajasthan"
 ---
 
 On 17 July 1998, a company called Madhusudan Oils and Fats Limited was incorporated in Gujarat. Four years later, on 1 November 2002, it changed its name to Cera Sanitaryware Limited.

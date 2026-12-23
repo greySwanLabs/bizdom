@@ -8,11 +8,23 @@ image: /assets/img/uploads/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen.jpg
 optimized_image: /assets/img/uploads/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen.jpg
 category: founders
 tags:
-  - Pharma & Healthcare
-  - Bombay
-  - LPG era
+  - "LPG era"
+  - "Pharma & Healthcare"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "LPG (1991-2010)"
+eras_covered:
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+communities:
+  - "Marwari"
+business_types:
+  - "Pharma & Healthcare"
+  - "Chemicals & Paints"
+regions:
+  - "Maharashtra"
+  - "Rajasthan"
 ---
 ---
 

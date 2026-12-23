@@ -7,11 +7,19 @@ image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_m
 optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_mm5xws.png
 category: tech
 tags:
-  - Pharma & Healthcare
-  - Global
-  - Licence Raj
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "Global"
 description: 'Today CT Scan is a very important Medical test. But, #DoYouKnow Beatles’
   contribution in its origin.'
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Media & Publishing"
+regions:
+  - "Global: UK & Europe"
 ---
 ---
 

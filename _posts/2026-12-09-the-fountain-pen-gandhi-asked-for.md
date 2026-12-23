@@ -7,18 +7,27 @@ description: "From a Rajahmundry goldsmith and an Irani cafe to Reynolds, Cello 
 image: /assets/img/uploads/the-fountain-pen-gandhi-asked-for.jpg
 category: brands
 tags:
-  - India
-  - Consumer & Retail
-  - Publishing & Media
-  - Delhi
-  - Bombay
-  - South India
-  - Engineering
-  - Pre-1947
-  - Licence Raj
-  - Current era
+  - "Licence Raj"
+  - "India"
+  - "Consumer & Retail"
+  - "Publishing & Media"
+  - "Delhi"
+  - "Bombay"
+  - "South India"
+  - "Engineering"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Crafts & Small Industry"
+regions:
+  - "Andhra & Telangana"
+  - "Maharashtra"
 ---
 
 On 16 July 1935, Mahatma Gandhi wrote a brief note in ink to Kosuri Venkata Ratnam, a goldsmith and pen maker in Rajahmundry, Andhra Pradesh. "Dear Ratnam," Gandhi wrote, "I must thank you for the fountain pen you sent me. I have needed it and it seems to be a good substitute to the foreign pen." The letter, dated 16.7.1935 and preserved by the Ratnam family, followed an earlier meeting at Wardha where Gandhi had urged Indian craftsmen to make everything locally, from pins to pens. Working with hand-turned ebonite rods and gold nibs, Ratnam had built a swadeshi fountain pen capable of standing beside imported British and American brands.

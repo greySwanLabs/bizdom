@@ -9,10 +9,18 @@ description: 'Isaac Newton was a genius of his age, and we all know this. But he
   bodies, but not the madness of people”'
 category: markets
 tags:
-  - Finance & Markets
-  - Global
-  - Pre-1947
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Global"
 image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626290991/Newton_uxtq1t.png
+main_era: "Before 1757"
+eras_covered:
+  - "Before 1757"
+business_types:
+  - "Capital Markets"
+  - "Gems & Jewellery"
+regions:
+  - "Global: UK & Europe"
 ---
 
 As a child, he spent his pocket money on tools and made a working model of a windmill. A treadmill, run by a mouse. Also, fixed a paper lantern to a kite. By, 1665 he had to return home due to Plague from Trinity College, Cambridge. And, soon he developed his law of gravity.

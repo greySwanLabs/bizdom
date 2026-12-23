@@ -8,11 +8,25 @@ image: /assets/img/uploads/nerolac-the-british-tata-and-japanese-connection.jpg
 optimized_image: /assets/img/uploads/nerolac-the-british-tata-and-japanese-connection.jpg
 category: brands
 tags:
-  - FMCG
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "FMCG"
+  - "Bombay"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Tata"
+communities:
+  - "Parsi"
+business_types:
+  - "Chemicals & Paints"
+regions:
+  - "Global: China & East Asia"
+  - "Maharashtra"
+  - "Global: UK & Europe"
 ---
 ---
 

@@ -12,6 +12,17 @@ tags:
   - "Karnataka"
 author: "sidart"
 paginate: False
+main_era: "War & Freedom (1919-1947)"
+eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
+business_types:
+  - "Consumer Durables & Electronics"
+regions:
+  - "Karnataka"
 ---
 
 When the hydroelectric power station at Shivanasamudra began operations in 1902, its principal customer was not Bangalore but the Kolar Gold Fields (KGF). The mining companies needed electricity to operate machinery at increasingly greater depths.

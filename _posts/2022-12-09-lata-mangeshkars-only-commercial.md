@@ -8,11 +8,20 @@ image: /assets/img/uploads/lata-mangeshkars-only-commercial.jpg
 optimized_image: /assets/img/uploads/lata-mangeshkars-only-commercial.jpg
 category: brands
 tags:
-  - Pharma & Healthcare
-  - Gujarat
-  - Licence Raj
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "Gujarat"
 author: sidart
 paginate: false
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+business_types:
+  - "Pharma & Healthcare"
+  - "Advertising & Brands"
+regions:
+  - "Gujarat"
 ---
 ---
 

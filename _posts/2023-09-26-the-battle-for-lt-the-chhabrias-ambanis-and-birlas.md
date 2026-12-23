@@ -8,10 +8,28 @@ image: /assets/img/uploads/the-battle-for-lt-the-chhabrias-ambanis-and-birlas.jp
 optimized_image: /assets/img/uploads/the-battle-for-lt-the-chhabrias-ambanis-and-birlas.jpg
 category: founders
 tags:
-  - Heavy Engineering
-  - Bombay
-  - Licence Raj
+  - "Licence Raj"
+  - "Heavy Engineering"
+  - "Bombay"
 author: sidart
+main_era: "Licence Raj (1947-1991)"
+eras_covered:
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+business_houses:
+  - "Larsen & Toubro"
+  - "Reliance (Ambani)"
+  - "Birla"
+communities:
+  - "Danish"
+  - "Gujarati"
+  - "Marwari"
+business_types:
+  - "Engineering & Machinery"
+  - "Cement, Construction & Real Estate"
+regions:
+  - "Maharashtra"
+  - "Gujarat"
 ---
 ---
 In 1938, two Danish engineers, Henning Holck-Larsen and Søren Kristian Toubro, established a partnership in Bombay, initially representing European manufacturers of dairy equipment. Both had come to India as representatives of F.L. Smidth, a Danish manufacturer of cement machinery. Their first office, at Mercantile Chambers in Ballard Estate, occupied barely 15 square metres.

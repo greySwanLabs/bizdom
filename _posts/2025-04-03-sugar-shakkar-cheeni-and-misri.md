@@ -8,10 +8,18 @@ image: /assets/img/uploads/sugar-shakkar-cheeni-and-misri.jpg
 optimized_image: /assets/img/uploads/sugar-shakkar-cheeni-and-misri.jpg
 category: markets
 tags:
-  - Commodities
-  - Bengal
-  - Pre-1947
+  - "Pre-1947"
+  - "Commodities"
+  - "Bengal"
 author: sidart
+main_era: "Company Raj (1757-1857)"
+eras_covered:
+  - "Company Raj (1757-1857)"
+business_types:
+  - "Agriculture & Plantations"
+regions:
+  - "Kolkata & Bengal"
+  - "Global: China & East Asia"
 ---
 The English words sugar, candy and jaggery all have linguistic connections with the Indian subcontinent. However, the names by which we identify different varieties of sugar in India also tell us something about our historical trade with China, Persia and Egypt.
 
