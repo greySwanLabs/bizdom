@@ -20,6 +20,10 @@ business_types:
   - "Textiles & Apparel"
 regions:
   - "Global: Americas"
+sources:
+  - title: "Who Really Pays the Price?"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-us-tariff-game-who-really-pays"
 ---
 
 In April 1816, the United States Congress decided that a square yard of imported cotton cloth had to be worth at least 25 cents for customs purposes. An invoice could show a lower price. The customs officer would still calculate the duty on 25 cents.

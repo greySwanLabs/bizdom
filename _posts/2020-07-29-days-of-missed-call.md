@@ -5,8 +5,8 @@ layout: post
 subtitle: 'The days of Rs. 16 mins: How it got started?'
 description: Before Data was not Oil. Get to know more about the story of how our
   telecom adventure got kick-started 25 years back.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596047451/IndiaMobile_ukoqod.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596047451/IndiaMobile_ukoqod.png
+image: "/assets/img/uploads/days-of-missed-call-d01bb6bd.png"
+optimized_image: "/assets/img/uploads/days-of-missed-call-d01bb6bd.png"
 category: tech
 tags:
   - "LPG era"
@@ -21,6 +21,10 @@ business_types:
 regions:
   - "Maharashtra"
   - "Delhi NCR"
+sources:
+  - title: "New Telecom Policy produced in 1994"
+    publisher: "Department of Telecommunications"
+    url: "https://dot.gov.in/national-telecom-policy-1994"
 ---
 ---
 

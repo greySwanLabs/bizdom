@@ -21,6 +21,9 @@
                         <time class="date" datetime="{{ page.date | date_to_xmlschema }}">
                             {% include date.html date=page.date %}
                         </time>
+                        {% if page.updated %}
+                            <span class="bd-updated">Updated <time datetime="{{ page.updated | date_to_xmlschema }}">{% include date.html date=page.updated %}</time></span>
+                        {% endif %}
                     {% endif %}
                     <svg id="clock" class="icon-clock"><use xlink:href="#icon-clock"></use></svg>
                     <span>{{ minutesText }}</span>
@@ -52,13 +55,14 @@
                 {% endif %}
 
                 {% if page.image and paginator.activated == nil %}
-                    <img src="{{ page.image }}" alt="{{ page.title | strip_html | escape }}" class="post-cover" data-pagefind-meta="image[src]">
+                    {% include responsive-image.html image=page.image alt=page.title class="post-cover" loading="eager" fetchpriority="high" sizes="(min-width: 900px) 800px, 100vw" pagefind=true %}
                 {% endif %}
 
                 {% include toc.html %}
 
                 {{ content }}
 
+                {% include sources.html %}
                 {% include story-atlas.html %}
                 {% include read-next.html %}
             </article>

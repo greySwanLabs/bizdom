@@ -8,8 +8,8 @@ subtitle: Clothing Mankind Since 1876. But then there is much more about this br
 description: In the Indian Investment circle, an often told JOKE is, "If you have
   forgone your love for Jockey's UG and instead opted for its stock" <2 decades back>,
   how much more money you would have today.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623324336/Jockey_uzwge7.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623324336/Jockey_uzwge7.png
+image: "/assets/img/uploads/jockey-there-is-only-one-3dff5b60.png"
+optimized_image: "/assets/img/uploads/jockey-there-is-only-one-3dff5b60.png"
 category: brands
 tags:
   - "LPG era"

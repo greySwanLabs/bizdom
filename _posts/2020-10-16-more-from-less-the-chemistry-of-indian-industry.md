@@ -25,6 +25,10 @@ business_types:
 regions:
   - "Maharashtra"
   - "Global: UK & Europe"
+sources:
+  - title: "More from Less"
+    publisher: "Reflections-shivanand Blogspot"
+    url: "https://reflections-shivanand.blogspot.com/2007/10/process-engineering-de-bottlencking.html"
 ---
 ---
 

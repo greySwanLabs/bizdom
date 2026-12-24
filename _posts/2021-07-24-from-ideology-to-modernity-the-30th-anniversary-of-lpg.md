@@ -3,8 +3,8 @@ title: 'From ideology to modernity: The 30th anniversary of LPG'
 author: sidart
 date: '2021-07-24 22:47:59'
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1627147003/1991_gghgcw.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1627147003/1991_gghgcw.png
+image: "/assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-3f8df592.png"
+optimized_image: "/assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-3f8df592.png"
 subtitle: An event when the country shed decades of ideological baggage and socialist
   rhetoric.
 description: In 1991, a tumultuous year of failing monsoons, chaotic politics, and
@@ -23,6 +23,10 @@ business_types:
   - "Policy & Regulation"
 regions:
   - "All India"
+sources:
+  - title: "X / Twitter reference"
+    publisher: "X / Twitter"
+    url: "https://twitter.com/Tijori1/status/1417847074159091714"
 ---
 ---
 

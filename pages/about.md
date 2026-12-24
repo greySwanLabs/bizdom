@@ -1,33 +1,34 @@
 ---
 title: About
 layout: page
-description: "What TheBizdom is: an independent archive of Indian business history, who writes it, and how each story is researched."
+description: "TheBizdom is an independent archive of Indian business history, connecting companies, communities, places and the choices that shaped them."
 permalink: "/about/"
 ---
 
-## What is Bizdom?
-We coined Bizdom as an activity into The BIZness of wizDOM. Idea was always to talk about Stories and Trivia’s around business. Just that our word of Business includes Culture, Sports and Entertainment. 
-This New version of TheBizdom will try to be a place for Past, Present and Future of Business, esp. Indian Business.
-It will the intersection between business and wisdom, between knowing more and interpretation of the world around us. Thus, Connecting The Known With The Unknown. As they say, Wisdom is what connects the known with the unknown, the real with the imagined.
+## Business has a memory
 
-We will try to bring you the Past/Latest insights in business, technology and wisdom. Since at time future has it's own past and like all things, it began somewhere in time.
+TheBizdom is an independent archive of Indian business history. It tells the stories behind companies and brands, founders and business houses, industrial clusters, markets, technologies and the culture around them.
 
+The archive now contains {{ site.posts.size }} stories. Some begin with a familiar name on a shop shelf. Others start with a port, a factory town, a trading community, a regulation or an old advertisement. Together, they trace how Indian enterprise has changed over time.
 
-## Who we are?
-We started it as a Quiz [Blog](http://bizdom.blogspot.com/) way back in 2005. On Bizdom, initially Quiz questions asked at various quizzes held in Pune B school campuses were posted, quiz enthusiasts read it all over India and that gave us encouragement to post more such content. Expanded from a single person's timepass and at peak we were a team of 5.
+## From quiz blog to business archive
 
-As we all got busy with our love lives and corporate rat life. Quizzing and Blogging almost became a mundane activity. 
+TheBizdom began as a [quiz blog](http://bizdom.blogspot.com/) in 2005, collecting questions from quizzes held on Pune's business school campuses. What started as one person's pastime grew into a small collaborative effort among quiz enthusiasts.
 
-![](https://res.cloudinary.com/thebizdom-in/image/upload/v1593881648/Final-Winners_wlq8ay.jpg)
-Then Finally in 2018, after 11 failed attempts (in 12 years), our Mr. Born Moron (Sid) won the coveted title of National Winner of Tata Crucible. Soon, we published our first quiz book.
+In 2018, after 11 earlier attempts, Sid won the national Tata Crucible title. The habit of following an intriguing question to its origins eventually found a new home here.
 
-And, in the aftermath of Covid, Sid started giving a lot of unwanted Gyan on Twitter. Surprisingly, he got a decent audience, which forced him to make that a [weekly affair](https://www.notion.so/Published-Twitter-Threads-c9384bf53c8447f7b6834a5e6b643209). And, then the idea of collecting the same and expanding them further in a long form of post was demanded. That’s when we decided to have a web space for ourself. 
-### Themes
-Merchant, Market & Commodity.  Why certain communities were rich, What makes them rich, and why certain location attracts them the most. How certain innvoations changed our world. 
-"Nothing Comes from Nothing." Everything in the world is in transition, changing continuously. Today's opening was created by yesterday's closing.'
+The questions remain much the same. Why did this brand succeed? What made a particular community or city good at a particular trade? Which technical, political or financial change altered the business? What disappeared, and what survived?
 
-We will try to explain these through Economic, Political, Social and Geographical factor. At the same time try to be sometime be little current with things related to stock markets and economic activities.
+## How to read the archive
 
-> Curiosity is, in great and generous minds, the first passion and the last virtue. We should always be eager to learn more, to know more about the world around us.
+Every story belongs to one of six categories: **Brands & Battles**, **Founders & Houses**, **Markets**, **Tech**, **Clusters** or **Culture**.
 
-“We’re all storytellers here. We need stories to make sense of the chaos around us.”
+The Story atlas adds another way in. You can follow a period, business house, community, business type or region across the archive. [Curated reading paths](/collections/) connect stories around a larger theme, while [Explore the archive](/tags/) brings the full classification system together.
+
+## Research and corrections
+
+Stories draw on company records, contemporary accounts, public documents, books and other references. Where external references are already identified, they appear in a Sources section at the end of the story. Links to earlier TheBizdom stories provide additional context rather than independent corroboration.
+
+Historical accounts can conflict, and the archive can make mistakes. If you spot an error, have a primary source or know a part of the story that deserves attention, please [send a correction or suggestion](/contact/).
+
+For new stories and shorter notes, visit the [newsletter page](/newsletter/).

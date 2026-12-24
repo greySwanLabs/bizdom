@@ -12,7 +12,7 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "Global"
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626290991/Newton_uxtq1t.png
+image: "/assets/img/uploads/newton-and-the-bubble-8cd78296.png"
 main_era: "Before 1757"
 eras_covered:
   - "Before 1757"

@@ -21,6 +21,10 @@ business_types:
   - "Transport & Logistics"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "The Price of Speed"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-price-of-speed"
 ---
 ---
 

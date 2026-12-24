@@ -21,6 +21,10 @@ business_types:
   - "Entertainment & Cinema"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "The Tale of Thomas Burberry"
+    publisher: "Kodak"
+    url: "https://www.kodak.com/en/motion/blog-post/the-tale-of-thomas-burberry/"
 ---
 
 In 1856, a 21-year-old Thomas Burberry opened a clothing shop in Basingstoke, Hampshire, England. Inspired by the weather-resistant garments worn by local shepherds, he developed a fabric called gabardine in 1879 and patented it in 1888. Unlike the rubberised raincoats of those days, gabardine allowed ventilation while offering protection against rain.

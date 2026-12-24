@@ -23,6 +23,10 @@ business_types:
   - "Media & Publishing"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "The Inversion Point"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-inversion-point"
 ---
 ---
 

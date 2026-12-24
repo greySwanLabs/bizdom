@@ -8,8 +8,8 @@ tags:
 date: '2021-02-07 18:21:22'
 author: sidart
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2ti1.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623329192/ASM_jn2ti1.png
+image: "/assets/img/uploads/bad-luck-to-any-man-f23f3908.png"
+optimized_image: "/assets/img/uploads/bad-luck-to-any-man-f23f3908.png"
 description: Four nations have all claimed rightful ownership of it, while it in another
   country now. The story of its movement.
 main_era: "War & Freedom (1919-1947)"

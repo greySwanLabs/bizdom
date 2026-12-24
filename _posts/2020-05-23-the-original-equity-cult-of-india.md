@@ -4,7 +4,7 @@ author: sidart
 layout: post
 date: '2020-05-23 03:09:31'
 subtitle: The Making of Reliance.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624485991/1977_glpwxb.png
+image: "/assets/img/uploads/the-original-equity-cult-of-india-97dd9aef.png"
 category: markets
 tags:
   - "Licence Raj"

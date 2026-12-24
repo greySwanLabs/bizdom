@@ -7,8 +7,8 @@ subtitle: Every industry has a ‘Data Master’ who extracts business insights 
 description: Today's startup’s ecosystem is crowded with people talking, screaming
   & shouting about their brand. But then, building a startup requires an immense amount
   of patience with outcomes.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmint_pa2wd1.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1622879280/steelmint_pa2wd1.png
+image: "/assets/img/uploads/steelmint-desi-data-masters-ad5f7d77.png"
+optimized_image: "/assets/img/uploads/steelmint-desi-data-masters-ad5f7d77.png"
 category: tech
 tags:
   - "Current era"
@@ -26,6 +26,10 @@ business_types:
 regions:
   - "Rajasthan"
   - "Odisha"
+sources:
+  - title: "X / Twitter reference"
+    publisher: "X / Twitter"
+    url: "https://twitter.com/sidart_misra/status/1251164634607833088"
 ---
 ---
 

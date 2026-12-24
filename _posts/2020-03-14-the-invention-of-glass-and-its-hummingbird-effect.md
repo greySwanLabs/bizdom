@@ -3,8 +3,8 @@ title: The Invention of Glass and its Hummingbird Effect.
 author: sidart
 date: '2020-03-14 00:00:00'
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626441806/Artboard_1_smmdb0.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626441806/Artboard_1_smmdb0.png
+image: "/assets/img/uploads/the-invention-of-glass-and-its-hummingbird-effect-6139f43d.png"
+optimized_image: "/assets/img/uploads/the-invention-of-glass-and-its-hummingbird-effect-6139f43d.png"
 subtitle: Glass is everywhere. From your windows to tableware to lenses in your glasses
   and microscopes, glass is an important material in our lives.
 description: 'How Glass changed our world with it''s Hummingbird effect: An innovation,

@@ -3,7 +3,7 @@ title: The Pursuit of Gold
 author: sidart
 layout: post
 date: '2022-07-02 12:15:05'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1656738922/Presentation1_nn9nig.png
+image: "/assets/img/uploads/the-pursuit-of-gold-52bea965.png"
 category: markets
 tags:
   - "Pre-1947"

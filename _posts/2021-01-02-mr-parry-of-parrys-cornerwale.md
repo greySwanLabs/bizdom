@@ -5,8 +5,8 @@ author: sidart
 description: One Man much heritage-From Sugar business (Parry's Coffee Bite) to an
   AgroGiant in Making. Coincidentally most of the business is now run by an equally
   amazing business Group.
-image: https://pbs.twimg.com/media/Eqtgy5lUcAYGNYf?format=jpg&name=large
-optimized_image: https://pbs.twimg.com/media/Eqtgy5lUcAYGNYf?format=jpg&name=large
+image: "/assets/img/uploads/mr-parry-of-parrys-cornerwale-dfbf1224.jpg"
+optimized_image: "/assets/img/uploads/mr-parry-of-parrys-cornerwale-dfbf1224.jpg"
 category: founders
 tags:
   - "Pre-1947"
@@ -30,6 +30,10 @@ business_types:
   - "Agriculture & Plantations"
 regions:
   - "Tamil Nadu"
+sources:
+  - title: "Business-standard reference"
+    publisher: "Business-standard"
+    url: "https://www.business-standard.com/article/economy-policy/chettiars-struggle-to-bring-family-into-business-113122601013_1.html"
 ---
 
 Parrys as a surname was due to the fact that he belonged to a family that used to once rule, Powys (in Wales). The flat fertile land there was ideal for farming, which ensured his family richness. 

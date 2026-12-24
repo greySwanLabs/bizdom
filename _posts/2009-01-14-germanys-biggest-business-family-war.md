@@ -8,7 +8,7 @@ tags:
   - "Global"
 date: '2010-01-14 00:00:00'
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1634249087/Business_war_Adidas_Puma_udjszn.png
+image: "/assets/img/uploads/germanys-biggest-business-family-war-926dc75e.png"
 subtitle: The rivalry that helped the two brothers to establish two major sports companies-
   Adidas and Puma
 description: One of the most famous stories in the history of business is the feud

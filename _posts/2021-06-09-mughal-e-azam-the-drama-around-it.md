@@ -3,8 +3,8 @@ title: 'Mughal-E-Azam: The surrounding drama'
 layout: post
 author: sidart
 date: '2021-04-10 08:12:23'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623206343/azam_rxuerc.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623206343/azam_rxuerc.png
+image: "/assets/img/uploads/mughal-e-azam-the-drama-around-it-6d0c6b13.png"
+optimized_image: "/assets/img/uploads/mughal-e-azam-the-drama-around-it-6d0c6b13.png"
 subtitle: Set in the 16th century, Mughal-e-Azam was a monumental film for its time.
 description: The film has exceptional production value and grand sets. But, this post
   is about the incident when it was to be released in Pakistan.

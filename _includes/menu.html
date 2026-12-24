@@ -12,6 +12,7 @@
                     <li><a href="{{ site.baseurl }}/category/{{ p.slug }}/"{% if page.url contains '/category/' and page.slug == p.slug %} aria-current="page"{% endif %}>{{ p.short }}</a></li>
                 {% endfor %}
                 <li><a href="{{ site.baseurl }}/collections/"{% if page.url contains '/collections/' %} aria-current="page"{% endif %}>Collections</a></li>
+                <li><a href="{{ site.baseurl }}/tags/"{% if page.url contains '/tags/' %} aria-current="page"{% endif %}>Explore the archive</a></li>
             </ul>
         </div>
         <div class="bd-drawer-group">

@@ -8,7 +8,7 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "Global"
-image: https://pbs.twimg.com/media/EnU9_LqWEAIlDdg?format=jpg&name=small
+image: "/assets/img/uploads/tata-war-babies-cc6e08b6.jpg"
 subtitle: Businesses are the babies of the promoter, raised with their blood and sweat.
 description: Post WW1, Tata’s launched many companies, including a Bank. Given their
   reputation, and brief post-war economic boom, investors fought to subscribe to these

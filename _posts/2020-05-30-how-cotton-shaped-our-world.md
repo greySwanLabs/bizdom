@@ -7,8 +7,8 @@ subtitle: No other commodity has contributed to the emergence of capitalism & co
 description: Cotton was once located at the intersection of industrial, financial,
   & agricultural relations of exchange & production, connecting more than a billion
   people to each other through routes that span agriculture, trade, & textile manufacturing.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593948112/cotton_yjondb.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593948111/cotton_mini_hve4fu.png
+image: "/assets/img/uploads/how-cotton-shaped-our-world-d9038fc3.png"
+optimized_image: "/assets/img/uploads/how-cotton-shaped-our-world-ce2a334a.png"
 category: markets
 tags:
   - "Pre-1947"

@@ -3,8 +3,8 @@ title: The history of computed tomography
 date: '2021-02-07 17:45:51'
 author: sidart
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_mm5xws.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623327530/CTscan_mm5xws.png
+image: "/assets/img/uploads/the-history-of-computed-tomography-8f7b2680.png"
+optimized_image: "/assets/img/uploads/the-history-of-computed-tomography-8f7b2680.png"
 category: tech
 tags:
   - "Licence Raj"

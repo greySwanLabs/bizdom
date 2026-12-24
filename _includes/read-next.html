@@ -16,15 +16,8 @@
             {% if card %}
             <a class="bd-rn-card" href="{{ card.url | prepend: site.baseurl }}">
                 <div class="bd-rn-thumb">
-                    {% if card.cover_plain %}
-                        <img src="{{ card.cover_plain }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
-                    {% elsif card.optimized_image %}
-                        <img src="{{ card.optimized_image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
-                    {% elsif card.image %}
-                        <img src="{{ card.image }}" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
-                    {% else %}
-                        <img src="/assets/img/off.jpg" alt="{{ card.title | strip_html | escape }}" loading="lazy" decoding="async" width="400" height="225">
-                    {% endif %}
+                    {% assign card_image = card.cover_plain | default: card.optimized_image | default: card.image %}
+                    {% include responsive-image.html image=card_image alt=card.title sizes="(min-width: 900px) 30vw, 80vw" %}
                 </div>
                 <div class="bd-rn-body">
                     <span class="bd-rn-why">{{ entry.why }}</span>

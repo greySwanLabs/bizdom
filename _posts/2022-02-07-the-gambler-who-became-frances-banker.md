@@ -21,6 +21,10 @@ business_types:
   - "Capital Markets"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "Mississippi Company by John Law"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/mississippi-company-by-john-law-an"
 ---
 
 John Law persuaded France to pay its bills with paper. Then he used the same paper to support the price of its most sought-after shares.

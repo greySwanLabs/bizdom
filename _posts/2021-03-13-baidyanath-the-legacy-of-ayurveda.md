@@ -4,8 +4,8 @@ layout: post
 date: '2021-03-13 19:30:00'
 description: About a Century-old company, their origin (role of SHIVA in that), e-commerce,
   and how are the family related to Politics and the Poster boy of the Indian internet.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda_se52uv.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623160427/Ayurveda_se52uv.png
+image: "/assets/img/uploads/baidyanath-the-legacy-of-ayurveda-b194180c.png"
+optimized_image: "/assets/img/uploads/baidyanath-the-legacy-of-ayurveda-b194180c.png"
 category: brands
 tags:
   - "Pre-1947"
@@ -22,6 +22,19 @@ business_types:
 regions:
   - "Bihar & Jharkhand"
   - "Kolkata & Bengal"
+sources:
+  - title: "Kolkata Group"
+    publisher: "Baidyanath"
+    url: "https://www.baidyanath.com/"
+  - title: "Nagpur Group"
+    publisher: "Baidyanath"
+    url: "https://www.baidyanath.co/"
+  - title: "Jhansi Group"
+    publisher: "Baidyanath Co"
+    url: "https://www.baidyanath.co.in/"
+  - title: "Patna Group"
+    publisher: "Baidyanath Net"
+    url: "https://baidyanath.net.in/"
 ---
 ---
 

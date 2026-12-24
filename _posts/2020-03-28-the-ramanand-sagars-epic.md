@@ -1,8 +1,8 @@
 ---
 title: The Ramanand Sagar's EPIC
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594824971/Ramayan_gecsfp.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594824971/Ramayan_gecsfp.png
+image: "/assets/img/uploads/the-ramanand-sagars-epic-adea50af.png"
+optimized_image: "/assets/img/uploads/the-ramanand-sagars-epic-adea50af.png"
 category: brands
 tags:
   - "Licence Raj"

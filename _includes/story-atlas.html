@@ -13,37 +13,37 @@
         {% if page.main_era %}
         <div class="bd-atlas-item">
             <dt>Main era</dt>
-            <dd>{{ page.main_era }}</dd>
+            <dd><a href="{{ site.baseurl }}/tags/#era-detail-{{ page.main_era | slugify }}">{{ page.main_era }}</a></dd>
         </div>
         {% endif %}
         {% if page.eras_covered.size > 1 %}
         <div class="bd-atlas-item">
             <dt>Historical span</dt>
-            <dd>{{ page.eras_covered | join: " · " }}</dd>
+            <dd>{% for value in page.eras_covered %}<a href="{{ site.baseurl }}/tags/#era-detail-{{ value | slugify }}">{{ value }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</dd>
         </div>
         {% endif %}
         {% if page.business_houses %}
         <div class="bd-atlas-item">
             <dt>Business houses</dt>
-            <dd>{{ page.business_houses | join: " · " }}</dd>
+            <dd>{% for value in page.business_houses %}<a href="{{ site.baseurl }}/tags/#house-{{ value | slugify }}">{{ value }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</dd>
         </div>
         {% endif %}
         {% if page.communities %}
         <div class="bd-atlas-item">
             <dt>Communities</dt>
-            <dd>{{ page.communities | join: " · " }}</dd>
+            <dd>{% for value in page.communities %}<a href="{{ site.baseurl }}/tags/#community-{{ value | slugify }}">{{ value }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</dd>
         </div>
         {% endif %}
         {% if page.business_types %}
         <div class="bd-atlas-item">
             <dt>Business types</dt>
-            <dd>{{ page.business_types | join: " · " }}</dd>
+            <dd>{% for value in page.business_types %}<a href="{{ site.baseurl }}/tags/#type-{{ value | slugify }}">{{ value }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</dd>
         </div>
         {% endif %}
         {% if page.regions %}
         <div class="bd-atlas-item">
             <dt>Regions</dt>
-            <dd>{{ page.regions | join: " · " }}</dd>
+            <dd>{% for value in page.regions %}<a href="{{ site.baseurl }}/tags/#region-{{ value | slugify }}">{{ value }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</dd>
         </div>
         {% endif %}
     </dl>

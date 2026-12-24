@@ -25,7 +25,8 @@ layout: main
         {% assign featured = posts.first %}
         <section class="hero bd-hero-split">
             <div class="bd-hero-art">
-                <img class="bd-hero-img" src="{{ featured.cover_plain | default: featured.image }}" alt="{{ featured.title | strip_html | escape }}" fetchpriority="high" width="1600" height="900">
+                {% assign featured_image = featured.cover_plain | default: featured.image %}
+                {% include responsive-image.html image=featured_image alt=featured.title class="bd-hero-img" loading="eager" fetchpriority="high" sizes="(min-width: 900px) 50vw, 100vw" %}
             </div>
             <div class="content">
                 {% if featured.category %}
@@ -53,13 +54,8 @@ layout: main
                 {% for post in site.posts limit: 3 offset: 1 %}
                     {% include catlabel.html cat=post.category %}
                     <a class="bd-dispatch-card" href="{{ post.url | prepend: site.baseurl }}">
-                        {% if post.cover_plain %}
-                            <img src="{{ post.cover_plain }}" alt="{{ post.title }}" loading="lazy" width="480" height="270">
-                        {% elsif post.optimized_image %}
-                            <img src="{{ post.optimized_image }}" alt="{{ post.title }}" loading="lazy" width="480" height="270">
-                        {% elsif post.image %}
-                            <img src="{{ post.image }}" alt="{{ post.title }}" loading="lazy" width="480" height="270">
-                        {% endif %}
+                        {% assign dispatch_image = post.cover_plain | default: post.optimized_image | default: post.image %}
+                        {% include responsive-image.html image=dispatch_image alt=post.title sizes="(min-width: 900px) 30vw, 100vw" %}
                         <div>
                             <span class="bd-dc-meta">{{ catlabel }} · {% include date.html date=post.date %}</span>
                             <h3>{{ post.title }}</h3>
@@ -70,7 +66,31 @@ layout: main
             </div>
         </div>
 
-        <!-- Zone 3: Curated Reading Paths -->
+        <!-- Zone 3: Combined category and era navigation -->
+        <div class="bd-zone bd-browse-zone">
+            <div class="bd-browse">
+                <div>
+                    <h3>Browse by category</h3>
+                    <div class="bd-chips">
+                        {% for p in site.data.pillars %}
+                            <a class="bd-chip" href="{{ site.baseurl }}/category/{{ p.slug }}/">{{ p.short }}</a>
+                        {% endfor %}
+                    </div>
+                </div>
+                <div>
+                    <h3>Browse by era</h3>
+                    <div class="bd-chips">
+                        <a class="bd-chip" href="{{ site.baseurl }}/era/pre-1947/">Pre-1947</a>
+                        <a class="bd-chip" href="{{ site.baseurl }}/era/licence-raj/">Licence Raj</a>
+                        <a class="bd-chip" href="{{ site.baseurl }}/era/lpg-era/">LPG era</a>
+                        <a class="bd-chip" href="{{ site.baseurl }}/era/current-era/">Current era</a>
+                    </div>
+                </div>
+            </div>
+            <a class="bd-explore-link" href="{{ site.baseurl }}/tags/">Explore houses, communities and regions</a>
+        </div>
+
+        <!-- Zone 4: Curated Reading Paths -->
         <div class="bd-zone">
             <h2 class="bd-zone-title">Curated Reading Paths<small>Hand-picked trails through the archive. Start anywhere, read in any order.</small></h2>
             <div class="bd-colgrid">
@@ -84,7 +104,7 @@ layout: main
             </div>
         </div>
 
-        <!-- Zone 4: Ask the Archive -->
+        <!-- Zone 5: Ask the Archive -->
         <div class="bd-zone">
             <div class="bd-ask">
                 <div>
@@ -94,50 +114,6 @@ layout: main
                 <button type="button" onclick="if(window.BizdomAssistant){window.BizdomAssistant.open();}">Ask a question</button>
             </div>
         </div>
-
-        <!-- Zone 5: Browse by Pillar, Era & the Grey Swan universe -->
-        <div class="bd-zone">
-            <div class="bd-browse">
-                <div>
-                    <h3>Browse by Pillar</h3>
-                    <p class="bd-note">Every story lives in one of six shelves.</p>
-                    <div class="bd-chips">
-                        {% for p in site.data.pillars %}
-                            <a class="bd-chip" href="{{ site.baseurl }}/category/{{ p.slug }}/">{{ p.short }}</a>
-                        {% endfor %}
-                    </div>
-                </div>
-                <div>
-                    <h3>Browse by Era</h3>
-                    <p class="bd-note">Tags mark each story's world: colonial India, the Licence Raj, the LPG era, or the present day.</p>
-                    <div class="bd-chips">
-                        <a class="bd-chip" href="{{ site.baseurl }}/era/pre-1947/">Pre-1947</a>
-                        <a class="bd-chip" href="{{ site.baseurl }}/era/licence-raj/">Licence Raj</a>
-                        <a class="bd-chip" href="{{ site.baseurl }}/era/lpg-era/">LPG era</a>
-                        <a class="bd-chip" href="{{ site.baseurl }}/era/current-era/">Current era</a>
-                    </div>
-                </div>
-                <div>
-                    <h3>The Grey Swan Universe</h3>
-                    <p class="bd-note">More projects from the same desk.</p>
-                    <ul class="bd-links">
-                        <li><a href="https://thegreyswan.substack.com/" target="_blank" rel="noopener">TheGreySwan on Substack</a></li>
-                        <li><a href="https://thecuriosity.substack.com/" target="_blank" rel="noopener">TheCuriosity on Substack</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-
-        <nav class="bd-filter" aria-label="Filter the archive by pillar or era">
-            <a href="{{ site.baseurl }}/" aria-current="page">All</a>
-            {% for p in site.data.pillars %}
-                <a href="{{ site.baseurl }}/category/{{ p.slug }}/">{{ p.short }}</a>
-            {% endfor %}
-            <a href="{{ site.baseurl }}/era/pre-1947/">Pre-1947</a>
-            <a href="{{ site.baseurl }}/era/licence-raj/">Licence Raj</a>
-            <a href="{{ site.baseurl }}/era/lpg-era/">LPG era</a>
-            <a href="{{ site.baseurl }}/era/current-era/">Current era</a>
-        </nav>
         <div class="bd-zone" style="margin-top:1.2rem">
             <h2 class="bd-zone-title">From the Archive<small>Everything else, newest first.</small></h2>
         </div>
@@ -156,15 +132,8 @@ layout: main
                 </span>
                 <div class="box-body">
                     <a class="cover" href="{{ post.url | prepend: site.baseurl }}">
-                        {% if post.cover_plain %}
-                            <img src="{{ post.cover_plain }}" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="338">
-                        {% elsif post.optimized_image %}
-                            <img src="{{ post.optimized_image }}" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="338">
-                        {% elsif post.image %}
-                            <img src="{{ post.image }}" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="338">
-                        {% else %}
-                            <img src="/assets/img/off.jpg" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="338">
-                        {% endif %}
+                        {% assign archive_image = post.cover_plain | default: post.optimized_image | default: post.image %}
+                        {% include responsive-image.html image=archive_image alt=post.title sizes="(min-width: 900px) 30vw, 128px" %}
                         {% include new-post-tag.html date=post.date %}
                         {% include read-icon.html %}
                     </a>
@@ -257,9 +226,9 @@ layout: main
                 "image": "{{ post.image | prepend: site.baseurl | prepend: site.url }}",
                 "url": "{{ post.url | prepend: site.baseurl | prepend: site.url }}",
                 "inLanguage": "{{ site.language }}",
-                "dateCreated": "{{ post.date | date: '%Y-%m-%d/' }}",
-                "datePublished": "{{ post.date | date: '%Y-%m-%d/' }}",
-                "dateModified": "{{ post.date | date: '%Y-%m-%d/' }}",
+                "dateCreated": "{{ post.date | date: '%Y-%m-%d' }}",
+                "datePublished": "{{ post.date | date: '%Y-%m-%d' }}",
+                "dateModified": "{{ post.updated | default: post.date | date: '%Y-%m-%d' }}",
                 "author": {
                     "@type": "Person",
                     "name": "{{ author.display_name }}",

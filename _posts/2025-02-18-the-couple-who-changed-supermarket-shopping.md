@@ -20,6 +20,10 @@ business_types:
   - "Retail & E-commerce"
 regions:
   - "Global"
+sources:
+  - title: "Is Data Overhyped?"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/is-data-overhyped-why-we-need-to"
 ---
 ---
 

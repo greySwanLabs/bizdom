@@ -6,8 +6,8 @@ subtitle: How solving the Longitude Problem perhaps made the British empire.
 description: Galileo to Sir Issac Newton tried hard to get the answer for the Longitude
   Problem. Eventually, a self-trained carpenter gave the mechanical solution—a clock
   that would keep precise time at sea.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596910632/Longitude_xkvmpg.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1596910632/Longitude_xkvmpg.png
+image: "/assets/img/uploads/the-longitude-and-british-empire-090ae583.png"
+optimized_image: "/assets/img/uploads/the-longitude-and-british-empire-090ae583.png"
 category: tech
 tags:
   - "Pre-1947"
@@ -23,6 +23,10 @@ business_types:
   - "Crafts & Small Industry"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "Amazon reference"
+    publisher: "Amazon"
+    url: "https://www.amazon.in/Longitude-Dava-Sobel/dp/0007214227"
 ---
 
 Lines of latitude and longitude began crisscrossing our worldview in ancient times. By A.D. 150, the cartographer and astronomer Ptolemy had plotted them on the twenty-seven maps of his first world atlas.

@@ -23,13 +23,8 @@
                             </span>
                             <div class="box-body">
                                 <a class="cover" href="{{ post.url | prepend: site.baseurl }}">
-                                    {% if post.optimized_image %}
-                                        <img src="{{ post.optimized_image }}" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="450">
-                                    {% elsif post.image %}
-                                        <img src="{{ post.image }}" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="450">
-                                    {% else %}
-                                        <img src="/assets/img/off.jpg" alt="{{ post.title | strip_html | escape }}" loading="lazy" decoding="async" width="600" height="450">
-                                    {% endif %}
+                                    {% assign archive_image = post.cover_plain | default: post.optimized_image | default: post.image %}
+                                    {% include responsive-image.html image=archive_image alt=post.title sizes="(min-width: 900px) 30vw, 100vw" %}
                                     {% include new-post-tag.html date=post.date %}
                                     {% include read-icon.html %}
                                 </a>

@@ -8,7 +8,7 @@ tags:
   - "Global"
 layout: post
 date: '2021-09-30 09:34:00'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633018395/Cigarettes_cure_Asthma_ebisrx.png
+image: "/assets/img/uploads/tobacco-as-a-cure-65094cbe.png"
 subtitle: When Cigarettes Were Medicine
 description: Believe it or not, smoking was actually touted as a treatment for asthma
   by physicians in the mid-19th century.

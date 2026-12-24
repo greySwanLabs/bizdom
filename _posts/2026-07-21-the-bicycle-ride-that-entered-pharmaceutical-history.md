@@ -21,6 +21,10 @@ business_types:
   - "Pharma & Healthcare"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "Creator Does Not Own the Outcome"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/creator-does-not-own-the-outcome"
 ---
 ---
 

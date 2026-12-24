@@ -22,6 +22,10 @@ business_types:
   - "Steel, Metals & Mining"
 regions:
   - "Kerala"
+sources:
+  - title: "The Mineral Veto"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-mineral-veto"
 ---
 ---
 

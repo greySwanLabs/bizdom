@@ -25,6 +25,10 @@ business_types:
 regions:
   - "Karnataka"
   - "Global: Americas"
+sources:
+  - title: "5 August 2001"
+    publisher: "The Times of India"
+    url: "https://timesofindia.indiatimes.com/city/bengaluru/now-e-shopping-without-c-cards/articleshow/1610048069.cms"
 ---
 ---
 

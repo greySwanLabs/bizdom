@@ -5,8 +5,8 @@ layout: post
 subtitle: From Banyan Tree to PJ Tower
 description: Another Parsi contribution in Bombay Story. Scams. And, Who coined the
   Sensex?
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595685377/BSE_rxkiow.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595685377/BSE_rxkiow.png
+image: "/assets/img/uploads/the-story-of-bombay-stock-exchange-6ca1afb9.png"
+optimized_image: "/assets/img/uploads/the-story-of-bombay-stock-exchange-6ca1afb9.png"
 category: markets
 tags:
   - "Pre-1947"
@@ -27,6 +27,13 @@ business_types:
   - "Textiles & Apparel"
 regions:
   - "Maharashtra"
+sources:
+  - title: "Tata Iron & Steel Co. in 1907"
+    publisher: "X / Twitter"
+    url: "https://twitter.com/sidart_misra/status/1251164634607833088"
+  - title: "Deepak Mohoni"
+    publisher: "X / Twitter"
+    url: "https://twitter.com/deepakmohoni"
 ---
 
 ## Bombay of 18th century

@@ -20,6 +20,10 @@ business_types:
   - "Telecom & IT"
 regions:
   - "Global: Americas"
+sources:
+  - title: "The Third Order"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-third-order"
 ---
 ---
 

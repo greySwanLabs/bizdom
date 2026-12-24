@@ -1,8 +1,8 @@
 ---
 title: Origin of Asian Paints
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPaint_myd0vp.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594575740/AsianPaint_myd0vp.png
+image: "/assets/img/uploads/origin-of-asian-paints-f202618f.png"
+optimized_image: "/assets/img/uploads/origin-of-asian-paints-f202618f.png"
 category: brands
 tags:
   - "Pre-1947"

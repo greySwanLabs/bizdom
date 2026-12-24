@@ -7,8 +7,8 @@ subtitle: The journey from Swadeshi movement to Global play
 description: The Shroffs, another story of how "Success stories start with failure"
   with an element of Make In India. All this leading to the making of an Agrochemical
   giant from India.
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623603921/UPL_b6hnhv.png
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623603921/UPL_b6hnhv.png
+optimized_image: "/assets/img/uploads/the-making-of-an-agrochemical-giant-from-india-73d47e53.png"
+image: "/assets/img/uploads/the-making-of-an-agrochemical-giant-from-india-73d47e53.png"
 category: founders
 tags:
   - "Licence Raj"

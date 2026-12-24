@@ -3,8 +3,8 @@ title: 'Hindustan Motors: the iconic and historic car makers'
 layout: post
 date: '2021-02-13 21:17:35'
 author: sidart
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623166906/Ambassdor_uygjeq.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623166906/Ambassdor_uygjeq.png
+image: "/assets/img/uploads/hindustan-motors-the-iconic-and-historic-car-makers-0f5e1765.png"
+optimized_image: "/assets/img/uploads/hindustan-motors-the-iconic-and-historic-car-makers-0f5e1765.png"
 subtitle: The forgotten King of Indian Roads
 description: How India's pioneering automobile manufacturing company, that become
   the most enduring icon of the Licence Raj, is now a part of our history?

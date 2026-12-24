@@ -2,7 +2,7 @@
 title: 'A Radio Brand: Binaca'
 author: sidart
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625908694/bina1_gsypvm.jpg
+image: "/assets/img/uploads/a-radio-brand-binaca-2e546573.jpg"
 category: brands
 tags:
   - "Licence Raj"

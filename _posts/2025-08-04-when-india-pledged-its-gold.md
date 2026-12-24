@@ -22,6 +22,10 @@ business_types:
   - "Banking & Finance"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "Gold: The Golden Safe Haven"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/gold-the-golden-safe-haven-from-sovereign"
 ---
 ---
 

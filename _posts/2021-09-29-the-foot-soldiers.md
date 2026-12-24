@@ -8,7 +8,7 @@ tags:
   - "Culture & History"
   - "Madras"
 author: sidart
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633024794/Cigarettes_cure_Asthma_2_ibzd8n.png
+image: "/assets/img/uploads/the-foot-soldiers-30b9f0b0.png"
 subtitle: One who goes before to prepare or open up the way for others to follow.
 description: In the advance guard of every reform movement are enthusiasts who work
   with untiring zeal. And they are known as 'The Pioneer'.

@@ -26,6 +26,10 @@ regions:
   - "Punjab & Haryana"
   - "Maharashtra"
   - "Andhra & Telangana"
+sources:
+  - title: "Jan Aushadhi and Generics"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/jan-aushadhi-and-generics-is-this"
 ---
 ---
 

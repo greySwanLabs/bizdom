@@ -30,6 +30,16 @@ business_types:
   - "Energy & Oil"
 regions:
   - "Maharashtra"
+sources:
+  - title: "The Nuclear Fallout"
+    publisher: "Reflections-shivanand Blogspot"
+    url: "https://reflections-shivanand.blogspot.com/2008/09/indian-nuclear-industry-1993.html?m=1"
+  - title: "Nuclear Energy Mission"
+    publisher: "Press Information Bureau"
+    url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291831"
+  - title: "April 1999 special report"
+    publisher: "Reflections-shivanand Blogspot"
+    url: "https://reflections-shivanand.blogspot.com/2007/08/special-report-nuclear-power.html"
 ---
 ---
 

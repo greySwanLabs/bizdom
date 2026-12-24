@@ -24,6 +24,13 @@ business_types:
   - "Crafts & Small Industry"
 regions:
   - "Uttar Pradesh"
+sources:
+  - title: "National Geographic report"
+    publisher: "Nationalgeographic"
+    url: "https://www.nationalgeographic.com/travel/article/how-did-kannauj-become-a-perfume-capital"
+  - title: "Scroll"
+    publisher: "Amp Scroll"
+    url: "https://amp.scroll.in/article/1092799/scroll_in"
 ---
 ---
 

@@ -3,8 +3,8 @@ title: Brand Story of Britannia
 date: '2010-09-10 12:26:40 +0000'
 layout: post
 subtitle: 'The Story of Britannia: From Calcutta to Bombay'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britannia_pqrudx.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593884807/Britannia_pqrudx.png
+image: "/assets/img/uploads/brand-story-of-britannia-0e55d21d.png"
+optimized_image: "/assets/img/uploads/brand-story-of-britannia-0e55d21d.png"
 category: brands
 tags:
   - "Pre-1947"

@@ -3,7 +3,7 @@ title: The Parsis of Bombay
 layout: post
 author: sidart
 date: '2020-04-18 00:00:00'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633020850/Cigarettes_cure_Asthma_1_jnvglm.png
+image: "/assets/img/uploads/the-parsis-of-bombay-e891eb0a.png"
 subtitle: 'How Bombay became the epicenter of Parsi commercial and cultural activity
   3C: Commerce, Cricket & Cinema'
 description: How Parsis laid the foundation of the modern Bombay. Earliest to enter

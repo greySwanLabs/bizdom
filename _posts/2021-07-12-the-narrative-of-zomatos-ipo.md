@@ -3,8 +3,8 @@ title: The Narrative of Zomato's IPO
 author: sidart
 date: '2021-07-12 23:01:02'
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626110783/Zomato_xxpjy5.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1626110783/Zomato_xxpjy5.png
+image: "/assets/img/uploads/the-narrative-of-zomatos-ipo-b12af8d0.png"
+optimized_image: "/assets/img/uploads/the-narrative-of-zomatos-ipo-b12af8d0.png"
 subtitle: The First Start-up Titan to Debut IPO
 description: Everyone loves a delightful story. We love to read them and think about
   their meanings, actions, and implications. What constitutes a great story? The answer
@@ -22,6 +22,10 @@ business_types:
   - "Food & Beverage"
 regions:
   - "Delhi NCR"
+sources:
+  - title: "Nitish Jain"
+    publisher: "X / Twitter"
+    url: "https://twitter.com/nitishj_123"
 ---
 ---
 

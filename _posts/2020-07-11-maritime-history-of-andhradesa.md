@@ -5,8 +5,8 @@ author: sidart
 description: An interlinked story of their past, their Roman connects, Kalamkari,
   the rise of their communities as construction magnets in present India and the enigma
   of Buddhism. All related to their maritime history.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594475176/Andhra_r1a52e.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594475176/Andhra_r1a52e.png
+image: "/assets/img/uploads/maritime-history-of-andhradesa-d7d3de23.png"
+optimized_image: "/assets/img/uploads/maritime-history-of-andhradesa-d7d3de23.png"
 category: clusters
 tags:
   - "Pre-1947"

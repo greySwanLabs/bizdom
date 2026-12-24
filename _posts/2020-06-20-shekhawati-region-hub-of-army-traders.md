@@ -8,8 +8,8 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "North India"
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595097377/Shekhwati_hyzihk.png
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595097377/Shekhwati_hyzihk.png
+optimized_image: "/assets/img/uploads/shekhawati-region-hub-of-army-traders-89e16415.png"
+image: "/assets/img/uploads/shekhawati-region-hub-of-army-traders-89e16415.png"
 subtitle: Army, Marwaris and their Colourful Havelis
 description: How a Bunch of Firangi Trader in their pursuit of economical gain will
   trigger two-family occupations in the Shekhawati region of Rajasthan.

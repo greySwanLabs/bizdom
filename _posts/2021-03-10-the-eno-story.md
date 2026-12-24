@@ -3,8 +3,8 @@ title: The ENO Story
 date: '2021-03-10 23:18:47'
 layout: post
 subtitle: 'Brand Profile: ENO'
-image: https://pbs.twimg.com/media/EvadvRhVIAIo2ED?format=jpg&name=medium
-optimized_image: https://pbs.twimg.com/media/EvadvRhVIAIo2ED?format=jpg&name=medium
+image: "/assets/img/uploads/the-eno-story-d081dac9.jpg"
+optimized_image: "/assets/img/uploads/the-eno-story-d081dac9.jpg"
 category: brands
 tags:
   - "Pre-1947"

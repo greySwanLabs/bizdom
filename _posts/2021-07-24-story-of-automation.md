@@ -3,7 +3,7 @@ title: Story of Automation
 author: sidart
 layout: post
 date: '2021-07-17 23:31:21'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1627149872/autom_jvzwas.png
+image: "/assets/img/uploads/story-of-automation-a2db3c24.png"
 subtitle: Babbage inspired Marx’s theories on the future of labour.
 description: How the early days of computers planted the seed for Mary Shelley’s Frankenstein
   and also gave the break to Edgar Allan Poe for his invention of the detective story.

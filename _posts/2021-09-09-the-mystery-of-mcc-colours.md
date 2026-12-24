@@ -3,8 +3,8 @@ title: The mystery of MCC colours
 author: sidart
 date: '2021-09-09 12:30:52'
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631429639/MCC_yfxgjx.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631429639/MCC_yfxgjx.png
+image: "/assets/img/uploads/the-mystery-of-mcc-colours-736f3ad3.png"
+optimized_image: "/assets/img/uploads/the-mystery-of-mcc-colours-736f3ad3.png"
 subtitle: The original colour was blue, and it changed during Victorian times.
 category: markets
 tags:

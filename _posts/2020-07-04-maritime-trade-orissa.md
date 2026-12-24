@@ -4,8 +4,8 @@ layout: post
 description: Long before Ottoman and Arab did their Islamization, followed by West’s
   Globalization, there was something called Indianization. And, the Kingdom of  Kalinga
   (before Pallavas) was the epicenter of this.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593883255/Orissa_vcrtg5.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593883255/Orissa_mini_w6nio1.png
+image: "/assets/img/uploads/maritime-trade-orissa-74860b92.png"
+optimized_image: "/assets/img/uploads/maritime-trade-orissa-1f6f2778.png"
 category: clusters
 tags:
   - "Pre-1947"

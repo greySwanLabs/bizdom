@@ -8,7 +8,7 @@ tags:
   - "Global"
 layout: post
 date: '2021-09-07 22:47:57'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631898990/thewax_lykzot.png
+image: "/assets/img/uploads/history-of-face-cream-2917216e.png"
 subtitle: The invention of cold cream is credited to a physician in second-century
   Greece.
 description: One of the first people who used cold cream was Galen, a physician working

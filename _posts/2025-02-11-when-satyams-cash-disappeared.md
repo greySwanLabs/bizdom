@@ -27,6 +27,10 @@ business_types:
   - "Capital Markets"
 regions:
   - "Andhra & Telangana"
+sources:
+  - title: "The Outcome Gap"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-outcome-gap"
 ---
 ---
 

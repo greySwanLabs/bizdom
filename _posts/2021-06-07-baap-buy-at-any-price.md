@@ -7,8 +7,8 @@ subtitle: Then NIFTY-FIFTY now BAAP.
 description: 'A few months back, many in Indian stock heard a term maybe for the first
   time: BAAP (Buy-at-any-price). But, then like many things in life, it had its own
   history, though from the infamous NIFTY-FIFTY.'
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623083515/Baap_dhxd16.png
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623083515/Baap_dhxd16.png
+optimized_image: "/assets/img/uploads/baap-buy-at-any-price-09507257.png"
+image: "/assets/img/uploads/baap-buy-at-any-price-09507257.png"
 category: markets
 tags:
   - "Licence Raj"

@@ -3,8 +3,8 @@ title: The Making of Marico
 author: sidart
 layout: post
 date: '2021-09-22 21:56:58'
-image: https://pbs.twimg.com/media/E_5Ge9oVQAYAIOr?format=jpg&name=large
-optimized_image: https://pbs.twimg.com/media/E_5Ge9oVQAYAIOr?format=jpg&name=large
+image: "/assets/img/uploads/the-making-of-marico-52bc2911.jpg"
+optimized_image: "/assets/img/uploads/the-making-of-marico-52bc2911.jpg"
 subtitle: How Harsh Mariwala built one of India's largest packaged consumer product
   company.
 description: Mariwala were once just an oils traders. Today, one of their offshoot

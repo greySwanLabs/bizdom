@@ -8,8 +8,8 @@ tags:
   - "Licence Raj"
   - "FMCG"
   - "Gujarat"
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625856548/Soap_ua6xk0.png
+optimized_image: "/assets/img/uploads/the-soap-war-of-india-e6c15aed.png"
+image: "/assets/img/uploads/the-soap-war-of-india-e6c15aed.png"
 subtitle: From Sarabhai to Karsanbhai to finally a Surfactant maker.
 description: By 1955 more than half of all soap in Britain would consist of synthetic
   detergents. Around the same time, the detergent industry got started in India in

@@ -3,7 +3,7 @@ title: Karkhana Zinda Tilismath - Since 1920
 date: '2021-04-23 01:07:26'
 layout: post
 author: sidart
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1625945975/Zinda_kp26vj.jpg
+image: "/assets/img/uploads/karkhana-zinda-tilismath-since-1920-c8c59b39.jpg"
 category: brands
 tags:
   - "Pre-1947"

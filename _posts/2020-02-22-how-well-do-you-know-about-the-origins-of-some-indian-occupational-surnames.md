@@ -5,8 +5,8 @@ author: sidart
 description: There are many Indian surnames that were named after the occupation.
   Gandhi was ‘perfumer’ (derived from gandh गंध, meaning smell),  Jhaveri, the ‘jeweller’,
   Kapadia - Cloth (Kapada) seller.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_fgezuh.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594139561/Surname_fgezuh.png
+image: "/assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png"
+optimized_image: "/assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png"
 category: founders
 tags:
   - "Pre-1947"

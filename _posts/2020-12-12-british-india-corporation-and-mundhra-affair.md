@@ -8,7 +8,7 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "North India"
-image: https://pbs.twimg.com/media/EpC_TxMVoAAxydg?format=jpg&name=small
+image: "/assets/img/uploads/british-india-corporation-and-mundhra-affair-9e73a604.jpg"
 description: Once an Iconic company from Kanpur, how this company got involved with
   post-independence first scam.
 subtitle: After the Raj

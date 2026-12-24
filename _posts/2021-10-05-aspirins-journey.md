@@ -7,7 +7,7 @@ tags:
   - "Pharma & Healthcare"
   - "Global"
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633410208/Red_Masculine_Themes_Twitter_Post_pmklcb.png
+image: "/assets/img/uploads/aspirins-journey-7ddd9910.png"
 subtitle: Trip to the Moon
 description: One of Bayer's greatest successes was aspirin, which was originally derived
   from willow tree bark.

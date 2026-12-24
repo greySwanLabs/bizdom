@@ -3,8 +3,8 @@ title: Faqir Chand Kohli and his role in India’s IT revolution
 layout: post
 date: '2020-11-27 08:38:33'
 author: sidart
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623208325/fckohli_khpjmk.jpg
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623208325/fckohli_khpjmk.jpg
+image: "/assets/img/uploads/faqir-chand-kohli-and-his-role-in-indias-it-revolution-aa67a0fe.jpg"
+optimized_image: "/assets/img/uploads/faqir-chand-kohli-and-his-role-in-indias-it-revolution-aa67a0fe.jpg"
 description: Kohli’s out-of-the-box thinking made TCS the first Indian software and
   services company to set up an overseas unit in New York.
 category: founders

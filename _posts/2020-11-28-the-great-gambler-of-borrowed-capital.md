@@ -8,7 +8,7 @@ tags:
   - "LPG era"
   - "Finance & Markets"
   - "Bengal"
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1624025881/Sahara_v81fdz.png
+image: "/assets/img/uploads/the-great-gambler-of-borrowed-capital-78b9ea1d.png"
 description: Almost all the entrepreneurs are gamblers, but then most of them gamble
   with their blood, sweat, and money. A post about a Man who wanted to be the next
   Dhirubhai Ambani of India.

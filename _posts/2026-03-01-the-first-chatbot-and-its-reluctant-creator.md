@@ -23,6 +23,10 @@ business_types:
   - "Engineering & Machinery"
 regions:
   - "Global: Americas"
+sources:
+  - title: "The Age of Genius"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-age-of-genius"
 ---
 ---
 

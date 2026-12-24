@@ -2,7 +2,7 @@
 title: Will Maharaja smile back?
 author: sidart
 layout: post
-image: https://pbs.twimg.com/media/FBMjlI2UUAcRNS3?format=jpg&name=large
+image: "/assets/img/uploads/will-maharaja-smile-back-00b33665.jpg"
 category: founders
 tags:
   - "Pre-1947"

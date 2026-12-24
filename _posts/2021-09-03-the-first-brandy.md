@@ -3,7 +3,7 @@ title: The first brandy
 layout: post
 date: '2021-09-03 23:06:59'
 author: sidart
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631900158/Brandy_xosrsv.png
+image: "/assets/img/uploads/the-first-brandy-3d058c5d.png"
 subtitle: History of brandy, brandy 'aqua vitae' or the water of life, Arnaldus de
   Villanova
 description: The spirit distilled from the fermented juice of fruit, called brandy,

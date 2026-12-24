@@ -20,6 +20,10 @@ business_types:
   - "Telecom & IT"
 regions:
   - "Global"
+sources:
+  - title: "The Master Algorithm of Money Making"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-master-algorithm-of-money-making"
 ---
 ---
 

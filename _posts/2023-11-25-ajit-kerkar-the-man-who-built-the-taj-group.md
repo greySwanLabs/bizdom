@@ -27,6 +27,10 @@ business_types:
 regions:
   - "Maharashtra"
   - "Goa"
+sources:
+  - title: "December 2020 investigation"
+    publisher: "M Rediff"
+    url: "https://m.rediff.com/business/special/did-peter-kerkar-kill-cox--kings/20201212.htm"
 ---
 ---
 

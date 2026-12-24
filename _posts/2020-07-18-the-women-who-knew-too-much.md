@@ -5,8 +5,8 @@ layout: post
 subtitle: Human-computer who never attended school
 description: Shakuntala Devi was India’s prodigy, she never attended school in her
   younger days, but grew up to become one of the greatest mathematicians.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595029463/SDevi_uhdhqp.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595029463/SDevi_uhdhqp.png
+image: "/assets/img/uploads/the-women-who-knew-too-much-5d60bd6c.png"
+optimized_image: "/assets/img/uploads/the-women-who-knew-too-much-5d60bd6c.png"
 category: founders
 tags:
   - "Licence Raj"

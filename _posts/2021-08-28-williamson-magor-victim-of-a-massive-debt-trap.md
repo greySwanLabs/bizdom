@@ -3,8 +3,8 @@ title: 'Williamson Magor: Victim of a massive debt trap'
 author: sidart
 date: '2021-08-28 02:04:19'
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1630097369/Teagarden_dva0i4.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1630097369/Teagarden_dva0i4.png
+image: "/assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-b23c9290.png"
+optimized_image: "/assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-b23c9290.png"
 subtitle: How two successes were undone by one mistake.
 description: Entrepreneurship is both admirable and dangerous. At times “high risk,
   high reward” bets bring the thrill. But then, not all stories prove to be happy

@@ -8,7 +8,7 @@ tags:
   - "Pre-1947"
   - "Consumer & Retail"
   - "Bombay"
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631943457/Stag_iqslxb.png
+image: "/assets/img/uploads/the-stag-story-02fbc2ef.png"
 subtitle: India's pioneering umbrella maker, Stag.
 description: This is the story of how India’s first umbrella brand came to be. The
   journey started when the Mumbai-based Ebrahim Currim who chose to make a living

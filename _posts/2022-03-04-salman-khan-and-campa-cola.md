@@ -20,6 +20,10 @@ business_types:
   - "Food & Beverage"
 regions:
   - "All India"
+sources:
+  - title: "original Campa Cola advertisement"
+    publisher: "Youtube"
+    url: "https://www.youtube.com/watch?v=3o7GT3Jcnfs"
 ---
 ---
 

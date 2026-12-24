@@ -24,6 +24,10 @@ business_types:
   - "Media & Publishing"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "The Silent Revolution"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-silent-revolution"
 ---
 ---
 

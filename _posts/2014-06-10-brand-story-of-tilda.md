@@ -3,8 +3,8 @@ title: Brand Story of Tilda
 date: '2014-06-10 17:56:40'
 layout: post
 subtitle: 'The Story of Tilda: From Uganda to West'
-image: http://4.bp.blogspot.com/--RqbLq1ItzI/U4pmnJ4KCII/AAAAAAAAEf4/J6Tha9ZM_As/s1600/Tilda-Pouches.jpg
-optimized_image: http://4.bp.blogspot.com/--RqbLq1ItzI/U4pmnJ4KCII/AAAAAAAAEf4/J6Tha9ZM_As/s1600/Tilda-Pouches.jpg
+image: "/assets/img/uploads/brand-story-of-tilda-0e83ee7e.jpg"
+optimized_image: "/assets/img/uploads/brand-story-of-tilda-0e83ee7e.jpg"
 category: brands
 tags:
   - "Licence Raj"

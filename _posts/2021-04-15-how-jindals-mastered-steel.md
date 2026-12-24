@@ -6,8 +6,8 @@ subtitle: From a Family of Landlords and Farmers to Successful Manufacturers Of 
   in India.
 description: How a farmer’s son once became India’s fourth-largest industrialist.
   The Man whose Clan are today's Biggest Maker of Steel In India.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1618507538/JindalSteel_mgreol.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1618507538/JindalSteel_mgreol.png
+image: "/assets/img/uploads/how-jindals-mastered-steel-8b5d43f4.png"
+optimized_image: "/assets/img/uploads/how-jindals-mastered-steel-8b5d43f4.png"
 category: founders
 tags:
   - "Licence Raj"

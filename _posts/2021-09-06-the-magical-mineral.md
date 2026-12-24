@@ -8,7 +8,7 @@ tags:
   - "Global"
 layout: post
 date: '2021-09-06 22:19:25'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631897416/diamond_hheybr.png
+image: "/assets/img/uploads/the-magical-mineral-35bde67f.png"
 subtitle: Diamond is a precious gemstone that has been prized for thousands of years.
 description: '" Diamond " is a recent loanword that replaces the earlier traditional
   term " adamantine ."'

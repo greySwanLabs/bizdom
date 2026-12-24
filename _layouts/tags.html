@@ -2,37 +2,52 @@
 layout: minimal
 ---
 
-{% assign date_format = site.date_format | default: "%m/%d/%Y" %}
+<main class="bd-explore">
+  <header class="bd-explore-head">
+    <span class="bd-atlas-kicker">TheBizdom archive</span>
+    <h1>Explore the connections</h1>
+    <p>Browse 455 stories by period, business house, community, business type or region. The original story tags remain available below.</p>
+    <nav class="bd-explore-nav" aria-label="Taxonomy groups">
+      {% for group in site.data.taxonomy.groups %}
+      <a href="#{{ group.id }}">{{ group.title }} <span>{{ group.entries.size }}</span></a>
+      {% endfor %}
+    </nav>
+  </header>
 
-<div class="tags">
-  {% assign tags_list = site.tags %}
-    {% if tags_list.first[0] == null %}
-      {% for tag in tags_list %}
-          <a href="#{{ tag | slugify }}">#{{ tag }}</a>
+  {% for group in site.data.taxonomy.groups %}
+  <details class="bd-taxonomy-group" id="{{ group.id }}">
+    <summary>
+      <span><strong>{{ group.title }}</strong><small>{{ group.description }}</small></span>
+      <span class="bd-taxonomy-count">{{ group.entries.size }}</span>
+    </summary>
+    <div class="bd-taxonomy-entries">
+      {% for entry in group.entries %}
+      <details class="bd-taxonomy-entry" id="{{ entry.anchor }}">
+        <summary><span>{{ entry.name }}</span><span>{{ entry.posts.size }} {% if entry.posts.size == 1 %}story{% else %}stories{% endif %}</span></summary>
+        <ul class="bd-taxonomy-list">
+          {% for post in entry.posts %}
+          <li><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a><time datetime="{{ post.date }}">{{ post.date | date: "%d %b %Y" }}</time></li>
+          {% endfor %}
+        </ul>
+      </details>
       {% endfor %}
-    {% else %}
-      {% for tag in tags_list %}
-          <a href="#{{ tag[0] | slugify }}">#{{ tag[0] }}</a>
-      {% endfor %}
-    {% endif %}
-  {% assign tags_list = nil %}
-</div>
+    </div>
+  </details>
+  {% endfor %}
+</main>
 
-{% for tag in site.tags  %}
-  <a class="post-anchor" id="{{ tag[0] | slugify }}"></a>
-  <div class="tag-title">
-    <span>#{{ tag[0] }}</span>
-  </div>
-  <ul class="post-list">
-      {% assign pages_list = tag[1] %}
-      {% for post in pages_list reversed %}
-          {% if post.title != null and post.is_generated != true %}
-            {% if group == null or group == post.group %}
-              <li><a href="{{ site.url }}{{ post.url }}">{{ post.title }}<span class="entry-date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time></a></li>
-            {% endif %}
-          {% endif %}
-      {% endfor %}
-      {% assign pages_list = nil %}
-      {% assign group = nil %}
-  </ul>
-{% endfor %}
+<script>
+(function () {
+  function openTarget() {
+    var target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    if (!target) return;
+    var current = target;
+    while (current) {
+      if (current.tagName === 'DETAILS') current.open = true;
+      current = current.parentElement;
+    }
+  }
+  window.addEventListener('hashchange', openTarget);
+  openTarget();
+}());
+</script>

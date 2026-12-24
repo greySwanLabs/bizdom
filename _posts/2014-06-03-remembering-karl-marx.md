@@ -7,8 +7,8 @@ subtitle: Karl Marx's work drew on many ideas of political philosophy, economic 
 description: His theories on dialectical materialism and historical materialism –
   have inspired Marxist revolutionaries in different countries to cause popular uprisings
   and revolutions and social changes.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon7dv.jpg
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593861640/karl_qon7dv.jpg
+image: "/assets/img/uploads/remembering-karl-marx-e87b3b55.jpg"
+optimized_image: "/assets/img/uploads/remembering-karl-marx-e87b3b55.jpg"
 category: markets
 tags:
   - "Pre-1947"

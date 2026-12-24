@@ -8,8 +8,8 @@ description: A 3-letter commodity that will topple a kingdom, create a new natio
   forced China to get out of self-imposed isolation, create a sea-ports, and will
   become a symbol of consumerism.
 author: sidart
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593954977/Tea_fyqmce.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1593954977/Tea_mini_p9eiqv.png
+image: "/assets/img/uploads/making-of-tea-capitalism-culture-and-more-5f4d3d1b.png"
+optimized_image: "/assets/img/uploads/making-of-tea-capitalism-culture-and-more-9c10389a.png"
 category: markets
 tags:
   - "Pre-1947"

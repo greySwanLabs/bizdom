@@ -25,6 +25,10 @@ business_types:
   - "Telecom & IT"
 regions:
   - "Global: Americas"
+sources:
+  - title: "The Death of the In-Between"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-death-of-the-in-between"
 ---
 ---
 

@@ -21,6 +21,10 @@ business_types:
   - "Food & Beverage"
 regions:
   - "Global: Americas"
+sources:
+  - title: "The Crop That Became Fuel"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/the-crop-that-became-fuel"
 ---
 ---
 

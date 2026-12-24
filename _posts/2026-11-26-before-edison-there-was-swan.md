@@ -22,6 +22,10 @@ business_types:
   - "Consumer Durables & Electronics"
 regions:
   - "Global: UK & Europe"
+sources:
+  - title: "Doing the Same Things Differently"
+    publisher: "TheGreySwan"
+    url: "https://thegreyswan.substack.com/p/doing-the-same-things-differently"
 ---
 
 On 28 December 1881, Richard D'Oyly Carte wrapped a lit bulb in muslin at London's Savoy Theatre and broke the glass. The light went out without singeing the cloth. In a theatre accustomed to open gas flames, that was a useful demonstration. The audience had come to see Gilbert and Sullivan's *Patience*. They also got to see what Joseph Swan's electric lamps did for the colours of the costumes. A later account in *Nature* counted 1,194 Swan lamps in the theatre.

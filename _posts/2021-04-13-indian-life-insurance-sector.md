@@ -3,7 +3,7 @@ title: Indian Life Insurance Sector
 date: '2021-04-13 01:50:13'
 layout: post
 author: sidart
-image: http://images.livemint.com/mint-top/img//13-04-2021/What-the-fact-LIC.jpg
+image: "/assets/img/uploads/indian-life-insurance-sector-8f367f3e.jpg"
 subtitle: Life insurance began to be sold in India under British influence.
 description: Let us look at the key milestones that life insurance sector has gone
   through in independent India.

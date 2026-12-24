@@ -2,8 +2,8 @@
 title: 'Lalit Modi: Man of Many Season'
 date: '2010-04-24 00:00:00'
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Modi_rzk9rf.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1594838481/Lalit_Modi_rzk9rf.png
+image: "/assets/img/uploads/lalit-modi-man-of-many-season-d83f809a.png"
+optimized_image: "/assets/img/uploads/lalit-modi-man-of-many-season-d83f809a.png"
 category: founders
 tags:
   - "LPG era"

@@ -3,8 +3,8 @@ title: 'Haldiram: Their Men and Women'
 layout: post
 date: '2020-07-19 17:10:50'
 subtitle: 'Haldiram: From Bikaner to Everywhere'
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram_lkahzg.png
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1595156037/Haldiram_lkahzg.png
+image: "/assets/img/uploads/haldiram-their-man-and-women-be64d316.png"
+optimized_image: "/assets/img/uploads/haldiram-their-man-and-women-be64d316.png"
 category: founders
 tags:
   - "Licence Raj"
@@ -28,6 +28,16 @@ business_types:
 regions:
   - "Rajasthan"
   - "Kolkata & Bengal"
+sources:
+  - title: "Prabhu Shankar Agarwal"
+    publisher: "Scroll"
+    url: "https://scroll.in/article/813145/meet-the-most-notorious-member-of-the-haldiram-bhujiawala-family"
+  - title: "Mahesh Agarwal"
+    publisher: "Agronfoodprocessing"
+    url: "http://agronfoodprocessing.com/mahesh-agarwal-the-owner-of-haldiram-bhujiawala-passes-away/"
+  - title: "The Untold Story of How Haldiram Built a Rs 5000-crore Empire"
+    publisher: "Amazon"
+    url: "https://www.amazon.in/dp/B06XY18V88/"
 ---
 ---
 

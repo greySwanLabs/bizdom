@@ -5,7 +5,7 @@ layout: post
 subtitle: The First Tea Millionaire
 description: Mr. Lipton created his own currency, expanded the tea market, and played
   a huge role in world sports.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1605287581/Lipton_k5896l.jpg
+image: "/assets/img/uploads/thomas-lipton-the-man-who-invented-himself-b7221b41.jpg"
 category: founders
 tags:
   - "Pre-1947"

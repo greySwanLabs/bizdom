@@ -4,7 +4,7 @@ date: '2021-05-10 18:08:04'
 layout: post
 subtitle: The first pictures of stylish, glamorous film stars appeared in the cinema
   advertisements for Lux around 1920s.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1631969242/Lux_soorlm.png
+image: "/assets/img/uploads/the-beauty-soap-of-film-stars-ac064ebf.png"
 category: brands
 tags:
   - "Pre-1947"

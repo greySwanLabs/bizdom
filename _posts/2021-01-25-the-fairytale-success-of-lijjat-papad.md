@@ -10,7 +10,7 @@ date: '2021-01-25 06:55:50'
 subtitle: Shri Mahila Griha Udyog Lijjat Papad.
 description: Long before Playboy’s bunnies were the Nari Shakti in our generation,
   there was another rabbit.
-image: https://pbs.twimg.com/media/EslyvS9UcAAn2aJ?format=jpg&name=medium
+image: "/assets/img/uploads/the-fairytale-success-of-lijjat-papad-657bed22.jpg"
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:

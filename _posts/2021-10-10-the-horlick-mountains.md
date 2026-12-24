@@ -2,7 +2,7 @@
 title: The Horlick Mountains
 author: sidart
 layout: post
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1633858405/Black_White_Dark_Simple_Presentation_jc5b70.png
+image: "/assets/img/uploads/the-horlick-mountains-4190a3f8.png"
 category: brands
 tags:
   - "Pre-1947"

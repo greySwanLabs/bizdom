@@ -4,13 +4,13 @@ author: sidart
 layout: post
 date: '2021-06-18 00:00:40'
 subtitle: On a monsoon day, 15 years before Goa was free.
-image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623953286/Goa_History_e1urdh.jpg
+image: "/assets/img/uploads/18th-june-in-goa-f2f4bd8c.jpg"
 category: markets
 tags:
   - "Pre-1947"
   - "Culture & History"
   - "India"
-optimized_image: https://res.cloudinary.com/thebizdom-in/image/upload/v1623953286/Goa_History_e1urdh.jpg
+optimized_image: "/assets/img/uploads/18th-june-in-goa-f2f4bd8c.jpg"
 description: When a Goan physician called his friend in his home, it sowed an ember
   of HOPE among the people. And, how the narration of the related events on a cinema
   gave us an ICON.
