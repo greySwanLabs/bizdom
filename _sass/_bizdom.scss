@@ -1749,8 +1749,10 @@ footer {
 
 /* Prevent the theme's desktop flex shorthand from widening small screens. */
 @media (max-width: 640px) {
-  .home .flex-grid .box-item {
-    flex: 1 0 100%;
+  .home .flex-grid > article.box-item {
+    flex: 0 0 100% !important;
+    width: 100%;
+    max-width: 100%;
     min-width: 0;
     min-height: 0;
     margin-left: 0;
