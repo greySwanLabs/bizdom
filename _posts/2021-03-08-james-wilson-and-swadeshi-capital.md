@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 09:00:00 +0530
+date: 2021-03-08 09:00:00 +0530
 layout: "post"
 title: "The Hatmaker’s Son Who Sent India Its First Budget"
 subtitle: "James Wilson needed Indian revenues to balance the books of the new Raj. Within fifty years, Indian savers were financing the works that supplied its railways."
