@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 14:00:00 +0530
+date: 2023-03-18 14:00:00 +0530
 layout: "post"
 title: "How Britain Came to Owe India a Billion Pounds"
 subtitle: "Indian mills supplied the Allied armies and collected rupees. The pounds accumulated in London, where independent India had to negotiate to spend them."
