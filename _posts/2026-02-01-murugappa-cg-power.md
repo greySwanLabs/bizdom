@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24 16:30:00 +0530
+date: 2026-02-01 16:30:00 +0530
 layout: "post"
 title: "What the Murugappas Bought for Rs 8.56 a Share"
 subtitle: "The owners of BSA cycles put Rs 700 crore behind the old Crompton Greaves business. The household fans had already gone elsewhere."
