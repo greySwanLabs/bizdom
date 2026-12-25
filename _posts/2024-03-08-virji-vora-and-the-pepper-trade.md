@@ -1,5 +1,5 @@
 ---
-date: 2026-12-23 11:30:00 +0530
+date: 2024-03-08 11:30:00 +0530
 layout: "post"
 title: "The Surat Merchant Who Cornered the Company’s Pepper"
 subtitle: "Virji Vora lent the East India Company money, bought what its ships brought in and sometimes cornered the very goods its factors had come to buy."
