@@ -8,6 +8,7 @@ category: founders
 tags:
   - "Current era"
   - "Consumer & Retail"
+  - "Gujarat"
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

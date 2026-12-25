@@ -8,7 +8,7 @@ optimized_image: "/assets/img/uploads/mughal-e-azam-the-drama-around-it-6d0c6b13
 subtitle: Set in the 16th century, Mughal-e-Azam was a monumental film for its time.
 description: The film has exceptional production value and grand sets. But, this post
   is about the incident when it was to be released in Pakistan.
-category: markets
+category: "culture"
 tags:
   - "Licence Raj"
   - "Publishing & Media"

@@ -6,7 +6,7 @@ subtitle: One of London's most expensive residential neighbourhoods, Mayfair, de
 description: One of London's most expensive residential neighbourhoods, Mayfair, derives its name from an annual fair held during the month of May.
 image: /assets/img/uploads/a-tale-of-two-mayfairs.jpg
 optimized_image: /assets/img/uploads/a-tale-of-two-mayfairs.jpg
-category: clusters
+category: "culture"
 tags:
   - "Pre-1947"
   - "Publishing & Media"
@@ -16,6 +16,8 @@ paginate: false
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
 business_types:
   - "Media & Publishing"
   - "Entertainment & Cinema"

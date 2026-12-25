@@ -5,7 +5,7 @@ title: "The Paycheques Behind India's Test Cricket"
 subtitle: "How cement companies, banks, scooter makers and a landmark broadcasting judgment financed the nation's favourite game."
 description: "How cement companies, banks, scooter makers and a landmark broadcasting judgment financed the nation's favourite game."
 image: /assets/img/uploads/the-paycheques-behind-indias-test-cricket.jpg
-category: markets
+category: "culture"
 tags:
   - "Licence Raj"
   - "India"

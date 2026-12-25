@@ -6,14 +6,14 @@ subtitle: "In 1889, Patty Smith Hill, a kindergarten educator in Louisville, Ken
 description: "In 1889, Patty Smith Hill, a kindergarten educator in Louisville, Kentucky, and her elder sister Mildred, a pianist and musicologist, began composing songs for young children."
 image: "/assets/img/uploads/the-business-of-singing-happy-birthday.jpg"
 optimized_image: "/assets/img/uploads/the-business-of-singing-happy-birthday.jpg"
-category: brands
+category: "culture"
 tags:
-  - "Current era"
+  - "Pre-1947"
   - "Publishing & Media"
   - "Global"
 author: sidart
 paginate: false
-main_era: "Current (2010-)"
+main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "Licence Raj (1947-1991)"

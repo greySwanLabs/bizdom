@@ -1,4 +1,5 @@
 ---
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "The INOX Story: The Paper Traders Who Built a Business Around Thin Air"
 subtitle: "How the Jain family went from trading newsprint to manufacturing industrial gases, servicing the world's largest fusion experiment, building India's largest multiplex chain and entering the renewable energy business."

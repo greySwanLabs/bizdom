@@ -1,7 +1,7 @@
 ---
 title: The lady with the torch
 author: sidart
-category: brands
+category: "culture"
 date: 2021-06-12 09:00:00
 layout: post
 image: /assets/img/uploads/lady-with-the-torch.jpg

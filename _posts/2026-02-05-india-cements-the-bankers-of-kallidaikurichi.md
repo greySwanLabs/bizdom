@@ -1,5 +1,6 @@
 ---
 date: 2026-02-05 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "India Cements: The Bankers of Kallidaikurichi"
 subtitle: "The story of two banking families from southern India, the origins of the Sanmar Group, the business of cricket and the eventual acquisition of India Cements by the Birlas"

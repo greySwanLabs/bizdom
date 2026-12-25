@@ -17,8 +17,7 @@ paginate: False
 main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
-business_houses:
-  - "Tagore"
+
 communities:
   - "Bengali"
   - "British"

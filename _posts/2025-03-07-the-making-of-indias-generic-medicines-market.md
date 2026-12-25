@@ -1,5 +1,6 @@
 ---
 date: 2025-03-07 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "The Making of India's Generic Medicines Market"
 subtitle: "How India learned to make the same medicine several ways, and why the price still depended on whose name appeared on the strip."
@@ -24,8 +25,6 @@ business_types:
   - "Pharma & Healthcare"
 regions:
   - "Punjab & Haryana"
-  - "Maharashtra"
-  - "Andhra & Telangana"
 sources:
   - title: "Jan Aushadhi and Generics"
     publisher: "TheGreySwan"

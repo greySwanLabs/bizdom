@@ -20,7 +20,6 @@ eras_covered:
 business_types:
   - "Education"
   - "Policy & Regulation"
-  - "Defence & Public Institutions"
 regions:
   - "All India"
 ---

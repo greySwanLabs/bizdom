@@ -6,7 +6,7 @@ subtitle: Two months named after Caesars, and the stories about the days they su
 description: Two months named after Caesars, and the stories about the days they supposedly stole.
 image: /assets/img/uploads/how-july-and-august-got-their-names.jpg
 optimized_image: /assets/img/uploads/how-july-and-august-got-their-names.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

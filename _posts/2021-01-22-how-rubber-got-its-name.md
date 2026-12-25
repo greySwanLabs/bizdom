@@ -6,7 +6,7 @@ subtitle: "Before the invention of the eraser, people commonly used pieces of so
 description: "Before the invention of the eraser, people commonly used pieces of soft bread to remove pencil marks from paper."
 image: /assets/img/uploads/how-rubber-got-its-name.jpg
 optimized_image: /assets/img/uploads/how-rubber-got-its-name.jpg
-category: tech
+category: "culture"
 tags:
   - "Pre-1947"
   - "Commodities"

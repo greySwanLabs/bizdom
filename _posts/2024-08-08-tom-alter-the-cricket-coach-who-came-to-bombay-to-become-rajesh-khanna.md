@@ -10,6 +10,7 @@ category: "culture"
 tags:
   - "Licence Raj"
   - "Cinema"
+  - "Bombay"
 author: "sidart"
 paginate: False
 main_era: "Licence Raj (1947-1991)"

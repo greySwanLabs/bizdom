@@ -1,5 +1,6 @@
 ---
 date: 2025-04-09 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: "post"
 title: "Dhule: The Town Built Around a Road and a River"
 subtitle: "How a young Visvesvaraya, centuries-old irrigation practices, cotton merchants and the Bombay-Agra road shaped one of Maharashtra\u2019s important agro-industrial and logistics centres."

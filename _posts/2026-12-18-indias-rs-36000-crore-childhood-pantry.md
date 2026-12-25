@@ -32,10 +32,10 @@ business_types:
   - "Advertising & Brands"
 regions:
   - "Tamil Nadu"
-  - "Punjab"
+  - "Punjab & Haryana"
   - "Gujarat"
   - "Uttar Pradesh"
-  - "Uttarakhand"
+  - "Himachal & Uttarakhand"
   - "Global"
 ---
 

@@ -1,4 +1,5 @@
 ---
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Bellary's Jeans Economy: From British Army Uniforms to India's Denim Bazaars"
 subtitle: "How a cantonment town's military tailors, Rajasthani merchants and thousands of household sewing machines built one of India's most unusual garment clusters."

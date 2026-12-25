@@ -1,7 +1,7 @@
 ---
 title: The German connection of Cipla
 author: sidart
-category: brands
+category: "founders"
 date: 2021-07-15 09:00:00
 layout: post
 image: /assets/img/uploads/cipla-german-connection.jpg

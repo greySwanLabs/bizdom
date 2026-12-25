@@ -6,7 +6,7 @@ subtitle: "Why a paint manufacturer hired an IIM gold medallist in 1969, bought 
 description: "Why a paint manufacturer hired an IIM gold medallist in 1969, bought a British mainframe and began counting what India's hardware shops were selling."
 image: "/assets/img/uploads/the-stationmasters-son-and-asian-paints-rs-30-lakh-computer.jpg"
 optimized_image: "/assets/img/uploads/the-stationmasters-son-and-asian-paints-rs-30-lakh-computer.jpg"
-category: "brands"
+category: "tech"
 tags:
   - "Licence Raj"
   - "Consumer & Retail"

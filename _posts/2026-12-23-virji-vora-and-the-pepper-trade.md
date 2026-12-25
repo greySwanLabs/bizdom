@@ -11,7 +11,7 @@ tags:
   - "Pre-1947"
   - "Gujarat"
   - "Finance & Markets"
-  - "Commodities"
+  - "Agriculture & Plantations"
   - "Indian Ocean"
 author: "sidart"
 paginate: False
@@ -19,14 +19,13 @@ main_era: "Before 1757"
 eras_covered:
   - "Before 1757"
   - "Company Raj (1757-1857)"
-business_houses:
-  - "Jagat Seth"
+
 communities:
   - "Gujarati"
   - "Chettiar"
 business_types:
   - "Banking & Finance"
-  - "Commodities"
+  - "Agriculture & Plantations"
 regions:
   - "Gujarat"
   - "Kolkata & Bengal"

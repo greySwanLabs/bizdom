@@ -21,7 +21,6 @@ eras_covered:
 business_houses:
   - "Reliance"
   - "Tata"
-  - "Murugappa"
 business_types:
   - "Banking & Finance"
   - "Telecom & IT"

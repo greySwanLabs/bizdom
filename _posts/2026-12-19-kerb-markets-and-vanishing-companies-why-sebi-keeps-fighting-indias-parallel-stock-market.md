@@ -1,4 +1,5 @@
 ---
+date: 2026-12-19 09:00:00 +0530
 layout: post
 title: "Kerb Markets and Vanishing Companies: Why SEBI Keeps Fighting India's Parallel Stock Market"
 subtitle: "What an IPO advisory issued in December 2026 has in common with the M.S. Shoes affair of 1995 and the investigation into a company incorporated more than a century ago."

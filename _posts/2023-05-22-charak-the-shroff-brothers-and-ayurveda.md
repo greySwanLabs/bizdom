@@ -22,7 +22,6 @@ business_types:
   - "Pharma & Healthcare"
 regions:
   - "Maharashtra"
-  - "Tamil Nadu"
 ---
 ---
 

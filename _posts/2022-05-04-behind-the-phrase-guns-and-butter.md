@@ -1,7 +1,7 @@
 ---
 title: 'Behind the Phrase: Guns and Butter'
 author: sidart
-category: markets
+category: "culture"
 date: 2022-05-04 09:00:00
 layout: post
 subtitle: From nitrate plants in Alabama and butter shortages in 1930s Germany to Paul Samuelson's textbook — how a wartime trade-off became economics vocabulary.

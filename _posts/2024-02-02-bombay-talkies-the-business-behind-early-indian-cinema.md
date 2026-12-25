@@ -6,7 +6,7 @@ subtitle: "How Himanshu Rai and Devika Rani built one of India's earliest profes
 description: "The story of Bombay Talkies Limited — from its 1934 share subscription and Malad studio to Franz Osten, Saraswati Devi, Ashok Kumar, Dilip Kumar and the Filmistan split."
 image: /assets/img/uploads/bombay-talkies-the-business-behind-early-indian-cinema.jpg
 optimized_image: /assets/img/uploads/bombay-talkies-the-business-behind-early-indian-cinema.jpg
-category: founders
+category: "culture"
 tags:
   - "Pre-1947"
   - "Publishing & Media"

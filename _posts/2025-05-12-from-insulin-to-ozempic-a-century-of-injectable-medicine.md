@@ -1,5 +1,6 @@
 ---
 date: 2025-05-12 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "From Insulin to Ozempic: A Century of Injectable Medicine"
 subtitle: "How two pharmaceutical companies, a succession of medical discoveries and the engineering of a simple injection created the modern business of obesity treatment."

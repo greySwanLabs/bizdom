@@ -1,7 +1,7 @@
 ---
 title: 'Behind the Word: Conclave'
 author: sidart
-category: markets
+category: "culture"
 date: 2021-10-02 09:00:00
 layout: post
 subtitle: How locked-in cardinals, a partly removed roof, and three years of deadlock in Viterbo gave the English language a word that now decorates corporate boardrooms.

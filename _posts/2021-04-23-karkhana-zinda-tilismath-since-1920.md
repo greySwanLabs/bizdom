@@ -20,7 +20,6 @@ business_types:
   - "Advertising & Brands"
 regions:
   - "Andhra & Telangana"
-  - "Karnataka"
 ---
 ---
 

@@ -1,5 +1,6 @@
 ---
 date: 2023-08-26 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "The Making of India's Wine Industry"
 subtitle: "From wines at Barygaza in the first century to Sula, Fratelli and KRSMA — and why only 2% of India's grapes become wine"

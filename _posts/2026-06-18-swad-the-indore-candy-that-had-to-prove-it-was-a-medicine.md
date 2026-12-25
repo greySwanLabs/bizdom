@@ -1,5 +1,6 @@
 ---
 date: 2026-06-18 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: "post"
 title: "Swad: The Indore Candy That Had to Prove It Was a Medicine"
 subtitle: "How Nagin Bhai Kothari built Panjon, took a digestive candy to the stock market and fought an unusual battle with India's excise authorities."

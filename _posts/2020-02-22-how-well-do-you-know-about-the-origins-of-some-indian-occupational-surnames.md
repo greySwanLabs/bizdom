@@ -6,13 +6,25 @@ subtitle: "Why a Walker did the same work as a Fuller, what a Poddar had in comm
 description: "From Mehta, Kulkarni and Potdar to Gandhi the perfumer, Wadia the shipwright and Jhunjhunwala the address: what India's occupational surnames tell us about the jobs, trades and places of our ancestors."
 image: "/assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png"
 optimized_image: "/assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png"
-category: "founders"
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"
   - "India"
 author: "sidart"
 paginate: False
+regions:
+  - "All India"
+business_types:
+  - "Banking & Finance"
+  - "Crafts & Small Industry"
+communities:
+  - "Parsi"
+  - "Marwari"
+  - "Gujarati Jain"
+  - "Chettiar"
+  - "Bania"
+main_era: "Before 1757"
 ---
 
 In 1379, the tax collector in the English village of Great Harwood had quite a few Johns to contend with.

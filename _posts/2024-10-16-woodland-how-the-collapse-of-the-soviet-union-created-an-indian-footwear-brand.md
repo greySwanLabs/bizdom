@@ -1,5 +1,6 @@
 ---
 date: 2024-10-16 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Woodland: How the Collapse of the Soviet Union Created an Indian Footwear Brand"
 subtitle: "A Quebec winter-footwear exporter lost its biggest market in 1991 and found a new one in Indian shopping malls"

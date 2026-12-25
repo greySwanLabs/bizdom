@@ -6,7 +6,7 @@ subtitle: How K. Asif's Mughal-e-Azam opened on a Friday in 1960, and why the Hi
 description: How K. Asif's Mughal-e-Azam opened on a Friday in 1960, and why the Hindi film industry never kicked the habit.
 image: /assets/img/uploads/mughal-e-azam-and-the-friday-release.jpg
 optimized_image: /assets/img/uploads/mughal-e-azam-and-the-friday-release.jpg
-category: brands
+category: "culture"
 tags:
   - "Licence Raj"
   - "Publishing & Media"

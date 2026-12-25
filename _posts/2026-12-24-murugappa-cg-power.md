@@ -9,9 +9,8 @@ optimized_image: "/assets/img/uploads/murugappa-cg-power.jpg"
 category: "founders"
 tags:
   - "Current era"
-  - "Heavy Engineering"
+  - "Engineering & Machinery"
   - "Tamil Nadu"
-  - "Gujarat"
 author: "sidart"
 paginate: False
 main_era: "Current (2010-)"
@@ -24,16 +23,14 @@ eras_covered:
 business_houses:
   - "Murugappa"
   - "Thapar"
-  - "Tata"
 communities:
   - "Chettiar"
 business_types:
-  - "Heavy Engineering"
-  - "Electronics"
+  - "Engineering & Machinery"
+  - "Consumer Durables & Electronics"
 regions:
   - "Tamil Nadu"
   - "Maharashtra"
-  - "Gujarat"
 ---
 
 On 7 August 2020, with offices closed by the pandemic, the board of Tube Investments of India approved an offer of Rs 700 crore for control of CG Power. New shares were priced at Rs 8.56 each.

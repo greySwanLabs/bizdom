@@ -1,7 +1,7 @@
 ---
 title: The colours of Technicolor
 author: sidart
-category: tech
+category: "culture"
 date: 2021-06-28 09:00:00
 layout: post
 image: /assets/img/uploads/colours-of-technicolor.jpg

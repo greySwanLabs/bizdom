@@ -21,13 +21,11 @@ eras_covered:
 business_houses:
   - "Murthy (Infosys)"
   - "Tata"
-  - "Birla"
 business_types:
   - "Banking & Finance"
   - "Telecom & IT"
 regions:
   - "Karnataka"
-  - "Maharashtra"
   - "Global: UK & Europe"
 ---
 

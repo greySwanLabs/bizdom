@@ -6,7 +6,7 @@ subtitle: "How temple cooks from Udupi built Madras's most beloved hotel and res
 description: "The stories of Kadandale Krishna Rao's Woodlands and Seetharama Rao's Dasaprakash, the Udupi hoteliers who took the masala dosa from temple kitchens to Madras's Mount Road."
 image: /assets/img/uploads/woodlands-and-dasaprakash-the-making-of-the-udupi-hotel.jpg
 optimized_image: /assets/img/uploads/woodlands-and-dasaprakash-the-making-of-the-udupi-hotel.jpg
-category: brands
+category: "founders"
 tags:
   - "Pre-1947"
   - "Food & Beverage"

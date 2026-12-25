@@ -1,5 +1,6 @@
 ---
 date: 2018-03-22 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: "post"
 title: "Mysore Lamps: The Royal Factory That Lit the Taj Mahal"
 subtitle: "How the Mysore kingdom's electrification programme created a lighting business that partnered with General Electric, exported technology to Nepal and left behind an urban forest in Bengaluru."
@@ -9,6 +10,7 @@ optimized_image: "/assets/img/uploads/mysore-lamps-the-royal-factory-that-lit-th
 category: "brands"
 tags:
   - "Pre-1947"
+  - "Consumer Durables & Electronics"
   - "Karnataka"
 author: "sidart"
 paginate: False

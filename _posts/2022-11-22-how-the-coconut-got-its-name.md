@@ -6,7 +6,7 @@ subtitle: In Portuguese and Spanish, the word coco was associated with a grimaci
 description: In Portuguese and Spanish, the word coco was associated with a grimacing face or a frightening imaginary creature.
 image: /assets/img/uploads/how-the-coconut-got-its-name.jpg
 optimized_image: /assets/img/uploads/how-the-coconut-got-its-name.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

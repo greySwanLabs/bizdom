@@ -4,7 +4,7 @@ title: "Computer Point: The Department Store That Introduced India to Personal C
 subtitle: "On 31 December 1984, an unusual retail store opened in Bombay. Its shelves were stocked with personal computers, floppy disks, printers, software packages and computer accessories."
 description: "How Computer Point, India's first computer department store, rode the 1984 New Computer Policy to sell PCs, Lotus 1-2-3 and the Chip Club dream, before distribution economics and piracy caught up."
 image: /assets/img/uploads/computer-point-the-licence-raj-computer-store.jpg
-category: markets
+category: "tech"
 tags:
   - "Licence Raj"
   - "Tech"

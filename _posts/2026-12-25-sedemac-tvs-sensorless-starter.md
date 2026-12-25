@@ -24,7 +24,7 @@ business_houses:
   - "Sedemac"
 business_types:
   - "Automobiles"
-  - "Electronics"
+  - "Consumer Durables & Electronics"
 regions:
   - "Maharashtra"
   - "Tamil Nadu"

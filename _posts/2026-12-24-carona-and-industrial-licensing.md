@@ -18,9 +18,7 @@ main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
-business_houses:
-  - "Bajaj"
-  - "Birla"
+
 communities:
   - "Marwari"
 business_types:

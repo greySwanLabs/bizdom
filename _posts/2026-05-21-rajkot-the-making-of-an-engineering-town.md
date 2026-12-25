@@ -1,5 +1,6 @@
 ---
 date: 2026-05-21 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Rajkot: The Making of an Engineering Town"
 subtitle: "How Saurashtra's demand for irrigation pumps created an industrial economy of foundries, automobile components, machine tools and precision engineering."

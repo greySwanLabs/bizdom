@@ -4,7 +4,7 @@ title: "John Murray's Red Books and the Business of Sightseeing"
 subtitle: "How an 1836 London publisher turned continental travel into a standardised industry"
 description: "How a London publisher's 1836 guidebook turned continental travel from aristocratic privilege into a standardised industry."
 image: /assets/img/uploads/john-murrays-red-books-and-the-business-of-sightseeing.jpg
-category: founders
+category: "culture"
 tags:
   - "Pre-1947"
   - "Publishing & Media"

@@ -1,5 +1,6 @@
 ---
 date: 2022-04-09 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "The Shroffs: A Family That Shaped India's Chemical Industry"
 subtitle: "The common ancestry of Excel Industries, UPL, Punjab Chemicals, Transpek and several other Indian chemical enterprises."

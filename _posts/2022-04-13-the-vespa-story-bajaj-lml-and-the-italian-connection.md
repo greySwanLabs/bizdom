@@ -6,7 +6,7 @@ subtitle: The Italian bee had become a considerably larger business in India tha
 description: The Italian bee had become a considerably larger business in India than the Italian wasp.
 image: /assets/img/uploads/the-vespa-story-bajaj-lml-and-the-italian-connection.jpg
 optimized_image: /assets/img/uploads/the-vespa-story-bajaj-lml-and-the-italian-connection.jpg
-category: clusters
+category: "brands"
 tags:
   - "Licence Raj"
   - "Auto & Mobility"

@@ -7,6 +7,7 @@ image: /assets/img/uploads/alleppey-coir-how-kerala-floated-an-industry-on-cocon
 category: clusters
 tags:
   - "Pre-1947"
+  - "Textiles & Apparel"
   - "Kerala"
 author: sidart
 paginate: false

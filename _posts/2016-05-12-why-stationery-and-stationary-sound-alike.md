@@ -6,7 +6,7 @@ subtitle: "In medieval Europe, much of the retail trade was carried on by itiner
 description: "In medieval Europe, much of the retail trade was carried on by itinerant merchants who travelled from one market to another."
 image: /assets/img/uploads/why-stationery-and-stationary-sound-alike.jpg
 optimized_image: /assets/img/uploads/why-stationery-and-stationary-sound-alike.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

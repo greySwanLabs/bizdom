@@ -6,7 +6,7 @@ subtitle: "How a fruit of the Western Ghats found its way into four regional cui
 description: "How a fruit of the Western Ghats found its way into four regional cuisines and a GI tag."
 image: /assets/img/uploads/kokum-the-souring-agent-of-the-western-ghats.jpg
 optimized_image: /assets/img/uploads/kokum-the-souring-agent-of-the-western-ghats.jpg
-category: clusters
+category: "culture"
 tags:
   - "Current era"
   - "Food & Beverage"
