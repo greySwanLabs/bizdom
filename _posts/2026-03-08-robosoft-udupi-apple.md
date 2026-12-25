@@ -1,5 +1,5 @@
 ---
-date: 2026-12-25 09:00:00 +0530
+date: 2026-03-08 09:00:00 +0530
 layout: "post"
 title: "When the App Store Opened, Five Apps Came from Udupi"
 subtitle: "Rohith Bhat took a Macintosh software business to coastal Karnataka. His first two employees preferred to stay in Mumbai."
