@@ -1,5 +1,6 @@
 ---
 date: 2019-10-23 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta"
 subtitle: "In the 22 February 1945 edition of The Indian Listener, an advertisement for Vino-Cod used the imagery of the Second World War to sell a health tonic."

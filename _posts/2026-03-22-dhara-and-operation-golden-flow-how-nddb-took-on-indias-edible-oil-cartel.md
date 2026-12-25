@@ -4,7 +4,7 @@ title: "Dhara and Operation Golden Flow: How NDDB Took On India's Edible Oil Car
 subtitle: "How Verghese Kurien's cooperative machinery moved from milk to oilseeds, and how a Tetra Pak carton and a jalebi commercial changed how India buys cooking oil."
 description: "Operation Golden Flow took on the Telia Rajahs with buffer stocks, sealed cartons and the Jalebi ad. Why NDDB lost Rs 272 crore intervening, and how Dhara outlived its original mission."
 image: /assets/img/uploads/dhara-and-operation-flood.jpg
-category: founders
+category: "brands"
 tags:
   - "LPG era"
   - "Consumer & Retail"

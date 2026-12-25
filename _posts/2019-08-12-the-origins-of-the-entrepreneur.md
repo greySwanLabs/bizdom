@@ -6,7 +6,7 @@ subtitle: The word entrepreneur comes from the French verb entreprendre, meaning
 description: The word entrepreneur comes from the French verb entreprendre, meaning to undertake.
 image: /assets/img/uploads/the-origins-of-the-entrepreneur.jpg
 optimized_image: /assets/img/uploads/the-origins-of-the-entrepreneur.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

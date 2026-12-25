@@ -2,7 +2,7 @@
 title: Before Nivea turned blue
 author: sidart
 category: brands
-date: 2011-07-01 09:00:00
+date: 2011-07-25 09:00:00
 layout: post
 image: /assets/img/uploads/before-nivea-blue.jpg
 optimized_image: /assets/img/uploads/before-nivea-blue.jpg

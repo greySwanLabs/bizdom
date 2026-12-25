@@ -1,7 +1,7 @@
 ---
 title: When the Colour Queen sold telephones
 author: sidart
-category: brands
+category: "culture"
 date: 2021-06-21 09:00:00
 layout: post
 image: /assets/img/uploads/colour-queen-telephones.jpg

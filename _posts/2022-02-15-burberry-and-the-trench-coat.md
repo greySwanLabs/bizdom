@@ -12,7 +12,7 @@ tags:
   - "Pre-1947"
   - "Textiles"
   - "Global"
-main_era: "War & Freedom (1919-1947)"
+main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"

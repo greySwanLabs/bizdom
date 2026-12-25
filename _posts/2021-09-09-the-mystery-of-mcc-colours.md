@@ -6,7 +6,7 @@ layout: post
 image: "/assets/img/uploads/the-mystery-of-mcc-colours-736f3ad3.png"
 optimized_image: "/assets/img/uploads/the-mystery-of-mcc-colours-736f3ad3.png"
 subtitle: The original colour was blue, and it changed during Victorian times.
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

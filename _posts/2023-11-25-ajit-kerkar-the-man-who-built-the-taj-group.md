@@ -1,5 +1,6 @@
 ---
 date: 2023-11-25 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Ajit Kerkar: The Man Who Built the Taj Group"
 subtitle: "The making of India's largest hospitality chain, the Kerkar family's association with Cox & Kings, and the subsequent troubles of two independent business ventures."

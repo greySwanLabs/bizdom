@@ -20,8 +20,7 @@ eras_covered:
   - "Current (2010-)"
 business_types:
   - "Food & Beverage"
-regions:
-  - "Delhi NCR"
+
 sources:
   - title: "Nitish Jain"
     publisher: "X / Twitter"

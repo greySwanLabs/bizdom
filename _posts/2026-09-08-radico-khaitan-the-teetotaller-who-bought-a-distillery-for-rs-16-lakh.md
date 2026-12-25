@@ -1,5 +1,6 @@
 ---
 date: 2026-09-08 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: "post"
 title: "Radico Khaitan: The Teetotaller Who Bought a Distillery for Rs 16 Lakh"
 subtitle: "How a Marwari family went from supplying alcohol to India's largest liquor companies to competing with them through Contessa, 8PM and Magic Moments."

@@ -1,5 +1,6 @@
 ---
 date: 2024-04-07 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: "post"
 title: "The Bachchans Bought Ipca in the Year of Sholay. Their Accountant Stayed for Half a Century."
 subtitle: "How Premchand Godha and M.R. Chandurkar built a struggling Bombay pharmaceutical company into a Rs 46,000 crore business, long after its celebrity shareholders had left."

@@ -4,7 +4,7 @@ title: "A Frankie, a Fudge and a Military Mess: India Before McDonald's"
 subtitle: "The stories of Tibb's Frankie, Nirula's and Anjappar, three Indian restaurant businesses built long before the arrival of multinational fast-food chains."
 description: "How Amarjit Tibb's Rs 2 mutton roll in Bombay, Nirula's Hot Chocolate Fudge in Delhi and Anjappar's Chettinad military mess in Madras created Indian fast food before McDonald's arrived."
 image: /assets/img/uploads/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds.jpg
-category: founders
+category: "brands"
 tags:
   - "Licence Raj"
   - "Bombay"

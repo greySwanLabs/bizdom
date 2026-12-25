@@ -4,7 +4,7 @@ title: "Four Inventors, a Matchbox and a Civil War Hospital: The Tangled History
 subtitle: "How table football emerged across Britain, France, Spain, and Germany before acquiring an Americanised name"
 description: "How table football emerged across Britain, France, Spain, and Germany through parallel inventions before acquiring an Americanised name."
 image: /assets/img/uploads/four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball.jpg
-category: markets
+category: "tech"
 tags:
   - "Pre-1947"
   - "Culture & History"

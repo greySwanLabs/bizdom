@@ -20,7 +20,6 @@ eras_covered:
   - "War & Freedom (1919-1947)"
 business_houses:
   - "Birla"
-  - "Ruia (Essar)"
 communities:
   - "Marwari"
 business_types:

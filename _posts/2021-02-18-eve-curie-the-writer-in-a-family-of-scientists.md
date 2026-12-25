@@ -6,7 +6,7 @@ subtitle: A concert pianist who became a bestselling biographer and a war corres
 description: A concert pianist who became a bestselling biographer and a war correspondent, and the only member of the Curie family without a Nobel Prize of her own.
 image: /assets/img/uploads/eve-curie-the-writer-in-a-family-of-scientists.jpg
 optimized_image: /assets/img/uploads/eve-curie-the-writer-in-a-family-of-scientists.jpg
-category: founders
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"
@@ -16,6 +16,7 @@ paginate: false
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"
+  - "Crown & Swadeshi (1858-1918)"
 business_types:
   - "Media & Publishing"
 regions:

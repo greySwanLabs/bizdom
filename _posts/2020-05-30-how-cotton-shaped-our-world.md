@@ -18,6 +18,7 @@ author: sidart
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
+  - "Company Raj (1757-1857)"
 business_types:
   - "Textiles & Apparel"
 regions:

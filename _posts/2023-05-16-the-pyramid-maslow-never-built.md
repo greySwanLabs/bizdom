@@ -6,7 +6,7 @@ subtitle: "Maslow never drew a pyramid — the famous five-tier diagram was inve
 description: "The surprising history of Maslow's hierarchy — Charles McDermid's 1960 pyramid, Keith Davis's staircase, the Wahba-Bridwell critique and self-transcendence."
 image: /assets/img/uploads/the-pyramid-maslow-never-built.jpg
 optimized_image: /assets/img/uploads/the-pyramid-maslow-never-built.jpg
-category: markets
+category: "culture"
 tags:
   - "Licence Raj"
   - "Culture & History"

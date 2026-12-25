@@ -6,7 +6,7 @@ subtitle: "The word propaganda has its origins in gardening and religious missio
 description: "The word propaganda has its origins in gardening and religious missionary work."
 image: /assets/img/uploads/the-origin-of-propaganda.jpg
 optimized_image: /assets/img/uploads/the-origin-of-propaganda.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

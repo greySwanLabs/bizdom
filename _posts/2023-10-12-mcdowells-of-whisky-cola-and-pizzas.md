@@ -25,7 +25,6 @@ business_types:
   - "Tobacco & Liquor"
 regions:
   - "Tamil Nadu"
-  - "Karnataka"
 ---
 ---
 In 1826, a Scotsman named Angus McDowell established a trading business in Madras, supplying imported wines, spirits, tea and other provisions to the British community. In 1850, James George Coleman, an Anglo-Indian who had served as a ship's captain, joined the firm and subsequently became its proprietor. Under Coleman, the business diversified into manufacturing cigars at George Town, Madras.

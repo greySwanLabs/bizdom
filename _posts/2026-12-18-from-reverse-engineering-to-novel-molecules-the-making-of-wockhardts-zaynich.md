@@ -4,7 +4,7 @@ title: "From Reverse-Engineering to Novel Molecules: The Making of Wockhardt's Z
 subtitle: "How a small Bombay pharmaceutical business, aided by the Patents Act of 1970, came to spend nearly three decades discovering antibiotics in Aurangabad."
 description: "From Fakhruddin Khorakiwala's Worli Chemical Works to Zaynich, the first novel antibiotic discovered and developed entirely by an Indian company to win USFDA approval."
 image: /assets/img/uploads/from-reverse-engineering-to-novel-molecules-the-making-of-wockhardts-zaynich.jpg
-category: markets
+category: "tech"
 tags:
   - "Licence Raj"
   - "Pharma & Healthcare"

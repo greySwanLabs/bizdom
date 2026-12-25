@@ -1,5 +1,6 @@
 ---
 date: 2025-12-29 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Vinod Saraf's Bet on the Chemical Behind Ibuprofen"
 subtitle: "How a Marwari trader's son built Vinati Organics on isobutyl benzene, the chemical that made Indian ibuprofen possible."

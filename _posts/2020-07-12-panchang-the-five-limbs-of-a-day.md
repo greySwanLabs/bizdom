@@ -6,7 +6,7 @@ subtitle: "How the traditional Hindu almanac got its name, and how it tells time
 description: "How the traditional Hindu almanac got its name, and how it tells time differently from the Gregorian calendar."
 image: /assets/img/uploads/panchang-the-five-limbs-of-a-day.jpg
 optimized_image: /assets/img/uploads/panchang-the-five-limbs-of-a-day.jpg
-category: tech
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

@@ -6,7 +6,7 @@ subtitle: "How farmers, merchants and tax collectors gave us some of the earlies
 description: "How farmers, merchants and tax collectors gave us some of the earliest mathematical systems."
 image: /assets/img/uploads/necessity-was-the-mother-of-mathematics.jpg
 optimized_image: /assets/img/uploads/necessity-was-the-mother-of-mathematics.jpg
-category: tech
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

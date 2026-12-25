@@ -1,5 +1,6 @@
 ---
 date: 2024-08-16 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "The House of Allana: Since 1865"
 subtitle: "The history of Muslim entrepreneurship in independent India, and the Bombay trading family that built one of India's largest food export businesses"

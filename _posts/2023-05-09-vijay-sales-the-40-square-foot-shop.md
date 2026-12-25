@@ -6,7 +6,7 @@ subtitle: "How Nanu Gupta's 40 sq ft shop in Mahim — named after his younger b
 description: "The story of Vijay Sales: from Nanu Gupta's tiny Mahim shop in 1967, through the Bharat TV signboard years and the colour television boom, to a chain spanning Mumbai, Gujarat, Pune, Delhi and Hyderabad."
 image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
 optimized_image: /assets/img/uploads/vijay-sales-the-40-square-foot-shop.jpg
-category: brands
+category: "founders"
 tags:
   - "Licence Raj"
   - "Consumer & Retail"

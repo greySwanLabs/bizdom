@@ -10,8 +10,8 @@ category: "brands"
 tags:
   - "Current era"
   - "Consumer & Retail"
-  - "FMCG"
-  - "Delhi"
+  - "FMCG & Personal Care"
+  - "Delhi NCR"
 author: "sidart"
 paginate: False
 main_era: "Current (2010-)"
@@ -22,13 +22,12 @@ eras_covered:
   - "Current (2010-)"
 business_houses:
   - "Forest Essentials"
-  - "Tata"
   - "Estée Lauder"
 business_types:
-  - "FMCG"
+  - "FMCG & Personal Care"
 regions:
-  - "Delhi"
-  - "Uttarakhand"
+  - "Delhi NCR"
+  - "Himachal & Uttarakhand"
   - "Global: Americas"
 ---
 

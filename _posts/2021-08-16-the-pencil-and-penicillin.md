@@ -19,8 +19,6 @@ eras_covered:
 business_types:
   - "Pharma & Healthcare"
   - "Crafts & Small Industry"
-regions:
-  - "Tamil Nadu"
 ---
 ---
 

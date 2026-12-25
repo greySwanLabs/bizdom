@@ -1,7 +1,7 @@
 ---
 title: Come September
 author: sidart
-category: markets
+category: "culture"
 date: 2021-09-03 09:00:00
 layout: post
 subtitle: How a Bobby Darin–Sandra Dee Hollywood romance sent a villa, a tune, and a plot travelling from Italy to Kashmir Ki Kali, Anbe Vaa, and Emotional Atyachar.

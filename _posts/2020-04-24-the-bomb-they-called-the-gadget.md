@@ -18,7 +18,6 @@ eras_covered:
   - "War & Freedom (1919-1947)"
 business_types:
   - "Engineering & Machinery"
-  - "Defence & Public Institutions"
 regions:
   - "Global: Americas"
 ---

@@ -1,12 +1,13 @@
 ---
 date: 2018-05-13 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Lambretta: From Milan to Lucknow"
 subtitle: "The story of India's early scooters, Vijai Super, Allwyn Pushpak and an Italian factory that found a second home in Uttar Pradesh."
 description: "The story of India's early scooters, Vijai Super, Allwyn Pushpak and an Italian factory that found a second home in Uttar Pradesh."
 image: "/assets/img/uploads/lambretta-from-milan-to-lucknow.jpg"
 optimized_image: "/assets/img/uploads/lambretta-from-milan-to-lucknow.jpg"
-category: clusters
+category: "brands"
 tags:
   - "Licence Raj"
   - "Auto & Mobility"

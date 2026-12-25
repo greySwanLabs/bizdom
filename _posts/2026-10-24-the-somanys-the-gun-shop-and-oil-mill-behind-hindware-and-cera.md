@@ -10,6 +10,7 @@ category: "founders"
 tags:
   - "Licence Raj"
   - "Consumer & Retail"
+  - "Kolkata & Bengal"
 author: "sidart"
 paginate: False
 main_era: "Licence Raj (1947-1991)"

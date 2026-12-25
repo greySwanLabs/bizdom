@@ -1,5 +1,6 @@
 ---
 date: 2021-09-15 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Butto Kristo Paul & Co.: The Counter Before the Factory"
 subtitle: "How a Bengali spice merchant built one of colonial India's largest pharmaceutical businesses and helped Prafulla Chandra Ray establish a market for Indian-made medicines"

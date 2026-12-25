@@ -6,7 +6,7 @@ subtitle: "How the closure of the Coffee Board's restaurants in the 1950s led to
 description: "How the closure of the Coffee Board's restaurants in the 1950s led to a network of regional cooperatives, each serving rather different Indian customers."
 image: "/assets/img/uploads/indian-coffee-house-the-caf-run-by-its-waiters.jpg"
 optimized_image: "/assets/img/uploads/indian-coffee-house-the-caf-run-by-its-waiters.jpg"
-category: "markets"
+category: "founders"
 tags:
   - "Licence Raj"
   - "Food & Beverage"

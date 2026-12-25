@@ -18,7 +18,6 @@ eras_covered:
   - "Licence Raj (1947-1991)"
 business_houses:
   - "Ashok Leyland"
-  - "Hinduja"
 communities:
   - "Punjabi"
   - "Sindhi"

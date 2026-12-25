@@ -1,5 +1,6 @@
 ---
 date: 2026-03-21 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Cello: The Rathods of Sadri"
 subtitle: "The story of a Rajasthan-origin business family, the making of India's plastic houseware industry and a pen brand that returned to its original owners after a decade"

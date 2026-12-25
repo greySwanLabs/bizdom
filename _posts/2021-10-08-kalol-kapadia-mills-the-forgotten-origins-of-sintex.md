@@ -1,12 +1,13 @@
 ---
 date: 2021-10-08 10:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Kalol Kapadia Mills: The Forgotten Origins of Sintex"
 subtitle: "The Baroda textile mill registered in 1919 that went into judicial liquidation, became Bharat Vijay Mills, and ended up as the maker of India's rooftop water tanks."
 description: "The forgotten origins of Sintex: from the Kalol Kapadia Spinning and Weaving Mills of Baroda state (1919), through Bharat Vijay Mills, to the polyethylene water tanks on every Indian rooftop."
 image: /assets/img/uploads/kalol-kapadia-mills-the-forgotten-origins-of-sintex.jpg
 optimized_image: /assets/img/uploads/kalol-kapadia-mills-the-forgotten-origins-of-sintex.jpg
-category: clusters
+category: "founders"
 tags:
   - "Pre-1947"
   - "Textiles"
@@ -15,6 +16,7 @@ author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"
+  - "Current (2010-)"
 business_types:
   - "Textiles & Apparel"
 regions:

@@ -1,7 +1,7 @@
 ---
 title: Aspirin’s journey
 author: sidart
-category: brands
+category: "tech"
 tags:
   - "Pre-1947"
   - "Pharma & Healthcare"

@@ -3,7 +3,7 @@ title: The Ramanand Sagar's EPIC
 layout: post
 image: "/assets/img/uploads/the-ramanand-sagars-epic-adea50af.png"
 optimized_image: "/assets/img/uploads/the-ramanand-sagars-epic-adea50af.png"
-category: brands
+category: "culture"
 tags:
   - "Licence Raj"
   - "Publishing & Media"

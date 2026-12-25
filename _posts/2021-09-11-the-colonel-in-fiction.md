@@ -1,7 +1,7 @@
 ---
 title: The Colonel in fiction
 author: sidart
-category: brands
+category: "culture"
 date: 2021-09-11 09:00:00
 layout: post
 image: /assets/img/uploads/colonel-sanders-fiction.jpg

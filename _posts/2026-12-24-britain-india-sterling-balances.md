@@ -22,7 +22,6 @@ eras_covered:
 business_houses:
   - "Tata"
   - "Birla"
-  - "Bajaj"
 communities:
   - "Marwari"
   - "Parsi"

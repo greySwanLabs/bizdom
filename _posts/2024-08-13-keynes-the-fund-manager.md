@@ -16,6 +16,7 @@ paginate: false
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"
+  - "Crown & Swadeshi (1858-1918)"
 business_types:
   - "Capital Markets"
   - "Education"

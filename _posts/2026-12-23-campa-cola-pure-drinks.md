@@ -10,7 +10,7 @@ category: "brands"
 tags:
   - "Licence Raj"
   - "Food & Beverage"
-  - "Delhi"
+  - "Delhi NCR"
   - "Consumer & Retail"
 author: "sidart"
 paginate: False
@@ -24,7 +24,7 @@ business_houses:
 business_types:
   - "Food & Beverage"
 regions:
-  - "Delhi"
+  - "Delhi NCR"
   - "Maharashtra"
 ---
 

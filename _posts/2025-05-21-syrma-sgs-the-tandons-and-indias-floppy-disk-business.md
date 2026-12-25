@@ -1,5 +1,6 @@
 ---
 date: 2025-05-21 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "Syrma SGS: The Tandons and India's Floppy Disk Business"
 subtitle: "The story of an Indian family that supplied floppy disk drives to IBM, the electronics factories of Santacruz and Madras, and an unexpected connection with FreeCharge and CRED"

@@ -1,5 +1,6 @@
 ---
 date: 2021-11-14 09:00:00
+updated: "2026-12-26 00:00:00 +0530"
 layout: post
 title: "The Accidental Business of Breakfast Cereals"
 subtitle: "How a nineteenth-century American health movement created an industry around breakfast."

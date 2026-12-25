@@ -11,7 +11,7 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "Calcutta"
-  - "Commodities"
+  - "Capital Markets"
 author: "sidart"
 paginate: False
 main_era: "Crown & Swadeshi (1858-1918)"
@@ -24,7 +24,7 @@ eras_covered:
 communities:
   - "Marwari"
 business_types:
-  - "Commodities"
+  - "Capital Markets"
   - "Policy & Regulation"
 regions:
   - "Kolkata & Bengal"
