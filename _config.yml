@@ -116,3 +116,8 @@ exclude: [
 # Theme
 version: v3.2.0
 future: true
+
+# Hidden until a subscription endpoint and approved wording are supplied.
+newsletter:
+  heading: "One story from Indian business history, in your inbox."
+  action: ""

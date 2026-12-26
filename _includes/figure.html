@@ -1,0 +1,4 @@
+<figure class="bd-figure">
+  <img src="{{ include.src }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async"{% if include.width %} width="{{ include.width }}" height="{{ include.height }}"{% endif %}>
+  <figcaption>{{ include.caption | escape }}{% if include.credit %} <span>{{ include.credit | escape }}</span>{% endif %}</figcaption>
+</figure>

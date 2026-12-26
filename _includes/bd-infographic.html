@@ -1,0 +1,10 @@
+{%- assign g = include.g -%}
+<figure class="bd-figure bd-infographic">
+  <a href="{{ g.image | prepend: site.baseurl }}" aria-label="Open the full-size infographic">
+    <picture>
+      {% if g.tall %}<source media="(max-width: 640px)" srcset="{{ g.tall | prepend: site.baseurl }}" width="1080" height="1350">{% endif %}
+      <img src="{{ g.image | prepend: site.baseurl }}" alt="{{ g.alt | escape }}" width="{{ g.width | default: 1600 }}" height="{{ g.height | default: 900 }}" loading="lazy" decoding="async">
+    </picture>
+  </a>
+  {% if g.caption %}<figcaption>{{ g.caption | escape }}</figcaption>{% endif %}
+</figure>

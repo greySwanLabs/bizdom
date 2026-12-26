@@ -28,6 +28,39 @@ business_types:
   - "Automobiles"
 regions:
   - "Maharashtra"
+cover_alt: "A Bajaj scooter and a black and gold EMI Network card in front of a 1980s factory canteen"
+key_facts:
+  - label: Began
+    value: March 1987, as Bajaj Auto Finance
+  - label: Family split
+    value: Approved May 2007; Sanjiv Bajaj ran Finserv
+  - label: First card
+    value: May 2011, in gold and black
+  - label: Customers
+    value: 12.88 crore, September 2026
+infographics:
+  - before: what-the-letters-meant
+    image: /assets/img/uploads/bajaj-finance-emi-card-tv-loan.jpg
+    tall: /assets/img/uploads/bajaj-finance-emi-card-tv-loan-tall.jpg
+    alt: "Bar chart of what the lender was still owed on a Rs 24,000 television: Rs 12,000 at purchase, Rs 9,000 after one month, Rs 6,000 after two, Rs 3,000 after three and nothing after four. The customer paid Rs 12,000 at the counter."
+    caption: "Worked example in this story. Processing fee not included."
+  - before: the-regulator-reads-the-card
+    image: /assets/img/uploads/bajaj-finance-emi-card-timeline.jpg
+    tall: /assets/img/uploads/bajaj-finance-emi-card-timeline-tall.jpg
+    alt: "Timeline of Bajaj Finance: scooter loans in 1986, incorporation in 1987, family split in 2007, name change in 2010, first card in 2011, Sensex entry in 2018, RBI action in 2023 and 12.88 crore customers in 2026."
+    caption: "Selected dates from this story, 1986 to 2026."
+quiz:
+  question: What did the "I" in Bajaj's EMI card stand for?
+  options: [Instalment, Identification, Interest]
+  answer: Identification
+  explanation: The card's EMI meant "Existing Member Identification".
+questions:
+  - Why did the Bajaj family split the business?
+  - How did interest-free instalments pay for themselves?
+read_next:
+  - /the-vespa-story-bajaj-lml-and-the-italian-connection/
+  - /vijay-sales-the-40-square-foot-shop/
+  - /the-steel-company-gandhi-helped-save/
 ---
 
 In 1986 Citibank and Bajaj set up a counter in a TELCO (now Tata Motors) factory canteen in Pune and offered workers scooters on credit. Two thousand were financed in three days.
@@ -59,6 +92,8 @@ Consider a television selling for Rs 24,000. With four instalments paid in advan
 ## What the letters meant
 
 Bajaj’s investor presentations used to carry a small clarification for shareholders. EMI, in the name of the card, stood for “Existing Member Identification”. A customer who expanded it as equated monthly instalment had an excellent excuse. That was precisely what he had been paying.
+
+{% include pull.html text="On the card, EMI stood for “Existing Member Identification”." %}
 
 One of the company’s old presentations put the two designs of the card side by side. The first, issued between May 2011 and June 2013, came in gold and black. From July 2013 the design carried the words “EMI Network”. The lender could also see which dealers had introduced customers who paid their instalments promptly and which had sent in a disproportionate number of troublesome accounts. The network was important. A man who had finished paying for a television at one shop might want to buy an air conditioner from a different shop across town.
 

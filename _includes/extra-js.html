@@ -3,3 +3,4 @@
 
 <!-- TheBizdom UI behaviours: drawer a11y, progress bar, search empty state -->
 <script src="{{ '/assets/js/bizdom-ui.js' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>
+{% if page.layout == 'post' %}<script src="{{ '/assets/js/bd-story.js' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}" defer></script>{% endif %}

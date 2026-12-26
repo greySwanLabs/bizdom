@@ -7,116 +7,98 @@
         {% include header.html %}
         <div class="bd-read-progress" aria-hidden="true"></div>
 
+        {%- assign parts = content | split: '<h2 id="further-reading' -%}
+        {%- assign story = parts[0] | strip -%}
+        {%- assign start = story | slice: 0, 6 -%}
+        {%- if start == '<hr />' -%}{%- assign story = story | remove_first: '<hr />' -%}{%- endif -%}
+        {%- assign words = story | strip_html | number_of_words -%}
+        {%- for g in page.infographics -%}
+          {%- capture fig %}{% include bd-infographic.html g=g %}{% endcapture -%}
+          {%- assign h2 = '<h2 id="' | append: g.before | append: '"' -%}
+          {%- assign h3 = '<h3 id="' | append: g.before | append: '"' -%}
+          {%- if story contains h2 -%}
+            {%- assign with_fig = fig | append: h2 -%}{%- assign story = story | replace_first: h2, with_fig -%}
+          {%- elsif story contains h3 -%}
+            {%- assign with_fig = fig | append: h3 -%}{%- assign story = story | replace_first: h3, with_fig -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {%- assign mark = '<h2' -%}
+        {%- unless story contains mark -%}{%- assign mark = '<h3' -%}{%- endunless -%}
+        {%- assign sections = story | split: mark -%}
+        {%- assign heads = sections.size | minus: 1 -%}
+        {%- assign size = 'standard' -%}
+        {%- if words < 400 -%}{%- assign size = 'short' -%}
+        {%- elsif words >= 900 and heads >= 3 -%}{%- assign size = 'long' -%}{%- endif -%}
+        {%- assign cat = page.category | default: page.categories.first -%}
+        {%- assign pillar = site.data.pillars | where: "slug", cat | first -%}
+
         <main class="post one-column">
-            <article role="article" class="post-content" data-pagefind-body>
-                <span hidden data-pagefind-meta="date:{{ page.date | date: '%d %B %Y' }}"></span>
-                <span hidden data-pagefind-filter="category:{{ page.category }}" data-pagefind-meta="category:{{ page.category }}"></span>
-                {% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
-                {% for t in page.tags %}{% if bd_era_vals contains t %}
-                <span hidden data-pagefind-filter="era:{{ t }}"></span>
-                {% endif %}{% endfor %}
-                <p class="post-info" data-pagefind-ignore>
-                    {% if page.date %}
-                        <svg class="icon-calendar" id="date"><use xlink:href="#icon-calendar"></use></svg>
-                        <time class="date" datetime="{{ page.date | date_to_xmlschema }}">
-                            {% include date.html date=page.date %}
-                        </time>
-                        {% if page.updated %}
-                            <span class="bd-updated">Updated <time datetime="{{ page.updated | date_to_xmlschema }}">{% include date.html date=page.updated %}</time></span>
-                        {% endif %}
-                    {% endif %}
-                    <svg id="clock" class="icon-clock"><use xlink:href="#icon-clock"></use></svg>
-                    <span>{{ minutesText }}</span>
-                </p>
-                <h1 class="post-title" data-pagefind-weight="10">{{ page.title }}</h1>
-                <p class="post-subtitle">{{ page.subtitle }}</p>
+        <article role="article" class="bd-story bd-story--{{ size }}" data-pagefind-body>
+          <span hidden data-pagefind-meta="date:{{ page.date | date: '%d %B %Y' }}"></span>
+          <span hidden data-pagefind-filter="category:{{ page.category }}" data-pagefind-meta="category:{{ page.category }}"></span>
+          {% assign bd_era_vals = "Pre-1947|Licence Raj|LPG era|Current era" | split: "|" %}
+          {% for t in page.tags %}{% if bd_era_vals contains t %}<span hidden data-pagefind-filter="era:{{ t }}"></span>{% endif %}{% endfor %}
+          {% for value in page.business_houses %}<span hidden data-pagefind-filter="house:{{ value }}"></span>{% endfor %}
+          {% for value in page.communities %}<span hidden data-pagefind-filter="community:{{ value }}"></span>{% endfor %}
+          {% for value in page.business_types %}<span hidden data-pagefind-filter="business_type:{{ value }}"></span>{% endfor %}
+          {% for value in page.regions %}<span hidden data-pagefind-filter="region:{{ value }}"></span>{% endfor %}
 
-                {% if page.category %}
-                    {% assign bd_era = nil %}
-                    {% assign bd_sector = nil %}
-                    {% assign bd_geo = nil %}
-                    {% for t in page.tags %}
-                        {% if bd_era_vals contains t %}
-                            {% assign bd_era = t %}
-                        {% elsif bd_sector == nil %}
-                            {% assign bd_sector = t %}
-                        {% elsif bd_geo == nil %}
-                            {% assign bd_geo = t %}
-                        {% endif %}
-                    {% endfor %}
-                    {% assign bd_cat_short = page.category %}
-                    {% for p in site.data.pillars %}{% if p.slug == page.category %}{% assign bd_cat_short = p.short %}{% endif %}{% endfor %}
-                    <nav class="bd-taxonomy" aria-label="Story taxonomy" data-pagefind-ignore>
-                        <a class="bd-tax" href="{{ site.baseurl }}/category/{{ page.category }}/">{{ bd_cat_short }}</a>
-                        {% if bd_era %}<a class="bd-tax" href="{{ site.baseurl }}/era/{{ bd_era | slugify }}/">{{ bd_era }}</a>{% endif %}
-                        {% if bd_sector %}<a class="bd-tax" href="{{ site.baseurl }}/tags/#{{ bd_sector | slugify }}">{{ bd_sector }}</a>{% endif %}
-                        {% if bd_geo %}<a class="bd-tax" href="{{ site.baseurl }}/tags/#{{ bd_geo | slugify }}">{{ bd_geo }}</a>{% endif %}
-                    </nav>
-                {% endif %}
+          <header class="bd-head bd-col">
+            <a class="bd-kicker" href="{{ site.baseurl }}/category/{{ cat }}/" data-pagefind-ignore>{{ pillar.short | default: cat | escape }}</a>
+            <h1 class="bd-title" data-pagefind-weight="10">{{ page.title | escape }}</h1>
+            {%- if page.subtitle %}<p class="bd-dek">{{ page.subtitle | escape }}</p>{% endif %}
+            <div class="bd-byline" data-pagefind-ignore>
+              <p>Siddharth Misra<br>
+                <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>, {{ words | divided_by: 200 | at_least: 1 }} min read
+                {%- if page.updated %}<br>Updated <time datetime="{{ page.updated | date: "%Y-%m-%d" }}">{{ page.updated | date: "%-d %B %Y" }}</time>{% endif %}
+              </p>
+              {% include bd-share.html %}
+            </div>
+          </header>
 
-                {% if page.image and paginator.activated == nil %}
-                    {% include responsive-image.html image=page.image alt=page.title class="post-cover" loading="eager" fetchpriority="high" sizes="(min-width: 900px) 800px, 100vw" pagefind=true %}
-                {% endif %}
+          <div class="bd-cover">
+            {% include responsive-image.html image=page.image alt=page.cover_alt loading="eager" fetchpriority="high" sizes="(min-width: 840px) 800px, 100vw" pagefind=true %}
+          </div>
 
-                {% include toc.html %}
+          <div class="bd-body bd-col">
+            {{ sections[0] }}
+            {% include bd-key-facts.html %}
+            {% if size == 'long' %}{% include bd-contents.html sections=sections %}{% endif %}
+            {% for s in sections offset: 1 %}{{ mark }}{{ s }}{% endfor %}
+          </div>
 
-                {{ content }}
+          <div class="bd-col" data-pagefind-ignore>
+            {% include bd-sources.html %}
+            <div class="bd-share-end">{% include bd-share.html %}</div>
+            {% include bd-quiz.html %}
+            {% include bd-ask.html %}
+            {% include bd-newsletter.html %}
+          </div>
 
-                {% include sources.html %}
-                {% include story-atlas.html %}
-                {% include read-next.html %}
-            </article>
+          {% include bd-read-next.html %}
 
+          <div class="bd-col" data-pagefind-ignore>
+            {% include bd-more-on.html %}
+            <p class="bd-author"><span>Written by <a href="{{ site.baseurl }}/authors/sid-misra/">Siddharth Misra</a></span>
+              <a href="{{ site.baseurl }}/contact/">Report a correction</a></p>
+          </div>
+        </article>
         </main>
 
-        <!-- Show modal if the post is the last one -->
         {% if paginator.is_last and site.show_modal_on_finish_post %}
             {% include modal.html title="You made it!" subtitle="Why don't you try another?" %}
         {% endif %}
-
-        <!-- Show modal before user leaves the page -->
         {% if site.show_modal_on_exit %}
             {% include modal.html title="Don't go yet!" subtitle="You may also like..." closed=true showOnExit=true %}
         {% endif %}
-
-        {% include subscription.html %}
-        {% include share.html %}
-        {% include author.html %}
         {% include comments.html %}
         {% include footer.html %}
 
-        {% assign author = site.authors | where: "name", post.author | first %}
-
-        {% assign author_urls = '' %}
-        {% if author.github_username %}
-            {% assign author_urls = author_urls | append: '"https://github.com/' | append: author.github_username | append: '",' %}
-        {% endif %}
-        {% if author.facebook_username %}
-            {% assign author_urls = author_urls | append: '"https://www.facebook.com/' | append: author.facebook_username | append: '",' %}
-        {% endif %}
-        {% if author.twitter_username %}
-            {% assign author_urls = author_urls | append: '"https://twitter.com/' | append: author.twitter_username | append: '",' %}
-        {% endif %}
-        {% if author.medium_username %}
-            {% assign author_urls = author_urls | append: '"https://medium.com/@' | append: author.medium_username | append: '",' %}
-        {% endif %}
-        {% if author.instagram_username %}
-            {% assign author_urls = author_urls | append: '"https://www.instagram.com/' | append: author.instagram_username | append: '",' %}
-        {% endif %}
-        {% if author.linkedin_username %}
-            {% assign author_urls = author_urls | append: '"https://www.linkedin.com/in/' | append: author.linkedin_username | append: '",' %}
-        {% endif %}
         {% if page.math %}
         <script>
-            MathJax = {
-                tex: {
-                inlineMath: [['$', '$'], ['\\(', '\\)']]
-                }
-            };
+            MathJax = { tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] } };
         </script>
-        <script type="text/javascript" id="MathJax-script" async
-            src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
-        </script>
+        <script type="text/javascript" id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
         {% endif %}
     </body>
 </html>

@@ -1,0 +1,7 @@
+{%- assign share_url = page.url | absolute_url -%}
+{%- assign share_text = page.title | append: ' ' | append: share_url -%}
+<div class="bd-share">
+  <a href="https://wa.me/?text={{ share_text | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener" aria-label="Share on WhatsApp">WhatsApp</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url | url_encode }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn">LinkedIn</a>
+  <button type="button" data-bd-copy="{{ share_url }}">Copy link</button>
+</div>

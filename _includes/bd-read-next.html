@@ -1,0 +1,17 @@
+{%- assign related = site.data.related[page.slug] -%}
+<section class="bd-next" aria-labelledby="bd-next-title" data-pagefind-ignore>
+  <h2 id="bd-next-title">Read next</h2>
+  <div class="bd-next-grid">
+    {%- for r in related limit: 3 %}
+    {%- assign card = site.posts | where: "slug", r.slug | first %}
+    {%- if card %}
+    {%- assign card_image = card.cover_plain | default: card.optimized_image | default: card.image %}
+    <a href="{{ card.url | prepend: site.baseurl }}">
+      {% include responsive-image.html image=card_image alt="" sizes="(min-width: 640px) 300px, 128px" %}
+      <small>{{ r.why | escape }}</small>
+      <b>{{ card.title | escape }}</b>
+    </a>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+</section>
