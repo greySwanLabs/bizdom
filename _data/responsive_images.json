@@ -9377,5 +9377,26 @@
         "bytes": 135430
       }
     ]
+  },
+  "/assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee.jpg": {
+    "width": 1200,
+    "height": 675,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-panic-of-1873-and-indias-silver-rupee-8eee6932b6-480.webp",
+        "width": 480,
+        "bytes": 42022
+      },
+      {
+        "src": "/assets/img/responsive/the-panic-of-1873-and-indias-silver-rupee-8eee6932b6-960.webp",
+        "width": 960,
+        "bytes": 139468
+      },
+      {
+        "src": "/assets/img/responsive/the-panic-of-1873-and-indias-silver-rupee-8eee6932b6-1600.webp",
+        "width": 1200,
+        "bytes": 139736
+      }
+    ]
   }
 }
