@@ -1,5 +1,5 @@
 ---
-date: 2026-12-23 19:00:00 +0530
+date: 2019-03-12 19:00:00 +0530
 layout: "post"
 title: "How Coca-Cola’s Delhi Bottler Gave India Campa Cola"
 subtitle: "In 1977 a Delhi bottler needed a drink for its delivery trucks. In 2023 Reliance needed a familiar name for a Rs 10 bottle."
