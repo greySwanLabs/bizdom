@@ -8,6 +8,6 @@ for command in (
     [sys.executable, "scripts/build_related.py"],
     [sys.executable, "scripts/build_responsive_images.py"],
     [sys.executable, "scripts/validate_story_data.py"],
-    ["bundle", "exec", "jekyll", "build"],
+    ["npx", "gulp", "build"],
 ):
     subprocess.run(command, cwd=ROOT, check=True)
