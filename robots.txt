@@ -1,11 +1,14 @@
-# robots.txt — TheBizdom (https://www.thebizdom.in)
-# The archive is open to everyone, including AI assistants and answer engines.
+# robots.txt for TheBizdom (https://www.thebizdom.in)
+# The archive is open to search engines, AI assistants and answer engines.
 
 User-agent: *
 Allow: /
 
-# AI assistants / answer engines are welcome to read the archive
+# AI assistants, search crawlers and answer engines
 User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
 Allow: /
 
 User-agent: ChatGPT-User
@@ -20,21 +23,22 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
 
-User-agent: CCBot
+User-agent: Bingbot
 Allow: /
 
-User-agent: Omgilibot
+User-agent: CCBot
 Allow: /
 
 User-agent: Amazonbot
 Allow: /
 
 Sitemap: https://www.thebizdom.in/sitemap.xml
-
-# Archive open to AI assistants and answer engines

@@ -50,33 +50,38 @@
         {% assign url = page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url %}
     {% endif %}
 
-    <title>{{ title }}</title>
-    <meta name="description" content="{{ description }}">
+    <title>{{ title | escape_once }}</title>
+    <meta name="description" content="{{ description | escape_once }}">
+    {% if page.layout == '404' or page.layout == 'message-sent' or page.url contains '404.html' %}
+    <meta name="robots" content="noindex,follow">
+    {% else %}
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+    {% endif %}
     {% if page.tags %}
-        <meta name="keywords" content="{{ page.tags | join: ', ' }}">
+        <meta name="keywords" content="{{ page.tags | join: ', ' | escape_once }}">
     {% endif %}
 
     <!-- Social: Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="{{ title }}">
-    <meta name="twitter:description" content="{{ description }}">
+    <meta name="twitter:title" content="{{ title | escape_once }}">
+    <meta name="twitter:description" content="{{ description | escape_once }}">
     <meta name="twitter:image" content="{{ image }}">
     <meta name="twitter:image:src" content="{{ image }}">
-    <meta name="twitter:image:alt" content="{{ image_alt }}">
+    <meta name="twitter:image:alt" content="{{ image_alt | escape_once }}">
     {% if site.twitter_username %}
         <meta name="twitter:site" content="@{{ site.twitter_username }}">
     {% endif %}
 
     <!-- Social: WhatsApp / Facebook / Open Graph -->
     <meta property="og:url" content="{{ url }}">
-    <meta property="og:title" content="{{ title }}">
+    <meta property="og:title" content="{{ title | escape_once }}">
     <meta property="og:image" content="{{ image }}">
     <meta property="og:image:secure_url" content="{{ image }}">
     <meta property="og:image:type" content="{{ image_type }}">
     <meta property="og:image:width" content="{{ image_width }}">
     <meta property="og:image:height" content="{{ image_height }}">
-    <meta property="og:image:alt" content="{{ image_alt }}">
-    <meta property="og:description" content="{{ description }}">
+    <meta property="og:image:alt" content="{{ image_alt | escape_once }}">
+    <meta property="og:description" content="{{ description | escape_once }}">
     <meta property="og:site_name" content="TheBizdom">
     <meta property="og:locale" content="en_IN">
     <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
@@ -84,25 +89,32 @@
     <meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
     <meta property="article:modified_time" content="{{ page.updated | default: page.date | date_to_xmlschema }}">
     {% if page.tags %}{% for tag in page.tags %}
-    <meta property="article:tag" content="{{ tag }}">{% endfor %}{% endif %}
+    <meta property="article:tag" content="{{ tag | escape_once }}">{% endfor %}{% endif %}
+    {% assign bd_pillar = site.data.pillars | where: "slug", page.category | first %}
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": {{ page.title | jsonify }},
-      {% if page.subtitle %}"alternativeHeadline": {{ page.subtitle | jsonify }},{% endif %}
+      {% if page.subtitle %}"alternativeHeadline": {{ page.subtitle | strip_html | jsonify }},{% endif %}
       "datePublished": "{{ page.date | date_to_xmlschema }}",
       "dateModified": "{{ page.updated | default: page.date | date_to_xmlschema }}",
+      "url": {{ url | jsonify }},
+      "inLanguage": "en-IN",
+      "isAccessibleForFree": true,
+      {% if bd_pillar %}"articleSection": {{ bd_pillar.short | jsonify }},{% endif %}
+      "wordCount": {{ page.content | strip_html | number_of_words }},
       {% assign author_obj = site.authors | where: "name", page.author | first %}
-      "author": { "@type": "Person", "name": {% if author_obj and author_obj.display_name %}{{ author_obj.display_name | jsonify }}{% elsif page.author %}{{ page.author | jsonify }}{% else %}"Sid Misra"{% endif %} },
+      "author": { "@type": "Person", "name": {% if author_obj and author_obj.display_name %}{{ author_obj.display_name | jsonify }}{% elsif page.author %}{{ page.author | jsonify }}{% else %}"Sid Misra"{% endif %}{% if author_obj and author_obj.url %}, "url": {{ author_obj.url | prepend: site.baseurl | prepend: site.url | jsonify }}{% else %}, "url": "{{ site.url }}/about/"{% endif %} },
       "publisher": {
         "@type": "Organization",
         "name": {{ site.name | jsonify }},
         "url": "{{ site.url }}/",
-        "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/img/icons/mediumtile.png" }
+        "logo": { "@type": "ImageObject", "url": "{{ site.url }}/assets/img/icons/mediumtile.png", "width": 150, "height": 150 }
       },
       "image": {{ image | jsonify }},
       "description": {{ description | jsonify }},
+      {% if page.tags and page.tags.size > 0 %}"keywords": {{ page.tags | join: ", " | jsonify }},{% endif %}
       "mainEntityOfPage": { "@type": "WebPage", "@id": {{ url | jsonify }} }
     }
     </script>
@@ -112,7 +124,7 @@
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ site.url }}/" },
-        { "@type": "ListItem", "position": 2, "name": {{ page.category | capitalize | jsonify }}, "item": "{{ site.url }}/category/{{ page.category }}/" },
+        { "@type": "ListItem", "position": 2, "name": {% if bd_pillar %}{{ bd_pillar.short | jsonify }}{% else %}{{ page.category | capitalize | jsonify }}{% endif %}, "item": "{{ site.url }}/category/{{ page.category }}/" },
         { "@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ url | jsonify }} }
       ]
     }

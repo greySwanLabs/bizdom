@@ -51,18 +51,17 @@ layout: page
 
 <script type="application/ld+json">
 {
-    "@context": "http://schema.org",
+    "@context": "https://schema.org",
     "@type": "Person",
-    "name": "{{ page.display_name }}",
+    "name": {{ page.display_name | jsonify }},
     {% if page.photo %}
-    "image": "{{ page.photo }}",
+    "image": {{ page.photo | prepend: site.baseurl | prepend: site.url | jsonify }},
     {% else %}
-    "image": {{ "/assets/img/user.jpg" | prepend: site.baseurl | prepend: site.url }},
+    "image": {{ "/assets/img/user.jpg" | prepend: site.baseurl | prepend: site.url | jsonify }},
     {% endif %}
-    "jobTitle": "{{ page.position }}",
-    "url": "{{ page.url | prepend: site.baseurl | prepend: site.url }}",
-    "sameAs": [
-      {{ author_urls | split: "," | join: "," }}
-    ]
+    {% if page.position %}"jobTitle": {{ page.position | jsonify }},{% endif %}
+    {% if page.bio %}"description": {{ page.bio | strip_html | jsonify }},{% endif %}
+    "url": {{ page.url | prepend: site.baseurl | prepend: site.url | jsonify }}{% if author_urls != '' %},
+    "sameAs": [{{ author_urls | split: "," | join: "," }}]{% endif %}
 }
 </script>

@@ -7,7 +7,7 @@
         {% include header.html %}
         <div class="bd-read-progress" aria-hidden="true"></div>
 
-        <section class="post one-column">
+        <main class="post one-column">
             <article role="article" class="post-content" data-pagefind-body>
                 <span hidden data-pagefind-meta="date:{{ page.date | date: '%d %B %Y' }}"></span>
                 <span hidden data-pagefind-filter="category:{{ page.category }}" data-pagefind-meta="category:{{ page.category }}"></span>
@@ -67,7 +67,7 @@
                 {% include read-next.html %}
             </article>
 
-        </section>
+        </main>
 
         <!-- Show modal if the post is the last one -->
         {% if paginator.is_last and site.show_modal_on_finish_post %}

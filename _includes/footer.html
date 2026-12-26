@@ -24,17 +24,23 @@
 
 <script type="application/ld+json">
 {
-  "@context": "http://schema.org",
+  "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "{{ site.name }}",
-  "description": "{{ site.description }}",
-  "url": "{{ site.url }}{{site.baseurl}}/",
+  "name": {{ site.name | jsonify }},
+  "description": {{ site.description | strip_html | jsonify }},
+  "url": "{{ site.url }}{{ site.baseurl }}/",
   "logo": {
       "@type": "ImageObject",
-      "url": "{{ site.url }}{{site.baseurl}}/assets/img/icons/mediumtile.png",
-      "width": "600",
-      "height": "315"
-  }
+      "url": "{{ site.url }}{{ site.baseurl }}/assets/img/icons/mediumtile.png",
+      "width": 150,
+      "height": 150
+  },
+  "sameAs": [
+    "https://github.com/sidart/bizdom",
+    "https://thecuriosity.substack.com/",
+    "https://thegreyswan.substack.com/",
+    "https://fw.greyswanlabs.com/"
+  ]
 }
 </script>
 

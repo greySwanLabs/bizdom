@@ -4,25 +4,25 @@ layout: null
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>{{ site.url }}/</loc>
+    <loc>{{ site.url }}{{ site.baseurl }}/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
-{% for post in site.posts %}
+{% for post in site.posts %}{% unless post.is_generated %}
   <url>
-    <loc>{{ site.url }}{{ post.url }}</loc>
+    <loc>{{ site.url }}{{ site.baseurl }}{{ post.url }}</loc>
     <lastmod>{{ post.updated | default: post.date | date_to_xmlschema }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-{% endfor %}
+{% endunless %}{% endfor %}
 {% for page in site.pages %}
-  {% if page.url == '/about/' or page.url == '/newsletter/' or page.url == '/tags/' or page.url == '/staff/' or page.url == '/collections/' or page.layout == 'category' %}
+  {% if page.layout == 'category' or page.layout == 'era' or page.url == '/about/' or page.url == '/newsletter/' or page.url == '/tags/' or page.url == '/staff/' or page.url == '/collections/' or page.url == '/contact/' %}
   <url>
-    <loc>{{ site.url }}{{ page.url }}</loc>
+    <loc>{{ site.url }}{{ site.baseurl }}{{ page.url | replace:'index.html','' }}</loc>
     {% if page.date %}<lastmod>{{ page.date | date_to_xmlschema }}</lastmod>{% endif %}
     <changefreq>weekly</changefreq>
-    <priority>{% if page.url == '/collections/' %}0.9{% else %}0.6{% endif %}</priority>
+    <priority>{% if page.layout == 'era' or page.layout == 'category' %}0.8{% elsif page.url == '/collections/' %}0.9{% else %}0.6{% endif %}</priority>
   </url>
   {% endif %}
 {% endfor %}

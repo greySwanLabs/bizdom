@@ -2,27 +2,43 @@
 layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>{{ site.title | xml_escape }}</title>
     <description>{{ site.description | xml_escape }}</description>
     <link>{{ site.url }}{{ site.baseurl }}/</link>
     <atom:link href="{{ "/feed.xml" | prepend: site.baseurl | prepend: site.url }}" rel="self" type="application/rss+xml"/>
+    <language>{{ site.language }}</language>
     <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
     <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
     <generator>Jekyll v{{ jekyll.version }}</generator>
-    {% for post in site.posts limit:30 %}
+    {% for post in site.posts limit:30 %}{% unless post.is_generated %}
+      {% assign feed_author = site.authors | where: "name", post.author | first %}
+      {% assign feed_img = post.optimized_image | default: post.image %}
+      {% assign feed_ext = feed_img | split: '.' | last | downcase %}
+      {% if feed_ext == 'png' %}
+        {% assign feed_mime = 'image/png' %}
+      {% elsif feed_ext == 'webp' %}
+        {% assign feed_mime = 'image/webp' %}
+      {% else %}
+        {% assign feed_mime = 'image/jpeg' %}
+      {% endif %}
+      {% assign feed_body = post.content | replace: 'src="/', 'src="https://www.thebizdom.in/' | replace: "src='/", "src='https://www.thebizdom.in/" | replace: 'href="/', 'href="https://www.thebizdom.in/' | replace: "href='/", "href='https://www.thebizdom.in/" | replace: 'srcset="/', 'srcset="https://www.thebizdom.in/' %}
+      {% assign feed_summary = post.description | default: post.subtitle | default: post.content | strip_html | strip_newlines | truncatewords:80 %}
       <item>
         <title>{{ post.title | xml_escape }}</title>
-        <description>{{ post.content | xml_escape | strip_html | truncatewords:100 }}</description>
+        <description>{{ feed_summary | xml_escape }}</description>
+        <content:encoded><![CDATA[{{ feed_body | cdata_escape }}]]></content:encoded>
         <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+        <dc:creator><![CDATA[{% if feed_author and feed_author.display_name %}{{ feed_author.display_name }}{% else %}{{ post.author | default: "Sid Misra" }}{% endif %}]]></dc:creator>
         <link>{{ post.url | prepend: site.baseurl | prepend: site.url }}</link>
         <guid isPermaLink="true">{{ post.url | prepend: site.baseurl | prepend: site.url }}</guid>
+        {% if feed_img %}<media:content url="{{ feed_img | prepend: site.baseurl | prepend: site.url }}" medium="image" type="{{ feed_mime }}" />{% endif %}
         {% for tag in post.tags %}
         <category>{{ tag | xml_escape }}</category>
         {% endfor %}
         <category>{{ post.category | xml_escape }}</category>
       </item>
-    {% endfor %}
+    {% endunless %}{% endfor %}
   </channel>
 </rss>
