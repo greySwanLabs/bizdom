@@ -1,5 +1,5 @@
 ---
-date: 2026-12-23 16:30:00 +0530
+date: 2021-03-12 16:30:00 +0530
 layout: "post"
 title: "How Bengal’s Indigo King Lost the Officers’ Savings"
 subtitle: "In Company Calcutta an officer’s retirement money could finance a planter’s next crop. Both men had an account with the same merchant."
