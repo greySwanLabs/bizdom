@@ -1,0 +1,10 @@
+{%- if site.newsletter.action and site.newsletter.action != '' -%}
+<section class="bd-block bd-news" aria-labelledby="bd-news-title">
+  <h2 id="bd-news-title">{{ site.newsletter.heading | escape }}</h2>
+  <form action="{{ site.newsletter.action }}" method="post" target="_blank">
+    <label for="bd-email">Email address</label>
+    <div><input id="bd-email" type="email" name="email" autocomplete="email" required>
+    <button type="submit">Subscribe</button></div>
+  </form>
+</section>
+{%- endif -%}

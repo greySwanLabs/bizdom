@@ -1,0 +1,12 @@
+<section class="bd-block bd-askbox" aria-labelledby="bd-ask-title" hidden>
+  <h2 id="bd-ask-title">Ask about this story</h2>
+  <div>
+    {%- if page.questions %}
+    {%- for q in page.questions limit: 3 %}
+    <button type="button" data-bd-ask="{{ q | escape }}">{{ q | escape }}</button>
+    {%- endfor %}
+    {%- else %}
+    <button type="button" data-bd-ask="Tell me more about &quot;{{ page.title | escape }}&quot;">Ask the archive about this story</button>
+    {%- endif %}
+  </div>
+</section>

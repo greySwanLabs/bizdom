@@ -1,0 +1,10 @@
+{%- if page.key_facts and page.key_facts.size > 1 -%}
+<aside class="bd-facts" aria-labelledby="bd-facts-title">
+  <h2 id="bd-facts-title">Key facts</h2>
+  <dl>
+    {%- for f in page.key_facts limit: 5 %}
+    <div><dt>{{ f.label | escape }}</dt><dd>{{ f.value | escape }}</dd></div>
+    {%- endfor %}
+  </dl>
+</aside>
+{%- endif -%}

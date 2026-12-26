@@ -1,0 +1,19 @@
+{%- assign slug = page.url | remove: '/' -%}
+{%- if page.quiz -%}
+<section class="bd-block bd-quiz" aria-labelledby="bd-quiz-title" data-answer="{{ page.quiz.answer | escape }}" data-why="{{ page.quiz.explanation | escape }}">
+  <h2 id="bd-quiz-title">Test yourself</h2>
+  <p>{{ page.quiz.question | escape }}</p>
+  <div class="bd-options">
+    {%- for o in page.quiz.options %}
+    <button type="button" value="{{ o | escape }}">{{ o | escape }}</button>
+    {%- endfor %}
+  </div>
+  <p class="bd-note" role="status"></p>
+  {% if site.data.play_stories contains slug %}<a href="https://play.thebizdom.in/?story={{ slug }}">Three more questions from this story</a>{% endif %}
+</section>
+{%- elsif site.data.play_stories contains slug -%}
+<section class="bd-block bd-quiz">
+  <h2>Test yourself</h2>
+  <a href="https://play.thebizdom.in/?story={{ slug }}">Three questions from this story</a>
+</section>
+{%- endif -%}

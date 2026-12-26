@@ -9,6 +9,7 @@ from urllib.request import Request, urlopen
 import hashlib
 import json
 import re
+import sys
 
 from PIL import Image, ImageOps
 import yaml
@@ -126,3 +127,14 @@ print(f"Local source images: {len(local_images)}")
 print(f"Responsive mappings: {len(mapping)}")
 print(f"WebP variants: {sum(len(item['variants']) for item in mapping.values())}")
 print(f"Failures: {len(failures)}")
+
+missing_dimensions = []
+for path in sorted((ROOT / "_posts").glob("*.md")):
+    _, _, meta = load_post(path)
+    cover = meta.get("image")
+    if not cover or cover not in mapping or not mapping[cover].get("width") or not mapping[cover].get("height"):
+        missing_dimensions.append(f"{path.name}: {cover or 'no cover'}")
+if missing_dimensions:
+    print("Covers without intrinsic dimensions:", *missing_dimensions, sep="\n", file=sys.stderr)
+if failures or missing_dimensions:
+    raise SystemExit("Responsive image build failed; every cover must exist and have width and height.")

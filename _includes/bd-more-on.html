@@ -1,0 +1,14 @@
+{%- assign n = 0 -%}
+{%- capture links -%}
+  {%- for x in page.business_houses %}{% assign n = n | plus: 1 %}<a href="{{ site.baseurl }}/tags/#house-{{ x | slugify }}">{{ x | escape }}</a>{% endfor -%}
+  {%- for x in page.communities %}{% assign n = n | plus: 1 %}<a href="{{ site.baseurl }}/tags/#community-{{ x | slugify }}">{{ x | escape }}</a>{% endfor -%}
+  {%- for x in page.business_types %}{% assign n = n | plus: 1 %}<a href="{{ site.baseurl }}/tags/#type-{{ x | slugify }}">{{ x | escape }}</a>{% endfor -%}
+  {%- if page.main_era %}{% assign n = n | plus: 1 %}<a href="{{ site.baseurl }}/tags/#era-detail-{{ page.main_era | slugify }}">{{ page.main_era | escape }}</a>{% endif -%}
+  {%- for x in page.regions %}{% assign n = n | plus: 1 %}<a href="{{ site.baseurl }}/tags/#region-{{ x | slugify }}">{{ x | escape }}</a>{% endfor -%}
+{%- endcapture -%}
+{%- if n > 0 -%}
+<nav class="bd-block bd-more" aria-labelledby="bd-more-title">
+  <h2 id="bd-more-title">More on</h2>
+  <div>{{ links }}</div>
+</nav>
+{%- endif -%}

@@ -17,7 +17,7 @@
   var results = wrapper ? wrapper.querySelector(".search-results") : null;
   var searchClose = wrapper ? wrapper.querySelector(".bd-search-close") : null;
   var progressBar = document.querySelector(".bd-read-progress");
-  var article = document.querySelector(".post-content");
+  var article = document.querySelector(".bd-body");
 
   /* ------------------------------------------------------------------ */
   /* Drawer: observe the theme's toggle, add a11y + focus trap          */

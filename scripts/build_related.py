@@ -1,19 +1,12 @@
-"""Generate _data/related.json: scored Read Next picks for every post.
-
-Scoring (build brief 2, stage 1.4):
-  same reading path (collections) 5
-  each shared sector tag          3
-  each shared place tag           2 (India/Global ignored)
-  same category                   2
-  each shared era tag             1
-Cap: a story appears in at most 12 Read Next blocks (manual read_next exempt).
-Ties: least-used story first, then closest publish date.
-Manual: front-matter `read_next:` list of up to three slugs/URLs always wins.
-Labels explain each card: Same reading path / Also about X / Also in X / Same era.
-
-Run after adding posts:  python scripts/build_related.py
-"""
-import os, re, json, glob, collections, datetime
+"""Generate and validate three scored Read Next picks for every post."""
+import collections
+import datetime
+import glob
+import json
+import os
+import re
+import sys
+import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ERAS = ['Pre-1947', 'Licence Raj', 'LPG era', 'Current era']
@@ -26,114 +19,125 @@ PLACES = {'Bombay', 'Calcutta', 'Madras', 'Delhi', 'Bengal', 'Gujarat', 'Kerala'
 CATLABEL = {'brands': 'Brands & Battles', 'founders': 'Founders & Houses',
             'clusters': 'Clusters', 'markets': 'Markets', 'tech': 'Tech', 'culture': 'Culture'}
 
-def parse_date(s):
-    return datetime.date(*map(int, s.split('-')))
+
+def slugify_url(value):
+    return str(value).strip().strip('/').split('/')[-1]
+
+
+def post_date(value):
+    if isinstance(value, datetime.datetime):
+        return value.date()
+    if isinstance(value, datetime.date):
+        return value
+    return datetime.date.fromisoformat(str(value)[:10])
+
 
 posts = []
-for p in sorted(glob.glob(os.path.join(ROOT, '_posts', '*.md'))):
-    fn = os.path.basename(p)
-    fm = re.match(r'^---\n(.*?)\n---\n', open(p, encoding='utf-8').read(), re.S).group(1)
-    title = re.search(r'^title:\s*["\']?(.*?)["\']?\s*$', fm, re.M).group(1)
-    cat = re.search(r'^category:\s*(.*)$', fm, re.M).group(1).strip().strip('"')
-    tb = re.search(r'^tags:\s*\n((?:  - .*\n)+)', fm, re.M)
-    tags = [l.strip()[2:].strip().strip('"') for l in tb.group(1).splitlines()] if tb else []
-    rn = re.search(r'^read_next:\s*\n((?:  - .*\n)+)', fm, re.M)
-    manual = [l.strip()[2:].strip().strip('"').strip('/').split('/')[-1] for l in rn.group(1).splitlines()][:3] if rn else []
-    posts.append(dict(slug=fn[11:-3], date=parse_date(fn[:10]), title=title,
-                      category=cat, tags=tags, manual=manual))
+for path in sorted(glob.glob(os.path.join(ROOT, '_posts', '*.md'))):
+    raw = open(path, encoding='utf-8-sig').read()
+    match = re.match(r'^---\s*\n(.*?)\n---\s*\n(.*)$', raw, re.S)
+    if not match:
+        raise ValueError(f'Missing front matter: {path}')
+    meta = yaml.safe_load(match.group(1)) or {}
+    body = match.group(2)
+    slug = os.path.basename(path)[11:-3]
+    further = re.findall(r'^\s*[-*]\s*\[[^]]+\]\((?:https?://(?:www\.)?thebizdom\.in)?/([^/)]+)/?\)', body, re.M)
+    posts.append(dict(slug=slug, date=post_date(meta.get('date', os.path.basename(path)[:10])), title=meta['title'],
+                      category=meta.get('category', ''), tags=meta.get('tags') or [],
+                      manual=[slugify_url(x) for x in (meta.get('read_next') or [])][:3],
+                      further=further))
 
 paths = collections.defaultdict(set)
-colls = yaml_safe = None
-coll_text = open(os.path.join(ROOT, '_data', 'collections.yml'), encoding='utf-8').read()
-cur = None
-for line in coll_text.splitlines():
-    m = re.match(r'- slug:\s*(\S+)', line)
-    if m:
-        cur = m.group(1)
-        continue
-    m = re.match(r'\s+- ([a-z0-9-]+)\s*$', line)
-    if m and cur:
-        paths[m.group(1)].add(cur)
+for coll in yaml.safe_load(open(os.path.join(ROOT, '_data', 'collections.yml'), encoding='utf-8')) or []:
+    for slug in coll.get('stories') or []:
+        paths[slug].add(coll['slug'])
 
 by_slug = {p['slug']: p for p in posts}
 usage = collections.Counter()
 out = {}
 
-def facets(p):
-    era = [t for t in p['tags'] if t in ERAS]
-    place = [t for t in p['tags'] if t in PLACES and t not in SCOPE]
-    sector = [t for t in p['tags'] if t not in ERAS and t not in PLACES and t not in SCOPE]
+
+def facets(post):
+    era = [t for t in post['tags'] if t in ERAS]
+    place = [t for t in post['tags'] if t in PLACES and t not in SCOPE]
+    sector = [t for t in post['tags'] if t not in ERAS and t not in PLACES and t not in SCOPE]
     return era, place, sector
 
-def score(p, q):
-    pe, pp, ps = facets(p)
-    qe, qp, qs = facets(q)
-    s = 0
-    if paths[p['slug']] & paths[q['slug']]:
-        s += 5
-    s += 3 * len(set(ps) & set(qs))
-    s += 2 * len(set(pp) & set(qp))
-    if p['category'] == q['category']:
-        s += 2
-    s += len(set(pe) & set(qe))
-    return s
 
-def label(p, q):
-    if paths[p['slug']] & paths[q['slug']]:
+def score(post, candidate):
+    pe, pp, ps = facets(post)
+    qe, qp, qs = facets(candidate)
+    value = 5 * bool(paths[post['slug']] & paths[candidate['slug']])
+    value += 3 * bool(candidate['slug'] in post['further'])
+    value += 3 * len(set(ps) & set(qs))
+    value += 2 * len(set(pp) & set(qp))
+    value += 2 * (post['category'] == candidate['category'])
+    value += len(set(pe) & set(qe))
+    return value
+
+
+def label(post, candidate):
+    if paths[post['slug']] & paths[candidate['slug']]:
         return 'Same reading path'
-    pe, pp, ps = facets(p)
-    qe, qp, qs = facets(q)
-    shared_s = sorted(set(ps) & set(qs))
-    shared_p = sorted(set(pp) & set(qp))
-    if shared_s:
-        return 'Also about ' + shared_s[0]
-    if shared_p:
-        return 'Also in ' + shared_p[0]
+    if candidate['slug'] in post['further']:
+        return 'From this story’s reading list'
+    pe, pp, ps = facets(post)
+    qe, qp, qs = facets(candidate)
+    shared_sector = sorted(set(ps) & set(qs))
+    shared_place = sorted(set(pp) & set(qp))
+    if shared_sector:
+        return 'Also about ' + shared_sector[0]
+    if shared_place:
+        return 'Also in ' + shared_place[0]
     if set(pe) & set(qe):
         return 'Same era'
-    return 'More from ' + CATLABEL.get(q['category'], q['category'])
+    return 'More from ' + CATLABEL.get(candidate['category'], candidate['category'])
 
-for p in sorted(posts, key=lambda x: x['date'], reverse=True):
-    if p['manual']:
-        picks = [by_slug[s] for s in p['manual'] if s in by_slug and s != p['slug']]
-        out[p['slug']] = [dict(slug=q['slug'], why='Hand-picked') for q in picks]
+
+errors = []
+for post in sorted(posts, key=lambda x: x['date'], reverse=True):
+    if post['manual']:
+        if len(post['manual']) != 3:
+            errors.append(f"{post['slug']}: read_next must contain exactly three stories")
+        missing = [s for s in post['manual'] if s not in by_slug or s == post['slug']]
+        if missing:
+            errors.append(f"{post['slug']}: invalid or self read_next: {', '.join(missing)}")
+        picks = [by_slug[s] for s in post['manual'] if s in by_slug and s != post['slug']]
+        out[post['slug']] = [dict(slug=q['slug'], why='Hand-picked') for q in picks]
         continue
-    cands = []
-    for q in posts:
-        if q['slug'] == p['slug'] or usage[q['slug']] >= 12:
+    candidates = []
+    for candidate in posts:
+        if candidate['slug'] == post['slug'] or usage[candidate['slug']] >= 12:
             continue
-        s = score(p, q)
-        if s <= 0:
+        value = score(post, candidate)
+        if value <= 0:
             continue
-        diff = abs((q['date'] - p['date']).days)
-        cands.append((-s, usage[q['slug']], diff, q['slug'], q))
-    cands.sort(key=lambda t: t[:4])
-    picks = [c[4] for c in cands[:3]]
-    # at least one card from a different category if it scores 3+
-    if picks and all(q['category'] == p['category'] for q in picks):
-        alt = next((c for c in cands if c[4]['category'] != p['category'] and -c[0] >= 3), None)
-        if alt:
-            picks[-1] = alt[4]
-    if len(picks) < 3:
-        for c in cands:
-            if len(picks) >= 3:
-                break
-            if c[4] not in picks:
-                picks.append(c[4])
-    for q in picks:
-        usage[q['slug']] += 1
-    out[p['slug']] = [dict(slug=q['slug'], why=label(p, q)) for q in picks]
+        difference = abs((candidate['date'] - post['date']).days)
+        candidates.append((-value, usage[candidate['slug']], difference, candidate['slug'], candidate))
+    candidates.sort(key=lambda item: item[:4])
+    picks = [item[4] for item in candidates[:3]]
+    if picks and all(q['category'] == post['category'] for q in picks):
+        alternative = next((item for item in candidates if item[4]['category'] != post['category'] and -item[0] >= 3), None)
+        if alternative:
+            picks[-1] = alternative[4]
+    for candidate in picks:
+        usage[candidate['slug']] += 1
+    out[post['slug']] = [dict(slug=q['slug'], why=label(post, q)) for q in picks]
 
-dest = os.path.join(ROOT, '_data', 'related.json')
-json.dump(out, open(dest, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+for slug, entries in out.items():
+    targets = [entry['slug'] for entry in entries]
+    if len(entries) != 3 or len(set(targets)) != 3 or slug in targets:
+        errors.append(f'{slug}: expected three distinct, non-self recommendations; got {targets}')
+for slug, count in usage.items():
+    if count > 12:
+        errors.append(f'{slug}: automatic recommendation cap exceeded ({count})')
 
-# Build report
-over = {k: v for k, v in usage.items() if v > 12}
-print('posts:', len(out), '| over cap:', over)
-print('top used:', usage.most_common(5))
-selfrec = [s for s, v in out.items() if any(e['slug'] == s for e in v)]
-print('self recommendations:', selfrec)
-empty = [s for s, v in out.items() if len(v) < 3]
-print('fewer than 3 cards:', empty)
-for probe in ['s-chand-and-the-textbook-publishers-of-delhi', 'how-much-is-a-buttload', 'the-origins-of-icici']:
-    print(probe, '->', out.get(probe))
+if errors:
+    print('\n'.join(errors), file=sys.stderr)
+    raise SystemExit(f'Read Next validation failed: {len(errors)} problem(s)')
+
+with open(os.path.join(ROOT, '_data', 'related.json'), 'w', encoding='utf-8') as handle:
+    json.dump(out, handle, indent=1, ensure_ascii=False)
+    handle.write('\n')
+print(f'Validated {len(out)} stories; each has three distinct Read Next cards.')
+print('Most-used automatic picks:', usage.most_common(5))

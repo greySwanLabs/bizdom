@@ -1,0 +1,26 @@
+- id: tv-loan
+  type: bars
+  title: What the lender was still owed
+  subtitle: A Rs 24,000 television, eight instalments, four paid in advance
+  rows:
+    - { label: At purchase, value: 12000, show: "Rs 12,000" }
+    - { label: Month 1, value: 9000, show: "Rs 9,000" }
+    - { label: Month 2, value: 6000, show: "Rs 6,000" }
+    - { label: Month 3, value: 3000, show: "Rs 3,000" }
+    - { label: Month 4, value: 0, show: "Nil" }
+  figure: { top: Paid at the counter, number: "Rs 12,000", text: Half the price of the set }
+  source: Worked example in this story. Processing fee not included.
+- id: timeline
+  type: timeline
+  title: From scooter loans to the EMI card
+  subtitle: Bajaj Finance, 1986 to 2026
+  rows:
+    - { year: 1986, title: Scooter loans in a factory canteen, text: Citibank and Bajaj lend to TELCO workers. }
+    - { year: 1987, title: Bajaj Auto Finance incorporated, text: It lends mainly on the group's own vehicles. }
+    - { year: 2007, title: The family splits the business, text: Sanjiv Bajaj takes charge of Finserv. }
+    - { year: 2010, title: '"Auto" leaves the name', text: The company becomes Bajaj Finance. }
+    - { year: 2011, title: First card issued, text: The design is gold and black. }
+    - { year: 2018, title: Joins the Sensex, text: The date is 24 December. }
+    - { year: 2023, title: RBI stops two loan products, text: Restrictions are lifted in May 2024. }
+    - { year: 2026, title: 12.88 crore customers, text: The count is for September. }
+  source: Dates and figures as given in this story.

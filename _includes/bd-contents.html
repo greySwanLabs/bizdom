@@ -1,0 +1,11 @@
+<details class="bd-contents" data-pagefind-ignore>
+  <summary>In this story</summary>
+  <nav aria-label="In this story">
+    {%- for s in include.sections offset: 1 %}
+    {%- assign id = s | split: '>' | first | split: 'id="' | last | split: '"' | first -%}
+    {%- assign tail = s | split: '</h' | first -%}
+    {%- assign label = '<h2' | append: tail | strip_html %}
+    <a href="#{{ id }}">{{ label }}</a>
+    {%- endfor %}
+  </nav>
+</details>

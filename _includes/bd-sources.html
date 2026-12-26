@@ -1,0 +1,10 @@
+{%- if page.sources and page.sources.size > 0 -%}
+<section class="bd-block bd-src" aria-labelledby="bd-src-title">
+  <h2 id="bd-src-title">Sources</h2>
+  <ol>
+    {%- for s in page.sources %}
+    <li>{% if s.url %}<a href="{{ s.url | escape }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }}</a>{% else %}{{ s.title | escape }}{% endif %}{% if s.publisher %}, {{ s.publisher | escape }}{% endif %}</li>
+    {%- endfor %}
+  </ol>
+</section>
+{%- endif -%}
