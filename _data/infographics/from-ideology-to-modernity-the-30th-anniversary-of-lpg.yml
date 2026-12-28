@@ -1,0 +1,41 @@
+- id: nearly-empty
+  type: numbers
+  before: those-two-months-of-1991
+  title: How close India came in 1991
+  subtitle: "Foreign reserves and the gold loan"
+  rows:
+    - { number: "$1.2 billion", title: Left in reserves, text: This was in June 1991. }
+    - { number: "3 weeks", title: Of imports, text: The reserves could pay for no more. }
+    - { number: "67 tonnes", title: Of gold pledged, text: It went to British and Swiss banks. }
+    - { number: "$605 million", title: Raised with the gold, text: India needed the money badly. }
+  allow: ["3"]
+  source: Figures as given in this story.
+  alt: "India in June 1991: $1.2 billion in reserves, enough for about 3 weeks of imports. It pledged 67 tonnes of gold to raise $605 million."
+  caption: The banks were the Bank of England and the Union Bank of Switzerland.
+- id: summer-of-1991
+  type: timeline
+  before: post-events-of-lpg--liberalization-privatization-and-globalization
+  title: The weeks that changed India
+  subtitle: "May to July 1991"
+  rows:
+    - { year: 21 May, title: Rajiv Gandhi is killed, text: Congress needs a new leader. }
+    - { year: 21 June, title: Rao becomes PM, text: Manmohan Singh is finance minister. }
+    - { year: 1 July, title: The rupee is devalued, text: It is done to test the water. }
+    - { year: 3 July, title: A second devaluation, text: The total reaches 20% in two days. }
+    - { year: 23 July, title: The Cabinet says yes, text: It accepts the industrial policy note. }
+    - { year: 24 July, title: Budget day, text: Most industrial licences are abolished. }
+  source: Dates as given in this story.
+  alt: "Timeline of 1991: Rajiv Gandhi killed on 21 May, Narasimha Rao prime minister on 21 June, devaluations on 1 and 3 July, Cabinet approval on 23 July, and the industrial policy and budget on 24 July."
+  caption: The new industrial policy and the budget came on the same day.
+- id: market-and-gdp
+  type: bars
+  before: a-lot-more-needs-to-change
+  title: The stock market catches up
+  subtitle: "Market value as a share of India's GDP"
+  rows:
+    - { label: "1980", value: 5, show: "5%" }
+    - { label: "1990", value: 13, show: "13%" }
+    - { label: End of 1993, value: 60, show: "60%" }
+  source: Figures as given in this story.
+  alt: "Bar chart of India's stock market value as a share of GDP: 5% in 1980, 13% in 1990 and 60% by the end of 1993."
+  caption: "It is the total value of listed companies, compared with GDP."

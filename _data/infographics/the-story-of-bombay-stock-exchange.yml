@@ -1,0 +1,28 @@
+- id: cost-of-joining
+  type: timeline
+  before: broking-houses
+  title: "What it cost to join the exchange"
+  subtitle: "Membership fee, 1875 to 1921"
+  rows:
+    - { year: 1875, title: "Re. 1", text: The fee is fixed on 9 July. }
+    - { year: 1899, title: "Rs 15", text: The brokers now rent a hall. }
+    - { year: 1914, title: "Rs 2,900", text: The Tata Steel IPO was in 1907. }
+    - { year: 1921, title: "Rs 48,000", text: Joining is now very costly. }
+  source: Fees as given in this story.
+  alt: "Timeline of the membership fee: Re. 1 in 1875, Rs 15 by about 1899, Rs 2,900 in 1914 and Rs 48,000 by 1921."
+  caption: "The hall in Dalal Street cost Rs 100 a month."
+- id: sensex-years
+  type: timeline
+  before: oldest-listed-company
+  title: How the Sensex got its name
+  subtitle: "Three decades at the BSE"
+  rows:
+    - { year: 1973, title: Work starts on a tower, text: "It is now Phiroze Jeejeebhoy Towers." }
+    - { year: 1986, title: The index begins, text: It follows 30 large companies. }
+    - { year: 1987, title: Prices on a screen, text: PTI Stockscan shows them at once. }
+    - { year: 1989, title: The word Sensex, text: Deepak Mohoni coins it. }
+    - { year: 1995, title: Computers take over, text: The shouting on the floor ends. }
+    - { year: 2007, title: BSE becomes a company, text: It had been called a brokers' club. }
+  source: Dates as given in this story.
+  alt: "Timeline of the BSE: work on its tower starts in 1973, the index begins in 1986, prices on PTI Stockscan in 1987, the word Sensex in 1989, electronic trading in 1995 and corporatisation by 2007."
+  caption: "The index uses 1978-79 as its base year, set at 100."

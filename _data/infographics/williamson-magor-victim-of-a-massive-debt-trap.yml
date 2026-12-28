@@ -1,0 +1,26 @@
+- id: to-eveready
+  type: timeline
+  before: the-world-leader
+  title: From a tea agency to batteries
+  subtitle: "Williamson Magor, 1869 to 1995"
+  rows:
+    - { year: 1869, title: Two men start the firm, text: They are Williamson and Magor. }
+    - { year: 1933, title: R.B. Magor dies, text: His grandson later brings in Khaitan. }
+    - { year: Later, title: Khaitan helps out, text: He buys a rival's stake at a premium. }
+    - { year: 1987, title: Khaitan takes full control, text: The British partners have been bought out. }
+    - { year: 1995, title: Eveready joins the group, text: "The deal's code name is Alkaline." }
+  source: Dates as given in this story.
+  alt: "Timeline of Williamson Magor: founded in 1869, R.B. Magor's death in 1933, B.M. Khaitan later buying out a rival's stake, the British partners bought out by 1987 and Eveready acquired in 1995."
+  caption: The rival was Chiranji Lal Bajoria.
+- id: tea-estates
+  type: numbers
+  before: the-great-fall
+  title: "McLeod Russel's buying spree"
+  subtitle: "Tea estates, 2005 to 2010"
+  rows:
+    - { number: "63", title: Tea estates, text: This was the total across the world. }
+    - { number: "17", title: From Borelli Tea, text: The company owned these gardens. }
+    - { number: "3", title: In Vietnam, text: They came with Phu Ben Tea in 2009. }
+  source: Figures as given in this story.
+  alt: "McLeod Russel had 63 tea estates after buying companies from 2005 to 2010, including 17 gardens with Borelli Tea and 3 estates in Vietnam with Phu Ben Tea in 2009."
+  caption: Tata Tea and Hindustan Lever were selling gardens at the time.

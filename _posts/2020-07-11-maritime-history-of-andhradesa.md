@@ -2,32 +2,59 @@
 title: Maritime History of Andhradesa
 layout: post
 author: sidart
-description: An interlinked story of their past, their Roman connects, Kalamkari,
-  the rise of their communities as construction magnets in present India and the enigma
-  of Buddhism. All related to their maritime history.
-image: "/assets/img/uploads/maritime-history-of-andhradesa-d7d3de23.png"
-optimized_image: "/assets/img/uploads/maritime-history-of-andhradesa-d7d3de23.png"
+description: An interlinked story of their past, their Roman connects, Kalamkari, the rise of their communities as construction magnets in present India and the enigma of Buddhism. All related to their maritime history.
+image: /assets/img/uploads/maritime-history-of-andhradesa-d7d3de23.png
+optimized_image: /assets/img/uploads/maritime-history-of-andhradesa-d7d3de23.png
 category: clusters
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "South India"
+- Pre-1947
+- Commodities
+- South India
 date: '2020-07-11 19:52:47'
-subtitle: The present-day Andhra Pradesh has about 600 km long coastline and it would
-  be very hard to ignore their maritime history.
-main_era: "Before 1757"
+subtitle: The present-day Andhra Pradesh has about 600 km long coastline and it would be very hard to ignore their maritime history.
+main_era: Before 1757
 eras_covered:
-  - "Before 1757"
-  - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
+- Before 1757
+- Company Raj (1757-1857)
+- War & Freedom (1919-1947)
 communities:
-  - "Telugu"
+- Telugu
 business_types:
-  - "Textiles & Apparel"
+- Textiles & Apparel
 regions:
-  - "Andhra & Telangana"
+- Andhra & Telangana
+key_facts:
+- label: Early rulers
+  value: The Satavahanas
+- label: Main port
+  value: Machilipatnam, or Masulipatnam
+- label: Main export
+  value: Cotton cloth
+- label: Coringa destroyed
+  value: 1839, by a storm
+infographics:
+- before: the-ports-of-early-andhra
+  image: /assets/img/uploads/maritime-history-of-andhradesa-trade-with-rome.jpg
+  tall: /assets/img/uploads/maritime-history-of-andhradesa-trade-with-rome-tall.jpg
+  alt: 'Two columns. Sent to Rome: muslins, coarse cloth, pepper, spices, salt, grain, bangles and cooking vessels. Brought to Andhra: Italian wine, copper, tin, lead, coral and topaz.'
+  caption: Roman gold coins have been found in many parts of the region.
+- before: communities
+  image: /assets/img/uploads/maritime-history-of-andhradesa-masulipatnam-falls.jpg
+  tall: /assets/img/uploads/maritime-history-of-andhradesa-masulipatnam-falls-tall.jpg
+  alt: 'Timeline of Andhra''s ports: Persian merchants lose their lead by the end of the 1600s, English chintz takes the market by 1813, a storm destroys Coringa in 1839, Visakhapatnam develops from 1858 and its naval base serves in the 1971 war.'
+  caption: Masulipatnam is another spelling of Machilipatnam.
+quiz:
+  question: What does “kalam” mean in kalamkari?
+  options:
+  - Pen
+  - Cotton
+  - Ship
+  answer: Pen
+  explanation: The word is Persian, so kalamkari means pen work.
+questions:
+- What did Andhra sell to Rome?
+- Why did Masulipatnam decline?
 ---
-
 Andhras as a people were mentioned as early as the fifth century B.C. The Jataka stories talk about Andhakapura and Andhradesa. The inscriptions of Asoka mention Andhras as border peoples.  
 
 The Greek ambassador Megasthenes, who had attended the courts of Ashoka’s grandfather and father, and had also written in his book ‘Indika; about a group of people whom he called ‘Andarae’, describing them as a ‘powerful race, which possesses many villages, and thirty towns defended by walls and towers, and which supplies its king with an army of 100,000 infantry, 2000 cavalry, and 1000 elephants’. 
@@ -61,7 +88,9 @@ However, with no more Roman trade, we needed a fresh market for these cotton. Th
 Initially, along with Persian traders, the Masulipatnam Armenians also had an enormous advantage, because their compatriot trading partners located in Persia received the support of the Persian king, Shah Abbas I. This support enabled the Armenian merchants to compete successfully with the powerful European Traders (esp English and Dutch).  Persian merchants resident at Masulipatnam had, at one time, dominated shipping, especially to destinations in Persia, but by the end of the seventeenth century, they lost their preeminent position.  
 
 Now, after gaining control over the trade routes, the next logical extension was the production of cotton on their own. East India Company, started cultivating cotton in the hinterland of India (in their controlled land) and also copied the design pattern of Masulipatnam chintz. It will take them 100 years to get the price advantage. By 1813, English chintz, now cheaper than the Masulipatnam product, flooded the Persian markets. And, they have also shifted the trade from western coast. 
-Suddenly Masulipatnam had lost its power. 
+Suddenly Masulipatnam had lost its power.
+
+{% include pull.html text="It will take them 100 years to get the price advantage." %}
 
 Then in 1839, Coringa, got destroyed by the powerful winds of a hurricane and a resulting storm surge that reached a height of 40 feet. These cyclones also affected other ports, and the era was almost closed at the ancient ports. 
 

@@ -1,0 +1,32 @@
+- id: farm-calendar
+  type: steps
+  before: crops
+  title: "The farmer's monsoon calendar"
+  subtitle: "When most crops are planted and cut"
+  rows:
+    - { title: June and July, text: Farmers plant most crops. }
+    - { title: August and September, text: The crops grow. }
+    - { title: Early October, text: Some crops are ready to harvest. }
+    - { title: After the rains, text: Full reservoirs help the rabi crop. }
+  source: The seasons as described in this story.
+  alt: "Four stages: planting in June and July, growing in August and September, harvest of some crops in early October, and the rabi crop after the rains."
+  caption: Fertiliser and pesticide firms sell the most from June to September.
+- id: good-and-poor-rain
+  type: compare
+  before: pakora
+  title: A good monsoon and a poor one
+  subtitle: "What each can mean for the economy"
+  columns:
+    - heading: Good rain
+      rows:
+        - { title: Reservoirs fill up, text: The rabi season gets a good start. }
+        - { title: Food prices stay calm, text: Milk prices may rise more slowly. }
+        - { title: Farm firms sell more, text: Fertiliser sales are helped too. }
+    - heading: Poor rain
+      rows:
+        - { title: Farms produce less, text: Many fields are not irrigated. }
+        - { title: Food prices rise, text: Poor rain can push up inflation. }
+        - { title: Agro-chemicals lose, text: Farmers cut back on them. }
+  source: The effects as described in this story.
+  alt: "Two columns. Good rain fills reservoirs, keeps food prices calm and helps farm suppliers. Poor rain cuts farm output, raises food prices and hurts agro-chemical companies."
+  caption: Heavy rain late in September can still damage crops.

@@ -1,0 +1,19 @@
+- id: mill-and-agent
+  type: compare
+  before: the-merchants-who-bought-the-shares
+  title: The mill and its managing agent
+  subtitle: Who owned it, and who ran it
+  columns:
+    - heading: The mill
+      rows:
+        - { title: A limited company, text: It had its own shareholders. }
+        - { title: Its own board, text: The agent could nominate directors. }
+        - { title: Took much of the risk, text: It might owe a fee in a bad year. }
+    - heading: The agent
+      rows:
+        - { title: A separate firm, text: Its stake was often small. }
+        - { title: A long contract, text: This was its main source of control. }
+        - { title: Paid in several ways, text: "Profits, commissions and supplies." }
+  source: The arrangement as described in this story.
+  alt: "Two columns. The mill was a limited company with its own shareholders and board, and could owe a minimum fee in a bad year. The managing agent was a separate firm with a long contract, often a small stake, and income from profits, commissions and supplies."
+  caption: Terms varied from one contract to another.

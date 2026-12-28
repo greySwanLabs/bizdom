@@ -8,64 +8,89 @@ image: /assets/img/uploads/01-cotton-crisis-1846.jpg
 optimized_image: /assets/img/uploads/01-cotton-crisis-1846.jpg
 category: markets
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Bombay"
+- Pre-1947
+- Commodities
+- Bombay
 author: sidart
 paginate: false
-main_era: "Crown & Swadeshi (1858-1918)"
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-  - "Company Raj (1757-1857)"
-  - "Crown & Swadeshi (1858-1918)"
-  - "Current (2010-)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- Current (2010-)
 communities:
-  - "Parsi"
+- Parsi
 business_types:
-  - "Textiles & Apparel"
+- Textiles & Apparel
 regions:
-  - "Maharashtra"
+- Maharashtra
 sources:
-  - title: "6 May 1847"
-    publisher: "UK Parliament"
-    url: "https://api.parliament.uk/historic-hansard/commons/1847/may/06/the-cultivation-of-cotton-in-india"
-  - title: "10 December 1847"
-    publisher: "UK Parliament"
-    url: "https://api.parliament.uk/historic-hansard/commons/1847/dec/10/railways-in-india"
-  - title: "The Cotton and Commerce of India"
-    publisher: "Google Books"
-    url: "https://books.google.com/books?id=MnAgAQAAMAAJ"
-  - title: "Maharashtra State Gazetteer: Greater Bombay, Industries"
-    publisher: "Gazetteers Maharashtra Gov"
-    url: "https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/industries.html"
-  - title: "Cotton Statistics & News, 15 July 2014, p. 10"
-    publisher: "Caionline"
-    url: "https://caionline.in/uploads/publications/doc/16_15-07-2014.pdf"
-  - title: "Cotton Statistics & News, 14 July 2015: Saga of the Cotton Exchange"
-    publisher: "Caionline"
-    url: "https://caionline.in/uploads/publications/doc/15_14-07-2015.pdf"
-  - title: "The Cotton Mills"
-    publisher: "Theory Tifr Res"
-    url: "https://www.theory.tifr.res.in/bombay/history/cotton.html"
-  - title: "The Tie That Snapped: Bubonic Plague and Mill Labour in Bombay, 1896–1898"
-    publisher: "DOI"
-    url: "https://doi.org/10.1017/S0020859014000157"
-  - title: "RBI Currency Museum: Early Issues"
-    publisher: "Reserve Bank of India"
-    url: "https://rbi.org.in/Scripts/pm_earlyissues.aspx"
-  - title: "University of Mumbai: University Library"
-    publisher: "Mu Ac"
-    url: "https://mu.ac.in/old/library.html"
-  - title: "India and the World: A History of Connections, c. 1750–2000"
-    publisher: "DOI"
-    url: "https://doi.org/10.1017/9781316899847"
-  - title: "Bombay Before Mumbai: Essays in Honour of Jim Masselos"
-    publisher: "Oxford Academic"
-    url: "https://academic.oup.com/book/36962"
-  - title: "Bombay's People, 1860–98: Insolvents in the City"
-    publisher: "Oxford Academic"
-    url: "https://academic.oup.com/book/26563"
+- title: 6 May 1847
+  publisher: UK Parliament
+  url: https://api.parliament.uk/historic-hansard/commons/1847/may/06/the-cultivation-of-cotton-in-india
+- title: 10 December 1847
+  publisher: UK Parliament
+  url: https://api.parliament.uk/historic-hansard/commons/1847/dec/10/railways-in-india
+- title: The Cotton and Commerce of India
+  publisher: Google Books
+  url: https://books.google.com/books?id=MnAgAQAAMAAJ
+- title: 'Maharashtra State Gazetteer: Greater Bombay, Industries'
+  publisher: Gazetteers Maharashtra Gov
+  url: https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/industries.html
+- title: Cotton Statistics & News, 15 July 2014, p. 10
+  publisher: Caionline
+  url: https://caionline.in/uploads/publications/doc/16_15-07-2014.pdf
+- title: 'Cotton Statistics & News, 14 July 2015: Saga of the Cotton Exchange'
+  publisher: Caionline
+  url: https://caionline.in/uploads/publications/doc/15_14-07-2015.pdf
+- title: The Cotton Mills
+  publisher: Theory Tifr Res
+  url: https://www.theory.tifr.res.in/bombay/history/cotton.html
+- title: 'The Tie That Snapped: Bubonic Plague and Mill Labour in Bombay, 1896–1898'
+  publisher: DOI
+  url: https://doi.org/10.1017/S0020859014000157
+- title: 'RBI Currency Museum: Early Issues'
+  publisher: Reserve Bank of India
+  url: https://rbi.org.in/Scripts/pm_earlyissues.aspx
+- title: 'University of Mumbai: University Library'
+  publisher: Mu Ac
+  url: https://mu.ac.in/old/library.html
+- title: 'India and the World: A History of Connections, c. 1750–2000'
+  publisher: DOI
+  url: https://doi.org/10.1017/9781316899847
+- title: 'Bombay Before Mumbai: Essays in Honour of Jim Masselos'
+  publisher: Oxford Academic
+  url: https://academic.oup.com/book/36962
+- title: 'Bombay''s People, 1860–98: Insolvents in the City'
+  publisher: Oxford Academic
+  url: https://academic.oup.com/book/26563
+key_facts:
+- label: Why it mattered
+  value: Lancashire needed Indian cotton
+- label: First passenger train
+  value: 16 April 1853, Bombay to Thane
+- label: Peak exports to England
+  value: £30.37 million in 1864–65
+- label: Cotton mills in Bombay
+  value: 13 in 1870, 83 by 1915
+infographics:
+- before: the-second-american-cotton-crisis
+  image: /assets/img/uploads/cotton-railways-and-the-making-of-bombay-bombay-railways.jpg
+  tall: /assets/img/uploads/cotton-railways-and-the-making-of-bombay-bombay-railways-tall.jpg
+  alt: 'Timeline of Bombay''s railways: a first study in 1843, a Town Hall meeting in 1845, the first passenger train to Thane in 1853, the BB&CI Railway in 1855, the Bhor Ghat section in 1863 and a line from Gujarat to Bombay in 1864.'
+  caption: BB&CI stands for Bombay, Baroda and Central India.
+quiz:
+  question: In whose memory was the Rajabai Tower funded?
+  options:
+  - Premchand Roychand’s mother
+  - Queen Victoria
+  - Jamsetji Tata
+  answer: Premchand Roychand’s mother
+  explanation: Roychand gave Rs 2 lakh for the clock tower in 1864.
+questions:
+- How did the American Civil War make Bombay rich?
+- Why did Bombay’s cotton market move twice?
 ---
-
 On [6 May 1847](https://api.parliament.uk/historic-hansard/commons/1847/may/06/the-cultivation-of-cotton-in-india), John Bright, a British parliamentarian whose family owned cotton mills in Rochdale, addressed the House of Commons on Britain's growing dependence on American cotton.
 
 Comparing the situation with the ongoing Irish Potato Famine, Bright remarked that "what potatoes are to Ireland, cotton is to Lancashire".
@@ -115,6 +140,8 @@ Bombay merchants financed the trade through a network of agents operating in the
 The monsoon introduced considerable uncertainty into these commercial arrangements. A delay in transporting cotton could result in missing a scheduled shipment, besides exposing the commodity to moisture and deterioration.
 
 During the parliamentary debate of May 1847, Bright cited complaints from Liverpool cotton brokers about the quantity of dirt, leaves and seeds found in consignments of Indian cotton. The buyers were effectively paying freight charges on material that could not be used in manufacturing.
+
+{% include pull.html text="The buyers were effectively paying freight charges on material that could not be used in manufacturing." %}
 
 The nominal freight rate from Bombay could be comparable to that from New Orleans. However, when expressed as a proportion of the value of cotton being transported, the burden on Indian cotton was substantially higher.
 

@@ -1,0 +1,30 @@
+- id: clock-or-moon
+  type: compare
+  before: clockmaker-john-harrison
+  title: Two ways to find longitude
+  subtitle: "The clock and the moon"
+  columns:
+    - heading: The clock
+      rows:
+        - { title: Carry the time from home, text: The clock must stay accurate at sea. }
+        - { title: Check it at local noon, text: The gap shows how far you have gone. }
+    - heading: The moon
+      rows:
+        - { title: "Watch the moon's position", text: Compare it with the sun and stars. }
+        - { title: Look it up in tables, text: The Nautical Almanac came out in 1766. }
+  source: The two methods as described in this story.
+  alt: "Two methods. The clock: carry accurate time from the home port and compare it with local noon. The moon: watch its position against the sun and stars and use the tables in the Nautical Almanac, first published in 1766."
+  caption: Newton expected the answer to come from the stars.
+- id: longitude-prize
+  type: timeline
+  before: captain-cook
+  title: The long wait for the prize
+  subtitle: "Britain's search for longitude, 1707 to 1773"
+  rows:
+    - { year: 1707, title: Four warships are wrecked, text: "Nearly 2,000 sailors die at the Scillies." }
+    - { year: 1714, title: Parliament offers a reward, text: The Longitude Act is passed in July. }
+    - { year: 1766, title: The moon method is printed, text: Nevil Maskelyne publishes his tables. }
+    - { year: 1773, title: Harrison gets his money, text: He has struggled for forty years. }
+  source: Dates as given in this story.
+  alt: "Timeline: four warships wrecked at the Scillies in 1707, the Longitude Act in 1714, the Nautical Almanac in 1766 and John Harrison paid in 1773."
+  caption: The committee never officially said that Harrison had solved it.

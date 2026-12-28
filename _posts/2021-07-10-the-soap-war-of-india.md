@@ -5,29 +5,58 @@ author: sidart
 layout: post
 category: brands
 tags:
-  - "Licence Raj"
-  - "FMCG"
-  - "Gujarat"
-optimized_image: "/assets/img/uploads/the-soap-war-of-india-e6c15aed.png"
-image: "/assets/img/uploads/the-soap-war-of-india-e6c15aed.png"
+- Licence Raj
+- FMCG
+- Gujarat
+optimized_image: /assets/img/uploads/the-soap-war-of-india-e6c15aed.png
+image: /assets/img/uploads/the-soap-war-of-india-e6c15aed.png
 subtitle: From Sarabhai to Karsanbhai to finally a Surfactant maker.
-description: By 1955 more than half of all soap in Britain would consist of synthetic
-  detergents. Around the same time, the detergent industry got started in India in
-  1957, when the first synthetic detergent was made in Bombay.
-main_era: "Licence Raj (1947-1991)"
+description: By 1955 more than half of all soap in Britain would consist of synthetic detergents. Around the same time, the detergent industry got started in India in 1957, when the first synthetic detergent was made in Bombay.
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_houses:
-  - "Nirma (Patel)"
-  - "Hindustan Lever (Unilever)"
+- Nirma (Patel)
+- Hindustan Lever (Unilever)
 communities:
-  - "Gujarati"
+- Gujarati
 business_types:
-  - "FMCG & Personal Care"
+- FMCG & Personal Care
 regions:
-  - "Gujarat"
-  - "Uttar Pradesh"
+- Gujarat
+- Uttar Pradesh
+key_facts:
+- label: First Indian brand
+  value: Det, 1957
+- label: Nirma’s founder
+  value: Karsanbhai
+- label: Early price of Nirma
+  value: About Rs 3.50 per kg
+- label: Ghari launched
+  value: '1987'
+infographics:
+- before: another-gujju-bhai
+  image: /assets/img/uploads/the-soap-war-of-india-detergent-arrives.jpg
+  tall: /assets/img/uploads/the-soap-war-of-india-detergent-arrives-tall.jpg
+  alt: 'Timeline of detergent: first made in Germany in 1917, Dreft from Procter & Gamble by 1933, Det from the Sarabhai group in India in 1957 and Hindustan Lever''s Surf soon after.'
+  caption: Det was sold by Swastik Oil Mills.
+- before: nirma-20-from-kanpur
+  image: /assets/img/uploads/the-soap-war-of-india-nirma-price.jpg
+  tall: /assets/img/uploads/the-soap-war-of-india-nirma-price-tall.jpg
+  alt: 'Bar chart of the price of a kilogram of detergent: Nirma about Rs 3.50 and Surf Rs 13. Making its own raw materials cut Nirma''s costs by 25%.'
+  caption: Prices are approximate.
+quiz:
+  question: What was “OK” in “Horn OK Please”, as this story tells it?
+  options:
+  - A Tata brand
+  - A traffic rule
+  - A film title
+  answer: A Tata brand
+  explanation: Tata Oil Mills painted the name on trucks.
+questions:
+- How did Nirma beat Surf on price?
+- How did Ghari overtake Wheel?
 ---
 ---
 
@@ -61,6 +90,8 @@ Given that brand was not long lived, but let me share another interesting trivia
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1625855611/ok1_fm8il9.jpg)
 In the early days, most of the trucks in India were manufactured by the TATA Group. During these times, Tata Oil Mills Ltd. Co (TOMCO) came up with a new brand called “OK”. And in order to market their product they used the motor medium very effectively by painting OK. 
 This brand had a symbol in the shape of a lotus flower. Thus it became “Horn OK Please”. This carried on for a few years and as times went by the OK sort of became a part of the initial paint itself by the lorry drivers and is still being used by people without knowing its origin.
+
+{% include pull.html text="Until then Indians had washed their clothes with HUL’s Sunlight laundry bar, which was made from vegetable oil." %}
 
 But then, all of these players were still fighting the marketplace for elites, as the common Indian man was still not using either of these products due to the cost factor.
 ## Another Gujju Bhai

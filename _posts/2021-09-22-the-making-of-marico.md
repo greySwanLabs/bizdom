@@ -3,32 +3,61 @@ title: The Making of Marico
 author: sidart
 layout: post
 date: '2021-09-22 21:56:58'
-image: "/assets/img/uploads/the-making-of-marico-52bc2911.jpg"
-optimized_image: "/assets/img/uploads/the-making-of-marico-52bc2911.jpg"
-subtitle: How Harsh Mariwala built one of India's largest packaged consumer product
-  company.
-description: Mariwala were once just an oils traders. Today, one of their offshoot
-  (Marico) is an FMCG giant.
+image: /assets/img/uploads/the-making-of-marico-52bc2911.jpg
+optimized_image: /assets/img/uploads/the-making-of-marico-52bc2911.jpg
+subtitle: How Harsh Mariwala built one of India's largest packaged consumer product company.
+description: Mariwala were once just an oils traders. Today, one of their offshoot (Marico) is an FMCG giant.
 category: brands
 tags:
-  - "Licence Raj"
-  - "FMCG"
-  - "Bombay"
-main_era: "Licence Raj (1947-1991)"
+- Licence Raj
+- FMCG
+- Bombay
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
+- Crown & Swadeshi (1858-1918)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_houses:
-  - "Marico (Mariwala)"
+- Marico (Mariwala)
 communities:
-  - "Kutchi"
+- Kutchi
 business_types:
-  - "FMCG & Personal Care"
-  - "Energy & Oil"
+- FMCG & Personal Care
+- Energy & Oil
 regions:
-  - "Maharashtra"
-  - "Kerala"
+- Maharashtra
+- Kerala
+key_facts:
+- label: Marico formed
+  value: April 2, 1990
+- label: Founder
+  value: Harsh Mariwala
+- label: Main brands
+  value: Parachute and Saffola
+- label: Bought Nihar
+  value: '2006'
+infographics:
+- before: saffola-cooking-oil
+  image: /assets/img/uploads/the-making-of-marico-rat-proof-bottle.jpg
+  tall: /assets/img/uploads/the-making-of-marico-rat-proof-bottle-tall.jpg
+  alt: 'Four steps: try smaller packs than the 15 kg tin, choose plastic at half the cost of tin, learn that rats could grip square bottles, and make a round bottle they could not grip.'
+  caption: An earlier brand had failed because rats love coconut oil.
+- before: mediker
+  image: /assets/img/uploads/the-making-of-marico-marico-and-nihar.jpg
+  tall: /assets/img/uploads/the-making-of-marico-marico-and-nihar-tall.jpg
+  alt: 'Timeline: Marico formed in 1990, HLL gets Tata Oil Mills'' coconut oil in 1993, launches it as Nihar in 1999, and Marico buys Nihar in 2006.'
+  caption: HLL is the old name of Hindustan Unilever, or HUL.
+quiz:
+  question: What does “mari” mean in Mariwala?
+  options:
+  - Pepper
+  - Coconut
+  - Cotton
+  answer: Pepper
+  explanation: The family traded in pepper.
+questions:
+- How did Parachute get its name?
+- How did Marico fight off HUL?
 ---
 ---
 
@@ -60,7 +89,9 @@ The finances of these various companies were handled by Jaisinh.
 
 ## Parachute & Saffola
 Marketing is to both identify the needs of target customers and to offer products or services that can satisfy these needs. One of their brands, Parachute Oil, was sold wholesale in 15 kg tins and larger barrels. It soon established itself as one of India’s superior quality oils. The brand derived its name, obviously, from the then-novel parachutes of World War II. 
-These were a novelty in the Indian subcontinent at that time. A parachute denoted safety and reliability. 
+These were a novelty in the Indian subcontinent at that time. A parachute denoted safety and reliability.
+
+{% include pull.html text="A parachute denoted safety and reliability." %}
 
 In the 1960s, medical research identified safflower oil as beneficial to heart health due to its high content of polyunsaturated fatty acids. Second brand of Bombay Oil, named ‘Saffola’ by Hansraj, was launched in 1965. In those days, ‘ola’ was the preferred suffix used by manufacturers to brand packed oil. Thus, ‘saffola’ was ‘safflower’—i.e., ‘saff’—followed by ‘ola’.
 

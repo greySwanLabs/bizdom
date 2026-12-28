@@ -1,85 +1,111 @@
 ---
 date: 2026-10-28 09:00:00
 layout: post
-title: "The Business of Managing Other People's Businesses"
-subtitle: "The rise and abolition of India's managing agency system."
-description: "The rise and abolition of India's managing agency system."
+title: The Business of Managing Other People's Businesses
+subtitle: The rise and abolition of India's managing agency system.
+description: The rise and abolition of India's managing agency system.
 image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cover.jpg
 optimized_image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-cover.jpg
 category: markets
 tags:
-  - "Licence Raj"
-  - "Finance & Markets"
-  - "Bengal"
+- Licence Raj
+- Finance & Markets
+- Bengal
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_houses:
-  - "Sassoon"
-  - "Tata"
+- Sassoon
+- Tata
 communities:
-  - "Baghdadi Jewish"
-  - "Parsi"
-  - "British"
+- Baghdadi Jewish
+- Parsi
+- British
 business_types:
-  - "Textiles & Apparel"
+- Textiles & Apparel
 regions:
-  - "Kolkata & Bengal"
+- Kolkata & Bengal
 sources:
-  - title: "Supreme Court judgment delivered on 14 May 1954"
-    publisher: "Theindianlaw"
-    url: "https://theindianlaw.in/judgments/1954_INSC_66"
-  - title: "Satya Charan Law v. Rameshwar Prosad Bajoria"
-    publisher: "Supremetoday"
-    url: "https://supremetoday.ai/doc/judgement/01701950044"
-  - title: "Indian Business and Nationalist Politics, 1931–39"
-    publisher: "DOI"
-    url: "https://doi.org/10.1017/CBO9780511563331"
-  - title: "Chapter 1, Indian capital"
-    publisher: "DOI"
-    url: "https://doi.org/10.1017/CBO9780511563331.003"
-  - title: "Chapter 2, Crisis and opportunities"
-    publisher: "Cambridge"
-    url: "https://www.cambridge.org/core/books/abs/indian-business-and-nationalist-politics-193139/crisis-and-opportunities/A4D35BA7554F9F7CB7C15DF43A719BC8"
-  - title: "Sahibs, Babus, and Banias: Changes in Industrial Control in Eastern India, 1918–50"
-    publisher: "DOI"
-    url: "https://doi.org/10.2307/2057379"
-  - title: "Corporate Law in Colonial India: Rise and Demise of the Managing Agency System"
-    publisher: "Law1a Nus Edu"
-    url: "https://law1a.nus.edu.sg/cals/pdfs/wps/CALS-WPS-1511.pdf"
-  - title: "Kettlewell Bullen & Co. v. Commissioner of Income-tax, Calcutta"
-    publisher: "Api Sci Gov"
-    url: "https://api.sci.gov.in/jonew/judis/3225.pdf"
-  - title: "judgment text"
-    publisher: "Courtsandcases"
-    url: "https://courtsandcases.com/case/1964_8_93_121"
-  - title: "Turner Morrison & Co. Ltd. v. Hungerford Investment Trust Ltd."
-    publisher: "Theindianlaw"
-    url: "https://theindianlaw.in/judgments/1972_INSC_72"
-  - title: "Transfer of Economic Power in Corporate Calcutta, 1950–1970"
-    publisher: "DOI"
-    url: "https://doi.org/10.1017/S0007680517000393"
-  - title: "Companies Act, 1956, original text"
-    publisher: "Cdn Nestjs Wipolex Wji Prd Web1 Wipo"
-    url: "https://cdn.nestjs.wipolex.wji.prd.web1.wipo.int/wipolex/en/legislation/details/14908"
-  - title: "Companies (Amendment) Act, 1969"
-    publisher: "Upload Wikimedia"
-    url: "https://upload.wikimedia.org/wikipedia/commons/6/61/Acts_of_the_Parliament_of_India_1969.pdf#page=101"
-  - title: "Forging Capitalism in Nehru's India, chapter 7: Denouement — The Final Abolition of Managing Agencies"
-    publisher: "DOI"
-    url: "https://doi.org/10.1093/acprof:oso/9780199457595.003.0007"
-  - title: "Tata Industries — corporate history"
-    publisher: "Tata"
-    url: "https://www.tata.com/business/tata-industries"
-  - title: "Andrew Yule — group history"
-    publisher: "Andrewyule"
-    url: "https://andrewyule.com/about_group.php"
-  - title: "company profile"
-    publisher: "Andrewyule"
-    url: "https://www.andrewyule.com/profile.php"
+- title: Supreme Court judgment delivered on 14 May 1954
+  publisher: Theindianlaw
+  url: https://theindianlaw.in/judgments/1954_INSC_66
+- title: Satya Charan Law v. Rameshwar Prosad Bajoria
+  publisher: Supremetoday
+  url: https://supremetoday.ai/doc/judgement/01701950044
+- title: Indian Business and Nationalist Politics, 1931–39
+  publisher: DOI
+  url: https://doi.org/10.1017/CBO9780511563331
+- title: Chapter 1, Indian capital
+  publisher: DOI
+  url: https://doi.org/10.1017/CBO9780511563331.003
+- title: Chapter 2, Crisis and opportunities
+  publisher: Cambridge
+  url: https://www.cambridge.org/core/books/abs/indian-business-and-nationalist-politics-193139/crisis-and-opportunities/A4D35BA7554F9F7CB7C15DF43A719BC8
+- title: 'Sahibs, Babus, and Banias: Changes in Industrial Control in Eastern India, 1918–50'
+  publisher: DOI
+  url: https://doi.org/10.2307/2057379
+- title: 'Corporate Law in Colonial India: Rise and Demise of the Managing Agency System'
+  publisher: Law1a Nus Edu
+  url: https://law1a.nus.edu.sg/cals/pdfs/wps/CALS-WPS-1511.pdf
+- title: Kettlewell Bullen & Co. v. Commissioner of Income-tax, Calcutta
+  publisher: Api Sci Gov
+  url: https://api.sci.gov.in/jonew/judis/3225.pdf
+- title: judgment text
+  publisher: Courtsandcases
+  url: https://courtsandcases.com/case/1964_8_93_121
+- title: Turner Morrison & Co. Ltd. v. Hungerford Investment Trust Ltd.
+  publisher: Theindianlaw
+  url: https://theindianlaw.in/judgments/1972_INSC_72
+- title: Transfer of Economic Power in Corporate Calcutta, 1950–1970
+  publisher: DOI
+  url: https://doi.org/10.1017/S0007680517000393
+- title: Companies Act, 1956, original text
+  publisher: Cdn Nestjs Wipolex Wji Prd Web1 Wipo
+  url: https://cdn.nestjs.wipolex.wji.prd.web1.wipo.int/wipolex/en/legislation/details/14908
+- title: Companies (Amendment) Act, 1969
+  publisher: Upload Wikimedia
+  url: https://upload.wikimedia.org/wikipedia/commons/6/61/Acts_of_the_Parliament_of_India_1969.pdf#page=101
+- title: 'Forging Capitalism in Nehru''s India, chapter 7: Denouement — The Final Abolition of Managing Agencies'
+  publisher: DOI
+  url: https://doi.org/10.1093/acprof:oso/9780199457595.003.0007
+- title: Tata Industries — corporate history
+  publisher: Tata
+  url: https://www.tata.com/business/tata-industries
+- title: Andrew Yule — group history
+  publisher: Andrewyule
+  url: https://andrewyule.com/about_group.php
+- title: company profile
+  publisher: Andrewyule
+  url: https://www.andrewyule.com/profile.php
+key_facts:
+- label: What it was
+  value: A firm that ran companies under contract
+- label: Early example
+  value: Carr, Tagore & Co., 1834
+- label: Main law against it
+  value: Companies Act of 1956
+- label: Ended
+  value: 3 April 1970
+infographics:
+- before: the-merchants-who-bought-the-shares
+  image: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-mill-and-agent.jpg
+  tall: /assets/img/uploads/the-business-of-managing-other-peoples-businesses-mill-and-agent-tall.jpg
+  alt: Two columns. The mill was a limited company with its own shareholders and board, and could owe a minimum fee in a bad year. The managing agent was a separate firm with a long contract, often a small stake, and income from profits, commissions and supplies.
+  caption: Terms varied from one contract to another.
+quiz:
+  question: Which relative of Rabindranath Tagore co-founded Carr, Tagore & Co.?
+  options:
+  - His grandfather
+  - His father
+  - His brother
+  answer: His grandfather
+  explanation: Dwarkanath Tagore was William Carr’s partner.
+questions:
+- How did managing agents control mills with few shares?
+- Why did India abolish managing agencies?
 ---
 ---
 
@@ -122,6 +148,8 @@ P.S. Lokanathan's *Industrial Organization in India* (1935), and Omkar Goswami's
 *Source: Lokanathan (1935) and Goswami (1989), as discussed in Part 1 and the supporting historical research. Ranges refer to selected mills, not the entire portfolio of each agency.*
 
 A dispersed body of investors could be persuaded to vote in favour of a managing agent that had a record of paying dividends. The long tenure of the management contract also made replacing the agent considerably more complicated than replacing an individual manager. Some contracts provided compensation for premature termination.
+
+{% include pull.html text="The long tenure of the management contract also made replacing the agent considerably more complicated than replacing an individual manager." %}
 
 The terms of remuneration varied. A managing agent could receive a share of profits, commissions related to production or sales, and payments for procuring supplies. Administrative costs could also be recovered from the managed companies. A guaranteed minimum, as in the Sassoon contract, transferred part of the commercial risk of poor performance to the shareholders of the mill.
 

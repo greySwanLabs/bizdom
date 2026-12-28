@@ -1,0 +1,25 @@
+- id: small-company-rules
+  type: numbers
+  before: being-an-outlier
+  title: "Ayush Mittal's three filters"
+  subtitle: "How he looked for small companies"
+  rows:
+    - { number: "Under 10", title: PE ratio, text: He wanted it in single digits. }
+    - { number: "1.5", title: Price-to-book, text: He wanted an attractive valuation. }
+    - { number: "20%", title: Growth, text: He looked for more than this. }
+  source: His method as described in this story.
+  alt: "Ayush Mittal's three filters for small companies: a PE ratio in single digits, a price-to-book ratio of 1.5 and growth of more than 20%."
+  caption: "This describes his method. It is not investment advice."
+- id: data-for-all
+  type: timeline
+  before: how-does-it-help
+  title: How company data opened up
+  subtitle: "From Capital Market to Zerodha"
+  rows:
+    - { year: 1985, title: Capital Market, text: Nimesh Kampani starts it. }
+    - { year: 1989, title: PRIME Database, text: Prithvi Haldea starts it. }
+    - { year: 2009, title: Screener, text: The Mittals launch it on May 24. }
+    - { year: 2010, title: Zerodha, text: Two brothers start it on 15 August. }
+  source: Dates as given in this story.
+  alt: "Timeline: Capital Market in 1985, PRIME Database in 1989, Screener on May 24, 2009 and Zerodha on 15 August 2010."
+  caption: "Screener ran on members' donations for many years."

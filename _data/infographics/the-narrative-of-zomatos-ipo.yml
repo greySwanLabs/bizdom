@@ -1,0 +1,27 @@
+- id: before-the-ipo
+  type: timeline
+  before: the-patterns
+  title: The apps that came and went
+  subtitle: "Food delivery in India before Zomato's IPO"
+  rows:
+    - { year: 2007, title: TastyKhana, text: An early food delivery service. }
+    - { year: 2013, title: Foodpanda starts buying, text: It buys TastyKhana and Just Eat. }
+    - { year: 2014, title: The first wave, text: "Scootsy starts, and OlaCafe follows." }
+    - { year: 2016, title: TinyOwl shuts down, text: OlaCafe closes in the same year. }
+    - { year: 2017, title: Ola buys Foodpanda, text: It is shut down in 2019. }
+    - { year: 2020, title: Zomato buys Uber Eats, text: Swiggy is its main rival. }
+  source: Dates as given in this story.
+  alt: "Timeline of food delivery in India: TastyKhana from 2007, Foodpanda buying rivals from 2013, a first wave in 2014, TinyOwl and OlaCafe closing in 2016, Ola buying Foodpanda in 2017 and Zomato buying Uber Eats in 2020."
+  caption: Some dates are approximate.
+- id: zomato-size
+  type: numbers
+  before: the-narratives
+  title: "How big was Zomato at its IPO?"
+  subtitle: "Figures from around March 2021"
+  rows:
+    - { number: "389,932", title: Active restaurant listings, text: "The date is March 31, 2021." }
+    - { number: "525", title: Cities in India, text: "Domino's was in 282." }
+    - { number: "10 million", title: Monthly users who order, text: Netflix had about 3 million subscribers. }
+  source: Figures as given in this story.
+  alt: "Zomato around March 2021: 389,932 active restaurant listings in 525 Indian cities and an average of 10 million monthly transacting users."
+  caption: "Domino's and Netflix figures are for India."

@@ -1,0 +1,25 @@
+- id: detergent-arrives
+  type: timeline
+  before: another-gujju-bhai
+  title: How detergent came to India
+  subtitle: "From wartime Germany to Surf"
+  rows:
+    - { year: 1917, title: Germany makes detergent, text: Fats are needed for food in the war. }
+    - { year: 1933, title: Dreft is launched, text: "The maker is Procter & Gamble." }
+    - { year: 1957, title: Det comes to India, text: The Sarabhai group sells it first. }
+    - { year: Soon after, title: Surf follows, text: Hindustan Lever goes door to door. }
+  source: Dates as given in this story.
+  alt: "Timeline of detergent: first made in Germany in 1917, Dreft from Procter & Gamble by 1933, Det from the Sarabhai group in India in 1957 and Hindustan Lever's Surf soon after."
+  caption: Det was sold by Swastik Oil Mills.
+- id: nirma-price
+  type: bars
+  before: nirma-20-from-kanpur
+  title: Why Nirma won so many homes
+  subtitle: "Price of detergent, Rs per kg"
+  rows:
+    - { label: Nirma, value: 3.50, show: "Rs 3.50" }
+    - { label: Surf, value: 13, show: "Rs 13" }
+  figure: { top: Making its own materials cut costs by, number: "25%", text: and helped keep the price low }
+  source: Prices as given in this story.
+  alt: "Bar chart of the price of a kilogram of detergent: Nirma about Rs 3.50 and Surf Rs 13. Making its own raw materials cut Nirma's costs by 25%."
+  caption: Prices are approximate.

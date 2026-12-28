@@ -1,0 +1,19 @@
+- id: two-partners
+  type: compare
+  before: the-motorcycle-market-of-the-1960s
+  title: Two partners, two businesses
+  subtitle: "How the families had divided by the 1960s"
+  columns:
+    - heading: Sundaram Iyer
+      rows:
+        - { title: Motorcycles }
+        - { title: Enfield India, text: "His son S. Sankaran was its first MD." }
+        - { title: Madras Motors, text: It sold the motorcycles across India. }
+    - heading: Eswaran
+      rows:
+        - { title: Electrical engineering }
+        - { title: Easun Engineering, text: It was incorporated in 1948. }
+        - { title: Hackbridge-Hewittic & Easun, text: It made transformers from 1956. }
+  source: The two businesses as described in this story.
+  alt: "Two columns. Sundaram Iyer's family: motorcycles, Enfield India and Madras Motors. Eswaran's family: electrical engineering, Easun Engineering from 1948 and Hackbridge-Hewittic & Easun from 1956."
+  caption: The name Easun is said to join Eswaran and Sundaram.

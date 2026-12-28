@@ -3,41 +3,70 @@ title: 'Haldiram: Their Men and Women'
 layout: post
 date: '2020-07-19 17:10:50'
 subtitle: 'Haldiram: From Bikaner to Everywhere'
-image: "/assets/img/uploads/haldiram-their-man-and-women-be64d316.png"
-optimized_image: "/assets/img/uploads/haldiram-their-man-and-women-be64d316.png"
+image: /assets/img/uploads/haldiram-their-man-and-women-be64d316.png
+optimized_image: /assets/img/uploads/haldiram-their-man-and-women-be64d316.png
 category: founders
 tags:
-  - "Licence Raj"
-  - "Food & Beverage"
-  - "North India"
+- Licence Raj
+- Food & Beverage
+- North India
 author: sidart
-description: Unknowingly, Mr. Haldiram started the Indian snack food industry into
-  the world of branding. Read this Story and know more about the Male and most Female
-  protagonists.
-main_era: "Licence Raj (1947-1991)"
+description: Unknowingly, Mr. Haldiram started the Indian snack food industry into the world of branding. Read this Story and know more about the Male and most Female protagonists.
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "Licence Raj (1947-1991)"
+- Crown & Swadeshi (1858-1918)
+- Licence Raj (1947-1991)
 business_houses:
-  - "Haldiram (Agarwal)"
+- Haldiram (Agarwal)
 communities:
-  - "Marwari"
-  - "Bania"
+- Marwari
+- Bania
 business_types:
-  - "Food & Beverage"
+- Food & Beverage
 regions:
-  - "Rajasthan"
-  - "Kolkata & Bengal"
+- Rajasthan
+- Kolkata & Bengal
 sources:
-  - title: "Prabhu Shankar Agarwal"
-    publisher: "Scroll"
-    url: "https://scroll.in/article/813145/meet-the-most-notorious-member-of-the-haldiram-bhujiawala-family"
-  - title: "Mahesh Agarwal"
-    publisher: "Agronfoodprocessing"
-    url: "http://agronfoodprocessing.com/mahesh-agarwal-the-owner-of-haldiram-bhujiawala-passes-away/"
-  - title: "The Untold Story of How Haldiram Built a Rs 5000-crore Empire"
-    publisher: "Amazon"
-    url: "https://www.amazon.in/dp/B06XY18V88/"
+- title: Prabhu Shankar Agarwal
+  publisher: Scroll
+  url: https://scroll.in/article/813145/meet-the-most-notorious-member-of-the-haldiram-bhujiawala-family
+- title: Mahesh Agarwal
+  publisher: Agronfoodprocessing
+  url: http://agronfoodprocessing.com/mahesh-agarwal-the-owner-of-haldiram-bhujiawala-passes-away/
+- title: The Untold Story of How Haldiram Built a Rs 5000-crore Empire
+  publisher: Amazon
+  url: https://www.amazon.in/dp/B06XY18V88/
+key_facts:
+- label: Haldiram’s real name
+  value: Ganga Bhishen Agarwal
+- label: Home town
+  value: Bikaner
+- label: First Delhi shop
+  value: Chandni Chowk, February 1983
+- label: Bikaji set up
+  value: '1987'
+infographics:
+- before: shiv-ratan-agarwal
+  image: /assets/img/uploads/haldiram-their-man-and-women-better-packs.jpg
+  tall: /assets/img/uploads/haldiram-their-man-and-women-better-packs-tall.jpg
+  alt: 'Timeline of bhujia packs: funnels of old newspaper at first, plain plastic bags with staples in the 1970s, then bags printed with the brand, and flexible packs from 1990 that raised shelf life from 6 days to 6 months.'
+  caption: The flexible film for namkeen has four layers.
+- before: today
+  image: /assets/img/uploads/haldiram-their-man-and-women-family-spreads.jpg
+  tall: /assets/img/uploads/haldiram-their-man-and-women-family-spreads-tall.jpg
+  alt: 'Timeline of the Haldiram family: Bikaner in 1944, Calcutta by 1967, Nagpur in 1968, Delhi in 1983 and Bikaji in 1987.'
+  caption: The Delhi unit took the name Haldiram's in 1991.
+quiz:
+  question: Who taught the family to make its bhujia?
+  options:
+  - Haldiram’s aunt
+  - A royal cook
+  - A Calcutta sweet maker
+  answer: Haldiram’s aunt
+  explanation: Bikhi Bua had learned it from her mother-in-law.
+questions:
+- Why did Haldiram leave the family home?
+- How are Bikaji and Haldiram’s related?
 ---
 ---
 
@@ -59,6 +88,8 @@ Somewhere between 1908 and 1918, Bhikharam, realizing the potential of this bhuj
 
 ### Haldiram & Champa Devi
 Making of the bhujia was mainly done by Haldiram only and he kept on improving the process. The initial sales were for a few measly paise per kilo. The bhujia was spooned into small paper funnels made from old newspapers. But living with peace in such a large family staying in a tiny home was difficult. Soon, crack in the family got started. A tipping point will come when Champa Devi (Haldiram’s wife) refuses to live in the same house and demands him to separate. Haldiram, was forced to leave his joint family.
+
+{% include pull.html text="The bhujia was spooned into small paper funnels made from old newspapers." %}
 
 ## On his own
 By 1944, at age 36, Haldiram and Champa Devi with three sons, daughters-in-law and a three-year-old grandson, were on their own. They struggled for a while until Haldiram released another masterpiece snack. Champa Devi was an expert in cooking moong dal. Haldiram applied his usual understanding of customer tastes and took to the streets armed with his wife’s special. 

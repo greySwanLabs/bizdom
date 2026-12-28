@@ -2,27 +2,56 @@
 title: The Indian Monsoon Story
 date: '2021-05-25 03:18:57'
 layout: post
-subtitle: The monsoon delivers nearly 70% of the rain needed by farms, besides replenishing
-  reservoirs and aquifers.
-description: Sunshine, rains, storm, squalls—it’s all in a day’s work for the monsoons.
-  The monsoon brings with it more than just winds.
-image: "/assets/img/uploads/the-indian-monsoon-story-f7be99a9.png"
-optimized_image: "/assets/img/uploads/the-indian-monsoon-story-f7be99a9.png"
+subtitle: The monsoon delivers nearly 70% of the rain needed by farms, besides replenishing reservoirs and aquifers.
+description: Sunshine, rains, storm, squalls—it’s all in a day’s work for the monsoons. The monsoon brings with it more than just winds.
+image: /assets/img/uploads/the-indian-monsoon-story-f7be99a9.png
+optimized_image: /assets/img/uploads/the-indian-monsoon-story-f7be99a9.png
 category: markets
 tags:
-  - "Current era"
-  - "Commodities"
-  - "Indian Ocean"
+- Current era
+- Commodities
+- Indian Ocean
 author: sidart
-main_era: "Current (2010-)"
+main_era: Current (2010-)
 eras_covered:
-  - "Before 1757"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Before 1757
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
-  - "Agriculture & Plantations"
+- Agriculture & Plantations
 regions:
-  - "All India"
+- All India
+key_facts:
+- label: Word comes from
+  value: Arabic mawsim, or season
+- label: Entered English
+  value: Around 1584
+- label: Normal rainfall
+  value: 96% to 104% of the average
+- label: Farming’s share of GDP
+  value: Some 7–8%
+infographics:
+- before: crops
+  image: /assets/img/uploads/the-indian-monsoon-story-farm-calendar.jpg
+  tall: /assets/img/uploads/the-indian-monsoon-story-farm-calendar-tall.jpg
+  alt: 'Four stages: planting in June and July, growing in August and September, harvest of some crops in early October, and the rabi crop after the rains.'
+  caption: Fertiliser and pesticide firms sell the most from June to September.
+- before: pakora
+  image: /assets/img/uploads/the-indian-monsoon-story-good-and-poor-rain.jpg
+  tall: /assets/img/uploads/the-indian-monsoon-story-good-and-poor-rain-tall.jpg
+  alt: Two columns. Good rain fills reservoirs, keeps food prices calm and helps farm suppliers. Poor rain cuts farm output, raises food prices and hurts agro-chemical companies.
+  caption: Heavy rain late in September can still damage crops.
+quiz:
+  question: What did the Zamorin say Vasco da Gama could never take?
+  options:
+  - The rains
+  - The pepper
+  - The spice ports
+  answer: The rains
+  explanation: The tale says he let da Gama have the pepper.
+questions:
+- How does the monsoon affect food prices?
+- Which companies gain from a good monsoon?
 ---
 ---
 
@@ -45,7 +74,9 @@ About ~1/3 of the world's population was anyways dependent on these seasonal win
 Legend has it that before leaving, Vasco Da Gama dares to ask the Zamorin of Calicut whether he may carry a pepper stalk back with him for replanting. While the Zamorin's courtiers are outraged, the Zamorin calmly responds, ‘you can take our pepper, but you will never be able to take our rains.' 
 ## Monsoon regions of India.
 ![](https://pbs.twimg.com/media/E2Pcz2EX0AQIpbP?format=png&name=small)
-The monsoons will travel towards the Malabar between May and October each year. Water currents from the south-west Arabian sea give rise to thunderstorms and showers that can last up to 10 days. Thus, the monsoon was the name given to the season of periodic winds experienced in the Indian seas. 
+The monsoons will travel towards the Malabar between May and October each year. Water currents from the south-west Arabian sea give rise to thunderstorms and showers that can last up to 10 days. Thus, the monsoon was the name given to the season of periodic winds experienced in the Indian seas.
+
+{% include pull.html text="You can take our pepper, but you will never be able to take our rains." %}
 
 But there is more than just rain involved. The three months that make up this season are critical for India’s economy as some 7–8% GDP comes from agriculture. The amount of our agricultural productivity relies on the Monsoons for a majority of India’s population.
 ![](https://pbs.twimg.com/media/E2PeKnlXMA8TEBN?format=png&name=small)

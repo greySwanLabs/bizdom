@@ -1,0 +1,15 @@
+- id: bombay-railways
+  type: timeline
+  before: the-second-american-cotton-crisis
+  title: How the railway reached Bombay's cotton
+  subtitle: "From a first survey to two railway networks"
+  rows:
+    - { year: 1843, title: The first study, text: Engineer George T. Clark looks inland. }
+    - { year: 1845, title: A Town Hall meeting, text: Bombay discusses the plan on 19 April. }
+    - { year: 1853, title: The first passenger train, text: It runs 34 kilometres to Thane. }
+    - { year: 1855, title: A second company, text: The BB&CI Railway is incorporated. }
+    - { year: 1863, title: The Bhor Ghat line opens, text: Trains can now reach the Deccan. }
+    - { year: 1864, title: Gujarat is linked, text: The BB&CI line reaches Bombay. }
+  source: Dates as given in this story.
+  alt: "Timeline of Bombay's railways: a first study in 1843, a Town Hall meeting in 1845, the first passenger train to Thane in 1853, the BB&CI Railway in 1855, the Bhor Ghat section in 1863 and a line from Gujarat to Bombay in 1864."
+  caption: "BB&CI stands for Bombay, Baroda and Central India."

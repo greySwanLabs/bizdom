@@ -1,0 +1,12 @@
+- id: seven-agents
+  type: bars
+  before: the-merchants-who-became-industrialists
+  title: What seven firms controlled in 1911
+  subtitle: "Share of companies run by seven managing agents"
+  rows:
+    - { label: Tea companies, value: 61, show: "61%" }
+    - { label: Jute companies, value: 55, show: "55%" }
+    - { label: Coal companies, value: 46, show: "46%" }
+  source: "A historical study of India's coal industry, as given in this story."
+  alt: "Bar chart of what seven managing agents controlled in 1911: 61% of tea companies, 55% of jute companies and 46% of coal companies."
+  caption: The shares are of the number of companies, not of their value.

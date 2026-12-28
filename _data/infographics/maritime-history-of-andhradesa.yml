@@ -1,0 +1,36 @@
+- id: trade-with-rome
+  type: compare
+  before: the-ports-of-early-andhra
+  title: What Andhra traded with Rome
+  subtitle: "Goods that crossed the sea"
+  columns:
+    - heading: Sent to Rome
+      rows:
+        - { title: Muslins and coarse cloth }
+        - { title: "Pepper, spices and salt" }
+        - { title: Grain }
+        - { title: Bangles and cooking vessels }
+    - heading: Brought to Andhra
+      rows:
+        - { title: Italian wine }
+        - { title: "Copper, tin and lead" }
+        - { title: Coral }
+        - { title: Topaz }
+  source: Goods as listed in this story.
+  alt: "Two columns. Sent to Rome: muslins, coarse cloth, pepper, spices, salt, grain, bangles and cooking vessels. Brought to Andhra: Italian wine, copper, tin, lead, coral and topaz."
+  caption: Roman gold coins have been found in many parts of the region.
+- id: masulipatnam-falls
+  type: timeline
+  before: communities
+  title: How the old ports lost their trade
+  subtitle: "From Masulipatnam to Visakhapatnam"
+  rows:
+    - { year: 1600s, title: Persian traders lose ground, text: They had once led the shipping here. }
+    - { year: 1813, title: English chintz is cheaper, text: It floods the Persian markets. }
+    - { year: 1839, title: A storm destroys Coringa, text: The storm surge is 40 feet high. }
+    - { year: 1858, title: Visakhapatnam develops, text: Its natural harbour is well protected. }
+    - { year: 1971, title: A naval base at war, text: It proves its worth against Pakistan. }
+  allow: ["1600"]
+  source: Dates as given in this story.
+  alt: "Timeline of Andhra's ports: Persian merchants lose their lead by the end of the 1600s, English chintz takes the market by 1813, a storm destroys Coringa in 1839, Visakhapatnam develops from 1858 and its naval base serves in the 1971 war."
+  caption: Masulipatnam is another spelling of Machilipatnam.

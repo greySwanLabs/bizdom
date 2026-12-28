@@ -1,99 +1,125 @@
 ---
 date: 2026-11-12 09:00:00
 layout: post
-title: "The Price of a Barrel: India's History of Oil Shocks"
-subtitle: "How expensive oil changed Indian business, foreign exchange policy and the economics of factories."
-description: "How expensive oil changed Indian business, foreign exchange policy and the economics of factories."
+title: 'The Price of a Barrel: India''s History of Oil Shocks'
+subtitle: How expensive oil changed Indian business, foreign exchange policy and the economics of factories.
+description: How expensive oil changed Indian business, foreign exchange policy and the economics of factories.
 image: /assets/img/uploads/the-price-of-a-barrel-cover.jpg
 optimized_image: /assets/img/uploads/the-price-of-a-barrel-cover.jpg
 category: markets
 tags:
-  - "Licence Raj"
-  - "Energy"
-  - "India"
+- Licence Raj
+- Energy
+- India
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_houses:
-  - "Burmah Shell"
-  - "Ruia (Essar)"
+- Burmah Shell
+- Ruia (Essar)
 communities:
-  - "British"
-  - "Marwari"
+- British
+- Marwari
 business_types:
-  - "Energy & Oil"
+- Energy & Oil
 regions:
-  - "Maharashtra"
+- Maharashtra
 sources:
-  - title: "BPCL corporate history"
-    publisher: "Bharatpetroleum"
-    url: "https://www.bharatpetroleum.in/images/files/bpcl%20sdr%202014-15.pdf#page=2"
-  - title: "HPCL's corporate history"
-    publisher: "Hindustanpetroleum"
-    url: "https://www.hindustanpetroleum.com/hp-heritage"
-  - title: "Ministry of Petroleum's history of refining"
-    publisher: "Ministry of Petroleum and Natural Gas"
-    url: "https://www.mopng.gov.in/en/refining/history-and-evolution"
-  - title: "Federal Reserve's historical account"
-    publisher: "Federalreservehistory"
-    url: "https://www.federalreservehistory.org/essays/oil-shock-of-1973-74"
-  - title: "RBI chronology"
-    publisher: "Reserve Bank of India"
-    url: "https://www.rbi.org.in/scripts/his_Chro1968to1985.aspx"
-  - title: "RBI's history of the balance of payments"
-    publisher: "Reserve Bank of India"
-    url: "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?Id=757"
-  - title: "Federal Reserve's account of the second shock"
-    publisher: "Federalreservehistory"
-    url: "https://www.federalreservehistory.org/essays/oil-shock-of-1978-79"
-  - title: "IMF's lending records"
-    publisher: "Imf"
-    url: "https://www.imf.org/external/np/fin/Tad/extarr2.aspx?date1key=2024-12-31&memberKey1=430"
-  - title: "RBI account of the crisis"
-    publisher: "Reserve Bank of India"
-    url: "https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=319"
-  - title: "Reliance"
-    publisher: "Ril"
-    url: "https://www.ril.com/about/our-history"
-  - title: "Petrol prices were deregulated in June 2010"
-    publisher: "Press Information Bureau"
-    url: "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=67465"
-  - title: "RBI Bulletin"
-    publisher: "Reserve Bank of India"
-    url: "https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=14664"
-  - title: "2014 diesel deregulation announcement"
-    publisher: "Press Information Bureau"
-    url: "https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=110697"
-  - title: "US Energy Information Administration"
-    publisher: "Eia"
-    url: "https://www.eia.gov/TODAYINENERGY/detail.php?id=43875"
-  - title: "EIA's India analysis"
-    publisher: "Eia"
-    url: "https://www.eia.gov/international/analysis/country/IND/"
-  - title: "reduced central excise duty"
-    publisher: "Press Information Bureau"
-    url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1845056&lang=2&reg=48"
-  - title: "Lok Sabha on 23 July 2026"
-    publisher: "Sansad"
-    url: "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU894_0YtgVt.pdf"
-  - title: "IEA's October 2026 Oil Market Report"
-    publisher: "Iea"
-    url: "https://www.iea.org/reports/oil-market-report-october-2026"
-  - title: "RBI increased the repo rate by 25 basis points to 5.50 per cent"
-    publisher: "Reserve Bank of India"
-    url: "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742"
-  - title: "October Monetary Policy Report"
-    publisher: "Reserve Bank of India"
-    url: "https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/scripts/BS_ViewBulletin.aspx?Id=24513"
-  - title: "Ministry of Petroleum"
-    publisher: "Ministry of Petroleum and Natural Gas"
-    url: "https://www.mopng.gov.in/en/international-cooperation/isprl"
-  - title: "RBI, Handbook of Statistics, Table 34"
-    publisher: "Reserve Bank of India"
-    url: "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=9540"
+- title: BPCL corporate history
+  publisher: Bharatpetroleum
+  url: https://www.bharatpetroleum.in/images/files/bpcl%20sdr%202014-15.pdf#page=2
+- title: HPCL's corporate history
+  publisher: Hindustanpetroleum
+  url: https://www.hindustanpetroleum.com/hp-heritage
+- title: Ministry of Petroleum's history of refining
+  publisher: Ministry of Petroleum and Natural Gas
+  url: https://www.mopng.gov.in/en/refining/history-and-evolution
+- title: Federal Reserve's historical account
+  publisher: Federalreservehistory
+  url: https://www.federalreservehistory.org/essays/oil-shock-of-1973-74
+- title: RBI chronology
+  publisher: Reserve Bank of India
+  url: https://www.rbi.org.in/scripts/his_Chro1968to1985.aspx
+- title: RBI's history of the balance of payments
+  publisher: Reserve Bank of India
+  url: https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?Id=757
+- title: Federal Reserve's account of the second shock
+  publisher: Federalreservehistory
+  url: https://www.federalreservehistory.org/essays/oil-shock-of-1978-79
+- title: IMF's lending records
+  publisher: Imf
+  url: https://www.imf.org/external/np/fin/Tad/extarr2.aspx?date1key=2024-12-31&memberKey1=430
+- title: RBI account of the crisis
+  publisher: Reserve Bank of India
+  url: https://rbi.org.in/scripts/BS_SpeechesView.aspx?Id=319
+- title: Reliance
+  publisher: Ril
+  url: https://www.ril.com/about/our-history
+- title: Petrol prices were deregulated in June 2010
+  publisher: Press Information Bureau
+  url: https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=67465
+- title: RBI Bulletin
+  publisher: Reserve Bank of India
+  url: https://www.rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=14664
+- title: 2014 diesel deregulation announcement
+  publisher: Press Information Bureau
+  url: https://www.pib.gov.in/newsite/printrelease.aspx?lang=2&reg=48&relid=110697
+- title: US Energy Information Administration
+  publisher: Eia
+  url: https://www.eia.gov/TODAYINENERGY/detail.php?id=43875
+- title: EIA's India analysis
+  publisher: Eia
+  url: https://www.eia.gov/international/analysis/country/IND/
+- title: reduced central excise duty
+  publisher: Press Information Bureau
+  url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=1845056&lang=2&reg=48
+- title: Lok Sabha on 23 July 2026
+  publisher: Sansad
+  url: https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU894_0YtgVt.pdf
+- title: IEA's October 2026 Oil Market Report
+  publisher: Iea
+  url: https://www.iea.org/reports/oil-market-report-october-2026
+- title: RBI increased the repo rate by 25 basis points to 5.50 per cent
+  publisher: Reserve Bank of India
+  url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742
+- title: October Monetary Policy Report
+  publisher: Reserve Bank of India
+  url: https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/scripts/BS_ViewBulletin.aspx?Id=24513
+- title: Ministry of Petroleum
+  publisher: Ministry of Petroleum and Natural Gas
+  url: https://www.mopng.gov.in/en/international-cooperation/isprl
+- title: RBI, Handbook of Statistics, Table 34
+  publisher: Reserve Bank of India
+  url: https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=9540
+key_facts:
+- label: First oil shock
+  value: 1973–74
+- label: Oil found at Bombay High
+  value: '1974'
+- label: Import dependence
+  value: 88.7 per cent, in July 2026 figures
+- label: Emergency reserves
+  value: 5.33 million tonnes at three sites
+infographics:
+- before: the-second-oil-shock-197980
+  image: /assets/img/uploads/the-price-of-a-barrel-indias-history-of-oil-shocks-first-shock.jpg
+  tall: /assets/img/uploads/the-price-of-a-barrel-indias-history-of-oil-shocks-first-shock-tall.jpg
+  alt: 'Bar chart of the price of a barrel of oil: $2.90 before the October 1973 embargo and $11.65 by January 1974. Crude oil rose from 11% of India''s import bill in 1972–73 to 26% in 1974–75.'
+  caption: Prices stayed high after the embargo was lifted in March 1974.
+quiz:
+  question: What happened to US oil futures on 20 April 2020?
+  options:
+  - The price fell below zero
+  - The price passed $150
+  - Trading was banned
+  answer: The price fell below zero
+  explanation: The May contract closed at minus $37.63 a barrel.
+questions:
+- Why did India pledge its gold in 1991?
+- What were oil bonds?
 ---
 ---
 
@@ -168,6 +194,8 @@ On 7 October, the [RBI increased the repo rate by 25 basis points to 5.50 per ce
 India decided in January 2004 to build strategic petroleum reserves. Today, the three operational sites at Visakhapatnam, Mangaluru and Padur have a combined capacity of 5.33 million tonnes, stored in underground rock caverns ([Ministry of Petroleum](https://www.mopng.gov.in/en/international-cooperation/isprl)). At the import rate reported for FY2025–26, that capacity is equivalent to just under eight days of crude imports if fully available for use. Commercial inventories are separate.
 
 In the years since the first oil shock, India has built refineries much larger than any of those owned by Burmah Shell, discovered oilfields, changed the ownership of its petroleum companies and developed an industry of synthetic materials. The figure of 28 million tonnes in the July parliamentary reply is, however, also close to what India was producing in 1983–84, more than forty years ago. The number of things that Indian businesses make out of a barrel of oil has grown considerably since then; the country's own production of crude has barely kept pace.
+
+{% include pull.html text="The number of things that Indian businesses make out of a barrel of oil has grown considerably since then; the country’s own production of crude has barely kept pace." %}
 
 ---
 

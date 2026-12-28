@@ -3,39 +3,68 @@ title: The Story of Bombay Stock Exchange
 date: '2020-07-26 02:45:59'
 layout: post
 subtitle: From Banyan Tree to PJ Tower
-description: Another Parsi contribution in Bombay Story. Scams. And, Who coined the
-  Sensex?
-image: "/assets/img/uploads/the-story-of-bombay-stock-exchange-6ca1afb9.png"
-optimized_image: "/assets/img/uploads/the-story-of-bombay-stock-exchange-6ca1afb9.png"
+description: Another Parsi contribution in Bombay Story. Scams. And, Who coined the Sensex?
+image: /assets/img/uploads/the-story-of-bombay-stock-exchange-6ca1afb9.png
+optimized_image: /assets/img/uploads/the-story-of-bombay-stock-exchange-6ca1afb9.png
 category: markets
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "Bombay"
+- Pre-1947
+- Finance & Markets
+- Bombay
 author: sidart
-main_era: "Company Raj (1757-1857)"
+main_era: Company Raj (1757-1857)
 eras_covered:
-  - "Company Raj (1757-1857)"
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 communities:
-  - "Parsi"
-  - "Gujarati Jain"
+- Parsi
+- Gujarati Jain
 business_types:
-  - "Capital Markets"
-  - "Textiles & Apparel"
+- Capital Markets
+- Textiles & Apparel
 regions:
-  - "Maharashtra"
+- Maharashtra
 sources:
-  - title: "Tata Iron & Steel Co. in 1907"
-    publisher: "X / Twitter"
-    url: "https://twitter.com/sidart_misra/status/1251164634607833088"
-  - title: "Deepak Mohoni"
-    publisher: "X / Twitter"
-    url: "https://twitter.com/deepakmohoni"
+- title: Tata Iron & Steel Co. in 1907
+  publisher: X / Twitter
+  url: https://twitter.com/sidart_misra/status/1251164634607833088
+- title: Deepak Mohoni
+  publisher: X / Twitter
+  url: https://twitter.com/deepakmohoni
+key_facts:
+- label: Began
+  value: Under a banyan tree
+- label: Association
+  value: 9 July 1875
+- label: Dalal Street hall
+  value: Hired in January 1899
+- label: Index first published
+  value: 2 January 1986
+infographics:
+- before: broking-houses
+  image: /assets/img/uploads/the-story-of-bombay-stock-exchange-cost-of-joining.jpg
+  tall: /assets/img/uploads/the-story-of-bombay-stock-exchange-cost-of-joining-tall.jpg
+  alt: 'Timeline of the membership fee: Re. 1 in 1875, Rs 15 by about 1899, Rs 2,900 in 1914 and Rs 48,000 by 1921.'
+  caption: The hall in Dalal Street cost Rs 100 a month.
+- before: oldest-listed-company
+  image: /assets/img/uploads/the-story-of-bombay-stock-exchange-sensex-years.jpg
+  tall: /assets/img/uploads/the-story-of-bombay-stock-exchange-sensex-years-tall.jpg
+  alt: 'Timeline of the BSE: work on its tower starts in 1973, the index begins in 1986, prices on PTI Stockscan in 1987, the word Sensex in 1989, electronic trading in 1995 and corporatisation by 2007.'
+  caption: The index uses 1978-79 as its base year, set at 100.
+quiz:
+  question: Who coined the word Sensex?
+  options:
+  - Deepak Mohoni
+  - Premchand Roychand
+  - Rajiv Gandhi
+  answer: Deepak Mohoni
+  explanation: He used it to shorten the index name in his newspaper column.
+questions:
+- Why did brokers meet under a banyan tree?
+- Who was Premchand Roychand?
 ---
-
 ## Bombay of 18th century
 Bombay was in the cusp of a fundamental transformation by the early decades of the 18th century. And, by the early 19th century Bombay was fast recognized with its capitalist face. As many city merchants were trading independently with countries all over the world. The natural harbour and the civil infrastructure placed Bombay a port of opportunity.
 Somewhere around in this time we will have the birth of the Indian stock market where the
@@ -55,6 +84,8 @@ Banyan is a plant that grows on another plant and in jungles, provides the desir
 But the fun fact is that the name banyan is derived from Indian traders, it's from banias.
 
 Near the nowadays beautiful Horniman (formerly Elphinstone) Circle garden there was one such Banyan tree which would then witness the unfolding of a distinct phase of business history in India. It was under this Banyan tree where the revolution in Indian capitalism began in the 18th century.
+
+{% include pull.html text="It was under this Banyan tree where the revolution in Indian capitalism began in the 18th century." %}
 
 ### Association 
 Some brokers achieved official recognition, and though they were not formally organized but a group of around twenty-two who began trading under a banyan tree opposite the Bombay Town Hall contributing a rupee each to assemble themselves into an institution that came to be known as the Native Share and Stockbrokers Association. The word ‘Native’ in the initial title was a sign of exclusiveness and pride.

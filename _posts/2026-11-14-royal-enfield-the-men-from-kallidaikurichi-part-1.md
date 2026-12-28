@@ -1,64 +1,90 @@
 ---
 date: 2026-11-14 09:00:00
 layout: post
-title: "Royal Enfield: The Men from Kallidaikurichi"
-subtitle: "Part I: The story of two bicycle merchants from southern India, their association with a British motorcycle manufacturer, and the industrial enterprise they built in Madras between the 1930s and 1970."
-description: "Part I: The story of two bicycle merchants from southern India, their association with a British motorcycle manufacturer, and the industrial enterprise they built in Madras between the 1930s and 1970."
+title: 'Royal Enfield: The Men from Kallidaikurichi'
+subtitle: 'Part I: The story of two bicycle merchants from southern India, their association with a British motorcycle manufacturer, and the industrial enterprise they built in Madras between the 1930s and 1970.'
+description: 'Part I: The story of two bicycle merchants from southern India, their association with a British motorcycle manufacturer, and the industrial enterprise they built in Madras between the 1930s and 1970.'
 image: /assets/img/uploads/01-royal-enfield-cover.jpg
 optimized_image: /assets/img/uploads/01-royal-enfield-cover.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Auto & Mobility"
-  - "Madras"
+- Licence Raj
+- Auto & Mobility
+- Madras
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Licence Raj (1947-1991)"
+- Licence Raj (1947-1991)
 communities:
-  - "Tamil Brahmin"
+- Tamil Brahmin
 business_types:
-  - "Automobiles"
+- Automobiles
 regions:
-  - "Tamil Nadu"
+- Tamil Nadu
 sources:
-  - title: "The Easun Legend"
-    publisher: "Maddy06 Blogspot"
-    url: "https://maddy06.blogspot.com/2018/01/the-easun-legend.html"
-  - title: "original advertisement"
-    publisher: "Musicacademymadras"
-    url: "https://musicacademymadras.in/catalogue/files/souv/1964_38th%20conference%20souvenir.pdf#page=9"
-  - title: "Excerpt in ThePrint"
-    publisher: "Theprint"
-    url: "https://theprint.in/pageturner/excerpt/indian-army-wanted-royal-enfield-bullets-nehru-ensured-they-made-in-india/554496/"
-  - title: "Make Way for the Bullet"
-    publisher: "Archive Madrasmusings"
-    url: "https://archive.madrasmusings.com/older-archives/Vol%2015/Vol%20XV%20-%20No%2022.pdf#page=5"
-  - title: "The Gun, February–March 2020"
-    publisher: "Royalenfield Org"
-    url: "https://www.royalenfield.org.uk/wp-content/uploads/2020/02/Gun-275-Feb-Mar-2020.pdf#page=31"
-  - title: "Historical Timeline"
-    publisher: "Royalenfield Org"
-    url: "https://www.royalenfield.org.uk/royal-enfield-timeline/"
-  - title: "Ninth Report: Industrial Licensing"
-    publisher: "Eparlib Sansad"
-    url: "https://eparlib.sansad.in/bitstream/123456789/57705/1/ec_04_09_1967.pdf#page=144"
-  - title: "Root of the Money Tree"
-    publisher: "The Times of India"
-    url: "https://timesofindia.indiatimes.com/india/root-of-the-money-tree/articleshow/5491337.cms"
-  - title: "Easun Reyrolle SEBI filing"
-    publisher: "Sebi Gov"
-    url: "https://www.sebi.gov.in/sebi_data/attachdocs/1398656573774.pdf"
-  - title: "Yojana, June 1969"
-    publisher: "Publicationsdivision Nic"
-    url: "https://www.publicationsdivision.nic.in/journals/Journalarchives/Yojana/Yojana-English/1969/June/Yojana_1969_June_pdf_1.pdf#page=63"
-  - title: "Journal, 1963"
-    publisher: "Musicacademymadras"
-    url: "https://musicacademymadras.in/catalogue/files/journals/Vol.34_1963.pdf#page=13"
-  - title: "K.R. Sundaram Iyer Memorial Library"
-    publisher: "Musicacademymadras"
-    url: "https://musicacademymadras.in/the-kr-sundaram-iyer-memorial-library/"
+- title: The Easun Legend
+  publisher: Maddy06 Blogspot
+  url: https://maddy06.blogspot.com/2018/01/the-easun-legend.html
+- title: original advertisement
+  publisher: Musicacademymadras
+  url: https://musicacademymadras.in/catalogue/files/souv/1964_38th%20conference%20souvenir.pdf#page=9
+- title: Excerpt in ThePrint
+  publisher: Theprint
+  url: https://theprint.in/pageturner/excerpt/indian-army-wanted-royal-enfield-bullets-nehru-ensured-they-made-in-india/554496/
+- title: Make Way for the Bullet
+  publisher: Archive Madrasmusings
+  url: https://archive.madrasmusings.com/older-archives/Vol%2015/Vol%20XV%20-%20No%2022.pdf#page=5
+- title: The Gun, February–March 2020
+  publisher: Royalenfield Org
+  url: https://www.royalenfield.org.uk/wp-content/uploads/2020/02/Gun-275-Feb-Mar-2020.pdf#page=31
+- title: Historical Timeline
+  publisher: Royalenfield Org
+  url: https://www.royalenfield.org.uk/royal-enfield-timeline/
+- title: 'Ninth Report: Industrial Licensing'
+  publisher: Eparlib Sansad
+  url: https://eparlib.sansad.in/bitstream/123456789/57705/1/ec_04_09_1967.pdf#page=144
+- title: Root of the Money Tree
+  publisher: The Times of India
+  url: https://timesofindia.indiatimes.com/india/root-of-the-money-tree/articleshow/5491337.cms
+- title: Easun Reyrolle SEBI filing
+  publisher: Sebi Gov
+  url: https://www.sebi.gov.in/sebi_data/attachdocs/1398656573774.pdf
+- title: Yojana, June 1969
+  publisher: Publicationsdivision Nic
+  url: https://www.publicationsdivision.nic.in/journals/Journalarchives/Yojana/Yojana-English/1969/June/Yojana_1969_June_pdf_1.pdf#page=63
+- title: Journal, 1963
+  publisher: Musicacademymadras
+  url: https://musicacademymadras.in/catalogue/files/journals/Vol.34_1963.pdf#page=13
+- title: K.R. Sundaram Iyer Memorial Library
+  publisher: Musicacademymadras
+  url: https://musicacademymadras.in/the-kr-sundaram-iyer-memorial-library/
+key_facts:
+- label: First motorcycle
+  value: 1901, priced at £50
+- label: Bullet name
+  value: '1932'
+- label: Enfield India formed
+  value: 3 November 1955
+- label: British production ended
+  value: June 1970
+infographics:
+- before: the-motorcycle-market-of-the-1960s
+  image: /assets/img/uploads/royal-enfield-the-men-from-kallidaikurichi-part-1-two-partners.jpg
+  tall: /assets/img/uploads/royal-enfield-the-men-from-kallidaikurichi-part-1-two-partners-tall.jpg
+  alt: 'Two columns. Sundaram Iyer''s family: motorcycles, Enfield India and Madras Motors. Eswaran''s family: electrical engineering, Easun Engineering from 1948 and Hackbridge-Hewittic & Easun from 1956.'
+  caption: The name Easun is said to join Eswaran and Sundaram.
+quiz:
+  question: What did the company behind Royal Enfield make first?
+  options:
+  - Needles
+  - Guns
+  - Sewing machines
+  answer: Needles
+  explanation: George Townsend & Company was a needle maker in Redditch.
+questions:
+- Why did the Indian Army choose the Bullet?
+- What was the Fantabulous scooter?
 ---
 ---
 
@@ -93,6 +119,8 @@ During the Second World War, Enfield manufactured motorcycles for the British ar
 Another part of Enfield's wartime manufacturing operations was conducted at an underground facility near Bradford-on-Avon in Wiltshire.
 
 In 1948, the company developed a substantially redesigned 350 cc Bullet, incorporating swinging-arm rear suspension. Two Bullets were part of the victorious British team at the International Six Days Trial held in Italy that year.
+
+{% include pull.html text="Two Bullets were part of the victorious British team at the International Six Days Trial held in Italy that year." %}
 
 The new model was commercially introduced in Britain in 1949. A few thousand miles away, two businessmen in Madras were developing a market for British motorcycles.
 

@@ -2,34 +2,62 @@
 title: 'SteelMint: Desi Data Masters'
 date: '2021-05-27 13:12:29'
 layout: post
-subtitle: Every industry has a ‘Data Master’ who extracts business insights from the
-  information at hand.
-description: Today's startup’s ecosystem is crowded with people talking, screaming
-  & shouting about their brand. But then, building a startup requires an immense amount
-  of patience with outcomes.
-image: "/assets/img/uploads/steelmint-desi-data-masters-ad5f7d77.png"
-optimized_image: "/assets/img/uploads/steelmint-desi-data-masters-ad5f7d77.png"
+subtitle: Every industry has a ‘Data Master’ who extracts business insights from the information at hand.
+description: Today's startup’s ecosystem is crowded with people talking, screaming & shouting about their brand. But then, building a startup requires an immense amount of patience with outcomes.
+image: /assets/img/uploads/steelmint-desi-data-masters-ad5f7d77.png
+optimized_image: /assets/img/uploads/steelmint-desi-data-masters-ad5f7d77.png
 category: tech
 tags:
-  - "Current era"
-  - "Technology"
-  - "India"
+- Current era
+- Technology
+- India
 author: sidart
-main_era: "Current (2010-)"
+main_era: Current (2010-)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- War & Freedom (1919-1947)
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
-  - "Telecom & IT"
-  - "Steel, Metals & Mining"
+- Telecom & IT
+- Steel, Metals & Mining
 regions:
-  - "Rajasthan"
-  - "Odisha"
+- Rajasthan
+- Odisha
 sources:
-  - title: "X / Twitter reference"
-    publisher: "X / Twitter"
-    url: "https://twitter.com/sidart_misra/status/1251164634607833088"
+- title: X / Twitter reference
+  publisher: X / Twitter
+  url: https://twitter.com/sidart_misra/status/1251164634607833088
+key_facts:
+- label: Started
+  value: '2010'
+- label: Based in
+  value: Raipur
+- label: Founders
+  value: Dhruv, Tarun and Sumit
+- label: What it sells
+  value: Prices and data for steel and minerals
+infographics:
+- before: the-birth-of-steelmint
+  image: /assets/img/uploads/steelmint-desi-data-masters-price-log.jpg
+  tall: /assets/img/uploads/steelmint-desi-data-masters-price-log-tall.jpg
+  alt: 'Five steps: trade iron ore, keep a daily log of prices, share them with contacts, help firms decide, and earn extra income from the data.'
+  caption: Orders were slow, but the price log was valuable.
+- before: what-next
+  image: /assets/img/uploads/steelmint-desi-data-masters-steelmint-years.jpg
+  tall: /assets/img/uploads/steelmint-desi-data-masters-steelmint-years-tall.jpg
+  alt: 'Timeline of SteelMint: work for an uncle in 2007, a trading firm in 2008, SteelMint in 2010, around 3 events a year after 2014 and about 600 paid tickets in 2019.'
+  caption: SKTC is short for Shri Krishna Trading Company.
+quiz:
+  question: Which country helped build the Bhilai Steel Plant?
+  options:
+  - The Soviet Union
+  - Germany
+  - Britain
+  answer: The Soviet Union
+  explanation: It was then the largest Soviet project in India.
+questions:
+- How did SteelMint begin?
+- Why do steel firms need price data?
 ---
 ---
 
@@ -72,6 +100,8 @@ This did not deter their spirits. Dhruv started to maintain a daily log of the p
 There are many ways to think about growth. Even though it should be considered in the broader context, growth often comes down to a short-term tradeoff of time and resources that should be weighed against expected future value. 
 
 Soon they realised that such information was empowering the businesses to make informed decisions. The seeds of SteelMint were starting to germinate. Sumit’s affinity for sales ensured that the data gathered by Dhruv’s research started fetching them some extra income.
+
+{% include pull.html text="Soon they realised that such information was empowering the businesses to make informed decisions." %}
 
 Memories of the first order, is something that still brings a smile to their faces. But, given both were still deeply involved in their core business of iron-ore trading, not much was done at that time. Then came the slowdown and ban on exports of many minerals including iron-ore.
 

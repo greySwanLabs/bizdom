@@ -1,0 +1,28 @@
+- id: better-packs
+  type: timeline
+  before: shiv-ratan-agarwal
+  title: How the bhujia pack changed
+  subtitle: "From old newspapers to sealed film"
+  rows:
+    - { year: At first, title: Paper funnels, text: They are made from old newspapers. }
+    - { year: 1970s, title: Plain plastic bags, text: A few staples close the top. }
+    - { year: Next, title: A name on the bag, text: Manoharlal prints the brand on it. }
+    - { year: 1990, title: Flexible packs, text: Bhujia lasts 6 months instead of 6 days. }
+  allow: ["1970"]
+  source: The changes as described in this story.
+  alt: "Timeline of bhujia packs: funnels of old newspaper at first, plain plastic bags with staples in the 1970s, then bags printed with the brand, and flexible packs from 1990 that raised shelf life from 6 days to 6 months."
+  caption: The flexible film for namkeen has four layers.
+- id: family-spreads
+  type: timeline
+  before: today
+  title: One family, many cities
+  subtitle: "How Haldiram's business spread"
+  rows:
+    - { year: 1944, title: Bikaner, text: Haldiram and Champa Devi start again. }
+    - { year: 1967, title: Calcutta, text: The shop beats all expectations. }
+    - { year: 1968, title: Nagpur, text: Shiv Kishan takes over the shop. }
+    - { year: 1983, title: Delhi, text: A shop opens in Chandni Chowk. }
+    - { year: 1987, title: Bikaji, text: "Shiv Ratan sets it up in Bikaner." }
+  source: Dates as given in this story.
+  alt: "Timeline of the Haldiram family: Bikaner in 1944, Calcutta by 1967, Nagpur in 1968, Delhi in 1983 and Bikaji in 1987."
+  caption: "The Delhi unit took the name Haldiram's in 1991."

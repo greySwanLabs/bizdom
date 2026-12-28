@@ -2,28 +2,56 @@
 title: How a self-taught CA developed popular investing platforms?
 category: founders
 tags:
-  - "LPG era"
-  - "Finance & Markets"
-  - "North India"
+- LPG era
+- Finance & Markets
+- North India
 layout: post
 date: '2021-03-26 16:41:31'
 author: sidart
-image: "/assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-21c83c5a.png"
-optimized_image: "/assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-21c83c5a.png"
-description: Stock trading has become more complicated and overwhelming than ever
-  before. There is an endless sea of information about stock trading and trying to
-  make sense of it all can be a daunting task.
-subtitle: Today, thousands of investors use Screener. But do you know who the folks
-  are, running this for people like us?
-main_era: "LPG (1991-2010)"
+image: /assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-21c83c5a.png
+optimized_image: /assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-21c83c5a.png
+description: Stock trading has become more complicated and overwhelming than ever before. There is an endless sea of information about stock trading and trying to make sense of it all can be a daunting task.
+subtitle: Today, thousands of investors use Screener. But do you know who the folks are, running this for people like us?
+main_era: LPG (1991-2010)
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
-  - "Banking & Finance"
+- Banking & Finance
 regions:
-  - "Uttar Pradesh"
+- Uttar Pradesh
+key_facts:
+- label: Family
+  value: Satya Prakash, Ayush and Pratyush Mittal
+- label: Based in
+  value: Lucknow
+- label: First platform
+  value: Screener, 24 May 2009
+- label: Own PMS
+  value: Started in 2019
+infographics:
+- before: being-an-outlier
+  image: /assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-small-company-rules.jpg
+  tall: /assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-small-company-rules-tall.jpg
+  alt: 'Ayush Mittal''s three filters for small companies: a PE ratio in single digits, a price-to-book ratio of 1.5 and growth of more than 20%.'
+  caption: This describes his method. It is not investment advice.
+- before: how-does-it-help
+  image: /assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-data-for-all.jpg
+  tall: /assets/img/uploads/how-a-self-taught-ca-developed-popular-investing-platforms-data-for-all-tall.jpg
+  alt: 'Timeline: Capital Market in 1985, PRIME Database in 1989, Screener on May 24, 2009 and Zerodha on 15 August 2010.'
+  caption: Screener ran on members' donations for many years.
+quiz:
+  question: Which stock was the family’s first big multibagger?
+  options:
+  - Cipla
+  - SBI
+  - DLF
+  answer: Cipla
+  explanation: Satya Prakash Mittal said they still held some of it.
+questions:
+- How did Screener begin?
+- What is ValuePickr?
 ---
 ---
 
@@ -43,7 +71,9 @@ He started in the late 1970s, and given Lucknow had no institutions for that, he
 He became a full-time broker by 1984, and by 1987 he was among the most active broker. 
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1635791899/IMG_20211101_170218067_HDR_1_znk76s.jpg)
 
-The stock market was altogether a different ball game. There was not much information available, and one must buy stocks in lots. It all began with little bets and he was using these bets with his own form of method in the madness approach. 
+The stock market was altogether a different ball game. There was not much information available, and one must buy stocks in lots. It all began with little bets and he was using these bets with his own form of method in the madness approach.
+
+{% include pull.html text="It all began with little bets and he was using these bets with his own form of method in the madness approach." %}
 
 ## There is no greater skill in life than making great decisions.
 The idea was to discover better bets based on data or as Ayush Mittal says: "Find Good Unpopular Companies". 

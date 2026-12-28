@@ -1,0 +1,12 @@
+- id: first-shock
+  type: bars
+  before: the-second-oil-shock-197980
+  title: Four months that changed oil
+  subtitle: "Price of a barrel, 1973 to 1974"
+  rows:
+    - { label: Before the embargo, value: 2.90, show: "$2.90" }
+    - { label: January 1974, value: 11.65, show: "$11.65" }
+  figure: { top: Crude oil became, number: "26%", text: "of India's import bill in 1974–75, up from 11% in 1972–73" }
+  source: "Federal Reserve and RBI, as given in this story."
+  alt: "Bar chart of the price of a barrel of oil: $2.90 before the October 1973 embargo and $11.65 by January 1974. Crude oil rose from 11% of India's import bill in 1972–73 to 26% in 1974–75."
+  caption: Prices stayed high after the embargo was lifted in March 1974.
