@@ -10574,5 +10574,26 @@
         "bytes": 170706
       }
     ]
+  },
+  "/assets/img/uploads/when-indias-cigarette-giant-sold-condoms.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-indias-cigarette-giant-sold-condoms-eff8b43d00-480.webp",
+        "width": 480,
+        "bytes": 33074
+      },
+      {
+        "src": "/assets/img/responsive/when-indias-cigarette-giant-sold-condoms-eff8b43d00-960.webp",
+        "width": 960,
+        "bytes": 122720
+      },
+      {
+        "src": "/assets/img/responsive/when-indias-cigarette-giant-sold-condoms-eff8b43d00-1600.webp",
+        "width": 1600,
+        "bytes": 139238
+      }
+    ]
   }
 }
