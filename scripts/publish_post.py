@@ -540,12 +540,13 @@ def clean_body(raw_body, known_slugs):
         # A bare subheading paragraph: single short line, no terminal period, surrounded by paragraphs.
         if (i > 0 and "\n" not in st and 4 < len(st) <= 64 and not st.endswith((".", "?", "!", ":", ","))
                 and not st.startswith(("-", "*", "#", ">", "|", "{")) and len(st.split()) <= 10):
-            converted.append("## " + st)
+            converted.append("## " + st.replace("**", "").strip())
         else:
             converted.append(st)
     body = "\n\n".join(b for b in converted if b)
     # Normalise H3+ to H2 so TOC and infographic anchors behave predictably.
     body = re.sub(r"(?m)^###\s+", "## ", body)
+    body = re.sub(r"(?m)^(##\s+)(.+?)$", lambda m: m.group(1) + m.group(2).strip("*").strip(), body)
     # Replace standalone horizontal rules from exports.
     body = re.sub(r"(?m)^\*\*\*\s*$", "", body)
     body = re.sub(r"\n{3,}", "\n\n", body).strip()

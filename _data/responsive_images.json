@@ -10112,5 +10112,26 @@
         "bytes": 46298
       }
     ]
+  },
+  "/assets/img/uploads/palwankar-baloo-cricket-caste-and-the-poona-pact.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/palwankar-baloo-cricket-caste-and-the-poona-pact-cc1d1c67bb-480.webp",
+        "width": 480,
+        "bytes": 22948
+      },
+      {
+        "src": "/assets/img/responsive/palwankar-baloo-cricket-caste-and-the-poona-pact-cc1d1c67bb-960.webp",
+        "width": 960,
+        "bytes": 85826
+      },
+      {
+        "src": "/assets/img/responsive/palwankar-baloo-cricket-caste-and-the-poona-pact-cc1d1c67bb-1600.webp",
+        "width": 1600,
+        "bytes": 141186
+      }
+    ]
   }
 }
