@@ -10469,5 +10469,26 @@
         "bytes": 148644
       }
     ]
+  },
+  "/assets/img/uploads/orient-fans-from-pspo-to-captain-cool.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/orient-fans-from-pspo-to-captain-cool-daad72d34c-480.webp",
+        "width": 480,
+        "bytes": 26200
+      },
+      {
+        "src": "/assets/img/responsive/orient-fans-from-pspo-to-captain-cool-daad72d34c-960.webp",
+        "width": 960,
+        "bytes": 91060
+      },
+      {
+        "src": "/assets/img/responsive/orient-fans-from-pspo-to-captain-cool-daad72d34c-1600.webp",
+        "width": 1600,
+        "bytes": 124936
+      }
+    ]
   }
 }
