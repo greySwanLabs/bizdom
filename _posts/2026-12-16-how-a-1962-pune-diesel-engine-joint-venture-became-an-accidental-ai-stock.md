@@ -50,13 +50,13 @@ infographics:
   alt: 'Three stages of ownership. First proposal: Cummins 75%, Kirloskars 25%, turned down. 1962: Cummins 50%, Kirloskar Oil Engines 25.5%, public 24.5%. 1997: Cummins buys 1% more at ₹400 a share, reaches 51% and takes control.'
   caption: The first proposal, the 1962 company and the 1997 purchase.
 quiz:
-  question: What gave data centres to Cummins India as a customer before the AI boom?
+  question: How many languages were on S.L. Kirloskar's no-smoking notice?
   options:
-  - Data centres need backup power when the grid fails
-  - Data centres manufacture diesel engines
-  - Data centres replace all batteries with coal
-  answer: Data centres need backup power when the grid fails
-  explanation: Diesel generators start and stabilise when grid power fails, after batteries bridge the initial seconds.
+  - '6'
+  - '16'
+  - '60'
+  answer: '16'
+  explanation: A fellow student at MIT gave it to him.
 questions:
 - Why do new data centre generator sales create maintenance revenue only later?
 - How did one percentage point of equity change Kirloskar Cummins?

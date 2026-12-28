@@ -1,0 +1,43 @@
+- id: pump-makers
+  type: bars
+  before: the-changing-industrial-geography
+  title: From ten pump makers to a thousand
+  subtitle: Pump manufacturers in Rajkot
+  rows:
+    - { label: 1994, value: 10, show: "10" }
+    - { label: 2010, value: 350, show: "350" }
+    - { label: 2015, value: 1000, show: "1,000" }
+  figure: { top: Yearly output, number: 9 million, text: pump sets by 2015 }
+  source: "The Energy and Resources Institute, 2015, as given in this story."
+  alt: "Bar chart of pump manufacturers in Rajkot: 10 in 1994, about 350 in 2010 and about 1,000 in 2015, making an estimated nine million pump sets a year."
+  caption: The 2010 and 2015 counts and the output figure are estimates.
+  allow: ["10", "9"]
+- id: land-prices
+  type: bars
+  before: the-chhakada-and-the-mini-tractor
+  title: What factory land costs in Rajkot
+  subtitle: "GIDC land price per square metre, FY2027"
+  rows:
+    - { label: Bhaktinagar, value: 20030, show: "Rs 20,030" }
+    - { label: Aji, value: 12780, show: "Rs 12,780" }
+    - { label: Lodhika, value: 3500, show: "Rs 3,500" }
+  source: Notified GIDC allotment prices as given in this story.
+  alt: "Bar chart of GIDC land prices per square metre for FY2027: Bhaktinagar Rs 20,030, Aji Rs 12,780 and Lodhika Rs 3,500."
+  caption: "The oldest estate, Bhaktinagar, costs the most."
+- id: engines-to-cnc
+  type: timeline
+  before: the-industries-around-the-industries
+  title: From engine repairs to five-axis machines
+  subtitle: Rajkot, 1955 to 2007
+  rows:
+    - { year: 1955, title: Work starts at Bhaktinagar, text: The industrial estate covers 20 acres. }
+    - { year: 1963, title: P.M. Diesels begins, text: Fieldmarshal is its engine brand. }
+    - { year: 1989, title: Jyoti starts small, text: It is an engineering workshop. }
+    - { year: 1992, title: Atul Auto makes vehicles, text: Production begins at Shapar. }
+    - { year: 1994, title: Captain Tractors begins, text: Two farmer brothers found it. }
+    - { year: 1999, title: Jyoti's first CNC machine, text: Parakramsinh Jadeja develops it. }
+    - { year: 2003, title: Macpower's CNC venture, text: The family already made machine tools. }
+    - { year: 2007, title: Jyoti buys Huron, text: The French firm dates back to 1857. }
+  source: Dates as given in this story.
+  alt: "Timeline of Rajkot engineering: Bhaktinagar in 1955, P.M. Diesels in 1963, Jyoti's workshop in 1989, Atul Auto in 1992, Captain Tractors in 1994, Jyoti's first CNC machine in 1999, Macpower in 2003 and Jyoti's purchase of Huron in 2007."
+  caption: Selected dates from this story, 1955 to 2007.

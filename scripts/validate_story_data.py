@@ -26,7 +26,7 @@ for path in sorted((ROOT / "_posts").glob("*.md")):
         heading_pattern = re.compile(r"^#{2,3}\s+(.+)$", re.M)
         expected = []
         for heading in heading_pattern.findall(body):
-            slug = re.sub(r"[^a-z0-9 -]", "", heading.lower()).replace(" ", "-")
+            slug = re.sub(r"[^a-z0-9 -]", "", heading.strip().lower()).replace(" ", "-")
             expected.append(slug)
         if target not in expected:
             errors.append(f"{path.name}: infographic target not found: {target}")

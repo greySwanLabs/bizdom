@@ -1,0 +1,28 @@
+- id: the-deal
+  type: numbers
+  before: the-fairchildren
+  title: The deal that started Fairchild
+  subtitle: "Eight engineers, one backer, one customer"
+  rows:
+    - { number: $1.38 million, title: The loan, text: From Fairchild Camera & Instrument }
+    - { number: 100 shares, title: For each founder, text: 300 more were kept for employees. }
+    - { number: $3 million, title: The buyout price, text: Fairchild Camera used its option in 1959. }
+    - { number: $150, title: Per transistor, text: IBM ordered 100 before one was made. }
+  source: Figures as given in this story.
+  alt: "Four figures: a $1.38 million loan from Fairchild Camera, 100 shares for each of the eight founders with 300 reserved for employees, a $3 million option used in 1959, and $150 per transistor for IBM's order of 100."
+  caption: The terms of 1957 and the first order.
+  allow: ["1957"]
+- id: where-they-went
+  type: timeline
+  before: intels-calculator-and-its-15-million-watch
+  title: Where Fairchild's people went
+  subtitle: Five companies with a Fairchild past
+  rows:
+    - { year: Amelco, title: "Last, Hoerni, Kleiner, Roberts", text: Four of the eight leave in 1961. }
+    - { year: National, title: Charles Sporck, text: He moves there in 1967. }
+    - { year: Intel, title: Robert Noyce and Gordon Moore, text: They leave to start it in 1968. }
+    - { year: AMD, title: Jerry Sanders, text: Seven other Fairchild alumni join him. }
+    - { year: Sequoia, title: Don Valentine, text: He had worked in sales and marketing. }
+  source: Moves as described in this story.
+  alt: "Where Fairchild people went: Last, Hoerni, Kleiner and Roberts to Amelco in 1961; Charles Sporck to National Semiconductor in 1967; Noyce and Moore to Intel in 1968; Jerry Sanders and seven others to AMD; Don Valentine to Sequoia Capital."
+  caption: A selection. One later chart counted 125 spin-outs.

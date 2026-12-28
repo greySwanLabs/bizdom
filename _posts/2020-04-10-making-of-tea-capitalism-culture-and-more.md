@@ -2,32 +2,62 @@
 title: 'Making of  Tea: Capitalism, Culture, and More'
 date: '2020-04-10 18:32:29'
 layout: post
-subtitle: Without tea, the British Empire and British industrialism could have taken
-  more time.
-description: A 3-letter commodity that will topple a kingdom, create a new nation,
-  forced China to get out of self-imposed isolation, create a sea-ports, and will
-  become a symbol of consumerism.
+subtitle: Without tea, the British Empire and British industrialism could have taken more time.
+description: A 3-letter commodity that will topple a kingdom, create a new nation, forced China to get out of self-imposed isolation, create a sea-ports, and will become a symbol of consumerism.
 author: sidart
-image: "/assets/img/uploads/making-of-tea-capitalism-culture-and-more-5f4d3d1b.png"
-optimized_image: "/assets/img/uploads/making-of-tea-capitalism-culture-and-more-9c10389a.png"
+image: /assets/img/uploads/making-of-tea-capitalism-culture-and-more-5f4d3d1b.png
+optimized_image: /assets/img/uploads/making-of-tea-capitalism-culture-and-more-9c10389a.png
 category: markets
 tags:
-  - "Pre-1947"
-  - "Food & Beverage"
-  - "Global"
-main_era: "Company Raj (1757-1857)"
+- Pre-1947
+- Food & Beverage
+- Global
+main_era: Company Raj (1757-1857)
 eras_covered:
-  - "Company Raj (1757-1857)"
+- Company Raj (1757-1857)
 business_types:
-  - "Food & Beverage"
+- Food & Beverage
 regions:
-  - "Global: China & East Asia"
+- 'Global: China & East Asia'
+key_facts:
+- label: Reached Europe
+  value: 1580s
+- label: London teashop
+  value: Twinings, by 1717
+- label: Tea found in Assam
+  value: '1823'
+- label: Hong Kong ceded
+  value: '1842'
+infographics:
+- before: cutural-changes
+  image: /assets/img/uploads/making-of-tea-capitalism-culture-and-more-tea-goes-west.jpg
+  tall: /assets/img/uploads/making-of-tea-capitalism-culture-and-more-tea-goes-west-tall.jpg
+  alt: 'Timeline of tea: it reaches Europe in the 1580s, Thomas Twining opens a London teashop by 1717, the East India Company holds the American tea monopoly by 1773 and America declares independence in 1776.'
+  caption: Selected dates from this story.
+- before: back-in-india
+  image: /assets/img/uploads/making-of-tea-capitalism-culture-and-more-tea-and-opium.jpg
+  tall: /assets/img/uploads/making-of-tea-capitalism-culture-and-more-tea-and-opium-tall.jpg
+  alt: 'Five steps: Britain wants tea, China wants silver, the East India Company sells Indian opium, smuggling reaches 30,000 chests by 1833, and war follows, with Hong Kong ceded to Britain in 1842.'
+  caption: 30,000 chests weighed around 1,950 metric tons.
+quiz:
+  question: Who is Earl Grey tea most often said to be named after?
+  options:
+  - A British prime minister
+  - A London grocer
+  - A ship’s captain
+  answer: A British prime minister
+  explanation: Charles Grey held the office from 1830 to 1834.
+questions:
+- How did tea start in Assam?
+- What is the link between tea and opium?
 ---
 ---
 
 Tea is more than just a beverage. It's a way of life! It is such an integral part of culture and society in so many countries. It's the entree into an elegant affair. It flows in its own rhythm in many countries all over the world, with every person whose lips touch the cup adding their own nuances to the flavor, aroma and traditions associated with drinking this refreshing drink.
 ### Origin
-There are few things that are as simple yet as complicated as tea. 
+There are few things that are as simple yet as complicated as tea.
+
+{% include pull.html text="There are few things that are as simple yet as complicated as tea." %}
 
 Centuries back, the present day of the region of Assam was visited by Buddhist monks who used to the trek to and from China and India. One such Chinese monk brought back the seeds from a new-to-him plant, the tea bush.
 

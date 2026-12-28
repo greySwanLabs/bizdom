@@ -1,30 +1,66 @@
 ---
 date: 2026-03-21 09:00:00
-updated: "2026-12-26 00:00:00 +0530"
+updated: 2026-12-26 00:00:00 +0530
 layout: post
-title: "Cello: The Rathods of Sadri"
-subtitle: "The story of a Rajasthan-origin business family, the making of India's plastic houseware industry and a pen brand that returned to its original owners after a decade"
-description: "From Ghisulal Rathod's Goregaon bangle factory to Cello casseroles, the BIC sale and buyback of Cello Pens, and the Rs 1,900 crore Cello World IPO."
+title: 'Cello: The Rathods of Sadri'
+subtitle: The story of a Rajasthan-origin business family, the making of India's plastic houseware industry and a pen brand that returned to its original owners after a decade
+description: From Ghisulal Rathod's Goregaon bangle factory to Cello casseroles, the BIC sale and buyback of Cello Pens, and the Rs 1,900 crore Cello World IPO.
 image: /assets/img/uploads/cello-the-rathods-of-sadri.jpg
 optimized_image: /assets/img/uploads/cello-the-rathods-of-sadri.jpg
 category: founders
 tags:
-  - "Current era"
-  - "Consumer & Retail"
-  - "Bombay"
+- Current era
+- Consumer & Retail
+- Bombay
 author: sidart
-main_era: "Current (2010-)"
+main_era: Current (2010-)
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- Current (2010-)
 communities:
-  - "Marwari Jain"
+- Marwari Jain
 business_types:
-  - "Crafts & Small Industry"
-  - "Chemicals & Paints"
+- Crafts & Small Industry
+- Chemicals & Paints
 regions:
-  - "Maharashtra"
-  - "Rajasthan"
+- Maharashtra
+- Rajasthan
+key_facts:
+- label: Family from
+  value: Sadri, Rajasthan
+- label: Early products
+  value: Plastic bangles and PVC footwear
+- label: Pens began
+  value: '1995'
+- label: Pen trademark returned
+  value: November 2025
+infographics:
+- before: the-making-of-indias-ballpoint-pen-industry
+  image: /assets/img/uploads/cello-the-rathods-of-sadri-before-pens.jpg
+  tall: /assets/img/uploads/cello-the-rathods-of-sadri-before-pens-tall.jpg
+  alt: 'Timeline of Cello before pens: partnership in 1958, Ghisulal Rathod joins in 1962, bangles and footwear by 1967, branded houseware in 1982, thermoware factory in 1986, Wim Plasts in 1988 and its public issue in 1994.'
+  caption: Selected dates from this story, 1958 to 1994.
+- before: beyond-plastics-la-opala-and-hindware
+  image: /assets/img/uploads/cello-the-rathods-of-sadri-what-bic-paid.jpg
+  tall: /assets/img/uploads/cello-the-rathods-of-sadri-what-bic-paid-tall.jpg
+  alt: 'Bar chart of BIC''s payments in Rs crore: 790 for 40% under the 2009 deal, 290 to reach 55% in 2013, 430 to reach 75% in 2014 and 540 for the last 25% in 2015.'
+  caption: The 2009 deal was completed only after arbitration in Singapore.
+- before: the-return-of-cello-pens
+  image: /assets/img/uploads/cello-the-rathods-of-sadri-who-owns-the-name.jpg
+  tall: /assets/img/uploads/cello-the-rathods-of-sadri-who-owns-the-name-tall.jpg
+  alt: Cello World, the listed company, ran manufacturing and distribution and paid about Rs 7.8 crore in royalties in FY2022–23. Cello Plastic Industrial Works, a partnership of Pradeep and Pankaj Rathod, owned the Cello, Kleeno, Puro and Unomax brands.
+  caption: Later, the family gave Cello World the pen trademark without a royalty.
+quiz:
+  question: Which company bought the Cello pen business?
+  options:
+  - BIC
+  - Pilot
+  - Parker
+  answer: BIC
+  explanation: The French group owned all of it by December 2015.
+questions:
+- Why did the Rathods sell Cello pens?
+- How did Cello get its pen brand back?
 ---
 ---
 *The story of a Rajasthan-origin business family, the making of India's plastic houseware industry and a pen brand that returned to its original owners after a decade.*
@@ -66,6 +102,8 @@ Cello introduced its own range of branded plastic household products in 1982, fo
 According to Ghisulal's grandson Gaurav, the idea for one of Cello's most successful products came during his grandfather's visit to the United States, where he encountered small insulated plastic containers used for storing food.
 
 The product was adapted for Indian households, where rotis were frequently prepared well before the family sat down for a meal. The insulated casserole gradually became a familiar object in Indian kitchens.
+
+{% include pull.html text="The insulated casserole gradually became a familiar object in Indian kitchens." %}
 
 Incidentally, the word *casserole* comes from French, where it refers to a cooking vessel. In India, the word acquired a somewhat different commercial meaning, referring largely to an insulated container used for keeping cooked food warm.
 

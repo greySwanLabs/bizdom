@@ -1,0 +1,25 @@
+- id: what-came-with-mcleod
+  type: numbers
+  before: mcleod-had-itself-been-an-acquirer
+  title: What came with McLeod
+  subtitle: Companies the managing agency ran
+  rows:
+    - { number: 10 mills, title: Jute, text: By the early 1950s }
+    - { number: 16 companies, title: Tea, text: By the early 1950s }
+    - { number: 5 railways, title: Mostly narrow gauge, text: Listed in a 1935 judgment }
+  source: Tirthankar Roy and a 1935 Calcutta High Court judgment, as given in this story.
+  alt: "McLeod & Co. managed ten jute mills and sixteen tea companies by the early 1950s, and five railway companies in 1935."
+  caption: It also had a tea machinery firm and another managing agency.
+  allow: ["10", "16", "5"]
+- id: india-jute-price
+  type: bars
+  before: financing-the-acquisitions
+  title: The price of India Jute shares
+  subtitle: Rs per ordinary share
+  rows:
+    - { label: "Market, March 1955", value: 230, show: About 230 }
+    - { label: Bajoria's price, value: 225, show: "225" }
+    - { label: "Valued, April 1956", value: 138, show: "138" }
+  source: Letter and court record as given in this story.
+  alt: "Bar chart of India Jute ordinary shares: about Rs 230 in the market in March 1955, Rs 225 agreed by Bajoria, and Rs 138 as valued by Bharat Luxmi after delivery in April 1956."
+  caption: The fall in price became the subject of a tax case that ended in 1982.

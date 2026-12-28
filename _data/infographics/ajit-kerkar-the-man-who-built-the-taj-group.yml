@@ -1,0 +1,55 @@
+- id: hotels-without-buying
+  type: compare
+  before: the-making-of-goa-as-a-tourist-destination
+  title: Three hotels the Taj did not have to buy
+  subtitle: How Indian Hotels expanded in the 1970s
+  columns:
+    - heading: Udaipur
+      rows:
+        - { title: Lake Palace }
+        - { title: 50-year lease, text: Signed in 1971 }
+    - heading: Jaipur
+      rows:
+        - { title: Rambagh Palace }
+        - { title: Management, text: Taken over in the early 1970s }
+    - heading: Madras
+      rows:
+        - { title: Taj Coromandel }
+        - { title: Operating agreement, text: "With Oriental Hotels, opened in 1974" }
+  source: Arrangements as described in this story.
+  alt: "Three arrangements. Udaipur: Lake Palace on a 50-year lease from 1971. Jaipur: Rambagh Palace, management taken over in the early 1970s. Madras: Taj Coromandel, opened in 1974 under an agreement with Oriental Hotels."
+  caption: Leases and contracts let the group grow without buying each property.
+- id: taj-timeline
+  type: timeline
+  before: the-cox--kings-connection
+  title: How one Bombay hotel became a chain
+  subtitle: "The Taj, 1903 to 1997"
+  rows:
+    - { year: 1903, title: The Taj Mahal Hotel opens, text: "Bombay, 16 December." }
+    - { year: 1970, title: Kerkar becomes MD, text: He now leads Indian Hotels. }
+    - { year: 1971, title: Lake Palace joins, text: The lease is for 50 years. }
+    - { year: 1974, title: Two hotels open, text: Taj Coromandel and Fort Aguada. }
+    - { year: 1979, title: First hotel abroad, text: "Taj Pamodzi in Lusaka, Zambia." }
+    - { year: 1982, title: St James' Court, text: The group buys the London hotel. }
+    - { year: 1983, title: Goa hosts world leaders, text: Indira Gandhi holds the CHOGM retreat. }
+    - { year: 1997, title: More than 40 hotels, text: "Sales are above Rs 618 crore." }
+  source: Dates and figures as given in this story.
+  alt: "Timeline of the Taj group: opening in 1903, Kerkar as managing director in 1970, Lake Palace in 1971, Taj Coromandel and Fort Aguada in 1974, Lusaka in 1979, St James' Court in 1982, the CHOGM retreat in 1983 and more than 40 hotels by 1997."
+  caption: Selected dates from this story, 1903 to 1997.
+- id: cox-and-kings
+  type: timeline
+  before: what-remained-of-the-two-businesses
+  title: The long road of Cox & Kings
+  subtitle: From army agent to travel company
+  rows:
+    - { year: 1758, title: Richard Cox is appointed, text: He handles a regiment's payments. }
+    - { year: 1922, title: Cox joins King, text: Cox & Co. absorbs Henry S. King & Co. }
+    - { year: 1939, title: The Indian company begins, text: It is called Eastern Carrying Company. }
+    - { year: 1950, title: It takes the famous name, text: Cox and Kings (India) Limited. }
+    - { year: 1981, title: Kerkar's children buy shares, text: "The first purchase is on 9 May." }
+    - { year: 2009, title: It lists in India, text: The month is December. }
+    - { year: 2011, title: It buys Holidaybreak, text: The price is about £312 million. }
+    - { year: 2019, title: Defaults begin, text: They start months after a big sale. }
+  source: Dates and figures as given in this story.
+  alt: "Timeline of Cox & Kings: Richard Cox appointed in 1758, merger with Henry S. King in 1922, the Indian company in 1939, its present name in 1950, shares bought by Kerkar's children in 1981, listing in 2009, Holidaybreak in 2011 and defaults in 2019."
+  caption: Selected dates from this story, 1758 to 2019.

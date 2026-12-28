@@ -1,0 +1,27 @@
+- id: tea-goes-west
+  type: timeline
+  before: cutural-changes
+  title: How tea travelled west
+  subtitle: "Europe and America, 1580s to 1776"
+  rows:
+    - { year: 1580s, title: Tea reaches Europe, text: A Portuguese trader brings a chest. }
+    - { year: 1717, title: Twining's teashop, text: Thomas Twining converts a coffee house. }
+    - { year: 1773, title: A monopoly in America, text: The East India Company holds it. }
+    - { year: 1776, title: America breaks away, text: Coffee becomes the drink of choice. }
+  source: Dates as given in this story.
+  alt: "Timeline of tea: it reaches Europe in the 1580s, Thomas Twining opens a London teashop by 1717, the East India Company holds the American tea monopoly by 1773 and America declares independence in 1776."
+  caption: Selected dates from this story.
+- id: tea-and-opium
+  type: steps
+  before: back-in-india
+  title: How tea led to opium
+  subtitle: Britain's trade problem with China
+  rows:
+    - { title: Britain wants tea, text: China grows almost all of it. }
+    - { title: China wants silver, text: Silver is in short supply. }
+    - { title: The Company sells opium, text: It grows the crop in India. }
+    - { title: Smuggling grows, text: "By 1833 it is 30,000 chests." }
+    - { title: War follows, text: Britain gets Hong Kong in 1842. }
+  source: Events and figures as given in this story.
+  alt: "Five steps: Britain wants tea, China wants silver, the East India Company sells Indian opium, smuggling reaches 30,000 chests by 1833, and war follows, with Hong Kong ceded to Britain in 1842."
+  caption: "30,000 chests weighed around 1,950 metric tons."

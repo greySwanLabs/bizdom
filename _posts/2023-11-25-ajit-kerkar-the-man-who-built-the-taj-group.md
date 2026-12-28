@@ -1,37 +1,73 @@
 ---
 date: 2023-11-25 09:00:00
-updated: "2026-12-26 00:00:00 +0530"
+updated: 2026-12-26 00:00:00 +0530
 layout: post
-title: "Ajit Kerkar: The Man Who Built the Taj Group"
-subtitle: "The making of India's largest hospitality chain, the Kerkar family's association with Cox & Kings, and the subsequent troubles of two independent business ventures."
-description: "The making of India's largest hospitality chain, the Kerkar family's association with Cox & Kings, and the subsequent troubles of two independent business ventures."
+title: 'Ajit Kerkar: The Man Who Built the Taj Group'
+subtitle: The making of India's largest hospitality chain, the Kerkar family's association with Cox & Kings, and the subsequent troubles of two independent business ventures.
+description: The making of India's largest hospitality chain, the Kerkar family's association with Cox & Kings, and the subsequent troubles of two independent business ventures.
 image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
 optimized_image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Consumer & Retail"
-  - "Bombay"
+- Licence Raj
+- Consumer & Retail
+- Bombay
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_houses:
-  - "Tata"
+- Tata
 communities:
-  - "Parsi"
+- Parsi
 business_types:
-  - "Hotels & Hospitality"
+- Hotels & Hospitality
 regions:
-  - "Maharashtra"
-  - "Goa"
+- Maharashtra
+- Goa
 sources:
-  - title: "December 2020 investigation"
-    publisher: "M Rediff"
-    url: "https://m.rediff.com/business/special/did-peter-kerkar-kill-cox--kings/20201212.htm"
+- title: December 2020 investigation
+  publisher: M Rediff
+  url: https://m.rediff.com/business/special/did-peter-kerkar-kill-cox--kings/20201212.htm
+key_facts:
+- label: Joined the Taj
+  value: Early 1960s, as a catering executive
+- label: Became MD
+  value: '1970'
+- label: First Goa resort
+  value: Fort Aguada, 1974
+- label: Left the Tatas
+  value: September 1997
+infographics:
+- before: the-making-of-goa-as-a-tourist-destination
+  image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group-hotels-without-buying.jpg
+  tall: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group-hotels-without-buying-tall.jpg
+  alt: 'Three arrangements. Udaipur: Lake Palace on a 50-year lease from 1971. Jaipur: Rambagh Palace, management taken over in the early 1970s. Madras: Taj Coromandel, opened in 1974 under an agreement with Oriental Hotels.'
+  caption: Leases and contracts let the group grow without buying each property.
+- before: the-cox--kings-connection
+  image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group-taj-timeline.jpg
+  tall: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group-taj-timeline-tall.jpg
+  alt: 'Timeline of the Taj group: opening in 1903, Kerkar as managing director in 1970, Lake Palace in 1971, Taj Coromandel and Fort Aguada in 1974, Lusaka in 1979, St James'' Court in 1982, the CHOGM retreat in 1983 and more than 40 hotels by 1997.'
+  caption: Selected dates from this story, 1903 to 1997.
+- before: what-remained-of-the-two-businesses
+  image: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group-cox-and-kings.jpg
+  tall: /assets/img/uploads/ajit-kerkar-the-man-who-built-the-taj-group-cox-and-kings-tall.jpg
+  alt: 'Timeline of Cox & Kings: Richard Cox appointed in 1758, merger with Henry S. King in 1922, the Indian company in 1939, its present name in 1950, shares bought by Kerkar''s children in 1981, listing in 2009, Holidaybreak in 2011 and defaults in 2019.'
+  caption: Selected dates from this story, 1758 to 2019.
+quiz:
+  question: What did Ajit Kerkar first hope to become?
+  options:
+  - A cricketer
+  - A pilot
+  - An architect
+  answer: A cricketer
+  explanation: Cricket took him to England, where he entered the hotel trade.
+questions:
+- How did the Taj expand without buying palaces?
+- Why did Ajit Kerkar leave the Tata Group?
 ---
 ---
 
@@ -102,6 +138,8 @@ The Taj developed additional luxury villas overlooking the Arabian Sea, while th
 British Prime Minister Margaret Thatcher's engagement diary for 26 November 1983 records a visit to the Fort Aguada Hotel and a dinner hosted by Indira Gandhi at the Taj Holiday Village.
 
 Less than a decade after Kerkar opened his first hotel in Goa, the region was hosting some of the world's most prominent political leaders.
+
+{% include pull.html text="Less than a decade after Kerkar opened his first hotel in Goa, the region was hosting some of the world’s most prominent political leaders." %}
 
 ## Beyond Indian shores
 

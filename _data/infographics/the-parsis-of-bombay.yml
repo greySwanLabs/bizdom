@@ -1,0 +1,28 @@
+- id: first-mills
+  type: timeline
+  before: the-land-owners
+  title: Bombay's first cotton mills
+  subtitle: 1851 to 1869
+  rows:
+    - { year: 1851, title: Davar proposes a mill, text: Cowasjee Nanabhoy Davar has the idea. }
+    - { year: 1854, title: He floats a company, text: It is a joint stock company. }
+    - { year: 1855, title: Petit follows, text: He floats the Oriental mill. }
+    - { year: 1856, title: Davar's mill starts work, text: The date is 7 February. }
+    - { year: 1857, title: Davar floats another, text: It will produce yarn from 1859. }
+    - { year: 1869, title: The Suez Canal opens, text: Bombay's cotton trade grows. }
+  source: Dates as given in this story.
+  alt: "Timeline of Bombay's first mills: Davar's idea in 1851, his company in 1854, Petit's Oriental mill in 1855, the start of production on 7 February 1856, the Bombay Throstle Mill in 1857 and the Suez Canal in 1869."
+  caption: Selected dates from this story, 1851 to 1869.
+- id: literacy
+  type: bars
+  before: cricket
+  title: Literacy in 1931
+  subtitle: "Parsis and the general population, per cent"
+  rows:
+    - { label: Parsis, value: 79, show: 79% }
+    - { label: Parsi women, value: 73, show: 73% }
+    - { label: All people, value: 8.3, show: 8.3% }
+    - { label: All women, value: 2.3, show: 2.3% }
+  source: Figures as given in this story.
+  alt: "Bar chart of literacy in 1931: Parsis 79 per cent, Parsi women 73 per cent, the general population 8.3 per cent and women in general 2.3 per cent."
+  caption: Parsi women were far more likely to read than the average person.

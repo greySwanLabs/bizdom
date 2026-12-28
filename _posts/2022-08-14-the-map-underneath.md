@@ -1,28 +1,64 @@
 ---
 date: 2022-08-14 09:00:00
 layout: post
-title: "The Map Underneath"
-subtitle: "What India was manufacturing before the mills, and what happened to its old industrial towns"
-description: "From Dhaka's muslin and Kasimbazar's silk to Ludhiana's woollen hosiery — India's first industrial geography, and the traditional manufacturing towns that survived or faded."
+title: The Map Underneath
+subtitle: What India was manufacturing before the mills, and what happened to its old industrial towns
+description: From Dhaka's muslin and Kasimbazar's silk to Ludhiana's woollen hosiery — India's first industrial geography, and the traditional manufacturing towns that survived or faded.
 image: /assets/img/uploads/the-map-underneath.jpg
 optimized_image: /assets/img/uploads/the-map-underneath.jpg
 category: clusters
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Punjab"
+- Pre-1947
+- Commodities
+- Punjab
 author: sidart
-main_era: "Crown & Swadeshi (1858-1918)"
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-  - "Before 1757"
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Current (2010-)"
+- Before 1757
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Current (2010-)
 business_types:
-  - "Textiles & Apparel"
+- Textiles & Apparel
 regions:
-  - "Punjab & Haryana"
-  - "Maharashtra"
+- Punjab & Haryana
+- Maharashtra
+key_facts:
+- label: Silk town
+  value: Kasimbazar, Bengal
+- label: Muslin town
+  value: Dhaka
+- label: First hosiery machine
+  value: Ludhiana, 1890
+- label: India’s share of world industry
+  value: About 25% in 1750, 2% by 1900
+infographics:
+- before: kasimbazar-and-the-silk-trade
+  image: /assets/img/uploads/the-map-underneath-one-cloth.jpg
+  tall: /assets/img/uploads/the-map-underneath-one-cloth-tall.jpg
+  alt: 'Where a Nagpur cloth came from: silk from Bengal and from China through Bombay, gold and silver thread from Burhanpur, tussar cocoons from Chhattisgarh, and the finished fabric from Nagpur and Umred.'
+  caption: The materials recorded in the old Nagpur gazetteer.
+- before: a-sari-that-changed-its-address
+  image: /assets/img/uploads/the-map-underneath-dhaka-muslin.jpg
+  tall: /assets/img/uploads/the-map-underneath-dhaka-muslin-tall.jpg
+  alt: 'Bar chart of yearly money in Dhaka muslin: over Rs 25 lakh from the Company and private merchants before the decline seen around 1801; in 1807, about Rs 6 lakh from the Company and a similar amount from private trade.'
+  caption: The first bar covers the Company and private merchants together.
+- before: the-two-industrial-maps
+  image: /assets/img/uploads/the-map-underneath-ludhiana.jpg
+  tall: /assets/img/uploads/the-map-underneath-ludhiana-tall.jpg
+  alt: 'Timeline of Ludhiana: famine in Kashmir in the 1830s, the Franco-Prussian War from 1870, another famine from 1877, the first hosiery machine in 1890, Partition in 1947 and about 90 per cent of India''s woollen hosiery by 1961.'
+  caption: The 90 per cent figure is the 1961 handbook's estimate.
+quiz:
+  question: Where does the Baluchari sari get its name?
+  options:
+  - A settlement in Murshidabad
+  - A Mughal governor
+  - A type of loom
+  answer: A settlement in Murshidabad
+  explanation: Baluchar was near Jiaganj.
+questions:
+- What happened to Dhaka muslin?
+- How did Ludhiana become a woollen town?
 ---
 *What India was manufacturing before the mills, and what happened to its old industrial towns.*
 
@@ -49,6 +85,8 @@ There was considerable specialisation even among neighbouring towns. Cloth produ
 In western and central India, Ahmedabad, Surat, Burhanpur, Nagpur, Umred and Paithan were important centres of textile production. The old Nagpur district gazetteer records an established industry of cotton fabrics with silk borders, particularly at Nagpur and Umred. Silk came from Bengal and China through Bombay, gold and silver thread from Burhanpur, and tussar silk cocoons from Chhattisgarh.
 
 The geography of a finished piece of cloth could thus extend across several regions of India.
+
+{% include pull.html text="The geography of a finished piece of cloth could thus extend across several regions of India." %}
 
 ### Kasimbazar and the silk trade
 

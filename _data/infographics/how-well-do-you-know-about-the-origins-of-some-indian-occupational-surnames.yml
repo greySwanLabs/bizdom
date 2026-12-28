@@ -1,0 +1,76 @@
+- id: village-offices
+  type: timeline
+  before: how-many-boras-made-a-saikia
+  title: Eight surnames from the village office
+  subtitle: Who led, and who kept the books
+  rows:
+    - { year: Patil, title: Led a Marathi village, text: The Kulkarni worked beside him. }
+    - { year: Kulkarni, title: Kept that village's accounts, text: He knew what each cultivator owed. }
+    - { year: Deshmukh, title: Led a group of villages, text: His area was the Deccan. }
+    - { year: Deshpande, title: Kept that group's accounts, text: The office could be hereditary. }
+    - { year: Patel, title: Led a Gujarati village, text: A Desai had charge of a territory. }
+    - { year: Patwari, title: Kept village land records, text: Guru Nanak's father is said to be one. }
+    - { year: Shanbhag, title: Kept coastal village accounts, text: He worked in Konkan and Karnataka. }
+    - { year: Nadkarni, title: Kept a nadu's accounts, text: A nadu was a larger territory. }
+  source: Meanings as given in this story.
+  alt: "Eight surnames and their offices. Patil and Patel led villages; Deshmukh led a group of villages. Kulkarni, Shanbhag and Patwari kept village accounts or land records; Deshpande kept accounts for a group of villages and Nadkarni for a nadu."
+  caption: The usual meaning of each office. Duties varied by region and period.
+- id: ahom-ranks
+  type: bars
+  before: kakati-kataki-and-the-two-jobs-of-a-dewan
+  title: How many men each name commanded
+  subtitle: "Paiks, or men liable for service, in the Ahom kingdom"
+  rows:
+    - { label: Bora, value: 20, show: "20" }
+    - { label: Saikia, value: 100, show: "100" }
+    - { label: Hazarika, value: 1000, show: "1,000" }
+    - { label: Phukan, value: 6000, show: "Up to 6,000" }
+  source: Numbers as given in this story.
+  alt: "Bar chart of paiks under Ahom officers: Bora 20, Saikia 100, Hazarika 1,000 and Phukan up to 6,000."
+  caption: "Five Boras made a Saikia, and ten Saikias made a Hazarika."
+  allow: ["20", "100", "1,000"]
+- id: money-names
+  type: compare
+  before: the-men-who-wrote-the-letters
+  title: Three jobs around money
+  subtitle: Surnames from the treasury and the bullion trade
+  columns:
+    - heading: Kept the treasury
+      rows:
+        - { title: Fotedar }
+        - { title: Khazanchi }
+        - { title: Kothari }
+    - heading: Tested the metal
+      rows:
+        - { title: Potdar }
+        - { title: Parekh }
+        - { title: Choksi }
+    - heading: Changed the money
+      rows:
+        - { title: Sarraf }
+        - { title: Shroff }
+        - { title: Nanavati }
+  source: Meanings as given in this story.
+  alt: "Three groups of surnames. Kept the treasury: Fotedar, Khazanchi, Kothari. Tested the metal: Potdar, Parekh, Choksi. Changed the money: Sarraf, Shroff, Nanavati."
+  caption: "Nine surnames from handling, testing and changing money."
+- id: trade-or-place
+  type: compare
+  before: the-teachers-and-their-addresses
+  title: Is it a trade or an address?
+  subtitle: The same ending can mean either
+  columns:
+    - heading: A trade
+      rows:
+        - { title: "Batliwala: Bottles" }
+        - { title: "Motiwala: Pearls" }
+        - { title: "Mariwala: Pepper" }
+        - { title: "Tamrakar: Copper" }
+    - heading: A place
+      rows:
+        - { title: "Jhunjhunwala: Jhunjhunu, Rajasthan" }
+        - { title: "Billimoria: Bilimora, Gujarat" }
+        - { title: "Salgaocar: Saligao, Goa" }
+        - { title: "Mangeshkar: Mangeshi, Goa" }
+  source: Meanings as given in this story.
+  alt: "Eight surnames. From a trade: Batliwala, bottles; Motiwala, pearls; Mariwala, pepper; Tamrakar, copper. From a place: Jhunjhunwala, Jhunjhunu; Billimoria, Bilimora; Salgaocar, Saligao; Mangeshkar, Mangeshi."
+  caption: "The endings -wala and -kar appear on both sides."

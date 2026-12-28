@@ -3,26 +3,59 @@ title: The Pursuit of Gold
 author: sidart
 layout: post
 date: '2022-07-02 12:15:05'
-image: "/assets/img/uploads/the-pursuit-of-gold-52bea965.png"
+image: /assets/img/uploads/the-pursuit-of-gold-52bea965.png
 category: markets
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "South India"
-description: History is not merely a record of the past. History is a full of stories.
-  Stories of strife and conflict, sacrifice and triumph, deceit and treachery, hope
-  and despair. This is a history of Hopeium of Gold.
-subtitle: Kolar Gold Fields in Karnataka is known as ‘Little England’. There are good
-  reasons for this name. Gold has been mined here for ages
-main_era: "Crown & Swadeshi (1858-1918)"
+- Pre-1947
+- Finance & Markets
+- South India
+description: History is not merely a record of the past. History is a full of stories. Stories of strife and conflict, sacrifice and triumph, deceit and treachery, hope and despair. This is a history of Hopeium of Gold.
+subtitle: Kolar Gold Fields in Karnataka is known as ‘Little England’. There are good reasons for this name. Gold has been mined here for ages
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_types:
-  - "Gems & Jewellery"
+- Gems & Jewellery
 regions:
-  - "Karnataka"
+- Karnataka
+key_facts:
+- label: Place
+  value: Kolar, then under Mysore
+- label: Main company
+  value: John Taylor & Sons, 1880 to 1956
+- label: Peak
+  value: The 1920s
+- label: Became BGML
+  value: '1972'
+infographics:
+- before: the-gold-rush
+  image: /assets/img/uploads/the-pursuit-of-gold-the-search.jpg
+  tall: /assets/img/uploads/the-pursuit-of-gold-the-search-tall.jpg
+  alt: 'Timeline of the Kolar gold search: Warren''s report in the 1810s, renewed interest from 1850, a Bangalore syndicate around 1860, Lavelle in 1871, eleven companies with £1.2 million by 1881 and one success, the Mysore Company, by 1883.'
+  caption: The syndicate and the end of the gold rushes are dated approximately.
+- before: decline
+  image: /assets/img/uploads/the-pursuit-of-gold-in-numbers.jpg
+  tall: /assets/img/uploads/the-pursuit-of-gold-in-numbers-tall.jpg
+  alt: 'Four figures for the Kolar Gold Fields: mines 8,000 feet deep, a 140-kilometre power cable from Shivanasamudra Falls, 30 square miles of area and nearly 90,000 people in the 1920s.'
+  caption: Area and population are for the 1920s.
+- before: the-legacy
+  image: /assets/img/uploads/the-pursuit-of-gold-rise-and-fall.jpg
+  tall: /assets/img/uploads/the-pursuit-of-gold-rise-and-fall-tall.jpg
+  alt: 'Timeline of KGF: John Taylor & Sons in 1880, railway in 1893, electric power in 1902, peak in the 1920s, Oorgaum closure in 1953, the end of John Taylor''s period in 1956 and Bharat Gold Mines Limited in 1972.'
+  caption: Selected dates from this story, 1880 to 1972.
+quiz:
+  question: Which Bengaluru road is named after a Kolar gold prospector?
+  options:
+  - Lavelle Road
+  - Church Street
+  - Brigade Road
+  answer: Lavelle Road
+  explanation: Michael Lavelle went prospecting in Kolar in 1871.
+questions:
+- Who was Michael Lavelle?
+- Why did the Kolar Gold Fields decline?
 ---
 
 ## A Golden Narrative
@@ -56,7 +89,9 @@ He spent 3-4 years, even offering a reward to the local people for information o
 In the next few decades of this report not much happened. But, when the gold rush in California and the Australian continent were over by 1850, there was renewed interest to look at other sites of the world, for Gold. The mining journals in England were full of advertisements for investors, folks were looking for Gold across the British Crown. And, by, the late 1870s and early 1880s saw a boom in Southern India.
 
 Meanwhile, around 1860, a small syndicate of military residents in Bangalore, the cantonment town for the British troops was formed. This group was young and eager to invest its surplus cash. The syndicate had enough capital to risk on new startups and was keen on prospecting and mining. But, alas no gold was found by any of the ventures started by this group. 
-But then, Hope is the opposite of resignation. The Call for “Wish-We-Would have done little more effort” remained with most of them. And they kept on talking about Gold and Kolar as they returned back to Bangalore. The Hope of Gold was still there in this Anglo- Indian syndicate 
+But then, Hope is the opposite of resignation. The Call for “Wish-We-Would have done little more effort” remained with most of them. And they kept on talking about Gold and Kolar as they returned back to Bangalore. The Hope of Gold was still there in this Anglo- Indian syndicate
+
+{% include pull.html text="But then, Hope is the opposite of resignation." %}
 
 ### Mr. Lavelle 
 Michael Lavelle, an Irish soldier returned to Bengaluru for recuperation. While he was in New Zealand, he had learnt something about gold mining. The buzz about the possibility of gold in Kolar led him to prospecting and he set off to that district in 1871. Within 2 years, he applied to the Mysore government for a license to prospect for coal and other minerals.
