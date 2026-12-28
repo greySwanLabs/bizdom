@@ -10532,5 +10532,26 @@
         "bytes": 147722
       }
     ]
+  },
+  "/assets/img/uploads/the-swordsmiths-of-dehradun.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-swordsmiths-of-dehradun-ff9778e0dd-480.webp",
+        "width": 480,
+        "bytes": 21516
+      },
+      {
+        "src": "/assets/img/responsive/the-swordsmiths-of-dehradun-ff9778e0dd-960.webp",
+        "width": 960,
+        "bytes": 56130
+      },
+      {
+        "src": "/assets/img/responsive/the-swordsmiths-of-dehradun-ff9778e0dd-1600.webp",
+        "width": 1600,
+        "bytes": 113476
+      }
+    ]
   }
 }

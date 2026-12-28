@@ -1399,6 +1399,20 @@
    "why": "Hand-picked"
   }
  ],
+ "the-swordsmiths-of-dehradun": [
+  {
+   "slug": "stag-from-sialkot-to-meerut",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-250-year-arc-behind-sagar-defences-3409-crore-ipo",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "aristo-pharmaceuticals-king-mahendra",
+   "why": "Hand-picked"
+  }
+ ],
  "tiruppur-the-making-of-indias-banian-town": [
   {
    "slug": "jockey-there-is-only-one",
@@ -5497,7 +5511,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "aspirins-journey",
+   "slug": "the-swordsmiths-of-dehradun",
    "why": "Also about Pharma & Healthcare"
   }
  ],
@@ -5525,7 +5539,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-bicycle-ride-that-entered-pharmaceutical-history",
+   "slug": "aspirins-journey",
    "why": "Also about Pharma & Healthcare"
   }
  ],
@@ -6865,7 +6879,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "aspirins-journey",
+   "slug": "the-bicycle-ride-that-entered-pharmaceutical-history",
    "why": "Also about Pharma & Healthcare"
   },
   {
@@ -7029,11 +7043,11 @@
  ],
  "discovering-x-rays": [
   {
-   "slug": "howard-hughes-and-the-hospital-bed",
+   "slug": "aspirins-journey",
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "the-bicycle-ride-that-entered-pharmaceutical-history",
+   "slug": "howard-hughes-and-the-hospital-bed",
    "why": "Also about Pharma & Healthcare"
   },
   {
