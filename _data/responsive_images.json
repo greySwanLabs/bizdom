@@ -10637,5 +10637,26 @@
         "bytes": 121700
       }
     ]
+  },
+  "/assets/img/uploads/rapidex-the-paperback-that-sold-india-the-english-dream.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/rapidex-the-paperback-that-sold-india-the-english-dream-028db72b56-480.webp",
+        "width": 480,
+        "bytes": 33582
+      },
+      {
+        "src": "/assets/img/responsive/rapidex-the-paperback-that-sold-india-the-english-dream-028db72b56-960.webp",
+        "width": 960,
+        "bytes": 118084
+      },
+      {
+        "src": "/assets/img/responsive/rapidex-the-paperback-that-sold-india-the-english-dream-028db72b56-1600.webp",
+        "width": 1600,
+        "bytes": 143792
+      }
+    ]
   }
 }
