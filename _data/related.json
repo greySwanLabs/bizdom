@@ -2767,7 +2767,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-vespa-story-bajaj-lml-and-the-italian-connection",
+   "slug": "chal-meri-luna-the-moped-that-became-a-trophy",
    "why": "Also about Auto & Mobility"
   }
  ],
@@ -3103,7 +3103,7 @@
    "why": "Also about Cinema"
   },
   {
-   "slug": "gulshan-kumar-and-t-series-the-juice-seller-who-broke-hmvs-monopoly",
+   "slug": "chal-meri-luna-the-moped-that-became-a-trophy",
    "why": "Also about Cinema"
   }
  ],
@@ -6543,12 +6543,26 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "hindustan-motors-the-iconic-and-historic-car-makers",
+   "slug": "the-vespa-story-bajaj-lml-and-the-italian-connection",
    "why": "Also about Auto & Mobility"
   },
   {
    "slug": "hero-the-munjals-of-kamalia",
    "why": "Also about Auto & Mobility"
+  }
+ ],
+ "chal-meri-luna-the-moped-that-became-a-trophy": [
+  {
+   "slug": "luna-the-moped-that-motorised-india",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-vespa-story-bajaj-lml-and-the-italian-connection",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "1982-the-year-indian-advertising-changed-forever",
+   "why": "Hand-picked"
   }
  ],
  "vignette-the-little-vine-that-became-a-literary-form": [
@@ -6851,8 +6865,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-birth-of-maserati",
-   "why": "Also about Auto & Mobility"
+   "slug": "chal-meri-luna-the-moped-that-became-a-trophy",
+   "why": "Also about Advertising"
   },
   {
    "slug": "the-worlds-first-petrol-station-sold-stain-remover",
@@ -7047,8 +7061,8 @@
    "why": "Also about Auto & Mobility"
   },
   {
-   "slug": "germanys-biggest-business-family-war",
-   "why": "From this story’s reading list"
+   "slug": "the-birth-of-maserati",
+   "why": "Also about Auto & Mobility"
   },
   {
    "slug": "the-worlds-first-petrol-station-sold-stain-remover",
@@ -7057,11 +7071,11 @@
  ],
  "the-wartime-origins-of-fanta": [
   {
-   "slug": "the-horlick-mountains",
-   "why": "Also about Food & Beverage"
+   "slug": "germanys-biggest-business-family-war",
+   "why": "From this story’s reading list"
   },
   {
-   "slug": "the-accidental-business-of-breakfast-cereals",
+   "slug": "the-horlick-mountains",
    "why": "Also about Food & Beverage"
   },
   {

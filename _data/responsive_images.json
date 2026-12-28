@@ -10427,5 +10427,26 @@
         "bytes": 126490
       }
     ]
+  },
+  "/assets/img/uploads/chal-meri-luna-the-moped-that-became-a-trophy.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/chal-meri-luna-the-moped-that-became-a-trophy-168c3a2d84-480.webp",
+        "width": 480,
+        "bytes": 8750
+      },
+      {
+        "src": "/assets/img/responsive/chal-meri-luna-the-moped-that-became-a-trophy-168c3a2d84-960.webp",
+        "width": 960,
+        "bytes": 21092
+      },
+      {
+        "src": "/assets/img/responsive/chal-meri-luna-the-moped-that-became-a-trophy-168c3a2d84-1600.webp",
+        "width": 1600,
+        "bytes": 38612
+      }
+    ]
   }
 }
