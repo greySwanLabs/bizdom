@@ -10448,5 +10448,26 @@
         "bytes": 38612
       }
     ]
+  },
+  "/assets/img/uploads/the-intelligence-officer-behind-refugee.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-intelligence-officer-behind-refugee-3d6b60bce5-480.webp",
+        "width": 480,
+        "bytes": 25434
+      },
+      {
+        "src": "/assets/img/responsive/the-intelligence-officer-behind-refugee-3d6b60bce5-960.webp",
+        "width": 960,
+        "bytes": 101108
+      },
+      {
+        "src": "/assets/img/responsive/the-intelligence-officer-behind-refugee-3d6b60bce5-1600.webp",
+        "width": 1600,
+        "bytes": 148644
+      }
+    ]
   }
 }

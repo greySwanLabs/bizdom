@@ -2651,8 +2651,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-two-trapeze-artistes-bought-a-circus-on-instalments",
-   "why": "From this story’s reading list"
+   "slug": "the-intelligence-officer-behind-refugee",
+   "why": "Also about Cinema"
   },
   {
    "slug": "the-canals-that-made-coastal-andhras-industrialists",
@@ -3095,11 +3095,11 @@
  ],
  "how-two-trapeze-artistes-bought-a-circus-on-instalments": [
   {
-   "slug": "tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna",
+   "slug": "the-intelligence-officer-behind-refugee",
    "why": "Also about Cinema"
   },
   {
-   "slug": "the-dalda-tin-that-went-to-the-movies",
+   "slug": "tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna",
    "why": "Also about Cinema"
   },
   {
@@ -4699,7 +4699,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-bombay-basement-and-the-ludhiana-oven",
+   "slug": "the-dalda-tin-that-went-to-the-movies",
    "why": "Also about FMCG"
   }
  ],
@@ -6717,6 +6717,20 @@
   {
    "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
    "why": "Also about Finance & Markets"
+  }
+ ],
+ "the-intelligence-officer-behind-refugee": [
+  {
+   "slug": "jf-madan-the-parsi-theatre-impresario-who-built-indias-first-cinema-chain",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-parsis-of-bombay",
+   "why": "Hand-picked"
   }
  ],
  "sandwich-a-gamblers-meal": [
