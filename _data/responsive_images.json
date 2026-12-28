@@ -10763,5 +10763,26 @@
         "bytes": 143014
       }
     ]
+  },
+  "/assets/img/uploads/tvs-a-century-of-engineering-and-an-unfinished-family-partition.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/tvs-a-century-of-engineering-and-an-unfinished-family-partition-42b195a762-480.webp",
+        "width": 480,
+        "bytes": 29642
+      },
+      {
+        "src": "/assets/img/responsive/tvs-a-century-of-engineering-and-an-unfinished-family-partition-42b195a762-960.webp",
+        "width": 960,
+        "bytes": 131208
+      },
+      {
+        "src": "/assets/img/responsive/tvs-a-century-of-engineering-and-an-unfinished-family-partition-42b195a762-1600.webp",
+        "width": 1600,
+        "bytes": 147610
+      }
+    ]
   }
 }
