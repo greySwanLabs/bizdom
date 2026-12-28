@@ -10196,5 +10196,26 @@
         "bytes": 170814
       }
     ]
+  },
+  "/assets/img/uploads/when-punjab-met-mexico-in-the-fields-of-california.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-punjab-met-mexico-in-the-fields-of-california-f4da96435f-480.webp",
+        "width": 480,
+        "bytes": 30018
+      },
+      {
+        "src": "/assets/img/responsive/when-punjab-met-mexico-in-the-fields-of-california-f4da96435f-960.webp",
+        "width": 960,
+        "bytes": 131170
+      },
+      {
+        "src": "/assets/img/responsive/when-punjab-met-mexico-in-the-fields-of-california-f4da96435f-1600.webp",
+        "width": 1600,
+        "bytes": 134306
+      }
+    ]
   }
 }
