@@ -2771,6 +2771,20 @@
    "why": "Also about Cinema"
   }
  ],
+ "bhilwara-the-rajasthan-town-that-clothed-indias-office-goers": [
+  {
+   "slug": "raymond-from-woollen-blankets-to-thanes-skyline",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "arvind-the-ahmedabad-mill-that-bet-on-denim",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-origins-of-icici",
+   "why": "Hand-picked"
+  }
+ ],
  "from-insulin-to-ozempic-a-century-of-injectable-medicine": [
   {
    "slug": "the-pencil-and-penicillin",
@@ -2889,11 +2903,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "roorkee-and-the-making-of-indias-engineering-colleges",
-   "why": "Also about Engineering"
+   "slug": "bhilwara-the-rajasthan-town-that-clothed-indias-office-goers",
+   "why": "Also about Textiles"
   },
   {
-   "slug": "the-sindhi-trading-routes-from-lagos-to-manila",
+   "slug": "roorkee-and-the-making-of-indias-engineering-colleges",
    "why": "Also about Engineering"
   }
  ],
@@ -5763,8 +5777,8 @@
    "why": "Also about Food & Beverage"
   },
   {
-   "slug": "the-ramanand-sagars-epic",
-   "why": "From this story’s reading list"
+   "slug": "the-sindhi-trading-routes-from-lagos-to-manila",
+   "why": "Also about Food & Beverage"
   }
  ],
  "how-rubber-got-its-name": [

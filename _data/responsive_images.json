@@ -10700,5 +10700,26 @@
         "bytes": 143974
       }
     ]
+  },
+  "/assets/img/uploads/bhilwara-the-rajasthan-town-that-clothed-indias-office-goers.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/bhilwara-the-rajasthan-town-that-clothed-indias-office-goers-9dafbb791d-480.webp",
+        "width": 480,
+        "bytes": 36872
+      },
+      {
+        "src": "/assets/img/responsive/bhilwara-the-rajasthan-town-that-clothed-indias-office-goers-9dafbb791d-960.webp",
+        "width": 960,
+        "bytes": 141882
+      },
+      {
+        "src": "/assets/img/responsive/bhilwara-the-rajasthan-town-that-clothed-indias-office-goers-9dafbb791d-1600.webp",
+        "width": 1600,
+        "bytes": 152826
+      }
+    ]
   }
 }
