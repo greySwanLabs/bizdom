@@ -2371,8 +2371,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "nawal-kishore-empire-of-books",
-   "why": "From this story’s reading list"
+   "slug": "jessop-the-engineering-company-india-forgot",
+   "why": "Also in Calcutta"
   },
   {
    "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
@@ -2381,11 +2381,11 @@
  ],
  "a-tale-of-two-mayfairs": [
   {
-   "slug": "ram-advani-the-bookseller-of-hazratganj",
+   "slug": "nawal-kishore-empire-of-books",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "nawal-kishore-empire-of-books",
+   "slug": "ram-advani-the-bookseller-of-hazratganj",
    "why": "From this story’s reading list"
   },
   {
@@ -2587,6 +2587,20 @@
   {
    "slug": "the-industrial-children-of-indias-nuclear-programme",
    "why": "Also about Heavy Engineering"
+  }
+ ],
+ "jessop-the-engineering-company-india-forgot": [
+  {
+   "slug": "before-tata-steel",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "shyam-steel-the-beriwalas-of-howrah",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "british-india-corporation-and-mundhra-affair",
+   "why": "Hand-picked"
   }
  ],
  "the-crawford-market-shop-that-grew-on-the-death-of-the-seer": [

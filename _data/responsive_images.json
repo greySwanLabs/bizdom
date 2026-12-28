@@ -10553,5 +10553,26 @@
         "bytes": 113476
       }
     ]
+  },
+  "/assets/img/uploads/jessop-the-engineering-company-india-forgot.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/jessop-the-engineering-company-india-forgot-b2823a3ca7-480.webp",
+        "width": 480,
+        "bytes": 33464
+      },
+      {
+        "src": "/assets/img/responsive/jessop-the-engineering-company-india-forgot-b2823a3ca7-960.webp",
+        "width": 960,
+        "bytes": 145738
+      },
+      {
+        "src": "/assets/img/responsive/jessop-the-engineering-company-india-forgot-b2823a3ca7-1600.webp",
+        "width": 1600,
+        "bytes": 170706
+      }
+    ]
   }
 }
