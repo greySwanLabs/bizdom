@@ -1147,6 +1147,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "spark-minda-and-the-minda-family-split": [
+  {
+   "slug": "maruti-800-the-peoples-car-that-took-two-attempts",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "aligarh-the-making-of-indias-lock-industry",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "royal-enfield-the-men-from-kallidaikurichi-part-1",
+   "why": "Hand-picked"
+  }
+ ],
  "pvr-the-transport-family-that-built-indias-multiplex-habit": [
   {
    "slug": "gulshan-kumar-and-t-series-the-juice-seller-who-broke-hmvs-monopoly",
@@ -1765,15 +1779,15 @@
  ],
  "motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector": [
   {
+   "slug": "spark-minda-and-the-minda-family-split",
+   "why": "Also about Auto & Mobility"
+  },
+  {
    "slug": "maruti-800-the-peoples-car-that-took-two-attempts",
    "why": "Also about Auto & Mobility"
   },
   {
    "slug": "luna-the-moped-that-motorised-india",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars",
    "why": "From this story’s reading list"
   }
  ],

@@ -10154,5 +10154,26 @@
         "bytes": 137472
       }
     ]
+  },
+  "/assets/img/uploads/spark-minda-and-the-minda-family-split.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/spark-minda-and-the-minda-family-split-3176dc9946-480.webp",
+        "width": 480,
+        "bytes": 20722
+      },
+      {
+        "src": "/assets/img/responsive/spark-minda-and-the-minda-family-split-3176dc9946-960.webp",
+        "width": 960,
+        "bytes": 69576
+      },
+      {
+        "src": "/assets/img/responsive/spark-minda-and-the-minda-family-split-3176dc9946-1600.webp",
+        "width": 1600,
+        "bytes": 113732
+      }
+    ]
   }
 }
