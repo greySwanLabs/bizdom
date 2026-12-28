@@ -10280,5 +10280,26 @@
         "bytes": 129670
       }
     ]
+  },
+  "/assets/img/uploads/how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland-b1943539ff-480.webp",
+        "width": 480,
+        "bytes": 15928
+      },
+      {
+        "src": "/assets/img/responsive/how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland-b1943539ff-960.webp",
+        "width": 960,
+        "bytes": 51578
+      },
+      {
+        "src": "/assets/img/responsive/how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland-b1943539ff-1600.webp",
+        "width": 1600,
+        "bytes": 140448
+      }
+    ]
   }
 }
