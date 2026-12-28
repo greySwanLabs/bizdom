@@ -10385,5 +10385,26 @@
         "bytes": 148434
       }
     ]
+  },
+  "/assets/img/uploads/vignette-the-little-vine-that-became-a-literary-form.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/vignette-the-little-vine-that-became-a-literary-form-e06e371ec7-480.webp",
+        "width": 480,
+        "bytes": 34542
+      },
+      {
+        "src": "/assets/img/responsive/vignette-the-little-vine-that-became-a-literary-form-e06e371ec7-960.webp",
+        "width": 960,
+        "bytes": 120402
+      },
+      {
+        "src": "/assets/img/responsive/vignette-the-little-vine-that-became-a-literary-form-e06e371ec7-1600.webp",
+        "width": 1600,
+        "bytes": 140518
+      }
+    ]
   }
 }
