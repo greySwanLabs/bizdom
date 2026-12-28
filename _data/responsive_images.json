@@ -10238,5 +10238,26 @@
         "bytes": 146228
       }
     ]
+  },
+  "/assets/img/uploads/the-crawford-market-shop-that-grew-on-the-death-of-the-seer.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-crawford-market-shop-that-grew-on-the-death-of-the-seer-2a2fb19de7-480.webp",
+        "width": 480,
+        "bytes": 14596
+      },
+      {
+        "src": "/assets/img/responsive/the-crawford-market-shop-that-grew-on-the-death-of-the-seer-2a2fb19de7-960.webp",
+        "width": 960,
+        "bytes": 42376
+      },
+      {
+        "src": "/assets/img/responsive/the-crawford-market-shop-that-grew-on-the-death-of-the-seer-2a2fb19de7-1600.webp",
+        "width": 1600,
+        "bytes": 104012
+      }
+    ]
   }
 }
