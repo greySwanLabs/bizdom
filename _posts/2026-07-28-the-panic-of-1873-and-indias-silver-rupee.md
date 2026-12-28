@@ -1,30 +1,61 @@
 ---
 date: 2026-07-28 10:00:00 +0530
-layout: "post"
-title: "The Crash of 1873 and the Trouble With India’s Silver Rupee"
-subtitle: "An American railway banker, a failed boom in Vienna and a German currency decision helped expose the fragile connections between global capital and India’s colonial finances."
-description: "An American railway banker, a failed boom in Vienna and a German currency decision helped expose the fragile connections between global capital and India’s colonial finances."
-image: "/assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee.jpg"
-optimized_image: "/assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee.jpg"
-category: "markets"
+layout: post
+title: The Crash of 1873 and the Trouble With India’s Silver Rupee
+subtitle: An American railway banker, a failed boom in Vienna and a German currency decision helped expose the fragile connections between global capital and India’s colonial finances.
+description: An American railway banker, a failed boom in Vienna and a German currency decision helped expose the fragile connections between global capital and India’s colonial finances.
+image: /assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee.jpg
+optimized_image: /assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee.jpg
+category: markets
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "Commodities"
-  - "Global"
-author: "sidart"
-paginate: False
-main_era: "Crown & Swadeshi (1858-1918)"
+- Pre-1947
+- Finance & Markets
+- Commodities
+- Global
+author: sidart
+paginate: false
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
+- Crown & Swadeshi (1858-1918)
 business_types:
-  - "Banking & Finance"
-  - "Capital Markets"
-  - "Policy & Regulation"
+- Banking & Finance
+- Capital Markets
+- Policy & Regulation
 regions:
-  - "All India"
-  - "Global: UK & Europe"
-  - "Global: Americas"
+- All India
+- 'Global: UK & Europe'
+- 'Global: Americas'
+key_facts:
+- label: Vienna crash
+  value: 9 May 1873
+- label: Jay Cooke & Co.
+  value: Suspended payments on 18 September 1873
+- label: New York exchange
+  value: Closed for ten days from 20 September 1873
+- label: Home Charges comparison
+  value: Rs 166 million at 1872–73 rates versus Rs 289 million at 1894–95 rates
+infographics:
+- before: bismarcks-gold-and-indias-silver
+  image: /assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee-graphic-1.jpg
+  tall: /assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee-graphic-1-tall.jpg
+  alt: 'Four dates in 1873: Vienna''s exhibition opens on 1 May, the Vienna exchange crashes on 9 May, Jay Cooke & Co. closes on 18 September and the New York Stock Exchange shuts on 20 September for ten days.'
+  caption: Four dates in 1873.
+- before: the-long-aftermath
+  image: /assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee-graphic-2.jpg
+  tall: /assets/img/uploads/the-panic-of-1873-and-indias-silver-rupee-graphic-2-tall.jpg
+  alt: 'Bar chart: a bill of £15.77 million needed about Rs 166 million at the 1872–73 exchange rate and about Rs 289 million at the 1894–95 rate.'
+  caption: India's Home Charges for 1894–95 at two exchange rates.
+quiz:
+  question: Why did a weaker silver rupee increase India’s Home Charges?
+  options:
+  - London’s bills were fixed in sterling while India’s revenue was collected in rupees
+  - Britain doubled India’s taxes in 1873
+  - Indian banks stopped lending to London
+  answer: London’s bills were fixed in sterling while India’s revenue was collected in rupees
+  explanation: When silver lost value against gold, more rupees were required to buy the same pounds.
+questions:
+- How did the telegraph make the Vienna and New York crises travel faster?
+- Why could Indian exporters benefit even as the colonial treasury lost?
 ---
 
 On 20 September 1873, the doors of the New York Stock Exchange closed. They would not reopen for ten days.
@@ -70,6 +101,8 @@ The United States made its own change with the Coinage Act of 1873. Its omission
 For India, this was no distant argument over coins. [The rupee was linked to silver](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/). Britain’s pound was on gold.
 
 When silver lost value against gold, the rupee generally bought fewer pounds. That made sterling payments more expensive in rupees, even if the bill in London had not changed.
+
+{% include pull.html text="The bill in London did not move; the exchange rate changed what India had to pay." %}
 
 The colonial government collected much of its revenue in India, yet had to meet substantial obligations in Britain. These “Home Charges” included interest on debt, pensions and administrative expenses. A weaker rupee meant more had to be raised in India to send the same number of pounds abroad.
 

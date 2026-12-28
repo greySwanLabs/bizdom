@@ -1,34 +1,65 @@
 ---
 date: 2026-12-16 14:00:00
-layout: "post"
-title: "How a 1962 Pune Diesel Engine Joint Venture Became an Accidental AI Stock"
-subtitle: "Two friends from MIT, a government official worried about India's foreign exchange reserves, and a factory that the Americans once suggested selling to Rolls-Royce. The rather unlikely history of Cummins India."
-description: "Two friends from MIT, a government official worried about India's foreign exchange reserves, and a factory that the Americans once suggested selling to Rolls-Royce. The rather unlikely history of Cummins India."
-image: "/assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock.jpg"
-optimized_image: "/assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock.jpg"
-category: "founders"
+layout: post
+title: How a 1962 Pune Diesel Engine Joint Venture Became an Accidental AI Stock
+subtitle: Two friends from MIT, a government official worried about India's foreign exchange reserves, and a factory that the Americans once suggested selling to Rolls-Royce. The rather unlikely history of Cummins India.
+description: Two friends from MIT, a government official worried about India's foreign exchange reserves, and a factory that the Americans once suggested selling to Rolls-Royce. The rather unlikely history of Cummins India.
+image: /assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock.jpg
+optimized_image: /assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock.jpg
+category: founders
 tags:
-  - "Licence Raj"
-  - "Engineering"
-  - "Technology"
-author: "sidart"
-paginate: False
-main_era: "Licence Raj (1947-1991)"
+- Licence Raj
+- Engineering
+- Technology
+author: sidart
+paginate: false
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_houses:
-  - "Kirloskar"
+- Kirloskar
 communities:
-  - "Maharashtrian"
-  - "Tamil Brahmin"
+- Maharashtrian
+- Tamil Brahmin
 business_types:
-  - "Engineering & Machinery"
+- Engineering & Machinery
 regions:
-  - "Maharashtra"
-  - "Delhi NCR"
-  - "Global: Americas"
+- Maharashtra
+- Delhi NCR
+- 'Global: Americas'
+key_facts:
+- label: Joint venture incorporated
+  value: Kirloskar Cummins, 1962
+- label: Original equity split
+  value: Cummins 50%, Kirloskar Oil Engines 25.5%, public 24.5%
+- label: Control change
+  value: Cummins bought 1% more in 1997 to reach 51%
+- label: Data centre sales
+  value: About Rs 570 crore in the June 2026 quarter
+infographics:
+- before: the-one-per-cent-that-changed-the-company
+  image: /assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock-graphic-1.jpg
+  tall: /assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock-graphic-1-tall.jpg
+  alt: 'Timeline: S.L. Kirloskar at MIT from 1923, his return in 1926, Kirloskar Oil Engines in 1946, engines sold in West Germany in 1954, Kirloskar Cummins in 1962, production in 1964 and the 10,000th engine in 1975.'
+  caption: Selected dates from this story, 1923 to 1975.
+- before: the-engines-that-customers-hope-to-seldom-use
+  image: /assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock-graphic-2.jpg
+  tall: /assets/img/uploads/how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock-graphic-2-tall.jpg
+  alt: 'Three stages of ownership. First proposal: Cummins 75%, Kirloskars 25%, turned down. 1962: Cummins 50%, Kirloskar Oil Engines 25.5%, public 24.5%. 1997: Cummins buys 1% more at ₹400 a share, reaches 51% and takes control.'
+  caption: The first proposal, the 1962 company and the 1997 purchase.
+quiz:
+  question: What gave data centres to Cummins India as a customer before the AI boom?
+  options:
+  - Data centres need backup power when the grid fails
+  - Data centres manufacture diesel engines
+  - Data centres replace all batteries with coal
+  answer: Data centres need backup power when the grid fails
+  explanation: Diesel generators start and stabilise when grid power fails, after batteries bridge the initial seconds.
+questions:
+- Why do new data centre generator sales create maintenance revenue only later?
+- How did one percentage point of equity change Kirloskar Cummins?
 ---
 
 In August 2026, during an investor call of Cummins India, an analyst from Kotak Institutional Equities wanted to know when the company would start making more money from servicing the diesel generators it had been selling to data centres.
@@ -154,6 +185,8 @@ Meanwhile, Pune had acquired sufficient engineering expertise for the American p
 ## The engines that customers hope to seldom use
 
 A data centre presents a rather peculiar opportunity for an engine manufacturer.
+
+{% include pull.html text="For a data centre, the best engine is one that starts immediately and then is hardly needed." %}
 
 The customer spends a considerable amount of money buying equipment that, under ideal circumstances, will spend much of its working life doing very little.
 

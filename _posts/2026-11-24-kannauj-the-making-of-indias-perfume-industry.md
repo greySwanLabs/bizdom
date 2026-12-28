@@ -1,37 +1,67 @@
 ---
 date: 2026-11-24 09:00:00
 layout: post
-title: "Kannauj: The Making of India's Perfume Industry"
-subtitle: "The story of India's attar merchants, the sandalwood economy, family-owned perfumeries and an industry finding new customers."
-description: "The story of India's attar merchants, the sandalwood economy, family-owned perfumeries and an industry finding new customers."
+title: 'Kannauj: The Making of India''s Perfume Industry'
+subtitle: The story of India's attar merchants, the sandalwood economy, family-owned perfumeries and an industry finding new customers.
+description: The story of India's attar merchants, the sandalwood economy, family-owned perfumeries and an industry finding new customers.
 image: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry.jpg
 optimized_image: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry.jpg
 category: clusters
 tags:
-  - "Licence Raj"
-  - "FMCG"
-  - "North India"
+- Licence Raj
+- FMCG
+- North India
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_types:
-  - "FMCG & Personal Care"
-  - "Crafts & Small Industry"
+- FMCG & Personal Care
+- Crafts & Small Industry
 regions:
-  - "Uttar Pradesh"
+- Uttar Pradesh
 sources:
-  - title: "National Geographic report"
-    publisher: "Nationalgeographic"
-    url: "https://www.nationalgeographic.com/travel/article/how-did-kannauj-become-a-perfume-capital"
-  - title: "Scroll"
-    publisher: "Amp Scroll"
-    url: "https://amp.scroll.in/article/1092799/scroll_in"
----
+- title: National Geographic report
+  publisher: Nationalgeographic
+  url: https://www.nationalgeographic.com/travel/article/how-did-kannauj-become-a-perfume-capital
+- title: Scroll
+  publisher: Amp Scroll
+  url: https://amp.scroll.in/article/1092799/scroll_in
+key_facts:
+- label: Attar vessels
+  value: Deg, bhapka and kuppi
+- label: Shamama
+  value: Over 40 botanical ingredients and several months to mature
+- label: Perfume units
+  value: Between 350 and 500 estimated in August 2024
+- label: Domestic market
+  value: Around Rs 600 crore in August 2024
+infographics:
+- before: the-itrwalas
+  image: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry-graphic-1.jpg
+  tall: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry-graphic-1-tall.jpg
+  alt: 'Five steps of attar making: heat flowers in a copper deg, carry the vapour through a bamboo pipe, collect it in sandalwood oil in the bhapka, repeat with fresh flowers, then store it in leather kuppis.'
+  caption: 'Deg, bhapka and kuppi: the three vessels of the trade.'
+- before: the-new-perfumers
+  image: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry-graphic-2.jpg
+  tall: /assets/img/uploads/kannauj-the-making-of-indias-perfume-industry-graphic-2-tall.jpg
+  alt: 'Four figures for Kannauj: over 90% of revenue at attar units covered by a 2021 plan came from pan masala and tobacco; 350 to 500 units; a domestic market of about Rs 600 crore; and exports of Rs 55–60 crore.'
+  caption: The 90% figure covers only the units assessed in the 2021 plan.
+quiz:
+  question: Why is sandalwood oil used in traditional attar making?
+  options:
+  - It adds the strongest flower smell
+  - Its ability to retain fragrances helps capture successive distillations
+  - It keeps the copper still from heating
+  answer: Its ability to retain fragrances helps capture successive distillations
+  explanation: Flower vapour is collected in sandalwood oil over repeated cycles until the desired concentration is reached.
+questions:
+- How did pan masala become so important to Kannauj’s perfume trade?
+- Why is mitti ka attar difficult to make during the monsoon?
 ---
 
 In 1818, according to the family history of Makhulal Ayodhya Prasad, a fragrance merchant named Ayodhya Prasad began trading between Kannauj and Calcutta. Sandalwood was among the commodities he transported along the Ganga. Seven generations later, two members of the same family, Shubham and Divy Gupta, are selling perfumes under the name Raahi Parfums.
@@ -65,6 +95,8 @@ The 1961 Census Handbook of Farrukhabad records the establishment of a sandalwoo
 One of the early industrialists associated with this trade was Mathuraprasad Surajprasad Dubey. The introduction of steam-powered distillation increased the availability of sandalwood oil, giving Kannauj's manufacturers a cost advantage over competing centres.
 
 Sandalwood oil was particularly valuable because of its ability to retain fragrances. In traditional attar manufacturing, flowers are heated in a copper vessel called the *deg*. The resulting vapour passes through a bamboo pipe into another vessel, the *bhapka*, containing sandalwood oil and immersed in cold water. Fresh flowers are introduced over successive distillation cycles until the desired concentration is achieved.
+
+{% include pull.html text="The flower gives the smell; sandalwood oil helps it stay." %}
 
 The preparation was subsequently stored in leather containers called *kuppis*, whose porous walls allowed residual moisture to escape. This created subsidiary occupations in leatherworking, copper utensil manufacturing and wooden packaging.
 

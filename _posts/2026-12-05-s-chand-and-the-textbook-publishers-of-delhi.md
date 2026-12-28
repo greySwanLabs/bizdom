@@ -1,29 +1,60 @@
 ---
 date: 2026-12-05 09:00:00
 layout: post
-title: "S. Chand and the Textbook Publishers of Delhi"
-subtitle: "The story of Shyam Lal Gupta, Sultan Chand, the publishing houses of Daryaganj and the business of educating generations of Indians"
-description: "From a Chandni Chowk bookshop in 1939 to a Rs 729 crore IPO and AI content licensing — S. Chand, Sultan Chand & Sons, and Delhi's textbook publishing belt."
+title: S. Chand and the Textbook Publishers of Delhi
+subtitle: The story of Shyam Lal Gupta, Sultan Chand, the publishing houses of Daryaganj and the business of educating generations of Indians
+description: From a Chandni Chowk bookshop in 1939 to a Rs 729 crore IPO and AI content licensing — S. Chand, Sultan Chand & Sons, and Delhi's textbook publishing belt.
 image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi.jpg
 optimized_image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi.jpg
 category: clusters
 tags:
-  - "Licence Raj"
-  - "Publishing & Media"
-  - "Delhi"
+- Licence Raj
+- Publishing & Media
+- Delhi
 author: sidart
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_types:
-  - "Media & Publishing"
+- Media & Publishing
 regions:
-  - "Delhi NCR"
+- Delhi NCR
+key_facts:
+- label: Listed group origin
+  value: Shyam Lal Gupta’s business of 1939
+- label: Rival family account
+  value: S. Chand & Company dated to 1917; Sultan Chand & Sons to 1950
+- label: IPO
+  value: Approximately Rs 729 crore in May 2017
+- label: Catalogue
+  value: Over 13,500 titles and over five crore books sold annually
+infographics:
+- before: the-publishers-of-daryaganj
+  image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi-graphic-1.jpg
+  tall: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi-graphic-1-tall.jpg
+  alt: Two accounts of the S. Chand name. Sultan Chand's family dates S. Chand & Company to 1917 and Sultan Chand & Sons to 1950. The listed S Chand Group dates itself to Shyam Lal Gupta's business of 1939.
+  caption: The two accounts of where S. Chand began.
+- before: another-market-for-textbooks
+  image: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi-graphic-2.jpg
+  tall: /assets/img/uploads/s-chand-and-the-textbook-publishers-of-delhi-graphic-2-tall.jpg
+  alt: 'Timeline of S. Chand: Everstone invests Rs 170 crore and S. Chand buys Vikas Publishing House in 2012, New Saraswati House in 2014, IFC invests Rs 110 crore in 2015, Chhaya Prakashani in 2016 and an IPO of about Rs 729 crore in 2017.'
+  caption: Investments and purchases before the 2017 IPO.
+quiz:
+  question: Why are there two founding dates associated with S. Chand?
+  options:
+  - One date refers to its IPO and one to incorporation
+  - Two different publishing family histories claim the name
+  - The company changed its name twice in one year
+  answer: Two different publishing family histories claim the name
+  explanation: Sultan Chand’s family traces the name to 1917, while the listed S Chand Group dates itself to Shyam Lal Gupta’s business of 1939.
+questions:
+- What did acquisitions such as Chhaya Prakashani give S. Chand?
+- How is AI licensing changing the market for old textbooks?
 ---
----
+
 *The story of Shyam Lal Gupta, Sultan Chand, the publishing houses of Daryaganj and the business of educating generations of Indians.*
 
 In December 1989, while paying tribute to a former member, Shyam Lal Gupta, the Chairman of the Rajya Sabha recalled how Gupta had risen from being a bookseller to becoming one of the country's leading publishers and printers.
@@ -41,6 +72,8 @@ Born in December 1896, Sultan Chand was the son of Master Amir Chand, a teacher,
 Two years later, according to the family history maintained by Sultan Chand & Sons, his son established a publishing business called S. Chand & Company. In 1950, he established Sultan Chand & Sons, specialising in educational books written by Indian teachers.
 
 There are thus two historical accounts associated with the S. Chand name. While Sultan Chand's family traces its publishing activities to 1917, the present-day listed S Chand Group dates its establishment to Shyam Lal Gupta's business of 1939.
+
+{% include pull.html text="Two family histories, one name, and a 22-year gap between their starting dates." %}
 
 Both publishing businesses developed during a period when British publishing houses had a considerable presence in India's educational book market.
 

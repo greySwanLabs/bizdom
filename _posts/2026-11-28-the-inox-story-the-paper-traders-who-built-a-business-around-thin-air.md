@@ -1,29 +1,65 @@
 ---
-updated: "2026-12-26 00:00:00 +0530"
+updated: 2026-12-26 00:00:00 +0530
 layout: post
-title: "The INOX Story: The Paper Traders Who Built a Business Around Thin Air"
-subtitle: "How the Jain family went from trading newsprint to manufacturing industrial gases, servicing the world's largest fusion experiment, building India's largest multiplex chain and entering the renewable energy business."
-description: "From Siddhomal Jain's newsprint shop to INOXCVA's cryogenic repairs for the ITER fusion reactor, the PVR INOX merger and a six-company listed empire: the INOX family story."
+title: 'The INOX Story: The Paper Traders Who Built a Business Around Thin Air'
+subtitle: How the Jain family went from trading newsprint to manufacturing industrial gases, servicing the world's largest fusion experiment, building India's largest multiplex chain and entering the renewable energy business.
+description: 'From Siddhomal Jain''s newsprint shop to INOXCVA''s cryogenic repairs for the ITER fusion reactor, the PVR INOX merger and a six-company listed empire: the INOX family story.'
 image: /assets/img/uploads/the-inox-story-the-jain-family.jpg
 category: founders
 tags:
-  - "Current era"
-  - "Gujarat"
-  - "Energy"
+- Current era
+- Gujarat
+- Energy
 author: sidart
 paginate: false
-main_era: "Current (2010-)"
+main_era: Current (2010-)
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 communities:
-  - "Gujarati Jain"
+- Gujarati Jain
 business_types:
-  - "Energy & Oil"
-  - "Chemicals & Paints"
+- Energy & Oil
+- Chemicals & Paints
 regions:
-  - "Gujarat"
+- Gujarat
+key_facts:
+- label: Original business
+  value: Siddhomal and Sons, paper and newsprint
+- label: Industrial gases
+  value: Industrial Oxygen Company incorporated on 4 April 1963
+- label: Family settlement
+  value: Divided between Pavan and Vivek Jain in 2021
+- label: Cinema screens
+  value: PVR INOX operated 1,798 screens by March 2026
+infographics:
+- before: the-gujarat-fluorochemicals-connection
+  image: /assets/img/uploads/the-inox-story-the-paper-traders-who-built-a-business-around-thin-air-graphic-1.jpg
+  tall: /assets/img/uploads/the-inox-story-the-paper-traders-who-built-a-business-around-thin-air-graphic-1-tall.jpg
+  alt: 'Four steps of an air separation plant: compress the air, purify it, cool it to an extremely low temperature, then separate nitrogen, oxygen and argon by their different boiling points.'
+  caption: The process behind the family's first oxygen plant, in Pune.
+- before: how-an-oxygen-company-entered-the-cinema-business
+  image: /assets/img/uploads/the-inox-story-the-paper-traders-who-built-a-business-around-thin-air-graphic-2.jpg
+  tall: /assets/img/uploads/the-inox-story-the-paper-traders-who-built-a-business-around-thin-air-graphic-2-tall.jpg
+  alt: 'Three temperatures: liquid oxygen at about minus 183 degrees Celsius, liquid nitrogen at about minus 196, and some ITER cooling pipes designed for as low as minus 269.'
+  caption: Approximate temperatures in degrees Celsius.
+- before: the-familys-listed-companies
+  image: /assets/img/uploads/the-inox-story-the-paper-traders-who-built-a-business-around-thin-air-graphic-3.jpg
+  tall: /assets/img/uploads/the-inox-story-the-paper-traders-who-built-a-business-around-thin-air-graphic-3-tall.jpg
+  alt: The 2021 division. INOX, led by Pavan Jain and son Siddharth, kept industrial gases, cryogenic engineering and cinemas. INOXGFL, led by Vivek Jain and son Devansh, took fluorochemicals and renewable energy.
+  caption: The two groups after the 2021 settlement.
+quiz:
+  question: What was the Jain family’s original business?
+  options:
+  - Industrial oxygen
+  - Trading paper and newsprint
+  - Manufacturing wind turbines
+  answer: Trading paper and newsprint
+  explanation: Siddhomal Jain established Siddhomal and Sons in the 1920s dealing in paper and newsprint.
+questions:
+- How did air separation become the basis of an industrial group?
+- Why did the CVA initials survive even after the American subsidiary closed?
 ---
 
 In November 2021, engineers working on the International Thermonuclear Experimental Reactor (ITER) in southern France discovered microscopic cracks in the cooling pipes attached to three of the reactor's thermal shield assemblies.
@@ -51,6 +87,8 @@ During the early 1960s, Devendra identified a manufacturing opportunity in the e
 On 4 April 1963, he incorporated the Industrial Oxygen Company Private Limited. Its first air separation plant was established in Pune.
 
 The product's raw material was atmospheric air.
+
+{% include pull.html text="The raw material cost nothing; separating, cooling, storing and transporting it built the business." %}
 
 An air separation plant compresses, purifies and cools atmospheric air to extremely low temperatures. Its constituent gases can then be separated because nitrogen, oxygen and argon have different boiling points.
 
