@@ -10301,5 +10301,26 @@
         "bytes": 140448
       }
     ]
+  },
+  "/assets/img/uploads/from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry-286f23de5b-480.webp",
+        "width": 480,
+        "bytes": 16452
+      },
+      {
+        "src": "/assets/img/responsive/from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry-286f23de5b-960.webp",
+        "width": 960,
+        "bytes": 55132
+      },
+      {
+        "src": "/assets/img/responsive/from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry-286f23de5b-1600.webp",
+        "width": 1600,
+        "bytes": 148076
+      }
+    ]
   }
 }
