@@ -10406,5 +10406,26 @@
         "bytes": 140518
       }
     ]
+  },
+  "/assets/img/uploads/when-pakistan-went-mobile-before-india.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-pakistan-went-mobile-before-india-a6b9f8f18a-480.webp",
+        "width": 480,
+        "bytes": 21592
+      },
+      {
+        "src": "/assets/img/responsive/when-pakistan-went-mobile-before-india-a6b9f8f18a-960.webp",
+        "width": 960,
+        "bytes": 74228
+      },
+      {
+        "src": "/assets/img/responsive/when-pakistan-went-mobile-before-india-a6b9f8f18a-1600.webp",
+        "width": 1600,
+        "bytes": 126490
+      }
+    ]
   }
 }
