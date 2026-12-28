@@ -10742,5 +10742,26 @@
         "bytes": 127104
       }
     ]
+  },
+  "/assets/img/uploads/the-okhla-in-noida.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-okhla-in-noida-f14397d279-480.webp",
+        "width": 480,
+        "bytes": 28420
+      },
+      {
+        "src": "/assets/img/responsive/the-okhla-in-noida-f14397d279-960.webp",
+        "width": 960,
+        "bytes": 93032
+      },
+      {
+        "src": "/assets/img/responsive/the-okhla-in-noida-f14397d279-1600.webp",
+        "width": 1600,
+        "bytes": 143014
+      }
+    ]
   }
 }
