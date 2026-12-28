@@ -10511,5 +10511,26 @@
         "bytes": 166108
       }
     ]
+  },
+  "/assets/img/uploads/goodknight-mohan-from-mosquito-mats-to-chandni-bar.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/goodknight-mohan-from-mosquito-mats-to-chandni-bar-fd154649cd-480.webp",
+        "width": 480,
+        "bytes": 31470
+      },
+      {
+        "src": "/assets/img/responsive/goodknight-mohan-from-mosquito-mats-to-chandni-bar-fd154649cd-960.webp",
+        "width": 960,
+        "bytes": 121032
+      },
+      {
+        "src": "/assets/img/responsive/goodknight-mohan-from-mosquito-mats-to-chandni-bar-fd154649cd-1600.webp",
+        "width": 1600,
+        "bytes": 147722
+      }
+    ]
   }
 }
