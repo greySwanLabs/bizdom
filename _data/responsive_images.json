@@ -10784,5 +10784,26 @@
         "bytes": 147610
       }
     ]
+  },
+  "/assets/img/uploads/the-suiting-brand-that-gave-dinesh-karthik-his-name.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-suiting-brand-that-gave-dinesh-karthik-his-name-93e091a90f-480.webp",
+        "width": 480,
+        "bytes": 23026
+      },
+      {
+        "src": "/assets/img/responsive/the-suiting-brand-that-gave-dinesh-karthik-his-name-93e091a90f-960.webp",
+        "width": 960,
+        "bytes": 109402
+      },
+      {
+        "src": "/assets/img/responsive/the-suiting-brand-that-gave-dinesh-karthik-his-name-93e091a90f-1600.webp",
+        "width": 1600,
+        "bytes": 127440
+      }
+    ]
   }
 }
