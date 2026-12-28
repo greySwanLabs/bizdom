@@ -10259,5 +10259,26 @@
         "bytes": 104012
       }
     ]
+  },
+  "/assets/img/uploads/angadias-the-men-who-carried-indias-merchant-wealth.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/angadias-the-men-who-carried-indias-merchant-wealth-01ed0613f7-480.webp",
+        "width": 480,
+        "bytes": 16550
+      },
+      {
+        "src": "/assets/img/responsive/angadias-the-men-who-carried-indias-merchant-wealth-01ed0613f7-960.webp",
+        "width": 960,
+        "bytes": 52312
+      },
+      {
+        "src": "/assets/img/responsive/angadias-the-men-who-carried-indias-merchant-wealth-01ed0613f7-1600.webp",
+        "width": 1600,
+        "bytes": 129670
+      }
+    ]
   }
 }

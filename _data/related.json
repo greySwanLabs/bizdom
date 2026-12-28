@@ -601,6 +601,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "angadias-the-men-who-carried-indias-merchant-wealth": [
+  {
+   "slug": "surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "how-the-marwaris-came-to-calcutta",
+   "why": "Hand-picked"
+  }
+ ],
  "upi-how-india-built-a-payment-network": [
   {
    "slug": "nse-the-rs-10000-crore-matching-engine",
@@ -939,11 +953,11 @@
  ],
  "the-maharajas-merchants-and-poets-who-built-indias-banks": [
   {
-   "slug": "the-story-of-bombay-stock-exchange",
-   "why": "From this story’s reading list"
+   "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
+   "why": "Also about Finance"
   },
   {
-   "slug": "the-original-equity-cult-of-india",
+   "slug": "the-story-of-bombay-stock-exchange",
    "why": "From this story’s reading list"
   },
   {
@@ -1527,11 +1541,11 @@
  ],
  "the-panic-of-1873-and-indias-silver-rupee": [
   {
-   "slug": "the-silver-gambler-and-the-quiet-millionaire",
+   "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
    "why": "Also about Commodities"
   },
   {
-   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "slug": "the-silver-gambler-and-the-quiet-millionaire",
    "why": "Also about Commodities"
   },
   {
@@ -3085,12 +3099,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-maharajas-merchants-and-poets-who-built-indias-banks",
+   "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "of-banias-agarwals-and-marwaris",
-   "why": "From this story’s reading list"
+   "slug": "the-maharajas-merchants-and-poets-who-built-indias-banks",
+   "why": "Also about Finance & Markets"
   }
  ],
  "the-chettiars-bankers-across-the-bay-of-bengal": [
@@ -4923,7 +4937,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "indias-largest-business-houses-1939",
+   "slug": "of-banias-agarwals-and-marwaris",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5077,7 +5091,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "tata-war-babies",
+   "slug": "indias-largest-business-houses-1939",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5133,7 +5147,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "of-whisky-pumps-and-power-the-merchant-houses-of-madras",
+   "slug": "tata-war-babies",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5217,7 +5231,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "behind-the-phrase-guns-and-butter",
+   "slug": "of-whisky-pumps-and-power-the-merchant-houses-of-madras",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5287,7 +5301,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
+   "slug": "behind-the-phrase-guns-and-butter",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5301,7 +5315,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "of-banias-agarwals-and-marwaris",
+   "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5651,8 +5665,8 @@
    "why": "Same reading path"
   },
   {
-   "slug": "shekhawati-region-hub-of-army-traders",
-   "why": "Same reading path"
+   "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
+   "why": "Also about Commodities"
   }
  ],
  "how-jindals-mastered-steel": [
@@ -5833,7 +5847,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
+   "slug": "of-banias-agarwals-and-marwaris",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -6701,7 +6715,7 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "indias-largest-business-houses-1939",
+   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -6771,7 +6785,7 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "when-europe-distrusted-zero",
+   "slug": "indias-largest-business-houses-1939",
    "why": "Also about Finance & Markets"
   }
  ],
