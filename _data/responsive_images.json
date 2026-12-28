@@ -10343,5 +10343,26 @@
         "bytes": 196310
       }
     ]
+  },
+  "/assets/img/uploads/the-calcutta-shop-that-put-a-french-organ-on-the-floor.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-calcutta-shop-that-put-a-french-organ-on-the-floor-c41096ef9c-480.webp",
+        "width": 480,
+        "bytes": 34902
+      },
+      {
+        "src": "/assets/img/responsive/the-calcutta-shop-that-put-a-french-organ-on-the-floor-c41096ef9c-960.webp",
+        "width": 960,
+        "bytes": 133636
+      },
+      {
+        "src": "/assets/img/responsive/the-calcutta-shop-that-put-a-french-organ-on-the-floor-c41096ef9c-1600.webp",
+        "width": 1600,
+        "bytes": 149930
+      }
+    ]
   }
 }

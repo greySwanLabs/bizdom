@@ -1371,6 +1371,20 @@
    "why": "Also about Food & Beverage"
   }
  ],
+ "the-calcutta-shop-that-put-a-french-organ-on-the-floor": [
+  {
+   "slug": "from-tagore-to-the-cinthol-man",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "broadcasting-before-the-radio",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906",
+   "why": "Hand-picked"
+  }
+ ],
  "tiruppur-the-making-of-indias-banian-town": [
   {
    "slug": "jockey-there-is-only-one",
@@ -2217,8 +2231,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-compounders-of-india",
-   "why": "Also in Bengal"
+   "slug": "the-calcutta-shop-that-put-a-french-organ-on-the-floor",
+   "why": "Also in Calcutta"
   },
   {
    "slug": "the-greek-trading-house-that-became-a-tata-company",
@@ -5805,7 +5819,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-german-connection-of-cipla",
+   "slug": "the-compounders-of-india",
    "why": "Also about Pharma & Healthcare"
   }
  ],
@@ -6743,7 +6757,7 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "rooh-afza-a-princess-a-newspaper-and-a-sharbat",
+   "slug": "the-german-connection-of-cipla",
    "why": "Also about Pharma & Healthcare"
   }
  ],
@@ -6911,7 +6925,7 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "the-eno-story",
+   "slug": "rooh-afza-a-princess-a-newspaper-and-a-sharbat",
    "why": "Also about Pharma & Healthcare"
   }
  ],
