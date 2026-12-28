@@ -10364,5 +10364,26 @@
         "bytes": 149930
       }
     ]
+  },
+  "/assets/img/uploads/the-black-box-behind-television-ratings.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-black-box-behind-television-ratings-e4511bb122-480.webp",
+        "width": 480,
+        "bytes": 24242
+      },
+      {
+        "src": "/assets/img/responsive/the-black-box-behind-television-ratings-e4511bb122-960.webp",
+        "width": 960,
+        "bytes": 99942
+      },
+      {
+        "src": "/assets/img/responsive/the-black-box-behind-television-ratings-e4511bb122-1600.webp",
+        "width": 1600,
+        "bytes": 148434
+      }
+    ]
   }
 }
