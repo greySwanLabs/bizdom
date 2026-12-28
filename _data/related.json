@@ -1679,6 +1679,20 @@
    "why": "Same reading path"
   }
  ],
+ "dr-reddys-and-its-two-encounters-with-novo-nordisk": [
+  {
+   "slug": "the-three-entrepreneurial-lives-of-anji-reddy",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-making-of-indias-generic-medicines-market",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "from-insulin-to-ozempic-a-century-of-injectable-medicine",
+   "why": "Hand-picked"
+  }
+ ],
  "fair-and-lovely-the-science-behind-a-2000-crore-brand": [
   {
    "slug": "indian-brands-firangi-names",
@@ -5853,12 +5867,12 @@
  ],
  "the-three-entrepreneurial-lives-of-anji-reddy": [
   {
-   "slug": "the-sample-bags-that-built-indias-drugmakers",
+   "slug": "dr-reddys-and-its-two-encounters-with-novo-nordisk",
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "the-women-who-knew-too-much",
-   "why": "From this story’s reading list"
+   "slug": "the-sample-bags-that-built-indias-drugmakers",
+   "why": "Also about Pharma & Healthcare"
   },
   {
    "slug": "karkhana-zinda-tilismath-since-1920",

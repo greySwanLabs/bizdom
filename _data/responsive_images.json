@@ -10658,5 +10658,26 @@
         "bytes": 143792
       }
     ]
+  },
+  "/assets/img/uploads/dr-reddys-and-its-two-encounters-with-novo-nordisk.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/dr-reddys-and-its-two-encounters-with-novo-nordisk-6b3a2d3668-480.webp",
+        "width": 480,
+        "bytes": 21348
+      },
+      {
+        "src": "/assets/img/responsive/dr-reddys-and-its-two-encounters-with-novo-nordisk-6b3a2d3668-960.webp",
+        "width": 960,
+        "bytes": 100940
+      },
+      {
+        "src": "/assets/img/responsive/dr-reddys-and-its-two-encounters-with-novo-nordisk-6b3a2d3668-1600.webp",
+        "width": 1600,
+        "bytes": 124104
+      }
+    ]
   }
 }
