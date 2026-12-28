@@ -1,0 +1,44 @@
+- id: the-search
+  type: timeline
+  before: the-gold-rush
+  title: Seventy years of looking for gold
+  subtitle: "Kolar, from the 1810s to 1883"
+  rows:
+    - { year: 1810s, title: Warren writes his report, text: He had found no gold himself. }
+    - { year: 1850, title: Interest returns, text: The California rush is over. }
+    - { year: 1860, title: A Bangalore syndicate, text: Military residents put in money. }
+    - { year: 1871, title: Lavelle goes to Kolar, text: He had learnt mining in New Zealand. }
+    - { year: 1881, title: Eleven companies, text: Together they have £1.2 million. }
+    - { year: 1883, title: Only one does well, text: It is the Mysore Company. }
+  source: Dates and figures as given in this story. Some dates are approximate.
+  alt: "Timeline of the Kolar gold search: Warren's report in the 1810s, renewed interest from 1850, a Bangalore syndicate around 1860, Lavelle in 1871, eleven companies with £1.2 million by 1881 and one success, the Mysore Company, by 1883."
+  caption: The syndicate and the end of the gold rushes are dated approximately.
+- id: in-numbers
+  type: numbers
+  before: decline
+  title: The Kolar Gold Fields in numbers
+  subtitle: The size of the mines and the town around them
+  rows:
+    - { number: "8,000 feet", title: Depth, text: Workers laboured this far down. }
+    - { number: 140 km, title: Power cable, text: It came from Shivanasamudra Falls. }
+    - { number: 30 sq miles, title: Area, text: "In the 1920s." }
+    - { number: "90,000", title: People, text: "Nearly this many, in the 1920s." }
+  source: Figures as given in this story.
+  alt: "Four figures for the Kolar Gold Fields: mines 8,000 feet deep, a 140-kilometre power cable from Shivanasamudra Falls, 30 square miles of area and nearly 90,000 people in the 1920s."
+  caption: Area and population are for the 1920s.
+- id: rise-and-fall
+  type: timeline
+  before: the-legacy
+  title: The rise and fall of KGF
+  subtitle: 1880 to 1972
+  rows:
+    - { year: 1880, title: John Taylor & Sons arrives, text: The London firm acquires the mines. }
+    - { year: 1893, title: The railway reaches KGF, text: Kolar is changing fast. }
+    - { year: 1902, title: Electric power, text: It comes from a hydroelectric plant. }
+    - { year: 1920s, title: The peak, text: The decline starts soon after. }
+    - { year: 1953, title: The Oorgaum mines close, text: Output and labour are in trouble. }
+    - { year: 1956, title: John Taylor's time ends, text: Most companies are nationalised. }
+    - { year: 1972, title: One company is formed, text: It is Bharat Gold Mines Limited. }
+  source: Dates as given in this story.
+  alt: "Timeline of KGF: John Taylor & Sons in 1880, railway in 1893, electric power in 1902, peak in the 1920s, Oorgaum closure in 1953, the end of John Taylor's period in 1956 and Bharat Gold Mines Limited in 1972."
+  caption: Selected dates from this story, 1880 to 1972.

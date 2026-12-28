@@ -1,29 +1,60 @@
 ---
 date: 2026-05-13 09:00:00
 layout: post
-title: "The Eight Men Who Left Shockley"
-subtitle: "Fairchild began with a loan from a camera company and an order for 100 transistors. Its alumni went on to build Intel, AMD and some of the firms that financed Silicon Valley."
-description: "Fairchild began with a loan from a camera company and an order for 100 transistors. Its alumni went on to build Intel, AMD and some of the firms that financed Silicon Valley."
-image: "/assets/img/uploads/the-eight-men-who-left-shockley.jpg"
-optimized_image: "/assets/img/uploads/the-eight-men-who-left-shockley.jpg"
+title: The Eight Men Who Left Shockley
+subtitle: Fairchild began with a loan from a camera company and an order for 100 transistors. Its alumni went on to build Intel, AMD and some of the firms that financed Silicon Valley.
+description: Fairchild began with a loan from a camera company and an order for 100 transistors. Its alumni went on to build Intel, AMD and some of the firms that financed Silicon Valley.
+image: /assets/img/uploads/the-eight-men-who-left-shockley.jpg
+optimized_image: /assets/img/uploads/the-eight-men-who-left-shockley.jpg
 category: tech
 tags:
-  - "Licence Raj"
-  - "Technology"
-  - "Global"
+- Licence Raj
+- Technology
+- Global
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Licence Raj (1947-1991)"
+- Licence Raj (1947-1991)
 business_types:
-  - "Telecom & IT"
+- Telecom & IT
 regions:
-  - "Global: Americas"
+- 'Global: Americas'
 sources:
-  - title: "The Third Order"
-    publisher: "TheGreySwan"
-    url: "https://thegreyswan.substack.com/p/the-third-order"
+- title: The Third Order
+  publisher: TheGreySwan
+  url: https://thegreyswan.substack.com/p/the-third-order
+key_facts:
+- label: Date
+  value: 18 September 1957
+- label: Backer
+  value: Fairchild Camera & Instrument
+- label: First customer
+  value: IBM, for 100 transistors
+- label: Later company
+  value: Intel, founded 1968
+infographics:
+- before: the-fairchildren
+  image: /assets/img/uploads/the-eight-men-who-left-shockley-the-deal.jpg
+  tall: /assets/img/uploads/the-eight-men-who-left-shockley-the-deal-tall.jpg
+  alt: 'Four figures: a $1.38 million loan from Fairchild Camera, 100 shares for each of the eight founders with 300 reserved for employees, a $3 million option used in 1959, and $150 per transistor for IBM''s order of 100.'
+  caption: The terms of 1957 and the first order.
+- before: intels-calculator-and-its-15-million-watch
+  image: /assets/img/uploads/the-eight-men-who-left-shockley-where-they-went.jpg
+  tall: /assets/img/uploads/the-eight-men-who-left-shockley-where-they-went-tall.jpg
+  alt: 'Where Fairchild people went: Last, Hoerni, Kleiner and Roberts to Amelco in 1961; Charles Sporck to National Semiconductor in 1967; Noyce and Moore to Intel in 1968; Jerry Sanders and seven others to AMD; Don Valentine to Sequoia Capital.'
+  caption: A selection. One later chart counted 125 spin-outs.
+quiz:
+  question: What did William Shockley write in his notebook that day?
+  options:
+  - “Group resigns.”
+  - “Eight traitors.”
+  - “Start again.”
+  answer: “Group resigns.”
+  explanation: The entry is dated 18 September 1957.
+questions:
+- Why did the eight men leave Shockley?
+- How is Fairchild linked to India?
 ---
 ---
 
@@ -46,6 +77,8 @@ Rock and Coyle approached dozens of companies before finding a backer in Fairchi
 ## IBM's order for 100 transistors
 
 Fairchild's first customer was IBM's Federal Systems Division. It needed a transistor to drive the magnetic-core memory in a computer for the US Air Force's B-70 bomber. Its regular suppliers could not meet the specification. Fairchild took an order for **100 transistors at $150 each**, before it had made a single one.
+
+{% include pull.html text="Fairchild took an order for 100 transistors at $150 each, before it had made a single one." %}
 
 A buyer willing to pay $150 for a transistor gave the young company time to learn how to manufacture it. The first design had a raised area on the silicon that gave it the name *mesa*, after the flat-topped landform. Around its exposed junctions, even a small contaminant could cause trouble. Jean Hoerni's solution was to leave a protective layer of silicon dioxide in place. Fairchild began selling a transistor made by this *planar process* in 1960.
 

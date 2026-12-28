@@ -1,0 +1,41 @@
+- id: one-cloth
+  type: timeline
+  before: kasimbazar-and-the-silk-trade
+  title: One cloth, five places
+  subtitle: What went into a silk-bordered cotton from Nagpur
+  rows:
+    - { year: Bengal, title: Silk, text: One of two sources. }
+    - { year: China, title: Silk, text: It came through Bombay. }
+    - { year: Burhanpur, title: Gold and silver thread, text: The town also made textiles. }
+    - { year: Chhattisgarh, title: Tussar silk cocoons, text: They came as raw cocoons. }
+    - { year: Nagpur, title: The finished fabric, text: Umred was the other main centre. }
+  source: "Old Nagpur district gazetteer, as given in this story."
+  alt: "Where a Nagpur cloth came from: silk from Bengal and from China through Bombay, gold and silver thread from Burhanpur, tussar cocoons from Chhattisgarh, and the finished fabric from Nagpur and Umred."
+  caption: The materials recorded in the old Nagpur gazetteer.
+- id: dhaka-muslin
+  type: bars
+  before: a-sari-that-changed-its-address
+  title: The fall in Dhaka's muslin trade
+  subtitle: "Money put into the trade each year, in Rs lakh"
+  rows:
+    - { label: "Before 1801, all buyers", value: 25, show: Over 25 }
+    - { label: "1807, the Company", value: 6, show: About 6 }
+    - { label: "1807, private trade", value: 6, show: About 6 }
+  source: Nineteenth-century accounts as given in this story. Figures are approximate.
+  alt: "Bar chart of yearly money in Dhaka muslin: over Rs 25 lakh from the Company and private merchants before the decline seen around 1801; in 1807, about Rs 6 lakh from the Company and a similar amount from private trade."
+  caption: The first bar covers the Company and private merchants together.
+- id: ludhiana
+  type: timeline
+  before: the-two-industrial-maps
+  title: How Ludhiana learned to knit
+  subtitle: From Kashmir shawls to sweaters
+  rows:
+    - { year: 1830s, title: A famine in Kashmir, text: Families with knitting skills arrive. }
+    - { year: 1870, title: War in Europe, text: It hurts the French shawl market. }
+    - { year: 1877, title: Another famine, text: More families leave Kashmir. }
+    - { year: 1890, title: The first hosiery machine, text: Ludhiana starts to mechanise. }
+    - { year: 1947, title: Partition, text: Skilled Muslim workers leave. }
+    - { year: 1961, title: 90 per cent of supply, text: Ludhiana leads in woollen hosiery. }
+  source: Ludhiana District Census Handbook of 1961 and dates as given in this story.
+  alt: "Timeline of Ludhiana: famine in Kashmir in the 1830s, the Franco-Prussian War from 1870, another famine from 1877, the first hosiery machine in 1890, Partition in 1947 and about 90 per cent of India's woollen hosiery by 1961."
+  caption: The 90 per cent figure is the 1961 handbook's estimate.

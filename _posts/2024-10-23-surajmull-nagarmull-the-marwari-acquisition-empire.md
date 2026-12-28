@@ -1,31 +1,62 @@
 ---
 date: 2024-10-23 09:00:00
 layout: post
-title: "Surajmull Nagarmull: The Marwari Acquisition Empire"
-subtitle: "How two trading families from Ratangarh acquired control over some of eastern India's largest industrial enterprises."
-description: "How two trading families from Ratangarh acquired control over some of eastern India's largest industrial enterprises."
+title: 'Surajmull Nagarmull: The Marwari Acquisition Empire'
+subtitle: How two trading families from Ratangarh acquired control over some of eastern India's largest industrial enterprises.
+description: How two trading families from Ratangarh acquired control over some of eastern India's largest industrial enterprises.
 image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire.jpg
 optimized_image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Commodities"
-  - "Bengal"
+- Licence Raj
+- Commodities
+- Bengal
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_houses:
-  - "Surajmull Nagarmull"
+- Surajmull Nagarmull
 communities:
-  - "Marwari"
+- Marwari
 business_types:
-  - "Textiles & Apparel"
-  - "Transport & Logistics"
+- Textiles & Apparel
+- Transport & Logistics
 regions:
-  - "Kolkata & Bengal"
+- Kolkata & Bengal
+key_facts:
+- label: Families
+  value: Jalan and Bajoria, from Ratangarh
+- label: First trade
+  value: Jute
+- label: Took over McLeod
+  value: Around 1952–53
+- label: Managing agencies ended
+  value: April 1970
+infographics:
+- before: mcleod-had-itself-been-an-acquirer
+  image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire-what-came-with-mcleod.jpg
+  tall: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire-what-came-with-mcleod-tall.jpg
+  alt: McLeod & Co. managed ten jute mills and sixteen tea companies by the early 1950s, and five railway companies in 1935.
+  caption: It also had a tea machinery firm and another managing agency.
+- before: financing-the-acquisitions
+  image: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire-india-jute-price.jpg
+  tall: /assets/img/uploads/surajmull-nagarmull-the-marwari-acquisition-empire-india-jute-price-tall.jpg
+  alt: 'Bar chart of India Jute ordinary shares: about Rs 230 in the market in March 1955, Rs 225 agreed by Bajoria, and Rs 138 as valued by Bharat Luxmi after delivery in April 1956.'
+  caption: The fall in price became the subject of a tax case that ended in 1982.
+quiz:
+  question: What did McLeod & Co. manage besides jute and tea?
+  options:
+  - Railways
+  - Cinemas
+  - Banks
+  answer: Railways
+  explanation: A 1935 judgment lists five railway companies under it.
+questions:
+- What was a managing agency?
+- How did Surajmull Nagarmull take over McLeod?
 ---
 ---
 
@@ -34,6 +65,8 @@ In September 1943, the Government of India took possession of three warehouses i
 The firm claimed compensation of Rs. 1 lakh towards loss of business and the expenses incurred in moving 18,000 maunds of jute and some machinery. The dispute eventually reached the Supreme Court in 1962.
 
 By then, the jute trading firm had acquired interests in several of the industries to which it had once supplied raw materials.
+
+{% include pull.html text="By then, the jute trading firm had acquired interests in several of the industries to which it had once supplied raw materials." %}
 
 ## Two families from Ratangarh
 

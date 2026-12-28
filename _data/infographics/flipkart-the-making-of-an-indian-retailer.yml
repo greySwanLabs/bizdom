@@ -1,0 +1,48 @@
+- id: cash-on-delivery
+  type: compare
+  before: selling-mobile-phones
+  title: Cash on delivery, tried twice
+  subtitle: What changed between Fabmart and Flipkart
+  columns:
+    - heading: Fabmart
+      rows:
+        - { title: Offered by 2001 }
+        - { title: Couriers held the cash, text: They took two to four weeks to pay. }
+        - { title: Withdrawn, text: It strained working capital. }
+    - heading: Flipkart
+      rows:
+        - { title: Offered from 2010 }
+        - { title: Its own logistics, text: Ekart began the same year. }
+        - { title: Expanded, text: It could reach a much larger market. }
+  source: Details as given in this story.
+  alt: "Two attempts at cash on delivery. Fabmart offered it by 2001, but couriers took two to four weeks to pass on the cash and it was withdrawn. Flipkart offered it from 2010 with its own logistics arm, Ekart, and expanded it."
+  caption: Fabmart's service was reported by the Times of India on 5 August 2001.
+- id: big-2014
+  type: numbers
+  before: walmarts-second-attempt-at-india
+  title: "Flipkart's big year, 2014"
+  subtitle: "Phones, fashion and the first Big Billion Day"
+  rows:
+    - { number: "10,000 phones", title: Sold within five minutes, text: "Moto G, 6 February" }
+    - { number: US$300 million, title: Paid for Myntra, text: "Reported value, May" }
+    - { number: US$100 million, title: Sold within ten hours, text: "Big Billion Day, 6 October" }
+  source: Figures as given in this story.
+  alt: "Three figures from 2014: 10,000 Moto G phones sold within five minutes on 6 February, about US$300 million reported for Myntra in May, and US$100 million of sales within ten hours on 6 October."
+  caption: "Big Billion Day also brought outages, cancelled orders and a public apology."
+- id: ownership
+  type: timeline
+  before: the-next-phase-june-2025
+  title: From a two-bedroom flat to Walmart
+  subtitle: "Flipkart, 2007 to 2022"
+  rows:
+    - { year: 2007, title: Two founders start, text: They put in Rs 4 lakh. }
+    - { year: 2009, title: Accel invests, text: The amount is US$1 million. }
+    - { year: 2011, title: The company moves, text: Its legal home is now Singapore. }
+    - { year: 2014, title: Flipkart buys Myntra, text: It wants fashion's higher margins. }
+    - { year: 2016, title: Flipkart buys PhonePe, text: Three former executives founded it. }
+    - { year: 2018, title: Walmart takes 77 per cent, text: It invests about US$16 billion. }
+    - { year: 2020, title: Flipkart buys Walmart India, text: It gets the Best Price stores. }
+    - { year: 2022, title: PhonePe separates, text: Walmart keeps a majority in both. }
+  source: Dates and figures as given in this story.
+  alt: "Timeline of Flipkart: founded in 2007 with Rs 4 lakh, Accel's US$1 million in 2009, move to Singapore in 2011, Myntra in 2014, PhonePe in 2016, Walmart's 77 per cent in 2018, Walmart India in 2020 and PhonePe's separation in 2022."
+  caption: Selected dates from this story, 2007 to 2022.

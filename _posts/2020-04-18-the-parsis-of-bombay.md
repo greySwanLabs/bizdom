@@ -3,32 +3,60 @@ title: The Parsis of Bombay
 layout: post
 author: sidart
 date: '2020-04-18 00:00:00'
-image: "/assets/img/uploads/the-parsis-of-bombay-e891eb0a.png"
-subtitle: 'How Bombay became the epicenter of Parsi commercial and cultural activity
-  3C: Commerce, Cricket & Cinema'
-description: How Parsis laid the foundation of the modern Bombay. Earliest to enter
-  Trade & modern industries, and able to maintain their lead-in until the end of World
-  War I.
+image: /assets/img/uploads/the-parsis-of-bombay-e891eb0a.png
+subtitle: 'How Bombay became the epicenter of Parsi commercial and cultural activity 3C: Commerce, Cricket & Cinema'
+description: How Parsis laid the foundation of the modern Bombay. Earliest to enter Trade & modern industries, and able to maintain their lead-in until the end of World War I.
 category: founders
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "Bombay"
-main_era: "Company Raj (1757-1857)"
+- Pre-1947
+- Finance & Markets
+- Bombay
+main_era: Company Raj (1757-1857)
 eras_covered:
-  - "Company Raj (1757-1857)"
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
 business_houses:
-  - "Wadia"
-  - "Tata"
+- Wadia
+- Tata
 communities:
-  - "Parsi"
+- Parsi
 business_types:
-  - "Textiles & Apparel"
-  - "Entertainment & Cinema"
+- Textiles & Apparel
+- Entertainment & Cinema
 regions:
-  - "Maharashtra"
+- Maharashtra
+key_facts:
+- label: Shipbuilders
+  value: The Wadia family
+- label: First cotton mill
+  value: Started work on 7 February 1856
+- label: First cricket club
+  value: Oriental Cricket Club, 1848
+- label: Literacy in 1931
+  value: 79%, against 8.3% overall
+infographics:
+- before: the-land-owners
+  image: /assets/img/uploads/the-parsis-of-bombay-first-mills.jpg
+  tall: /assets/img/uploads/the-parsis-of-bombay-first-mills-tall.jpg
+  alt: 'Timeline of Bombay''s first mills: Davar''s idea in 1851, his company in 1854, Petit''s Oriental mill in 1855, the start of production on 7 February 1856, the Bombay Throstle Mill in 1857 and the Suez Canal in 1869.'
+  caption: Selected dates from this story, 1851 to 1869.
+- before: cricket
+  image: /assets/img/uploads/the-parsis-of-bombay-literacy.jpg
+  tall: /assets/img/uploads/the-parsis-of-bombay-literacy-tall.jpg
+  alt: 'Bar chart of literacy in 1931: Parsis 79 per cent, Parsi women 73 per cent, the general population 8.3 per cent and women in general 2.3 per cent.'
+  caption: Parsi women were far more likely to read than the average person.
+quiz:
+  question: Who floated Bombay’s first cotton mill company in 1854?
+  options:
+  - Cowasjee Davar
+  - Dinshaw Petit
+  - Framji Banaji
+  answer: Cowasjee Davar
+  explanation: His mill started production on 7 February 1856.
+questions:
+- How did the Parsis enter the China trade?
+- Where do Parsi surnames like Readymoney come from?
 ---
 ---
 
@@ -38,7 +66,9 @@ regions:
 Back in Europe, they needed a strong ally, so their princess was married to English’s prince & Bombay ended up with Royal Crown and hence they offered this to East India Co, who rejected saying the cost is too high. Royal Crown tried on their own and failed royally, and hence again offered EIC at a huge discount.
 
 ### The Early builder
-EIC took it, but they needed human capital. A militia of Bhandaris, that was until then had made their living brewing liquor, was raised to ensure security. Muslim weavers were approached, Hindu bankers and traders and  Parsis traders & Shipbuilders. The Parsis had migrated to Gujarat in the 7th century. With the rise of the British in Western India, the Parsis' association with them began to grow. The Parsis became the first Indian community to establish a close rapport with them. 
+EIC took it, but they needed human capital. A militia of Bhandaris, that was until then had made their living brewing liquor, was raised to ensure security. Muslim weavers were approached, Hindu bankers and traders and  Parsis traders & Shipbuilders. The Parsis had migrated to Gujarat in the 7th century. With the rise of the British in Western India, the Parsis' association with them began to grow. The Parsis became the first Indian community to establish a close rapport with them.
+
+{% include pull.html text="The Parsis became the first Indian community to establish a close rapport with them." %}
 
 #### The Wadias
 Soon the Shipyard built by Mr. Wadia was the linchpin for EIC’s Opium Trade. Ships built at the Wadia Shipyard revolutionised the modern world, as they witnessed two major events in modern history. 

@@ -1,0 +1,28 @@
+- id: two-families
+  type: timeline
+  before: the-business-of-buying-cement-factories
+  title: Two families and one cement company
+  subtitle: India Cements, 1932 to 1989
+  rows:
+    - { year: 1932, title: Indo-Commercial Bank, text: Sankaralinga Iyer promotes it. }
+    - { year: 1942, title: Limestone at Thalaiyuthu, text: He sees it on a visit. }
+    - { year: 1946, title: India Cements is formed, text: T.S. Narayanaswami is his partner. }
+    - { year: 1949, title: Production starts, text: Capacity is one lakh tonnes a year. }
+    - { year: 1968, title: N. Srinivasan joins, text: "He is 23, and his father has died." }
+    - { year: 1979, title: Srinivasan leaves, text: The two families have fallen out. }
+    - { year: 1989, title: He returns, text: The families have reconciled. }
+  source: Dates and figures as given in this story.
+  alt: "Timeline of India Cements: Indo-Commercial Bank in 1932, limestone found in 1942, the company formed in 1946, production in 1949, N. Srinivasan joins in 1968, leaves in 1979 and returns in 1989."
+  caption: Selected dates from this story, 1932 to 1989.
+- id: raasi-price
+  type: bars
+  before: cement-and-cricket
+  title: The price of Raasi Cement
+  subtitle: "Rs per share, 1998"
+  rows:
+    - { label: Market price, value: 174, show: "Rs 174" }
+    - { label: Promoters' price, value: 286, show: "Rs 286" }
+    - { label: Open offer, value: 300, show: "Rs 300" }
+  source: Prices as given in this story.
+  alt: "Bar chart of Raasi Cement prices per share in 1998: market price Rs 174, promoters' sale price Rs 286 and open offer Rs 300."
+  caption: The market price is from the time of the open offer in February 1998.

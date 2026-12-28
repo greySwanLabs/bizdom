@@ -1,30 +1,71 @@
 ---
 date: 2020-02-22 21:46:16
-layout: "post"
-title: "How well do you know about the origins of some Indian Occupational Surnames?"
-subtitle: "Why a Walker did the same work as a Fuller, what a Poddar had in common with a Fotedar, and how a seller of perfumes became a Gandhi."
-description: "From Mehta, Kulkarni and Potdar to Gandhi the perfumer, Wadia the shipwright and Jhunjhunwala the address: what India's occupational surnames tell us about the jobs, trades and places of our ancestors."
-image: "/assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png"
-optimized_image: "/assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png"
-category: "culture"
+layout: post
+title: How well do you know about the origins of some Indian Occupational Surnames?
+subtitle: Why a Walker did the same work as a Fuller, what a Poddar had in common with a Fotedar, and how a seller of perfumes became a Gandhi.
+description: 'From Mehta, Kulkarni and Potdar to Gandhi the perfumer, Wadia the shipwright and Jhunjhunwala the address: what India''s occupational surnames tell us about the jobs, trades and places of our ancestors.'
+image: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png
+optimized_image: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-282adfe9.png
+category: culture
 tags:
-  - "Pre-1947"
-  - "Culture & History"
-  - "India"
-author: "sidart"
-paginate: False
+- Pre-1947
+- Culture & History
+- India
+author: sidart
+paginate: false
 regions:
-  - "All India"
+- All India
 business_types:
-  - "Banking & Finance"
-  - "Crafts & Small Industry"
+- Banking & Finance
+- Crafts & Small Industry
 communities:
-  - "Parsi"
-  - "Marwari"
-  - "Gujarati Jain"
-  - "Chettiar"
-  - "Bania"
-main_era: "Before 1757"
+- Parsi
+- Marwari
+- Gujarati Jain
+- Chettiar
+- Bania
+main_era: Before 1757
+key_facts:
+- label: Kulkarni
+  value: Kept the village accounts
+- label: Hazarika
+  value: Led a thousand men in the Ahom kingdom
+- label: Gandhi
+  value: A perfumer, grocer or pharmacist
+- label: Chitnis
+  value: A writer of letters
+infographics:
+- before: how-many-boras-made-a-saikia
+  image: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-village-offices.jpg
+  tall: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-village-offices-tall.jpg
+  alt: Eight surnames and their offices. Patil and Patel led villages; Deshmukh led a group of villages. Kulkarni, Shanbhag and Patwari kept village accounts or land records; Deshpande kept accounts for a group of villages and Nadkarni for a nadu.
+  caption: The usual meaning of each office. Duties varied by region and period.
+- before: kakati-kataki-and-the-two-jobs-of-a-dewan
+  image: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-ahom-ranks.jpg
+  tall: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-ahom-ranks-tall.jpg
+  alt: 'Bar chart of paiks under Ahom officers: Bora 20, Saikia 100, Hazarika 1,000 and Phukan up to 6,000.'
+  caption: Five Boras made a Saikia, and ten Saikias made a Hazarika.
+- before: the-men-who-wrote-the-letters
+  image: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-money-names.jpg
+  tall: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-money-names-tall.jpg
+  alt: 'Three groups of surnames. Kept the treasury: Fotedar, Khazanchi, Kothari. Tested the metal: Potdar, Parekh, Choksi. Changed the money: Sarraf, Shroff, Nanavati.'
+  caption: Nine surnames from handling, testing and changing money.
+- before: the-teachers-and-their-addresses
+  image: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-trade-or-place.jpg
+  tall: /assets/img/uploads/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames-trade-or-place-tall.jpg
+  alt: 'Eight surnames. From a trade: Batliwala, bottles; Motiwala, pearls; Mariwala, pepper; Tamrakar, copper. From a place: Jhunjhunwala, Jhunjhunu; Billimoria, Bilimora; Salgaocar, Saligao; Mangeshkar, Mangeshi.'
+  caption: The endings -wala and -kar appear on both sides.
+quiz:
+  question: How many paiks did a Saikia have charge of?
+  options:
+  - Twenty
+  - A hundred
+  - A thousand
+  answer: A hundred
+  explanation: Five Boras, with twenty men each, made up a Saikia.
+questions:
+- Which Indian surnames come from keeping accounts?
+- What did the name Gandhi originally mean?
 ---
 
 In 1379, the tax collector in the English village of Great Harwood had quite a few Johns to contend with.
@@ -136,6 +177,8 @@ The Mughal emperors allowed what monetary historians call free coinage. If you h
 A merchant who took old coins to a Mughal mint might first consult a **Sarraf**, a money changer who knew which coins to accept at a discount and which to have recoined. In Anglo-Indian usage he became a **Shroff**.
 
 The Arabic *sarraf* survives in India as **Sarraf** and **Saraf**. In some north Indian towns you can still find the jewellers by asking for the *sarafa bazaar*. In the name of the market we have retained the occupation of the men who did business there.
+
+{% include pull.html text="In the name of the market we have retained the occupation of the men who did business there." %}
 
 In Gujarat a **Parekh** or **Parikh**, from the Sanskrit *parikshaka*, was an examiner. In the bullion trade he tested the metal, as did the **Choksi**. A **Soni** or **Sonar** worked the gold. A **Zaveri** or **Jhaveri** dealt in jewels. And a **Nanavati** was a money changer.
 

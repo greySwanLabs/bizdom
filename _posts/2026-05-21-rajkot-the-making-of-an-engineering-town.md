@@ -1,28 +1,64 @@
 ---
 date: 2026-05-21 09:00:00
-updated: "2026-12-26 00:00:00 +0530"
+updated: 2026-12-26 00:00:00 +0530
 layout: post
-title: "Rajkot: The Making of an Engineering Town"
-subtitle: "How Saurashtra's demand for irrigation pumps created an industrial economy of foundries, automobile components, machine tools and precision engineering."
-description: "How Saurashtra's demand for irrigation pumps created an industrial economy of foundries, automobile components, machine tools and precision engineering."
+title: 'Rajkot: The Making of an Engineering Town'
+subtitle: How Saurashtra's demand for irrigation pumps created an industrial economy of foundries, automobile components, machine tools and precision engineering.
+description: How Saurashtra's demand for irrigation pumps created an industrial economy of foundries, automobile components, machine tools and precision engineering.
 image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town.jpg
 optimized_image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town.jpg
 category: clusters
 tags:
-  - "Licence Raj"
-  - "Heavy Engineering"
-  - "Gujarat"
+- Licence Raj
+- Heavy Engineering
+- Gujarat
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
-  - "Engineering & Machinery"
+- Engineering & Machinery
 regions:
-  - "Gujarat"
+- Gujarat
+key_facts:
+- label: First industry
+  value: Diesel engines for farm wells
+- label: Industrial estate
+  value: Bhaktinagar, 1955
+- label: Pump makers
+  value: About 1,000 by 2015
+- label: Bought abroad
+  value: Huron of France, 2007
+infographics:
+- before: the-changing-industrial-geography
+  image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town-pump-makers.jpg
+  tall: /assets/img/uploads/rajkot-the-making-of-an-engineering-town-pump-makers-tall.jpg
+  alt: 'Bar chart of pump manufacturers in Rajkot: 10 in 1994, about 350 in 2010 and about 1,000 in 2015, making an estimated nine million pump sets a year.'
+  caption: The 2010 and 2015 counts and the output figure are estimates.
+- before: the-chhakada-and-the-mini-tractor
+  image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town-land-prices.jpg
+  tall: /assets/img/uploads/rajkot-the-making-of-an-engineering-town-land-prices-tall.jpg
+  alt: 'Bar chart of GIDC land prices per square metre for FY2027: Bhaktinagar Rs 20,030, Aji Rs 12,780 and Lodhika Rs 3,500.'
+  caption: The oldest estate, Bhaktinagar, costs the most.
+- before: the-industries-around-the-industries
+  image: /assets/img/uploads/rajkot-the-making-of-an-engineering-town-engines-to-cnc.jpg
+  tall: /assets/img/uploads/rajkot-the-making-of-an-engineering-town-engines-to-cnc-tall.jpg
+  alt: 'Timeline of Rajkot engineering: Bhaktinagar in 1955, P.M. Diesels in 1963, Jyoti''s workshop in 1989, Atul Auto in 1992, Captain Tractors in 1994, Jyoti''s first CNC machine in 1999, Macpower in 2003 and Jyoti''s purchase of Huron in 2007.'
+  caption: Selected dates from this story, 1955 to 2007.
+quiz:
+  question: What powered the first chhakada?
+  options:
+  - Golf cart engines
+  - Tractor engines
+  - Pump motors
+  answer: Golf cart engines
+  explanation: Jagjivanbhai Chandra had been asked to repair some broken golf carts.
+questions:
+- Why did Rajkot start making diesel engines?
+- How did Jyoti CNC come to own a French company?
 ---
 ---
 
@@ -99,6 +135,8 @@ Its two manufacturing facilities now have a reported combined annual capacity of
 The company has also entered electric mobility, although conventional engine-powered vehicles still accounted for the bulk of its sales in FY2026.
 
 Another product developed around the requirements of Saurashtra's farmers was the mini tractor.
+
+{% include pull.html text="Another product developed around the requirements of Saurashtra’s farmers was the mini tractor." %}
 
 In 1994, two farmer brothers, G.T. Patel and M.T. Patel, established Asha Exim, subsequently renamed Captain Tractors. Their objective was to develop a compact tractor for small farmers who could not economically justify purchasing a conventional one.
 

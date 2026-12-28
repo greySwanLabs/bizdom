@@ -1,34 +1,70 @@
 ---
 date: 2025-06-15 09:00:00
 layout: post
-title: "Flipkart: The Making of an Indian Retailer"
+title: 'Flipkart: The Making of an Indian Retailer'
 subtitle: From the bookshops of Bangalore to Walmart's largest acquisition in India.
 description: From the bookshops of Bangalore to Walmart's largest acquisition in India.
 image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer.jpg
 optimized_image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer.jpg
 category: tech
 tags:
-  - "Current era"
-  - "Consumer & Retail"
-  - "South India"
+- Current era
+- Consumer & Retail
+- South India
 author: sidart
 paginate: false
-main_era: "Current (2010-)"
+main_era: Current (2010-)
 eras_covered:
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- LPG (1991-2010)
+- Current (2010-)
 business_houses:
-  - "Flipkart"
+- Flipkart
 business_types:
-  - "Retail & E-commerce"
-  - "Media & Publishing"
+- Retail & E-commerce
+- Media & Publishing
 regions:
-  - "Karnataka"
-  - "Global: Americas"
+- Karnataka
+- 'Global: Americas'
 sources:
-  - title: "5 August 2001"
-    publisher: "The Times of India"
-    url: "https://timesofindia.indiatimes.com/city/bengaluru/now-e-shopping-without-c-cards/articleshow/1610048069.cms"
+- title: 5 August 2001
+  publisher: The Times of India
+  url: https://timesofindia.indiatimes.com/city/bengaluru/now-e-shopping-without-c-cards/articleshow/1610048069.cms
+key_facts:
+- label: Started
+  value: 2007, with Rs 4 lakh
+- label: Founders
+  value: Sachin Bansal and Binny Bansal
+- label: First product
+  value: Books
+- label: Walmart bought 77%
+  value: 2018, for about US$16 billion
+infographics:
+- before: selling-mobile-phones
+  image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer-cash-on-delivery.jpg
+  tall: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer-cash-on-delivery-tall.jpg
+  alt: Two attempts at cash on delivery. Fabmart offered it by 2001, but couriers took two to four weeks to pass on the cash and it was withdrawn. Flipkart offered it from 2010 with its own logistics arm, Ekart, and expanded it.
+  caption: Fabmart's service was reported by the Times of India on 5 August 2001.
+- before: walmarts-second-attempt-at-india
+  image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer-big-2014.jpg
+  tall: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer-big-2014-tall.jpg
+  alt: 'Three figures from 2014: 10,000 Moto G phones sold within five minutes on 6 February, about US$300 million reported for Myntra in May, and US$100 million of sales within ten hours on 6 October.'
+  caption: Big Billion Day also brought outages, cancelled orders and a public apology.
+- before: the-next-phase-june-2025
+  image: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer-ownership.jpg
+  tall: /assets/img/uploads/flipkart-the-making-of-an-indian-retailer-ownership-tall.jpg
+  alt: 'Timeline of Flipkart: founded in 2007 with Rs 4 lakh, Accel''s US$1 million in 2009, move to Singapore in 2011, Myntra in 2014, PhonePe in 2016, Walmart''s 77 per cent in 2018, Walmart India in 2020 and PhonePe''s separation in 2022.'
+  caption: Selected dates from this story, 2007 to 2022.
+quiz:
+  question: Why was the first Big Billion Day held on 6 October?
+  options:
+  - 610 was the founders’ apartment number
+  - It was the company’s birthday
+  - It was the day Walmart invested
+  answer: 610 was the founders’ apartment number
+  explanation: They had started the business from that apartment.
+questions:
+- Who offered cash on delivery before Flipkart?
+- Why did Flipkart buy Myntra?
 ---
 ---
 
@@ -41,6 +77,8 @@ However, the book was unavailable with Flipkart's distributors. A programming er
 Chandra had become Flipkart's first customer outside the founders' immediate circle.
 
 Sachin Bansal and Binny Bansal, both from Chandigarh and graduates of IIT Delhi, were former Amazon employees. Despite sharing the same surname, the two were unrelated. They started Flipkart with an initial investment of Rs 4 lakh, operating out of a two-bedroom apartment in Koramangala.
+
+{% include pull.html text="Despite sharing the same surname, the two were unrelated." %}
 
 Among their early marketing experiments was distributing bookmarks outside Gangaram's Book Bureau on Church Street. They handed them only to people carrying newly purchased books.
 

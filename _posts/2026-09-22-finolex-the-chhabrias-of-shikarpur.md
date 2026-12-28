@@ -95,7 +95,7 @@ They began small-scale manufacturing in 1956 and established a partnership firm 
 
 The name Finolex was derived from two words, *Fine* and *Flexible*, referring to the fine copper strands used in manufacturing flexible electrical cables. The electric arc across the letter 'O' in its original logo represented the electrical business.
 
-{% include pull.html text="Fine copper strands became Fine and Flexible, and then a surname for an industrial business." %}
+{% include pull.html text="The name Finolex was derived from two words, Fine and Flexible, referring to the fine copper strands used in manufacturing flexible electrical cables." %}
 
 The present-day Finolex Cables Limited, however, has a slightly different corporate ancestry.
 

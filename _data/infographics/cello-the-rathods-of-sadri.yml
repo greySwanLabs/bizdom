@@ -1,0 +1,49 @@
+- id: before-pens
+  type: timeline
+  before: the-making-of-indias-ballpoint-pen-industry
+  title: What Cello made before pens
+  subtitle: From bangles to chairs, 1958 to 1994
+  rows:
+    - { year: 1958, title: A partnership begins, text: Cello Plastic Industrial Works. }
+    - { year: 1962, title: Ghisulal Rathod joins, text: He is from a Sadri business family. }
+    - { year: 1967, title: Bangles and footwear, text: "Seven machines, about 60 workers." }
+    - { year: 1982, title: Branded houseware, text: Cello sells household plastics. }
+    - { year: 1986, title: A thermoware factory, text: It makes insulated products. }
+    - { year: 1988, title: Wim Plasts is formed, text: The M.G. Shah group is a partner. }
+    - { year: 1994, title: Chairs go public, text: Wim Plast lists to fund a Daman plant. }
+  source: Dates and figures as given in this story.
+  alt: "Timeline of Cello before pens: partnership in 1958, Ghisulal Rathod joins in 1962, bangles and footwear by 1967, branded houseware in 1982, thermoware factory in 1986, Wim Plasts in 1988 and its public issue in 1994."
+  caption: Selected dates from this story, 1958 to 1994.
+- id: what-bic-paid
+  type: bars
+  before: beyond-plastics-la-opala-and-hindware
+  title: What BIC paid for Cello Pens
+  subtitle: Rs crore, with BIC's share after each step
+  rows:
+    - { label: "2009 deal: 40%", value: 790, show: "790" }
+    - { label: "2013: 55%", value: 290, show: "290" }
+    - { label: "2014: 75%", value: 430, show: "430" }
+    - { label: "2015: 100%", value: 540, show: "540" }
+  source: Figures as given in this story.
+  alt: "Bar chart of BIC's payments in Rs crore: 790 for 40% under the 2009 deal, 290 to reach 55% in 2013, 430 to reach 75% in 2014 and 540 for the last 25% in 2015."
+  caption: The 2009 deal was completed only after arbitration in Singapore.
+  allow: ["100"]
+- id: who-owns-the-name
+  type: compare
+  before: the-return-of-cello-pens
+  title: The company and the name were separate
+  subtitle: Cello at the time of its 2023 IPO
+  columns:
+    - heading: Cello World
+      rows:
+        - { title: The listed company }
+        - { title: Ran the business, text: Manufacturing and distribution }
+        - { title: Paid for the name, text: "About Rs 7.8 crore in FY2022–23" }
+    - heading: Cello Plastic Industrial Works
+      rows:
+        - { title: The old family partnership }
+        - { title: Owned the brands, text: "Cello, Kleeno, Puro and Unomax" }
+        - { title: Two partners, text: Pradeep and Pankaj Rathod }
+  source: Prospectus details as given in this story.
+  alt: "Cello World, the listed company, ran manufacturing and distribution and paid about Rs 7.8 crore in royalties in FY2022–23. Cello Plastic Industrial Works, a partnership of Pradeep and Pankaj Rathod, owned the Cello, Kleeno, Puro and Unomax brands."
+  caption: "Later, the family gave Cello World the pen trademark without a royalty."

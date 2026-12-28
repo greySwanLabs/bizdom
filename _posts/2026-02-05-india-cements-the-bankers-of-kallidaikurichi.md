@@ -1,31 +1,62 @@
 ---
 date: 2026-02-05 09:00:00
-updated: "2026-12-26 00:00:00 +0530"
+updated: 2026-12-26 00:00:00 +0530
 layout: post
-title: "India Cements: The Bankers of Kallidaikurichi"
-subtitle: "The story of two banking families from southern India, the origins of the Sanmar Group, the business of cricket and the eventual acquisition of India Cements by the Birlas"
-description: "From Sankaralinga Iyer's 1946 cement venture in Tirunelveli to the Raasi takeover, Chennai Super Kings and UltraTech's Rs 3,954 crore acquisition — the story of India Cements."
+title: 'India Cements: The Bankers of Kallidaikurichi'
+subtitle: The story of two banking families from southern India, the origins of the Sanmar Group, the business of cricket and the eventual acquisition of India Cements by the Birlas
+description: From Sankaralinga Iyer's 1946 cement venture in Tirunelveli to the Raasi takeover, Chennai Super Kings and UltraTech's Rs 3,954 crore acquisition — the story of India Cements.
 image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
 optimized_image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Heavy Engineering"
-  - "Madras"
+- Licence Raj
+- Heavy Engineering
+- Madras
 author: sidart
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 communities:
-  - "Tamil Brahmin"
+- Tamil Brahmin
 business_types:
-  - "Engineering & Machinery"
-  - "Cement, Construction & Real Estate"
+- Engineering & Machinery
+- Cement, Construction & Real Estate
 regions:
-  - "Tamil Nadu"
+- Tamil Nadu
+key_facts:
+- label: Formed
+  value: 21 February 1946
+- label: Founders
+  value: S.N.N. Sankaralinga Iyer and T.S. Narayanaswami
+- label: First brand
+  value: Sankar
+- label: Joined UltraTech
+  value: 24 December 2024
+infographics:
+- before: the-business-of-buying-cement-factories
+  image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi-two-families.jpg
+  tall: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi-two-families-tall.jpg
+  alt: 'Timeline of India Cements: Indo-Commercial Bank in 1932, limestone found in 1942, the company formed in 1946, production in 1949, N. Srinivasan joins in 1968, leaves in 1979 and returns in 1989.'
+  caption: Selected dates from this story, 1932 to 1989.
+- before: cement-and-cricket
+  image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi-raasi-price.jpg
+  tall: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi-raasi-price-tall.jpg
+  alt: 'Bar chart of Raasi Cement prices per share in 1998: market price Rs 174, promoters'' sale price Rs 286 and open offer Rs 300.'
+  caption: The market price is from the time of the open offer in February 1998.
+quiz:
+  question: What does the name Sanmar come from?
+  options:
+  - Sankar and Kumar
+  - Sand and marble
+  - Sankarnagar and Mettur
+  answer: Sankar and Kumar
+  explanation: They were the two sons of K.S. Narayanan.
+questions:
+- How did India Cements come to own an IPL team?
+- Why did the two founding families fall out?
 ---
 ---
 *The story of two banking families from southern India, the origins of the Sanmar Group, the business of cricket and the eventual acquisition of India Cements by the Birlas.*
@@ -65,6 +96,8 @@ Among the officers of Indo-Commercial Bank was T.S. Narayanaswami, who became a 
 ### A cement factory in Tirunelveli
 
 According to the company's history, during a visit to Thalaiyuthu in 1942, Sankaralinga Iyer came across limestone deposits suitable for manufacturing cement. His family recalls him travelling around the district in a bullock cart, identifying prospective quarries and acquiring land.
+
+{% include pull.html text="His family recalls him travelling around the district in a bullock cart, identifying prospective quarries and acquiring land." %}
 
 On 21 February 1946, Sankaralinga Iyer and T.S. Narayanaswami incorporated The India Cements Limited. Its maiden public issue of Rs 1 crore was oversubscribed.
 
