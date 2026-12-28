@@ -10616,5 +10616,26 @@
         "bytes": 134120
       }
     ]
+  },
+  "/assets/img/uploads/siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres-4e71495b80-480.webp",
+        "width": 480,
+        "bytes": 24690
+      },
+      {
+        "src": "/assets/img/responsive/siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres-4e71495b80-960.webp",
+        "width": 960,
+        "bytes": 76504
+      },
+      {
+        "src": "/assets/img/responsive/siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres-4e71495b80-1600.webp",
+        "width": 1600,
+        "bytes": 121700
+      }
+    ]
   }
 }
