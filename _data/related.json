@@ -3205,6 +3205,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "nilgiris-the-postman-who-built-a-supermarket-chain": [
+  {
+   "slug": "polson-the-butter-brand-that-led-to-the-birth-of-amul",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "brand-story-of-britannia",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "big-bazaar-and-dmart-two-ways-to-sell-to-india",
+   "why": "Hand-picked"
+  }
+ ],
  "the-bachchans-bought-ipca-in-the-year-of-sholay-their-accountant-stayed-for-half-a-century": [
   {
    "slug": "the-chemist-who-took-on-the-multinationals",
@@ -6483,11 +6497,11 @@
  ],
  "campa-cola-pure-drinks": [
   {
-   "slug": "the-tomatoes-that-got-pepsi-into-india",
-   "why": "From this story’s reading list"
+   "slug": "nilgiris-the-postman-who-built-a-supermarket-chain",
+   "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "double-seven-indias-sarkari-cola",
+   "slug": "the-tomatoes-that-got-pepsi-into-india",
    "why": "From this story’s reading list"
   },
   {
