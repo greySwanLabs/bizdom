@@ -10805,5 +10805,26 @@
         "bytes": 127440
       }
     ]
+  },
+  "/assets/img/uploads/gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric-d29ce02677-480.webp",
+        "width": 480,
+        "bytes": 27852
+      },
+      {
+        "src": "/assets/img/responsive/gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric-d29ce02677-960.webp",
+        "width": 960,
+        "bytes": 140892
+      },
+      {
+        "src": "/assets/img/responsive/gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric-d29ce02677-1600.webp",
+        "width": 1600,
+        "bytes": 162132
+      }
+    ]
   }
 }
