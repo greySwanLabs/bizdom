@@ -1,46 +1,81 @@
 ---
 date: 2026-10-22 09:00:00
 layout: post
-title: "The Industrial Children of India's Nuclear Programme"
-subtitle: "How the country's atomic energy ambitions helped create an industry of heavy engineering, speciality metals, industrial pumps and precision manufacturing."
-description: "How the country's atomic energy ambitions helped create an industry of heavy engineering, speciality metals, industrial pumps and precision manufacturing."
+title: The Industrial Children of India's Nuclear Programme
+subtitle: How the country's atomic energy ambitions helped create an industry of heavy engineering, speciality metals, industrial pumps and precision manufacturing.
+description: How the country's atomic energy ambitions helped create an industry of heavy engineering, speciality metals, industrial pumps and precision manufacturing.
 image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.jpg
 optimized_image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.jpg
 category: tech
 tags:
-  - "Licence Raj"
-  - "Heavy Engineering"
-  - "Bombay"
+- Licence Raj
+- Heavy Engineering
+- Bombay
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_houses:
-  - "Larsen & Toubro"
-  - "Walchand"
+- Larsen & Toubro
+- Walchand
 communities:
-  - "Danish"
-  - "Gujarati Jain"
+- Danish
+- Gujarati Jain
 business_types:
-  - "Engineering & Machinery"
-  - "Energy & Oil"
+- Engineering & Machinery
+- Energy & Oil
 regions:
-  - "Maharashtra"
+- Maharashtra
 sources:
-  - title: "The Nuclear Fallout"
-    publisher: "Reflections-shivanand Blogspot"
-    url: "https://reflections-shivanand.blogspot.com/2008/09/indian-nuclear-industry-1993.html?m=1"
-  - title: "Nuclear Energy Mission"
-    publisher: "Press Information Bureau"
-    url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291831"
-  - title: "April 1999 special report"
-    publisher: "Reflections-shivanand Blogspot"
-    url: "https://reflections-shivanand.blogspot.com/2007/08/special-report-nuclear-power.html"
----
+- title: The Nuclear Fallout
+  publisher: Reflections-shivanand Blogspot
+  url: https://reflections-shivanand.blogspot.com/2008/09/indian-nuclear-industry-1993.html?m=1
+- title: Nuclear Energy Mission
+  publisher: Press Information Bureau
+  url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291831
+- title: April 1999 special report
+  publisher: Reflections-shivanand Blogspot
+  url: https://reflections-shivanand.blogspot.com/2007/08/special-report-nuclear-power.html
+key_facts:
+- label: Tarapur
+  value: Two reactors began operations in October 1969
+- label: L&T fabrication
+  value: Equipment up to 450 tonnes at Hazira by 1993
+- label: Installed capacity
+  value: 8,780 MW in FY2026
+- label: Capacity targets
+  value: About 22 GW by 2031–32 and 100 GW by 2047
+infographics:
+- before: larsen--toubro
+  image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme-graphic-1.jpg
+  tall: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme-graphic-1-tall.jpg
+  alt: 'Timeline of early Indian reactors: Tarapur in 1969, the Pokhran test and Canada''s withdrawal in 1974, Rawatbhata''s second reactor in 1981, and Kalpakkam''s two reactors in 1984 and 1986.'
+  caption: Selected dates from this story, 1969 to 1986.
+- before: the-business-of-pumping-water
+  image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme-graphic-2.jpg
+  tall: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme-graphic-2-tall.jpg
+  alt: 'Bar chart of nuclear business in Rs crore: BHEL 154 in 1980–87 and 640 in 1987–95; L&T 35 in 1980–87 and 272 in 1987–95.'
+  caption: The 1987–95 figures included business still to come when the article appeared.
+- before: the-next-generation-of-nuclear-businesses
+  image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme-graphic-3.jpg
+  tall: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme-graphic-3-tall.jpg
+  alt: 'Bar chart of India''s nuclear capacity: 8,780 MW in FY2026, a target of about 22 GW by 2031–32 and 100 GW by 2047. Nuclear power was about 3.1% of electricity generation in FY2026.'
+  caption: Installed capacity in FY2026 against the two government targets.
+quiz:
+  question: What happened to Canada’s technological assistance after Pokhran in 1974?
+  options:
+  - It doubled immediately
+  - It withdrew from the Rawatbhata project
+  - It moved entirely to Tarapur
+  answer: It withdrew from the Rawatbhata project
+  explanation: Rawatbhata’s second reactor was subsequently completed largely through Indian efforts and began commercial operations in April 1981.
+questions:
+- Why did nuclear work push private engineering companies to build new quality controls?
+- Why can qualified nuclear suppliers still have uneven annual revenue?
 ---
 
 In December 1993, writing in *Business India*, Shivanand Kanavi spoke to M.S. Krishnamurthy, a senior executive at Larsen & Toubro who had been associated with India's nuclear power programme for over 25 years.
@@ -60,6 +95,8 @@ Following India's nuclear test at Pokhran in 1974, Canada withdrew its technolog
 India subsequently commissioned its two indigenously developed reactors at Kalpakkam in 1984 and 1986.
 
 The development of these power stations required manufacturing capabilities that were then available with very few Indian companies. Scientists and engineers working with the Department of Atomic Energy (DAE) had to spend considerable time with private engineering firms, helping them develop manufacturing processes and quality-control practices.
+
+{% include pull.html text="Atomic energy did not only create power stations; it also qualified factories." %}
 
 Unlike conventional industrial machinery, nuclear equipment required extensive documentation, traceability of raw materials and inspection throughout the manufacturing process. Companies had to incur considerable expenditure before they could even qualify as suppliers.
 

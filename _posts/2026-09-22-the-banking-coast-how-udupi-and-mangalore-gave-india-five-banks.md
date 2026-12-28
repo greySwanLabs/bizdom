@@ -1,27 +1,63 @@
 ---
 date: 2026-09-22 09:00:00
 layout: post
-title: "The Banking Coast: How Udupi and Mangalore Gave India Five Banks"
-subtitle: "The merchants, doctors, lawyers and farmers of South Canara who built banks beginning with deposits of two annas"
-description: "How Udupi and Mangalore produced Canara Bank, Corporation Bank, Syndicate Bank, Vijaya Bank and Karnataka Bank between 1906 and 1931."
+title: 'The Banking Coast: How Udupi and Mangalore Gave India Five Banks'
+subtitle: The merchants, doctors, lawyers and farmers of South Canara who built banks beginning with deposits of two annas
+description: How Udupi and Mangalore produced Canara Bank, Corporation Bank, Syndicate Bank, Vijaya Bank and Karnataka Bank between 1906 and 1931.
 image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks.jpg
 optimized_image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks.jpg
 category: clusters
 tags:
-  - "Pre-1947"
-  - "Finance"
-  - "Udupi"
+- Pre-1947
+- Finance
+- Udupi
 author: sidart
 paginate: false
-main_era: "War & Freedom (1919-1947)"
+main_era: War & Freedom (1919-1947)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_types:
-  - "Banking & Finance"
+- Banking & Finance
 regions:
-  - "Karnataka"
+- Karnataka
+key_facts:
+- label: Five banks
+  value: Founded between 1906 and 1931
+- label: Pigmy minimum
+  value: Two annas, an eighth of a rupee
+- label: Nationalisation
+  value: Canara and Syndicate in 1969; Corporation and Vijaya in 1980
+- label: Surviving independent name
+  value: Karnataka Bank, headquartered in Mangalore
+infographics:
+- before: what-two-annas-added-up-to
+  image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks-graphic-1.jpg
+  tall: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks-graphic-1-tall.jpg
+  alt: 'Timeline of five banks: Corporation Bank and Canara Bank in 1906, Karnataka Bank in 1924, Syndicate Bank in 1925 and Vijaya Bank in 1931.'
+  caption: Founding dates and starting capital, where the story gives it.
+- before: the-making-of-manipal
+  image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks-graphic-2.jpg
+  tall: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks-graphic-2-tall.jpg
+  alt: 'Five steps of the Pigmy Deposit Scheme: an agent calls at the shop, the shopkeeper saves as little as two annas, the agent writes a receipt, the bank pays 1.5% commission, and the saver can borrow against the balance.'
+  caption: The scheme began in Udupi on 8 October 1928.
+- before: the-disappearance-of-three-familiar-names
+  image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks-graphic-3.jpg
+  tall: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks-graphic-3-tall.jpg
+  alt: Canara Bank survives and absorbed Syndicate Bank. Karnataka Bank remains independent. Vijaya Bank merged with Bank of Baroda in 2019. Corporation Bank became part of Union Bank of India.
+  caption: Two of the five names survive.
+quiz:
+  question: What was collected as little as two annas in Udupi in 1928?
+  options:
+  - A temple toll
+  - A Pigmy Deposit through doorstep agents
+  - A railway ticket price
+  answer: A Pigmy Deposit through doorstep agents
+  explanation: Syndicate Bank’s agents collected small daily savings without depositors leaving their shops.
+questions:
+- Why could doorstep collection work economically at two annas a deposit?
+- How did mergers remove three familiar bank names?
 ---
 
 On 8 October 1928, a bank in Udupi began sending agents to collect savings at people's doorsteps. They would accept as little as two annas, an eighth of a rupee.
@@ -29,6 +65,8 @@ On 8 October 1928, a bank in Udupi began sending agents to collect savings at pe
 For a shopkeeper, it was a way to put aside part of the day's earnings without leaving his shop. For the bank, it was a deposit that might never have reached its counters.
 
 The institution, subsequently known as Syndicate Bank, called it the Pigmy Deposit Scheme.
+
+{% include pull.html text="Two annas at a time could still add up to a bank’s balance sheet." %}
 
 Between 1906 and 1931, Udupi and Mangalore, two towns barely 60 kilometres apart, produced Corporation Bank, Canara Bank, Karnataka Bank, Syndicate Bank and Vijaya Bank.
 

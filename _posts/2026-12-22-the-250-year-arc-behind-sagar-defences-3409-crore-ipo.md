@@ -1,34 +1,65 @@
 ---
 date: 2026-12-22 14:00:00
-layout: "post"
-title: "The 250-Year Arc Behind Sagar Defence's \u20b93,409 Crore IPO"
-subtitle: "From the Wadia shipbuilders of Bombay and Walchand Hirachand's shipyard in Visakhapatnam to a Pune startup building boats that need no sailors. And why the latter wants to spend \u20b9725 crore building a shipyard of its own."
-description: "From the Wadia shipbuilders of Bombay and Walchand Hirachand's shipyard in Visakhapatnam to a Pune startup building boats that need no sailors. And why the latter wants to spend \u20b9725 crore building a shipyard of its own."
-image: "/assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo.jpg"
-optimized_image: "/assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo.jpg"
-category: "markets"
+layout: post
+title: The 250-Year Arc Behind Sagar Defence's ₹3,409 Crore IPO
+subtitle: From the Wadia shipbuilders of Bombay and Walchand Hirachand's shipyard in Visakhapatnam to a Pune startup building boats that need no sailors. And why the latter wants to spend ₹725 crore building a shipyard of its own.
+description: From the Wadia shipbuilders of Bombay and Walchand Hirachand's shipyard in Visakhapatnam to a Pune startup building boats that need no sailors. And why the latter wants to spend ₹725 crore building a shipyard of its own.
+image: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo.jpg
+optimized_image: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo.jpg
+category: markets
 tags:
-  - "Current era"
-  - "Engineering"
-  - "Defence"
-author: "sidart"
-paginate: False
-main_era: "Current (2010-)"
+- Current era
+- Engineering
+- Defence
+author: sidart
+paginate: false
+main_era: Current (2010-)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_houses:
-  - "Wadia"
-  - "Walchand"
+- Wadia
+- Walchand
 communities:
-  - "Parsi"
-  - "Gujarati Jain"
+- Parsi
+- Gujarati Jain
 business_types:
-  - "Engineering & Machinery"
-  - "Cement, Construction & Real Estate"
+- Engineering & Machinery
+- Cement, Construction & Real Estate
 regions:
-  - "Maharashtra"
+- Maharashtra
+key_facts:
+- label: IPO size
+  value: Rs 3,409.5 crore
+- label: Fresh issue
+  value: Rs 1,200 crore; Rs 2,209.5 crore for selling shareholders
+- label: Valuation at upper band
+  value: Rs 21,630 crore, about 246 times FY26 earnings
+- label: Government revenue share
+  value: 96.83% in FY26
+infographics:
+- before: a-boat-in-a-box
+  image: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo-graphic-1.jpg
+  tall: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo-graphic-1-tall.jpg
+  alt: 'Timeline of Indian shipyards: a Bombay dry dock in 1750, a dock at Mazagon in 1774, HMS Minden in 1810, Scindia''s Visakhapatnam yard in 1941, the launch of Jala Usha in 1948, and government purchases in 1952, 1960 and 1961.'
+  caption: Selected dates from this story, 1750 to 1961.
+- before: the-21630-crore-question
+  image: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo-graphic-2.jpg
+  tall: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo-graphic-2-tall.jpg
+  alt: 'Four figures for Sagar Defence: FY26 revenue of ₹254.59 crore, FY26 profit of ₹87.90 crore, 96.83% of revenue from the Government of India, and an order book of ₹890.05 crore in September 2026, down from ₹1,107.8 crore in March.'
+  caption: Revenue, profit, main customer and orders.
+quiz:
+  question: What does Sagar Defence propose to build with most of its fresh issue proceeds?
+  options:
+  - A container port in Gujarat
+  - A manufacturing and technology campus at Juvvaladinne
+  - A submarine base on the west coast
+  answer: A manufacturing and technology campus at Juvvaladinne
+  explanation: It proposes to spend Rs 724.78 crore on the 22-acre campus at Juvvaladinne.
+questions:
+- Why does a profitable IPO carry a 246-times earnings valuation?
+- What is the difference between Sagar Defence’s original boat proposition and its planned campus?
 ---
 
 Of the ₹4,089 crore worth of initial public offerings scheduled to open in India during Christmas week of 2026, one company accounts for more than 83%.
@@ -120,6 +151,8 @@ Before becoming an entrepreneur, Captain Nikunj Parashar had spent around 14 yea
 The November 2008 terrorist attacks on Bombay, in which the attackers had entered the city through the sea, got him interested in the inadequacies of India's coastal surveillance.
 
 In 2015, he established Sagar Defence Engineering in Bombay. Mridul Babbar and Lakshay Dang subsequently joined him as co-founders.
+
+{% include pull.html text="The company once fitted equipment to existing boats; its IPO plan is to build a shipyard of its own." %}
 
 One of their earliest products was called GENISYS, or *Boat in a Box*.
 

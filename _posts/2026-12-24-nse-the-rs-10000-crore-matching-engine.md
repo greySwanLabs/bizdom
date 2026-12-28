@@ -1,31 +1,62 @@
 ---
 date: 2026-12-24 10:00:00 +0530
-layout: "post"
-title: "NSE: The Rs 10,000 Crore Matching Engine That Had to List on BSE"
-subtitle: "How a software system built in 1994 to replace the broker-owned stock exchange became a Rs 10,302 crore profit machine, and why its own IPO raised difficult questions about who should own India's market infrastructure."
-description: "How a software system built in 1994 to replace the broker-owned stock exchange became a Rs 10,302 crore profit machine, and why its own IPO raised difficult questions about who should own India's market infrastructure."
-image: "/assets/img/uploads/nse-the-rs-10000-crore-matching-engine.jpg"
-optimized_image: "/assets/img/uploads/nse-the-rs-10000-crore-matching-engine.jpg"
-category: "markets"
+layout: post
+title: 'NSE: The Rs 10,000 Crore Matching Engine That Had to List on BSE'
+subtitle: How a software system built in 1994 to replace the broker-owned stock exchange became a Rs 10,302 crore profit machine, and why its own IPO raised difficult questions about who should own India's market infrastructure.
+description: How a software system built in 1994 to replace the broker-owned stock exchange became a Rs 10,302 crore profit machine, and why its own IPO raised difficult questions about who should own India's market infrastructure.
+image: /assets/img/uploads/nse-the-rs-10000-crore-matching-engine.jpg
+optimized_image: /assets/img/uploads/nse-the-rs-10000-crore-matching-engine.jpg
+category: markets
 tags:
-  - "Finance & Markets"
-  - "Technology"
-  - "India"
-  - "Current era"
-author: "sidart"
-paginate: False
-series: "How the Indian Market Learned to Work"
-main_era: "Current (2010-)"
+- Finance & Markets
+- Technology
+- India
+- Current era
+author: sidart
+paginate: false
+series: How the Indian Market Learned to Work
+main_era: Current (2010-)
 eras_covered:
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
-  - "Banking & Finance"
-  - "Telecom & IT"
+- Banking & Finance
+- Telecom & IT
 regions:
-  - "Maharashtra"
-  - "All India"
-  - "Global: UK & Europe"
+- Maharashtra
+- All India
+- 'Global: UK & Europe'
+key_facts:
+- label: IPO size
+  value: Rs 22,562 crore, an offer for sale
+- label: Listed
+  value: BSE, 24 September 2026
+- label: FY2026 profit
+  value: Rs 10,302 crore on operating revenue of Rs 16,601 crore
+- label: Options share
+  value: Rs 9,998 crore in equity options transaction charges
+infographics:
+- before: a-ten-year-wait-to-sell-shares
+  image: /assets/img/uploads/nse-the-rs-10000-crore-matching-engine-graphic-1.jpg
+  tall: /assets/img/uploads/nse-the-rs-10000-crore-matching-engine-graphic-1-tall.jpg
+  alt: 'Bar chart of NSE in FY2026, in Rs crore: operating revenue 16,601, transaction charges 13,057, equity options alone 9,998 and index licensing 152. Employees cost Rs 790 crore.'
+  caption: Transaction charges include equity options. The bars overlap and do not add up.
+- before: could-nse-enter-its-own-nifty
+  image: /assets/img/uploads/nse-the-rs-10000-crore-matching-engine-graphic-2.jpg
+  tall: /assets/img/uploads/nse-the-rs-10000-crore-matching-engine-graphic-2-tall.jpg
+  alt: 'Timeline of NSE''s listing: complaints in 2015, first draft prospectus in December 2016, BSE listing in February 2017, regulatory orders in 2019, a tribunal ruling in 2023, SEBI''s no-objection in January 2026, settlement terms in July and the listing on BSE on 24 September 2026.'
+  caption: Selected dates from this story, 2015 to 2026.
+quiz:
+  question: Why could NSE not list its shares on NSE itself?
+  options:
+  - Its shares had not cleared the Nifty 50 screen
+  - Regulation 45(1) bars an exchange from listing on itself
+  - SEBI had refused a no-objection certificate
+  answer: Regulation 45(1) bars an exchange from listing on itself
+  explanation: Regulation 45(1) of the 2018 Stock Exchanges and Clearing Corporations Regulations prohibits an exchange from listing its securities on itself.
+questions:
+- Why do equity options matter so much to NSE’s revenue?
+- What would NSE need to do before its shares could enter the Nifty 50?
 ---
 
 On 24 September 2026, the Bombay Stock Exchange recorded Rs 20,672 crore in cash-equity turnover, its highest in 27 months. A single stock accounted for Rs 9,483 crore, or 46 per cent, of the total.
@@ -45,6 +76,8 @@ In June 1991, an expert committee headed by M.J. Pherwani submitted its recommen
 Incorporated in November 1992, with IDBI and other financial institutions as promoters, NSE was designed to separate ownership and management from trading membership. Recognised in April 1993, it started trading wholesale debt in June 1994 and equities that November.
 
 The important innovation was not the installation of computer terminals. It was what those computers did.
+
+{% include pull.html text="Its real invention was a single anonymous order book rather than another set of trading terminals." %}
 
 The National Exchange for Automated Trading (NEAT) system accepted buy and sell orders from brokers across India, ranked them by price and, among orders at the same price, by the time they arrived. Participants could see prices and quantities without knowing who was on the other side of the trade. A broker in Kanpur could participate in the same order book as one in Bombay, without needing to know anybody on Dalal Street.
 

@@ -8,30 +8,65 @@ image: /assets/img/uploads/indian-brands-firangi-names.jpg
 optimized_image: /assets/img/uploads/indian-brands-firangi-names.jpg
 category: brands
 tags:
-  - "Licence Raj"
-  - "Consumer & Retail"
-  - "India"
+- Licence Raj
+- Consumer & Retail
+- India
 author: sidart
 paginate: false
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_houses:
-  - "Wadia"
-  - "Raymond (Singhania)"
+- Wadia
+- Raymond (Singhania)
 communities:
-  - "Parsi"
-  - "Marwari"
+- Parsi
+- Marwari
 business_types:
-  - "Textiles & Apparel"
-  - "Food & Beverage"
+- Textiles & Apparel
+- Food & Beverage
 regions:
-  - "Punjab & Haryana"
-  - "Kolkata & Bengal"
-  - "Global: UK & Europe"
----
+- Punjab & Haryana
+- Kolkata & Bengal
+- 'Global: UK & Europe'
+key_facts:
+- label: Nivia
+  value: From Nihal Chand and Vijay
+- label: Havells
+  value: From Haveli Ram Gandhi
+- label: Jaquar
+  value: From the Mehra brothers’ grandmother, Jai Kaur
+- label: Vahdam
+  value: Madhav spelled backwards
+infographics:
+- before: the-european-connection
+  image: /assets/img/uploads/indian-brands-firangi-names-graphic-1.jpg
+  tall: /assets/img/uploads/indian-brands-firangi-names-graphic-1-tall.jpg
+  alt: 'Six brand names and their origins: Nivia from Nihal Chand and Vijay, Havells from Haveli Ram Gandhi, Jaquar from Jai Kaur, Harrison from Hari Chand Monga, Apeejay from Amin Chand, Pyare Lal and Jalandhar, and Vahdam from Madhav reversed.'
+  caption: Six brands named after Indian families.
+- before: playing-with-english-words
+  image: /assets/img/uploads/indian-brands-firangi-names-graphic-2.jpg
+  tall: /assets/img/uploads/indian-brands-firangi-names-graphic-2-tall.jpg
+  alt: 'Six inherited names: Britannia, the Latin name associated with Britain; Parry''s, from Thomas Parry; Keventers, from Edward Keventer; Enfield, from the Royal Small Arms Factory; Bisleri, from Felice Bisleri; and Raymond, from Albert and Albert Jack Raymond.'
+  caption: Six brands named after foreign people and places.
+- before: whats-in-a-name
+  image: /assets/img/uploads/indian-brands-firangi-names-graphic-3.jpg
+  tall: /assets/img/uploads/indian-brands-firangi-names-graphic-3-tall.jpg
+  alt: 'Five brand names. Two words joined: Finolex from fine and flexible, Cinthol from synthetic and phenol, Hidesign from hide and design. One phrase bent: Havmor from Have More, La Opala from opal glass.'
+  caption: Five names made from ordinary words.
+quiz:
+  question: What do Nivia, Jaquar and Havells have in common?
+  options:
+  - All three were founded in Britain
+  - All three names preserve Indian family names
+  - All three originally made biscuits
+  answer: All three names preserve Indian family names
+  explanation: Their names derive from Nihal Chand and Vijay, Jai Kaur, and Haveli Ram Gandhi respectively.
+questions:
+- How did Lakmé travel from an Indian goddess through a French opera?
+- Why did a European-sounding name once help an Indian product?
 ---
 
 In the early years of Nivia, some dealers suggested to the Kharbanda family that they should mark their sporting goods as 'Made in Calcutta' instead of Jalandhar. The perception was that products manufactured in Calcutta were of superior quality.
@@ -91,6 +126,8 @@ The Scotch Whisky Association challenged the trademark, but in May 2008, the Sup
 The cosmetics brand, introduced in 1952, was named after *Lakmé*, an opera by French composer Léo Delibes that premiered in Paris in 1883. Set in British India, the opera's title was itself a French rendering of Lakshmi, the Hindu goddess of prosperity.
 
 An Indian goddess thus travelled through French culture before returning to India as a cosmetics brand.
+
+{% include pull.html text="Lakshmi became Lakmé by way of Paris before returning to India." %}
 
 *Read more: [The Making of Lakme](https://www.thebizdom.in/the-making-of-lakme/).*
 

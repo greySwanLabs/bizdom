@@ -1,31 +1,72 @@
 ---
 date: 2026-09-22 09:00:00
 layout: post
-title: "Finolex: The Chhabrias of Shikarpur"
-subtitle: "The story of two brothers from Sindh, the German origins of PVC, India's telephone cables and the business of taking water to Indian farms"
-description: "From Pralhad Chhabria's arrival in Pune in 1945 to Finolex Cables, jelly-filled telephone wires, PVC pipes, drip irrigation joint ventures and the family's cross-shareholding disputes."
+title: 'Finolex: The Chhabrias of Shikarpur'
+subtitle: The story of two brothers from Sindh, the German origins of PVC, India's telephone cables and the business of taking water to Indian farms
+description: From Pralhad Chhabria's arrival in Pune in 1945 to Finolex Cables, jelly-filled telephone wires, PVC pipes, drip irrigation joint ventures and the family's cross-shareholding disputes.
 image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
 optimized_image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Heavy Engineering"
-  - "Bombay"
+- Licence Raj
+- Heavy Engineering
+- Bombay
 author: sidart
-main_era: "Licence Raj (1947-1991)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 communities:
-  - "Sindhi"
+- Sindhi
 business_types:
-  - "Engineering & Machinery"
-  - "Chemicals & Paints"
+- Engineering & Machinery
+- Chemicals & Paints
 regions:
-  - "Maharashtra"
+- Maharashtra
+key_facts:
+- label: Move to Pune
+  value: Pralhad Chhabria arrived in July 1945; Kishan joined in 1947
+- label: Manufacturing start
+  value: 1956; Indian Cables Industries formed in 1958
+- label: Drip system cost
+  value: Rs 29,500 on average in the 1991 evaluation
+- label: PVC capacity
+  value: 1.3 lakh tonnes in 1994, expanded to 2.6 lakh tonnes in 2006
+infographics:
+- before: the-business-of-telephone-cables
+  image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-1.jpg
+  tall: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-1-tall.jpg
+  alt: 'Timeline of Finolex: Pralhad Chhabria moves to Pune in 1945, Kishan joins in 1947, manufacturing begins in 1956, Indian Cables Industries in 1958, a Pimpri factory in 1960, the Finolex Cables name in 1973, the partnership transfer in 1974 and the public issue in 1983.'
+  caption: Selected dates from this story, 1945 to 1983.
+- before: taking-water-to-indian-farms
+  image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-2.jpg
+  tall: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-2-tall.jpg
+  alt: Two PVC makers. Sanmar used B.F. Goodrich technology at Mettur from 1967, starting with 6,000 tonnes. Finolex used Hoechst technology near Ratnagiri from 1994, starting with 1.3 lakh tonnes a year.
+  caption: Technology, factory and starting capacity.
+- before: from-israeli-poultry-farms-to-indian-irrigation
+  image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-3.jpg
+  tall: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-3-tall.jpg
+  alt: 'Bar chart of who paid for a drip irrigation system: bank loans 44%, farmers'' own money 31% and government subsidy 25%. The average system cost Rs 29,500.'
+  caption: Average for the beneficiaries in the state's 1991 evaluation.
+- before: the-two-branches-of-the-chhabria-family
+  image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-4.jpg
+  tall: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur-graphic-4-tall.jpg
+  alt: 'Timeline of the Finolex PVC plant near Ratnagiri: letter of intent in 1987, tanker unloading by 1993, production in 1994 at 1.3 lakh tonnes a year and 2.6 lakh tonnes in 2006.'
+  caption: The plant needed imported feedstock, so it needed a terminal.
+quiz:
+  question: What do the two parts of Finolex mean?
+  options:
+  - Fine and flexible
+  - Finolex and Nexus
+  - Fire and oil
+  answer: Fine and flexible
+  explanation: The name refers to the fine copper strands used to make flexible electrical cables.
+questions:
+- Why did Finolex need its own marine terminal near Ratnagiri?
+- Why did mobile telephony change the economics of telephone cables?
 ---
----
+
 *The story of two brothers from Sindh, the German origins of PVC, India's telephone cables and the business of taking water to Indian farms.*
 
 On 8 March 2008, Pralhad Parsram Chhabria released his autobiography at the campus of the International Institute of Information Technology in Pune. Among those present were industrialist S.P. Hinduja, computer scientist Vijay Bhatkar and Nanik Rupani, another prominent Sindhi businessman.
@@ -53,6 +94,8 @@ In the mid-1950s, the brothers received an order from the Defence Department for
 They began small-scale manufacturing in 1956 and established a partnership firm called Indian Cables Industries in 1958, producing PVC-insulated cables, particularly for automobiles. By 1960, they had established a manufacturing facility at Pimpri, which was gradually emerging as an industrial suburb of Pune.
 
 The name Finolex was derived from two words, *Fine* and *Flexible*, referring to the fine copper strands used in manufacturing flexible electrical cables. The electric arc across the letter 'O' in its original logo represented the electrical business.
+
+{% include pull.html text="Fine copper strands became Fine and Flexible, and then a surname for an industrial business." %}
 
 The present-day Finolex Cables Limited, however, has a slightly different corporate ancestry.
 

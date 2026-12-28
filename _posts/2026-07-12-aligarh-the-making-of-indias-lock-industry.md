@@ -1,29 +1,64 @@
 ---
 date: 2026-07-12 09:00:00
 layout: post
-title: "Aligarh: The Making of India's Lock Industry"
+title: 'Aligarh: The Making of India''s Lock Industry'
 subtitle: The stories of Harrison, Link, Tiger and Pavna, and the industrial economy that developed around a small metal object.
 description: The stories of Harrison, Link, Tiger and Pavna, and the industrial economy that developed around a small metal object.
 image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry.jpg
 optimized_image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry.jpg
 category: clusters
 tags:
-  - "Pre-1947"
-  - "Heavy Engineering"
-  - "North India"
+- Pre-1947
+- Heavy Engineering
+- North India
 author: sidart
 paginate: false
-main_era: "Crown & Swadeshi (1858-1918)"
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Crown & Swadeshi (1858-1918)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_types:
-  - "Engineering & Machinery"
-  - "Crafts & Small Industry"
+- Engineering & Machinery
+- Crafts & Small Industry
 regions:
-  - "Uttar Pradesh"
----
+- Uttar Pradesh
+key_facts:
+- label: Local manufacturing
+  value: Johnson & Co. began making locks locally by 1890
+- label: 1907 production
+  value: About five lakh locks valued at Rs 2.76 lakh
+- label: Estimated units
+  value: About 3,000 lock and component units in 1985–86
+- label: Survey finding
+  value: None of 50 registered factories made an entire lock in-house
+infographics:
+- before: from-locks-to-automobile-components
+  image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry-graphic-1.jpg
+  tall: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry-graphic-1-tall.jpg
+  alt: 'Timeline of Aligarh lockmakers: Johnson & Co. around 1870, local manufacture by 1890, Harrison in 1951, Laxmi Locks in 1957, Vijayan from 1960, Zafar Alam''s factory in 1970 and Spider in 1985.'
+  caption: Selected businesses from this story, not a full list.
+- before: what-happened-to-the-scrap-from-indias-car-factories
+  image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry-graphic-2.jpg
+  tall: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry-graphic-2-tall.jpg
+  alt: 'Five steps: buy the metal, share it among workshops, make the parts, assemble them and stamp the brand. By 1984, 35 of 50 surveyed factories got more than half their components from contractors.'
+  caption: None of the 50 registered factories surveyed made a whole lock in-house.
+- before: the-limitations-of-the-aligarh-model
+  image: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry-graphic-3.jpg
+  tall: /assets/img/uploads/aligarh-the-making-of-indias-lock-industry-graphic-3-tall.jpg
+  alt: 'Bar chart of lock-making costs: raw materials about half, labour 25 per cent, tools and implements 15 per cent and marketing 10 per cent.'
+  caption: Raw materials were often scrap from car factories.
+quiz:
+  question: How did Aligarh’s lock factories differ from making a lock under one roof?
+  options:
+  - They imported every finished lock
+  - They bought metal, used many specialist workshops and assembled the parts
+  - They only repaired locks
+  answer: They bought metal, used many specialist workshops and assembled the parts
+  explanation: Manufacturers supplied metal to workshops making components, then assembled and branded the finished locks.
+questions:
+- Why did scrap from automobile factories suit lockmaking but also create quality problems?
+- Why did traders retain more of the margin than household workshops?
 ---
 
 Among the objects preserved by Britain's Science Museum Group is a set of padlocks manufactured by J.H. Johnson & Co. of Aligarh between 1895 and 1926.
@@ -133,6 +168,8 @@ Faridi surveyed 50 registered manufacturing establishments and another 50 househ
 None of the registered factories surveyed manufactured an entire lock within its premises. By 1984, 35 of the 50 factories were getting more than half of their components manufactured through contractors.
 
 A manufacturer would purchase metal and distribute it among several workshops. Individual artisans specialised in casting, filing, pressing, polishing and producing particular components. These were brought together for assembly, after which the manufacturer's brand was stamped on the lock.
+
+{% include pull.html text="In Aligarh, the factory could be a city of workshops and still put one brand on the lock." %}
 
 Some traders owned little manufacturing equipment themselves. They purchased components from independent artisans, arranged their assembly and sold the finished locks under their own brands.
 
