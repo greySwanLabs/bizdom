@@ -10490,5 +10490,26 @@
         "bytes": 124936
       }
     ]
+  },
+  "/assets/img/uploads/the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms-f825871f2c-480.webp",
+        "width": 480,
+        "bytes": 35202
+      },
+      {
+        "src": "/assets/img/responsive/the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms-f825871f2c-960.webp",
+        "width": 960,
+        "bytes": 146730
+      },
+      {
+        "src": "/assets/img/responsive/the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms-f825871f2c-1600.webp",
+        "width": 1600,
+        "bytes": 166108
+      }
+    ]
   }
 }
