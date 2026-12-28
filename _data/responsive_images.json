@@ -10721,5 +10721,26 @@
         "bytes": 152826
       }
     ]
+  },
+  "/assets/img/uploads/daktar-burman-the-doctor-who-built-an-fmcg-empire.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/daktar-burman-the-doctor-who-built-an-fmcg-empire-98d9d1b8ea-480.webp",
+        "width": 480,
+        "bytes": 28654
+      },
+      {
+        "src": "/assets/img/responsive/daktar-burman-the-doctor-who-built-an-fmcg-empire-98d9d1b8ea-960.webp",
+        "width": 960,
+        "bytes": 123418
+      },
+      {
+        "src": "/assets/img/responsive/daktar-burman-the-doctor-who-built-an-fmcg-empire-98d9d1b8ea-1600.webp",
+        "width": 1600,
+        "bytes": 127104
+      }
+    ]
   }
 }
