@@ -10133,5 +10133,26 @@
         "bytes": 141186
       }
     ]
+  },
+  "/assets/img/uploads/roorkee-and-the-making-of-indias-engineering-colleges.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/roorkee-and-the-making-of-indias-engineering-colleges-973408ef4f-480.webp",
+        "width": 480,
+        "bytes": 19968
+      },
+      {
+        "src": "/assets/img/responsive/roorkee-and-the-making-of-indias-engineering-colleges-973408ef4f-960.webp",
+        "width": 960,
+        "bytes": 83462
+      },
+      {
+        "src": "/assets/img/responsive/roorkee-and-the-making-of-indias-engineering-colleges-973408ef4f-1600.webp",
+        "width": 1600,
+        "bytes": 137472
+      }
+    ]
   }
 }

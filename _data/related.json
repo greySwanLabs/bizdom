@@ -2309,6 +2309,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "roorkee-and-the-making-of-indias-engineering-colleges": [
+  {
+   "slug": "the-iit-that-began-in-a-prison",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-geologist-who-helped-build-jamshedpur",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "before-tata-steel",
+   "why": "Hand-picked"
+  }
+ ],
  "nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire": [
   {
    "slug": "the-stag-story",
@@ -2623,11 +2637,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-sindhi-trading-routes-from-lagos-to-manila",
+   "slug": "roorkee-and-the-making-of-indias-engineering-colleges",
    "why": "Also about Engineering"
   },
   {
-   "slug": "dcm-the-delhi-cloth-mills-and-lala-shri-ram",
+   "slug": "the-sindhi-trading-routes-from-lagos-to-manila",
    "why": "Also about Engineering"
   }
  ],
