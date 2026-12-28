@@ -1679,6 +1679,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "the-canals-that-made-coastal-andhras-industrialists": [
+  {
+   "slug": "ramoji-rao-chits-pickles-and-eenadu",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-three-entrepreneurial-lives-of-anji-reddy",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "who-financed-indias-early-cinema",
+   "why": "Hand-picked"
+  }
+ ],
  "scripps-spelling-bee-newspapers-indian-america": [
   {
    "slug": "the-comic-books-that-raised-a-generation",
@@ -2529,8 +2543,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry",
-   "why": "Also in Bombay"
+   "slug": "the-canals-that-made-coastal-andhras-industrialists",
+   "why": "Also about Cinema"
   }
  ],
  "from-insulin-to-ozempic-a-century-of-injectable-medicine": [
@@ -4797,7 +4811,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "sandwich-a-gamblers-meal",
+   "slug": "the-canals-that-made-coastal-andhras-industrialists",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -4965,7 +4979,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-origins-of-alcohol-proof",
+   "slug": "sandwich-a-gamblers-meal",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -5759,7 +5773,7 @@
    "why": "Also about Textiles"
   },
   {
-   "slug": "raymond-from-woollen-blankets-to-thanes-skyline",
+   "slug": "davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry",
    "why": "Also about Textiles"
   },
   {
@@ -6249,7 +6263,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-first-brandy",
+   "slug": "the-origins-of-alcohol-proof",
    "why": "Also about Food & Beverage"
   },
   {
@@ -6543,7 +6557,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-great-crash-and-coffee",
+   "slug": "the-first-brandy",
    "why": "Also about Food & Beverage"
   },
   {
@@ -6897,7 +6911,7 @@
    "why": "Also about Food & Beverage"
   },
   {
-   "slug": "making-of-tea-capitalism-culture-and-more",
+   "slug": "the-great-crash-and-coffee",
    "why": "Also about Food & Beverage"
   }
  ]

@@ -10175,5 +10175,26 @@
         "bytes": 113732
       }
     ]
+  },
+  "/assets/img/uploads/the-canals-that-made-coastal-andhras-industrialists.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-canals-that-made-coastal-andhras-industrialists-e5a9811df9-480.webp",
+        "width": 480,
+        "bytes": 34750
+      },
+      {
+        "src": "/assets/img/responsive/the-canals-that-made-coastal-andhras-industrialists-e5a9811df9-960.webp",
+        "width": 960,
+        "bytes": 139490
+      },
+      {
+        "src": "/assets/img/responsive/the-canals-that-made-coastal-andhras-industrialists-e5a9811df9-1600.webp",
+        "width": 1600,
+        "bytes": 170814
+      }
+    ]
   }
 }

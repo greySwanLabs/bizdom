@@ -296,8 +296,11 @@ def render_infographic(spec, slug, idx):
             hy += int(hsize * 1.18)
         if subtitle:
             sf = font("sans", 27 if tall else 26)
-            d.text((52, hy + 4), subtitle[:95], font=sf, fill=MUTED)
-            hy += 46
+            slines = wrap_px(d, subtitle, sf, W - 104)[:2]
+            for ln in slines:
+                d.text((52, hy + 4), ln, font=sf, fill=MUTED)
+                hy += 36
+            hy += 10
         top = hy + 24
         d.line([(52, top), (W - 52, top)], fill=(222, 217, 206), width=2)
         top += 34
@@ -339,6 +342,42 @@ def render_infographic(spec, slug, idx):
                     d.rounded_rectangle([bx, y + 10, bx + max(10, bw), y + 62], radius=5, fill=CRIMSON)
                     d.text((bx + max(10, bw) + 18, y + 15), disp, font=vf, fill=CRIMSON)
                     y += slot
+        elif kind == "cards":
+            cards = items
+            n_cards = max(1, len(cards))
+            cols = 3 if not tall else 1
+            gap = 30
+            area_w = W - 104
+            cw = (area_w - gap * (cols - 1)) // cols
+            if tall:
+                vgap = 24
+                ch = max(180, min(285, (bottom_limit - top - 16 - vgap * (n_cards - 1)) // n_cards))
+            else:
+                ch = min(500, bottom_limit - top - 36)
+            tf = font("serif_bold", 36 if not tall else 36)
+            bf = font("sans", 26 if not tall else 28)
+            for i, c in enumerate(cards):
+                if cols == 3:
+                    x, y = 52 + i * (cw + gap), top + 20
+                else:
+                    x, y = 52, top + 16 + i * (ch + 24)
+                h_card = ch
+                d.rounded_rectangle([x, y, x + cw, y + h_card], radius=12, fill=(238, 231, 216))
+                d.rounded_rectangle([x, y, x + cw, y + 12], radius=4, fill=CRIMSON)
+                by = y + 28 if tall else y + 40
+                badge = str(c.get("year") or c.get("badge") or f"Route {i+1}")
+                yf = font("sans_bold", 23 if tall else 24)
+                bw = d.textlength(badge, font=yf) + 36
+                d.rounded_rectangle([x + 28, by, x + 28 + bw, by + 44], radius=5, fill=CRIMSON)
+                d.text((x + 46, by + 8), badge, font=yf, fill=(255, 255, 255))
+                ty = by + 62
+                for ln in wrap_px(d, c["title"], tf, cw - 56)[:2]:
+                    d.text((x + 28, ty), ln, font=tf, fill=INK)
+                    ty += 42
+                ty += 10
+                for ln in wrap_px(d, c.get("text", ""), bf, cw - 56)[:6 if not tall else 4]:
+                    d.text((x + 28, ty), ln, font=bf, fill=(80, 78, 74))
+                    ty += 34
         else:
             # Timeline cards with crimson year badges
             cols = 1 if tall else 2
@@ -386,9 +425,15 @@ def render_infographic(spec, slug, idx):
 
         d.line([(52, H - 76), (W - 52, H - 76)], fill=(222, 217, 206), width=2)
         sf = font("sans", 23)
-        d.text((52, H - 58), source[:85], font=sf, fill=MUTED)
         ftr = "thebizdom.in"
         fw = d.textlength(ftr, font=font("sans_bold", 24))
+        max_sw = W - 52 - fw - 52 - 40
+        src = source
+        if d.textlength(src, font=sf) > max_sw:
+            while src and d.textlength(src + "...", font=sf) > max_sw:
+                src = src[:-1]
+            src = src.rsplit(" ", 1)[0].rstrip(" ,;:") + "..." if " " in src else src.rstrip(" ,;:") + "..."
+        d.text((52, H - 58), src, font=sf, fill=MUTED)
         d.text((W - 52 - fw, H - 58), ftr, font=font("sans_bold", 24), fill=CRIMSON)
 
         suffix = "-tall.jpg" if tall else ".jpg"
