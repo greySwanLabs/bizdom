@@ -1119,6 +1119,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "when-india-printed-a-rupee-that-indians-could-not-spend": [
+  {
+   "slug": "when-india-pledged-its-gold",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-curious-history-of-the-one-rupee-note",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-panic-of-1873-and-indias-silver-rupee",
+   "why": "Hand-picked"
+  }
+ ],
  "hcl-six-men-who-left-dcm": [
   {
    "slug": "noida-the-emergency-township-that-makes-indias-phones",
@@ -1479,8 +1493,8 @@
    "why": "Also about Commodities"
   },
   {
-   "slug": "the-forgotten-silk-mills-of-bombay",
-   "why": "From this story’s reading list"
+   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "why": "Also about Commodities"
   }
  ],
  "infosys-seven-engineers-and-rs-10000": [
@@ -1517,8 +1531,8 @@
    "why": "Also about Commodities"
   },
   {
-   "slug": "rain-bets-of-cotton-street",
-   "why": "Also about Finance & Markets"
+   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "why": "Also about Commodities"
   },
   {
    "slug": "indias-largest-business-houses-1939",
@@ -1765,15 +1779,15 @@
  ],
  "the-mineral-sands-of-travancore": [
   {
+   "slug": "the-forgotten-silk-mills-of-bombay",
+   "why": "From this story’s reading list"
+  },
+  {
    "slug": "the-map-underneath",
    "why": "From this story’s reading list"
   },
   {
    "slug": "the-long-journey-of-ginger",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-forgotten-silk-mills-of-bombay",
    "why": "From this story’s reading list"
   }
  ],
