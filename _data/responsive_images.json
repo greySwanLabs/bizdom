@@ -10322,5 +10322,26 @@
         "bytes": 148076
       }
     ]
+  },
+  "/assets/img/uploads/the-greek-trading-house-that-became-a-tata-company.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-greek-trading-house-that-became-a-tata-company-d35d90d7d6-480.webp",
+        "width": 480,
+        "bytes": 37592
+      },
+      {
+        "src": "/assets/img/responsive/the-greek-trading-house-that-became-a-tata-company-d35d90d7d6-960.webp",
+        "width": 960,
+        "bytes": 125344
+      },
+      {
+        "src": "/assets/img/responsive/the-greek-trading-house-that-became-a-tata-company-d35d90d7d6-1600.webp",
+        "width": 1600,
+        "bytes": 196310
+      }
+    ]
   }
 }
