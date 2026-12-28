@@ -2057,6 +2057,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "aristo-pharmaceuticals-king-mahendra": [
+  {
+   "slug": "before-alkem-laboratories",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-making-of-indias-generic-medicines-market",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-sample-bags-that-built-indias-drugmakers",
+   "why": "Hand-picked"
+  }
+ ],
  "how-dada-became-dalda": [
   {
    "slug": "the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand",
@@ -2963,8 +2977,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "charak-the-shroff-brothers-and-ayurveda",
-   "why": "From this story’s reading list"
+   "slug": "aristo-pharmaceuticals-king-mahendra",
+   "why": "Also about Pharma & Healthcare"
   }
  ],
  "virji-vora-and-the-pepper-trade": [

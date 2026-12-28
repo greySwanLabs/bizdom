@@ -10091,5 +10091,26 @@
         "bytes": 146758
       }
     ]
+  },
+  "/assets/img/uploads/aristo-pharmaceuticals-king-mahendra.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/aristo-pharmaceuticals-king-mahendra-a2a25a7ba5-480.webp",
+        "width": 480,
+        "bytes": 10632
+      },
+      {
+        "src": "/assets/img/responsive/aristo-pharmaceuticals-king-mahendra-a2a25a7ba5-960.webp",
+        "width": 960,
+        "bytes": 24724
+      },
+      {
+        "src": "/assets/img/responsive/aristo-pharmaceuticals-king-mahendra-a2a25a7ba5-1600.webp",
+        "width": 1600,
+        "bytes": 46298
+      }
+    ]
   }
 }
