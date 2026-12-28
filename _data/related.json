@@ -1329,6 +1329,20 @@
    "why": "Also about FMCG"
   }
  ],
+ "lupin-the-flower-that-grew-in-barren-soil": [
+  {
+   "slug": "dr-reddys-and-its-two-encounters-with-novo-nordisk",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-making-of-indias-generic-medicines-market",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational",
+   "why": "Hand-picked"
+  }
+ ],
  "serum-institute-the-horse-breeders-who-made-vaccines": [
   {
    "slug": "infosys-seven-engineers-and-rs-10000",
@@ -2949,7 +2963,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "charak-the-shroff-brothers-and-ayurveda",
+   "slug": "lupin-the-flower-that-grew-in-barren-soil",
    "why": "Also about Pharma & Healthcare"
   }
  ],
@@ -5805,7 +5819,7 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "from-reverse-engineering-to-novel-molecules-the-making-of-wockhardts-zaynich",
+   "slug": "charak-the-shroff-brothers-and-ayurveda",
    "why": "Also about Pharma & Healthcare"
   }
  ],

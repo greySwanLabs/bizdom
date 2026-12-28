@@ -10679,5 +10679,26 @@
         "bytes": 124104
       }
     ]
+  },
+  "/assets/img/uploads/lupin-the-flower-that-grew-in-barren-soil.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/lupin-the-flower-that-grew-in-barren-soil-afc805844f-480.webp",
+        "width": 480,
+        "bytes": 23044
+      },
+      {
+        "src": "/assets/img/responsive/lupin-the-flower-that-grew-in-barren-soil-afc805844f-960.webp",
+        "width": 960,
+        "bytes": 92236
+      },
+      {
+        "src": "/assets/img/responsive/lupin-the-flower-that-grew-in-barren-soil-afc805844f-1600.webp",
+        "width": 1600,
+        "bytes": 143974
+      }
+    ]
   }
 }
