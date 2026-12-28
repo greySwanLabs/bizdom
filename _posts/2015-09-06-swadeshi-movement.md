@@ -4,26 +4,56 @@ date: '2020-07-04 17:30:00'
 layout: post
 subtitle: The Original Atmanirbhar Bharat Abhiyan
 description: The story of Swadeshi Movement and how it shaped our trade and industries.
-image: "/assets/img/uploads/swadeshi-movement-371ec32c.png"
-optimized_image: "/assets/img/uploads/swadeshi-movement-673b7c4e.png"
+image: /assets/img/uploads/swadeshi-movement-371ec32c.png
+optimized_image: /assets/img/uploads/swadeshi-movement-673b7c4e.png
 category: markets
 tags:
-  - "Pre-1947"
-  - "Publishing & Media"
-  - "Bengal"
+- Pre-1947
+- Publishing & Media
+- Bengal
 author: sidart
-main_era: "Crown & Swadeshi (1858-1918)"
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
 business_types:
-  - "Policy & Regulation"
-  - "Textiles & Apparel"
+- Policy & Regulation
+- Textiles & Apparel
 regions:
-  - "Kolkata & Bengal"
-  - "Maharashtra"
+- Kolkata & Bengal
+- Maharashtra
+key_facts:
+- label: Meaning
+  value: Buy Indian goods, boycott British ones
+- label: Bengal divided
+  value: '1905'
+- label: Bank it inspired
+  value: Indian Bank, 15 August 1907
+- label: Symbol
+  value: The charkha, or spinning wheel
+infographics:
+- before: phase-3-non-cooperation-and-revival-of-swadeshi-under-gandhi
+  image: /assets/img/uploads/swadeshi-movement-swadeshi-years.jpg
+  tall: /assets/img/uploads/swadeshi-movement-swadeshi-years-tall.jpg
+  alt: 'Timeline of Swadeshi: exhibitions from 1901, the Lakhir Bhandar shop in 1904, the division of Bengal in 1905, Indian Bank in 1907 and a directory of Indian goods by 1909.'
+  caption: Selected dates from this story, 1901 to 1909.
+- before: others
+  image: /assets/img/uploads/swadeshi-movement-import-and-answer.jpg
+  tall: /assets/img/uploads/swadeshi-movement-import-and-answer-tall.jpg
+  alt: 'Two columns. Imports: Singer sewing machines, Woodward''s gripe water and English cycles. Indian answers: Usha sewing machines, Babuline gripe water, and Atlas and Avon cycles from 1950 and 1952.'
+  caption: Usha was named after the daughter of Bishandas Basil.
+quiz:
+  question: What was the Usha sewing machine named after?
+  options:
+  - Its developer’s daughter
+  - The dawn
+  - A film star
+  answer: Its developer’s daughter
+  explanation: Bishandas Basil developed it, and Lala Shri Ram bought the idea.
+questions:
+- Which Indian brands came out of Swadeshi?
+- How did calendars help Indian brands?
 ---
-
 Swami Dayanand (founder of Arya Samaj) in 1873 made Swadeshi as an article of Faith. Post that #AtmaNirbhar Bharat campaign had three phases (Before our Indendence), each resulting in some Hits and misses. But in totality, it did shape a few things which we see today in things around us. 
 
 ## Phase 1: The Boycott Campaign
@@ -98,7 +128,9 @@ In nearby Sonepat (Haryana) in 1950, Atlas Cycles, was started by Lahore-born fo
 
 ### Others		
 Mohanlal Dayal's family were primarily traders of silk and embroidery imported from Europe. It was under the influence of the Swadeshi movement that they switched to manufacturing confectionery in 1929. And soon launched the iconic brand of Comfort Food. 
-The movement also inspired Abanindranath to incorporate elements of Chinese and Japanese calligraphy into his Mughal-inspired paintings of epic stories, and produced one of his most famous pieces—a depiction of Bharat Mata, or Mother India. The Swadeshi war cry thus had multiple meanings. For some it essentially signified our capacity to become a self-sufficient industrial nation; for others, like Gandhi, it was more about rejecting foreign machines and unpatriotic lifestyles and returning to traditional goods & tastes. 
+The movement also inspired Abanindranath to incorporate elements of Chinese and Japanese calligraphy into his Mughal-inspired paintings of epic stories, and produced one of his most famous pieces—a depiction of Bharat Mata, or Mother India. The Swadeshi war cry thus had multiple meanings. For some it essentially signified our capacity to become a self-sufficient industrial nation; for others, like Gandhi, it was more about rejecting foreign machines and unpatriotic lifestyles and returning to traditional goods & tastes.
+
+{% include pull.html text="The Swadeshi war cry thus had multiple meanings." %}
 
 Let me end with an interesting point. Motilal Nehru, was among the first Indian to own an automobile in 1907. Criticized for purchasing a foreign vehicle, he wrote to his son, “Would you advise me to wait till motor cars are manufactured in India.”
 

@@ -1,0 +1,27 @@
+- id: press-to-magazines
+  type: timeline
+  before: the-hindi-of-sarita
+  title: From a printing press to Sarita
+  subtitle: "The Nath family, 1911 to 1945"
+  rows:
+    - { year: 1911, title: A printing press, text: Munshi Thakur Das sets it up in Delhi. }
+    - { year: 1939, title: Delhi Press, text: The publishing house begins. }
+    - { year: 1940, title: Caravan, text: The first magazine is in English. }
+    - { year: 1945, title: Sarita, text: The Hindi monthly costs one rupee. }
+  allow: ["1945"]
+  source: Dates as given in this story.
+  alt: "Timeline of Delhi Press: a printing press in 1911, the publishing house in 1939, Caravan in 1940 and Sarita in 1945."
+  caption: "Sarita means river."
+- id: hindi-readers
+  type: numbers
+  before: champak-and-the-other-magazines
+  title: Hindi publishing in numbers
+  subtitle: "Two rivals of Delhi Press"
+  rows:
+    - { number: "6 lakh", title: Home Library members, text: This was the peak for Hind Pocket Books. }
+    - { number: "40,000", title: Packets a month, text: They left from its own post office. }
+    - { number: "1.1 lakh", title: Dharmyug subscribers, text: "It had 60,000 in 1958." }
+  allow: ["6"]
+  source: Figures as given in this story.
+  alt: "Hind Pocket Books had around 6 lakh Home Library members at its peak and sent some 40,000 packets a month. Dharmyug grew from around 60,000 subscribers in 1958 to over 1.1 lakh by the mid-1960s."
+  caption: The figures are approximate.

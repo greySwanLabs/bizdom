@@ -3,35 +3,70 @@ title: 'From ideology to modernity: The 30th anniversary of LPG'
 author: sidart
 date: '2021-07-24 22:47:59'
 layout: post
-image: "/assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-3f8df592.png"
-optimized_image: "/assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-3f8df592.png"
-subtitle: An event when the country shed decades of ideological baggage and socialist
-  rhetoric.
-description: In 1991, a tumultuous year of failing monsoons, chaotic politics, and
-  a severe balance of payments crisis, the minority Congress government of P.V. Narasimha
-  Rao introduced a New Economic Policy (NEP).
+image: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-3f8df592.png
+optimized_image: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-3f8df592.png
+subtitle: An event when the country shed decades of ideological baggage and socialist rhetoric.
+description: In 1991, a tumultuous year of failing monsoons, chaotic politics, and a severe balance of payments crisis, the minority Congress government of P.V. Narasimha Rao introduced a New Economic Policy (NEP).
 category: markets
 tags:
-  - "LPG era"
-  - "Finance & Markets"
-  - "India"
-main_era: "LPG (1991-2010)"
+- LPG era
+- Finance & Markets
+- India
+main_era: LPG (1991-2010)
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_types:
-  - "Policy & Regulation"
+- Policy & Regulation
 regions:
-  - "All India"
+- All India
 sources:
-  - title: "X / Twitter reference"
-    publisher: "X / Twitter"
-    url: "https://twitter.com/Tijori1/status/1417847074159091714"
+- title: X / Twitter reference
+  publisher: X / Twitter
+  url: https://twitter.com/Tijori1/status/1417847074159091714
+key_facts:
+- label: Reserves left
+  value: $1.2 billion, about three weeks of imports
+- label: Gold pledged
+  value: 67 tonnes
+- label: Prime Minister
+  value: PV Narasimha Rao
+- label: Budget day
+  value: 24 July 1991
+infographics:
+- before: those-two-months-of-1991
+  image: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-nearly-empty.jpg
+  tall: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-nearly-empty-tall.jpg
+  alt: 'India in June 1991: $1.2 billion in reserves, enough for about 3 weeks of imports. It pledged 67 tonnes of gold to raise $605 million.'
+  caption: The banks were the Bank of England and the Union Bank of Switzerland.
+- before: post-events-of-lpg--liberalization-privatization-and-globalization
+  image: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-summer-of-1991.jpg
+  tall: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-summer-of-1991-tall.jpg
+  alt: 'Timeline of 1991: Rajiv Gandhi killed on 21 May, Narasimha Rao prime minister on 21 June, devaluations on 1 and 3 July, Cabinet approval on 23 July, and the industrial policy and budget on 24 July.'
+  caption: The new industrial policy and the budget came on the same day.
+- before: a-lot-more-needs-to-change
+  image: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-market-and-gdp.jpg
+  tall: /assets/img/uploads/from-ideology-to-modernity-the-30th-anniversary-of-lpg-market-and-gdp-tall.jpg
+  alt: 'Bar chart of India''s stock market value as a share of GDP: 5% in 1980, 13% in 1990 and 60% by the end of 1993.'
+  caption: It is the total value of listed companies, compared with GDP.
+quiz:
+  question: Which writer did Manmohan Singh quote in his 1991 speech?
+  options:
+  - Victor Hugo
+  - Rabindranath Tagore
+  - William Shakespeare
+  answer: Victor Hugo
+  explanation: The line was about an idea whose time has come.
+questions:
+- Why was India’s gold flown abroad in 1991?
+- What changed for industry on 24 July 1991?
 ---
 ---
 
 In May 1991, India had airlifted 20 tonnes of confiscated gold to Zurich to raise $240 million, but somehow news didn’t get its attention, but it did prepare the News reporters to follow the event. 
-Later, on 4 July 1991 the Reserve Bank of India was again given the task of transporting 47 tonnes of gold to the Bank of England. Commercial airlines had excused themselves from the operation due to its excessive risk, which meant that Heavy Lifting Cargo Airlines had to be chartered to take the load to England in four stages. A high security convoy was first needed to transport the gold from the RBI’s vaults in South Bombay to Sahar Airport in the north of the city. 
+Later, on 4 July 1991 the Reserve Bank of India was again given the task of transporting 47 tonnes of gold to the Bank of England. Commercial airlines had excused themselves from the operation due to its excessive risk, which meant that Heavy Lifting Cargo Airlines had to be chartered to take the load to England in four stages. A high security convoy was first needed to transport the gold from the RBI’s vaults in South Bombay to Sahar Airport in the north of the city.
+
+{% include pull.html text="Commercial airlines had excused themselves from the operation due to its excessive risk, which meant that Heavy Lifting Cargo Airlines had to be chartered to take the load to England in four stages." %}
 
 Since this was a second act, details of the gold lift, including a large picture of the plane being loaded with the precious metal, promptly made their way onto the pages of the Indian Express. 
 

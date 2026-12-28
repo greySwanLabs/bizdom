@@ -1,64 +1,90 @@
 ---
 date: 2026-10-21 09:00:00
 layout: post
-title: "India's Largest Business Houses in 1939"
-subtitle: "The industrial and commercial empires that dominated India before Independence, and what became of them."
-description: "The industrial and commercial empires that dominated India before Independence, and what became of them."
+title: India's Largest Business Houses in 1939
+subtitle: The industrial and commercial empires that dominated India before Independence, and what became of them.
+description: The industrial and commercial empires that dominated India before Independence, and what became of them.
 image: /assets/img/uploads/indias-largest-business-houses-1939-cover.jpg
 optimized_image: /assets/img/uploads/indias-largest-business-houses-1939-cover.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "India"
+- Pre-1947
+- Finance & Markets
+- India
 author: sidart
 paginate: false
-main_era: "War & Freedom (1919-1947)"
+main_era: War & Freedom (1919-1947)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_houses:
-  - "Tata"
-  - "Birla"
-  - "Goenka"
+- Tata
+- Birla
+- Goenka
 communities:
-  - "Parsi"
-  - "Marwari"
-  - "Chettiar"
+- Parsi
+- Marwari
+- Chettiar
 business_types:
-  - "Textiles & Apparel"
+- Textiles & Apparel
 regions:
-  - "Kolkata & Bengal"
-  - "Maharashtra"
+- Kolkata & Bengal
+- Maharashtra
 sources:
-  - title: "The Evolution of Concentrated Ownership in India"
-    publisher: "National Bureau of Economic Research"
-    url: "https://www.nber.org/system/files/chapters/c10272/c10272.pdf"
-  - title: "British Library catalogue, Bourne and Shepherd, c. 1890"
-    publisher: "Searcharchives Bl"
-    url: "https://searcharchives.bl.uk/catalog/041-003090893"
-  - title: "ACC's 75th Annual Report (2010), p. 12"
-    publisher: "BSE"
-    url: "https://www.bseindia.com/bseplus/AnnualReport/500410/5004101210.pdf#page=14"
-  - title: "Building India"
-    publisher: "Ficci"
-    url: "https://ficci.in/public/storage/publications/oxford.pdf#page=93"
-  - title: "Indian Business and Nationalist Politics, 1931–39"
-    publisher: "DOI"
-    url: "https://doi.org/10.1017/CBO9780511563331"
-  - title: "Transfer of Economic Power in Corporate Calcutta, 1950–1970"
-    publisher: "DOI"
-    url: "https://doi.org/10.1017/S0007680517000393"
-  - title: "ACC, 75th Annual Report, 2010"
-    publisher: "BSE"
-    url: "https://www.bseindia.com/bseplus/AnnualReport/500410/5004101210.pdf"
-  - title: "Andrew Yule, official company history"
-    publisher: "Andrewyule"
-    url: "https://andrewyule.com/about_group.php"
-  - title: "SAIL, IISCO Steel Plant historical account"
-    publisher: "Sail Co"
-    url: "https://www.sail.co.in/en/sail-news/pm-inaugurate-25-mt-expansion-programme-iisco-steel-plant"
+- title: The Evolution of Concentrated Ownership in India
+  publisher: National Bureau of Economic Research
+  url: https://www.nber.org/system/files/chapters/c10272/c10272.pdf
+- title: British Library catalogue, Bourne and Shepherd, c. 1890
+  publisher: Searcharchives Bl
+  url: https://searcharchives.bl.uk/catalog/041-003090893
+- title: ACC's 75th Annual Report (2010), p. 12
+  publisher: BSE
+  url: https://www.bseindia.com/bseplus/AnnualReport/500410/5004101210.pdf#page=14
+- title: Building India
+  publisher: Ficci
+  url: https://ficci.in/public/storage/publications/oxford.pdf#page=93
+- title: Indian Business and Nationalist Politics, 1931–39
+  publisher: DOI
+  url: https://doi.org/10.1017/CBO9780511563331
+- title: Transfer of Economic Power in Corporate Calcutta, 1950–1970
+  publisher: DOI
+  url: https://doi.org/10.1017/S0007680517000393
+- title: ACC, 75th Annual Report, 2010
+  publisher: BSE
+  url: https://www.bseindia.com/bseplus/AnnualReport/500410/5004101210.pdf
+- title: Andrew Yule, official company history
+  publisher: Andrewyule
+  url: https://andrewyule.com/about_group.php
+- title: SAIL, IISCO Steel Plant historical account
+  publisher: Sail Co
+  url: https://www.sail.co.in/en/sail-news/pm-inaugurate-25-mt-expansion-programme-iisco-steel-plant
+key_facts:
+- label: Largest group
+  value: Tata
+- label: Second largest
+  value: Martin Burn
+- label: ACC formed
+  value: 1 August 1936, from ten companies
+- label: Still in the top 50 by 1969
+  value: 18 groups
+infographics:
+- before: the-merchants-who-became-industrialists
+  image: /assets/img/uploads/indias-largest-business-houses-1939-seven-agents.jpg
+  tall: /assets/img/uploads/indias-largest-business-houses-1939-seven-agents-tall.jpg
+  alt: 'Bar chart of what seven managing agents controlled in 1911: 61% of tea companies, 55% of jute companies and 46% of coal companies.'
+  caption: The shares are of the number of companies, not of their value.
+quiz:
+  question: Which film star once worked for Bird & Company?
+  options:
+  - Amitabh Bachchan
+  - Dilip Kumar
+  - Utpal Dutt
+  answer: Amitabh Bachchan
+  explanation: He worked there in Calcutta before he joined films.
+questions:
+- What happened to Martin Burn?
+- How did ten cement companies become ACC?
 ---
 ---
 
@@ -105,6 +131,8 @@ The arrangement worked partly through voting proxies obtained from shareholders,
 The agency's income could also differ from that of the company it managed. An agent receiving a commission based on the quantity of goods produced could continue earning even when the manufacturing company incurred losses.
 
 For investors, the reputation of an established managing agent provided a degree of confidence when subscribing to shares in an unfamiliar industrial venture. For the agent, the arrangement allowed expansion into additional industries without having to finance their entire capital requirements.
+
+{% include pull.html text="For investors, the reputation of an established managing agent provided a degree of confidence when subscribing to shares in an unfamiliar industrial venture." %}
 
 Indian entrepreneurs also adopted this system. Tata Sons and Birla Brothers functioned as managing agents for several companies associated with their respective groups.
 

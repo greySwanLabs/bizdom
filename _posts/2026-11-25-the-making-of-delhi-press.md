@@ -3,26 +3,54 @@ title: The Making of Delhi Press
 author: sidart
 category: founders
 tags:
-  - "Licence Raj"
-  - "Publishing & Media"
-  - "Delhi"
+- Licence Raj
+- Publishing & Media
+- Delhi
 date: '2026-11-25 09:00:00'
 layout: post
 image: /assets/img/uploads/delhi-press.jpg
 optimized_image: /assets/img/uploads/delhi-press.jpg
 subtitle: Vishwa Nath, Sarita and the business of publishing for the Indian middle class
-description: "In 1945, Vishwa Nath launched Sarita, a one-rupee Hindi monthly that
-  became the backbone of Delhi Press and helped build a market for Hindi reading in
-  Independent India. From Champak to The Caravan, the story of the one-rupee
-  publishing industry."
-main_era: "Licence Raj (1947-1991)"
+description: In 1945, Vishwa Nath launched Sarita, a one-rupee Hindi monthly that became the backbone of Delhi Press and helped build a market for Hindi reading in Independent India. From Champak to The Caravan, the story of the one-rupee publishing industry.
+main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_types:
-  - "Media & Publishing"
+- Media & Publishing
 regions:
-  - "Delhi NCR"
+- Delhi NCR
+key_facts:
+- label: Founder
+  value: Vishwa Nath (1917–2002)
+- label: First magazine
+  value: Caravan, 1940
+- label: Sarita cost
+  value: One rupee
+- label: Champak began
+  value: '1968'
+infographics:
+- before: the-hindi-of-sarita
+  image: /assets/img/uploads/the-making-of-delhi-press-press-to-magazines.jpg
+  tall: /assets/img/uploads/the-making-of-delhi-press-press-to-magazines-tall.jpg
+  alt: 'Timeline of Delhi Press: a printing press in 1911, the publishing house in 1939, Caravan in 1940 and Sarita in 1945.'
+  caption: Sarita means river.
+- before: champak-and-the-other-magazines
+  image: /assets/img/uploads/the-making-of-delhi-press-hindi-readers.jpg
+  tall: /assets/img/uploads/the-making-of-delhi-press-hindi-readers-tall.jpg
+  alt: Hind Pocket Books had around 6 lakh Home Library members at its peak and sent some 40,000 packets a month. Dharmyug grew from around 60,000 subscribers in 1958 to over 1.1 lakh by the mid-1960s.
+  caption: The figures are approximate.
+quiz:
+  question: Which cricketer’s nickname comes from a Champak rabbit?
+  options:
+  - Virat Kohli
+  - Rohit Sharma
+  - Sachin Tendulkar
+  answer: Virat Kohli
+  explanation: The rabbit is called Cheeku.
+questions:
+- Why did Sarita use simple Hindi?
+- What was the Home Library Scheme?
 ---
 ---
 
@@ -37,6 +65,8 @@ Aakriti Mandhwani, in her book *Everyday Reading: Middlebrow Magazines and Book 
 The association of the Nath family with the printing business goes back to 1911, when Munshi Thakur Das established a printing press in Delhi. His great-grandson, Vishwa Nath (1917–2002), would become the first member of the family to venture into magazine publishing.
 
 Vishwa Nath grew up playing with the metal letters used in the family's printing press. By the time he was in the eighth standard, he had already decided that he would publish magazines. Many years later, he recounted his childhood and his experiences of growing up during the freedom movement to V.S. Naipaul, who wrote about him in *India: A Million Mutinies Now* (1990).
+
+{% include pull.html text="Vishwa Nath grew up playing with the metal letters used in the family’s printing press." %}
 
 Delhi Press dates its establishment as a publishing house to 1939. Its first magazine, *Caravan*, came out in 1940, carrying fiction, humour, articles on international affairs and abridged versions of literary works.
 

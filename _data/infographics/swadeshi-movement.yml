@@ -1,0 +1,33 @@
+- id: swadeshi-years
+  type: timeline
+  before: phase-3-non-cooperation-and-revival-of-swadeshi-under-gandhi
+  title: What Swadeshi set in motion
+  subtitle: "Around the division of Bengal"
+  rows:
+    - { year: 1901, title: Swadeshi exhibitions, text: They are held at Congress events. }
+    - { year: 1904, title: Lakhir Bhandar opens, text: The shop sells only Swadeshi products. }
+    - { year: 1905, title: Bengal is divided, text: Curzon's move angers many people. }
+    - { year: 1907, title: Indian Bank starts, text: Krishnaswamy Iyer opens it in Madras. }
+    - { year: 1909, title: A directory of Indian goods, text: Congress begins to print it. }
+  source: Dates as given in this story.
+  alt: "Timeline of Swadeshi: exhibitions from 1901, the Lakhir Bhandar shop in 1904, the division of Bengal in 1905, Indian Bank in 1907 and a directory of Indian goods by 1909."
+  caption: Selected dates from this story, 1901 to 1909.
+- id: import-and-answer
+  type: compare
+  before: others
+  title: "Foreign brand, Indian answer"
+  subtitle: "Three everyday products"
+  columns:
+    - heading: The import
+      rows:
+        - { title: Singer, text: Sewing machines }
+        - { title: "Woodward's", text: Gripe water }
+        - { title: English cycles, text: They came with the British Army. }
+    - heading: The Indian answer
+      rows:
+        - { title: Usha, text: Sewing machines }
+        - { title: Babuline, text: Gripe water }
+        - { title: Atlas and Avon, text: Cycles from 1950 and 1952 }
+  source: Products as described in this story.
+  alt: "Two columns. Imports: Singer sewing machines, Woodward's gripe water and English cycles. Indian answers: Usha sewing machines, Babuline gripe water, and Atlas and Avon cycles from 1950 and 1952."
+  caption: Usha was named after the daughter of Bishandas Basil.

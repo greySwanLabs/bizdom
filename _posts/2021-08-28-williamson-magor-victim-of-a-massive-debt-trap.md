@@ -3,34 +3,63 @@ title: 'Williamson Magor: Victim of a massive debt trap'
 author: sidart
 date: '2021-08-28 02:04:19'
 layout: post
-image: "/assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-b23c9290.png"
-optimized_image: "/assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-b23c9290.png"
+image: /assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-b23c9290.png
+optimized_image: /assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-b23c9290.png
 subtitle: How two successes were undone by one mistake.
-description: Entrepreneurship is both admirable and dangerous. At times “high risk,
-  high reward” bets bring the thrill. But then, not all stories prove to be happy
-  ones.
+description: Entrepreneurship is both admirable and dangerous. At times “high risk, high reward” bets bring the thrill. But then, not all stories prove to be happy ones.
 category: founders
 tags:
-  - "Current era"
-  - "Commodities"
-  - "Bengal"
-main_era: "Current (2010-)"
+- Current era
+- Commodities
+- Bengal
+main_era: Current (2010-)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Crown & Swadeshi (1858-1918)
+- LPG (1991-2010)
+- Current (2010-)
 business_houses:
-  - "Williamson Magor"
-  - "Khaitan"
+- Williamson Magor
+- Khaitan
 communities:
-  - "Marwari"
-  - "British"
+- Marwari
+- British
 business_types:
-  - "Agriculture & Plantations"
-  - "Food & Beverage"
+- Agriculture & Plantations
+- Food & Beverage
 regions:
-  - "Kolkata & Bengal"
-  - "North East"
+- Kolkata & Bengal
+- North East
+key_facts:
+- label: Founded
+  value: 1869, in Calcutta
+- label: Khaitan family took over
+  value: By 1987
+- label: Eveready bought
+  value: '1995'
+- label: Debt in March 2021
+  value: About R2,900 crore
+infographics:
+- before: the-world-leader
+  image: /assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-to-eveready.jpg
+  tall: /assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-to-eveready-tall.jpg
+  alt: 'Timeline of Williamson Magor: founded in 1869, R.B. Magor''s death in 1933, B.M. Khaitan later buying out a rival''s stake, the British partners bought out by 1987 and Eveready acquired in 1995.'
+  caption: The rival was Chiranji Lal Bajoria.
+- before: the-great-fall
+  image: /assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-tea-estates.jpg
+  tall: /assets/img/uploads/williamson-magor-victim-of-a-massive-debt-trap-tea-estates-tall.jpg
+  alt: McLeod Russel had 63 tea estates after buying companies from 2005 to 2010, including 17 gardens with Borelli Tea and 3 estates in Vietnam with Phu Ben Tea in 2009.
+  caption: Tata Tea and Hindustan Lever were selling gardens at the time.
+quiz:
+  question: What did B.M. Khaitan first sell to tea companies?
+  options:
+  - Fertilisers and packing crates
+  - Tea bushes
+  - Railway wagons
+  answer: Fertilisers and packing crates
+  explanation: The crates were made of plywood.
+questions:
+- How did B.M. Khaitan join Williamson Magor?
+- What went wrong for McLeod Russel?
 ---
 ---
 
@@ -43,7 +72,9 @@ While, others mentioned above were diversified entities, Williamson-Magor, and D
 
 ### Williamson Magor
 Two individuals of Calcutta, J. H. Williamson, whose brother had an association with the Assam Co, the first tea company of India, and R. B. Magor, an assistant with the Great Eastern Hotel in Calcutta, started Williamson Magor in 1869 with a main interest in tea. The company had its first office premises at 7 China Bazar Street, and later shifted to Four Mangoe Lane in 1894. Mangoe Lane tells its own story. It was lined with mango trees on both sides and presumably took its name from these.
-When R B Magor died in 1933, his grandson, Richard Magor introduced B M Khaitan to the Group. Let's know more about him. 
+When R B Magor died in 1933, his grandson, Richard Magor introduced B M Khaitan to the Group. Let's know more about him.
+
+{% include pull.html text="The company had its first office premises at 7 China Bazar Street, and later shifted to Four Mangoe Lane in 1894." %}
 
 ## Khaitans
 Rai Bahadur Naurang Rai was superintendent in Rajasthan who left the service of the British Raj in the 1880s, later he moved to Bihar. He had seven sons, three of whom became a barrister, a son practised at one stage in England, first from Bihar to do so. However, the most famous of his seven sons was Devi Prasad Khaitan (he was a key law consultant to the Birlas and a member of the Assembly which drafted the constitution). 

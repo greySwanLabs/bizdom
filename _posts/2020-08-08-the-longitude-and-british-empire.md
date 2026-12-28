@@ -3,32 +3,60 @@ title: The longitude and British Empire
 date: '2020-08-08 23:38:52'
 layout: post
 subtitle: How solving the Longitude Problem perhaps made the British empire.
-description: Galileo to Sir Issac Newton tried hard to get the answer for the Longitude
-  Problem. Eventually, a self-trained carpenter gave the mechanical solution—a clock
-  that would keep precise time at sea.
-image: "/assets/img/uploads/the-longitude-and-british-empire-090ae583.png"
-optimized_image: "/assets/img/uploads/the-longitude-and-british-empire-090ae583.png"
+description: Galileo to Sir Issac Newton tried hard to get the answer for the Longitude Problem. Eventually, a self-trained carpenter gave the mechanical solution—a clock that would keep precise time at sea.
+image: /assets/img/uploads/the-longitude-and-british-empire-090ae583.png
+optimized_image: /assets/img/uploads/the-longitude-and-british-empire-090ae583.png
 category: tech
 tags:
-  - "Pre-1947"
-  - "Heavy Engineering"
-  - "Global"
+- Pre-1947
+- Heavy Engineering
+- Global
 author: sidart
-main_era: "Before 1757"
+main_era: Before 1757
 eras_covered:
-  - "Before 1757"
-  - "War & Freedom (1919-1947)"
+- Before 1757
+- War & Freedom (1919-1947)
 business_types:
-  - "Engineering & Machinery"
-  - "Crafts & Small Industry"
+- Engineering & Machinery
+- Crafts & Small Industry
 regions:
-  - "Global: UK & Europe"
+- 'Global: UK & Europe'
 sources:
-  - title: "Amazon reference"
-    publisher: "Amazon"
-    url: "https://www.amazon.in/Longitude-Dava-Sobel/dp/0007214227"
+- title: Amazon reference
+  publisher: Amazon
+  url: https://www.amazon.in/Longitude-Dava-Sobel/dp/0007214227
+key_facts:
+- label: The problem
+  value: Finding a ship’s longitude at sea
+- label: Longitude Act
+  value: July 1714
+- label: The clockmaker
+  value: John Harrison
+- label: Harrison was paid
+  value: '1773'
+infographics:
+- before: clockmaker-john-harrison
+  image: /assets/img/uploads/the-longitude-and-british-empire-clock-or-moon.jpg
+  tall: /assets/img/uploads/the-longitude-and-british-empire-clock-or-moon-tall.jpg
+  alt: 'Two methods. The clock: carry accurate time from the home port and compare it with local noon. The moon: watch its position against the sun and stars and use the tables in the Nautical Almanac, first published in 1766.'
+  caption: Newton expected the answer to come from the stars.
+- before: captain-cook
+  image: /assets/img/uploads/the-longitude-and-british-empire-longitude-prize.jpg
+  tall: /assets/img/uploads/the-longitude-and-british-empire-longitude-prize-tall.jpg
+  alt: 'Timeline: four warships wrecked at the Scillies in 1707, the Longitude Act in 1714, the Nautical Almanac in 1766 and John Harrison paid in 1773.'
+  caption: The committee never officially said that Harrison had solved it.
+quiz:
+  question: What trade did John Harrison learn from his father?
+  options:
+  - Carpentry
+  - Watchmaking
+  - Sailing
+  answer: Carpentry
+  explanation: He was never apprenticed to a watchmaker.
+questions:
+- Why was longitude so hard to find at sea?
+- How did Captain Cook help Harrison’s clock?
 ---
-
 Lines of latitude and longitude began crisscrossing our worldview in ancient times. By A.D. 150, the cartographer and astronomer Ptolemy had plotted them on the twenty-seven maps of his first world atlas.
 Seafarers have always needed to know their location in sea to avoid danger and ensure a successful voyage. Also, the more precise navigation could increase their speed and efficiency. 
 Longitude and latitude, functioning as mathematical place names. Formed a structure of names well before we narrate the human names for these places.  
@@ -49,6 +77,8 @@ Spain and Portugal were the maritime superpowers of the 15th century. In 1494, S
 Under the Treaty of Tordesillas, a line west of the Cape Verde and Azores islands split the globe from pole to pole. Lands discovered to the west of the line would belong to Spain, those to the east to Portugal. 
 In the sixteenth century the Spanish monarchy prohibited the circulation of their maps and descriptions to protect their outposts in the Pacific. So it was a major coup when a British seaman took a book of sea charts and sailing directions from a captured Spanish ship. The charts were soon copied and made available by a London chart maker. 
 By the end of the 17th century, Dutch, France and England were coming to dominate the oceans. The chronology of rewards for solving the longitude solutions went together with the maritime growth of these nations. And, for that most of these nations started their State-backed schools to train and license navigators engaged in long-distance trade.
+
+{% include pull.html text="Latitude was fairly straightforward to measure from a ship." %}
 
 ## The ‘longitude problem’
 Britishers also started their school with the support of Isaac Newton and the astronomers John Flamsteed and Edmond Halley. These astronomers saw this as a way in which their work could have tangible public benefit and naval growth of the British Empire.

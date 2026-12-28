@@ -1,0 +1,29 @@
+- id: price-log
+  type: steps
+  before: the-birth-of-steelmint
+  title: How a price list became a business
+  subtitle: "The idea behind SteelMint"
+  rows:
+    - { title: Trade iron ore, text: Dhruv is in Barbil and Sumit sells. }
+    - { title: Write down prices, text: Dhruv keeps a daily log. }
+    - { title: Share them, text: Sumit sends them to his contacts. }
+    - { title: Help firms decide, text: Many plants are in isolated places. }
+    - { title: Earn from it, text: The data brings some extra income. }
+  source: The early days as described in this story.
+  alt: "Five steps: trade iron ore, keep a daily log of prices, share them with contacts, help firms decide, and earn extra income from the data."
+  caption: "Orders were slow, but the price log was valuable."
+- id: steelmint-years
+  type: timeline
+  before: what-next
+  title: "SteelMint's first decade"
+  subtitle: "From trading to data"
+  rows:
+    - { year: 2007, title: Working for an uncle, text: Dhruv and Tarun learn the trade. }
+    - { year: 2008, title: A trading firm, text: Dhruv and Sumit start SKTC. }
+    - { year: 2010, title: SteelMint is born, text: Tarun runs it from Raipur. }
+    - { year: 2014, title: More events, text: After this it holds about 3 a year. }
+    - { year: 2019, title: A big event, text: It sells about 600 paid tickets. }
+  allow: ["3"]
+  source: Dates and figures as given in this story.
+  alt: "Timeline of SteelMint: work for an uncle in 2007, a trading firm in 2008, SteelMint in 2010, around 3 events a year after 2014 and about 600 paid tickets in 2019."
+  caption: SKTC is short for Shri Krishna Trading Company.

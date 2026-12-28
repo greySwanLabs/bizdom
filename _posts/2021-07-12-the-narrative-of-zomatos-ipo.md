@@ -3,28 +3,55 @@ title: The Narrative of Zomato's IPO
 author: sidart
 date: '2021-07-12 23:01:02'
 layout: post
-image: "/assets/img/uploads/the-narrative-of-zomatos-ipo-b12af8d0.png"
-optimized_image: "/assets/img/uploads/the-narrative-of-zomatos-ipo-b12af8d0.png"
+image: /assets/img/uploads/the-narrative-of-zomatos-ipo-b12af8d0.png
+optimized_image: /assets/img/uploads/the-narrative-of-zomatos-ipo-b12af8d0.png
 subtitle: The First Start-up Titan to Debut IPO
-description: Everyone loves a delightful story. We love to read them and think about
-  their meanings, actions, and implications. What constitutes a great story? The answer
-  lies in how well your story is crafted and how far you take them. So, let’s see
-  how good this Zomato’s story is.
+description: Everyone loves a delightful story. We love to read them and think about their meanings, actions, and implications. What constitutes a great story? The answer lies in how well your story is crafted and how far you take them. So, let’s see how good this Zomato’s story is.
 category: markets
 tags:
-  - "Current era"
-  - "Finance & Markets"
-  - "India"
-main_era: "Current (2010-)"
+- Current era
+- Finance & Markets
+- India
+main_era: Current (2010-)
 eras_covered:
-  - "Current (2010-)"
+- Current (2010-)
 business_types:
-  - "Food & Beverage"
-
+- Food & Beverage
 sources:
-  - title: "Nitish Jain"
-    publisher: "X / Twitter"
-    url: "https://twitter.com/nitishj_123"
+- title: Nitish Jain
+  publisher: X / Twitter
+  url: https://twitter.com/nitishj_123
+key_facts:
+- label: Price band
+  value: Rs. 72 to 76 per share
+- label: Top valuation
+  value: Rs 64,365 crore
+- label: Restaurant listings
+  value: 389,932 in 525 cities
+- label: Main rival
+  value: Swiggy
+infographics:
+- before: the-patterns
+  image: /assets/img/uploads/the-narrative-of-zomatos-ipo-before-the-ipo.jpg
+  tall: /assets/img/uploads/the-narrative-of-zomatos-ipo-before-the-ipo-tall.jpg
+  alt: 'Timeline of food delivery in India: TastyKhana from 2007, Foodpanda buying rivals from 2013, a first wave in 2014, TinyOwl and OlaCafe closing in 2016, Ola buying Foodpanda in 2017 and Zomato buying Uber Eats in 2020.'
+  caption: Some dates are approximate.
+- before: the-narratives
+  image: /assets/img/uploads/the-narrative-of-zomatos-ipo-zomato-size.jpg
+  tall: /assets/img/uploads/the-narrative-of-zomatos-ipo-zomato-size-tall.jpg
+  alt: 'Zomato around March 2021: 389,932 active restaurant listings in 525 Indian cities and an average of 10 million monthly transacting users.'
+  caption: Domino's and Netflix figures are for India.
+quiz:
+  question: What was the first online food order, in 1994?
+  options:
+  - A pizza
+  - A biryani
+  - A burger
+  answer: A pizza
+  explanation: It came from Pizza Hut.
+questions:
+- How did Zomato make money before food delivery?
+- What were the main risks in Zomato’s IPO?
 ---
 ---
 
@@ -165,6 +192,8 @@ Today, a huge amount of plastic waste is generated each month as a byproduct of 
 Over the last 3 years, Zomato has lost >Rs4000 crores. But the excitement of having a rising star in your portfolio can make you ignore this. 
 
 It is said that the public market values companies on numbers rather than narratives. This will be a testing time for this saying, esp in this bull market, since despite of whatever I have put together, **this will be a watershed moment!**
+
+{% include pull.html text="It is said that the public market values companies on numbers rather than narratives." %}
 
 But then, to make rational decisions in an uncertain world, you have to be able to sort reliable information from misinformation, and the credible from the incredible.
 

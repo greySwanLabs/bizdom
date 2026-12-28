@@ -1,0 +1,26 @@
+- id: rat-proof-bottle
+  type: steps
+  before: saffola-cooking-oil
+  title: The bottle that beat the rats
+  subtitle: "How Parachute moved from tins to plastic"
+  rows:
+    - { title: Try smaller packs, text: Oil was sold mostly in 15 kg tins. }
+    - { title: Choose plastic, text: It used to cost half as much as tin. }
+    - { title: Find the old mistake, text: Rats could grip the square bottles. }
+    - { title: Make the bottle round, text: Rats could not get a grip on it. }
+  source: The change as described in this story.
+  alt: "Four steps: try smaller packs than the 15 kg tin, choose plastic at half the cost of tin, learn that rats could grip square bottles, and make a round bottle they could not grip."
+  caption: An earlier brand had failed because rats love coconut oil.
+- id: marico-and-nihar
+  type: timeline
+  before: mediker
+  title: Marico and its big rival
+  subtitle: "Parachute against Nihar, 1990 to 2006"
+  rows:
+    - { year: 1990, title: Marico is formed, text: The date is April 2. }
+    - { year: 1993, title: HLL gets a coconut oil, text: It comes with Tata Oil Mills. }
+    - { year: 1999, title: HLL launches it as Nihar, text: It cannot use the Tata name. }
+    - { year: 2006, title: Marico buys Nihar, text: Mariwala had refused to sell Parachute. }
+  source: Dates as given in this story.
+  alt: "Timeline: Marico formed in 1990, HLL gets Tata Oil Mills' coconut oil in 1993, launches it as Nihar in 1999, and Marico buys Nihar in 2006."
+  caption: "HLL is the old name of Hindustan Unilever, or HUL."
