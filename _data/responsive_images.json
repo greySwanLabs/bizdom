@@ -10973,5 +10973,26 @@
         "bytes": 136632
       }
     ]
+  },
+  "/assets/img/uploads/acc-was-born-out-of-a-merger-ninety-years-later-it-is-the-company-being-merged.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/acc-was-born-out-of-a-merger-ninety-years-later-it-is-the-company-being-merged-c9906777ea-480.webp",
+        "width": 480,
+        "bytes": 32500
+      },
+      {
+        "src": "/assets/img/responsive/acc-was-born-out-of-a-merger-ninety-years-later-it-is-the-company-being-merged-c9906777ea-960.webp",
+        "width": 960,
+        "bytes": 123622
+      },
+      {
+        "src": "/assets/img/responsive/acc-was-born-out-of-a-merger-ninety-years-later-it-is-the-company-being-merged-c9906777ea-1600.webp",
+        "width": 1600,
+        "bytes": 156798
+      }
+    ]
   }
 }
