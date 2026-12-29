@@ -447,6 +447,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "the-cement-company-that-employed-indias-test-cricketers": [
+  {
+   "slug": "the-paycheques-behind-indias-test-cricket",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "india-cements-the-bankers-of-kallidaikurichi",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-german-connection-of-cipla",
+   "why": "Hand-picked"
+  }
+ ],
  "surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock": [
   {
    "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
@@ -5763,7 +5777,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-sahu-jains-of-najibabad",
+   "slug": "the-cement-company-that-employed-indias-test-cricketers",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5819,8 +5833,8 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "the-greek-trading-house-that-became-a-tata-company",
-   "why": "Also about Tata"
+   "slug": "the-cement-company-that-employed-indias-test-cricketers",
+   "why": "Also about Finance & Markets"
   }
  ],
  "jockey-there-is-only-one": [

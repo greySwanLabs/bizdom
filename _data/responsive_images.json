@@ -10952,5 +10952,26 @@
         "bytes": 187078
       }
     ]
+  },
+  "/assets/img/uploads/the-cement-company-that-employed-indias-test-cricketers.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-cement-company-that-employed-indias-test-cricketers-476ea8188f-480.webp",
+        "width": 480,
+        "bytes": 28542
+      },
+      {
+        "src": "/assets/img/responsive/the-cement-company-that-employed-indias-test-cricketers-476ea8188f-960.webp",
+        "width": 960,
+        "bytes": 110134
+      },
+      {
+        "src": "/assets/img/responsive/the-cement-company-that-employed-indias-test-cricketers-476ea8188f-1600.webp",
+        "width": 1600,
+        "bytes": 136632
+      }
+    ]
   }
 }
