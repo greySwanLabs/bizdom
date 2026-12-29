@@ -10994,5 +10994,26 @@
         "bytes": 156798
       }
     ]
+  },
+  "/assets/img/uploads/crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller-3131f974f7-480.webp",
+        "width": 480,
+        "bytes": 32404
+      },
+      {
+        "src": "/assets/img/responsive/crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller-3131f974f7-960.webp",
+        "width": 960,
+        "bytes": 114880
+      },
+      {
+        "src": "/assets/img/responsive/crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller-3131f974f7-1600.webp",
+        "width": 1600,
+        "bytes": 131846
+      }
+    ]
   }
 }
