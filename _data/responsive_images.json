@@ -10868,5 +10868,26 @@
         "bytes": 142988
       }
     ]
+  },
+  "/assets/img/uploads/how-british-barracks-and-state-excise-made-india-a-strong-beer-market.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-british-barracks-and-state-excise-made-india-a-strong-beer-market-50c992684a-480.webp",
+        "width": 480,
+        "bytes": 30530
+      },
+      {
+        "src": "/assets/img/responsive/how-british-barracks-and-state-excise-made-india-a-strong-beer-market-50c992684a-960.webp",
+        "width": 960,
+        "bytes": 122134
+      },
+      {
+        "src": "/assets/img/responsive/how-british-barracks-and-state-excise-made-india-a-strong-beer-market-50c992684a-1600.webp",
+        "width": 1600,
+        "bytes": 128980
+      }
+    ]
   }
 }
