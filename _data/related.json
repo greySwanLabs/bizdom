@@ -1597,11 +1597,11 @@
  ],
  "apollo-the-hospital-that-needed-an-import-licence": [
   {
-   "slug": "the-dadhas-of-madras",
-   "why": "From this story’s reading list"
+   "slug": "aravind-eye-care-the-eleven-bed-clinic-with-six-free-beds",
+   "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "the-three-entrepreneurial-lives-of-anji-reddy",
+   "slug": "the-dadhas-of-madras",
    "why": "From this story’s reading list"
   },
   {
@@ -2643,6 +2643,20 @@
   {
    "slug": "from-the-kothas-of-awadh-to-indian-cinema",
    "why": "Also about Publishing & Media"
+  }
+ ],
+ "aravind-eye-care-the-eleven-bed-clinic-with-six-free-beds": [
+  {
+   "slug": "daktar-burman-the-doctor-who-built-an-fmcg-empire",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "dr-reddys-and-its-two-encounters-with-novo-nordisk",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "lupin-the-flower-that-grew-in-barren-soil",
+   "why": "Hand-picked"
   }
  ],
  "from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry": [
@@ -6123,7 +6137,7 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "the-sample-bags-that-built-indias-drugmakers",
+   "slug": "aravind-eye-care-the-eleven-bed-clinic-with-six-free-beds",
    "why": "Also about Pharma & Healthcare"
   },
   {

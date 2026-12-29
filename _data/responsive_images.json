@@ -11099,5 +11099,26 @@
         "bytes": 150740
       }
     ]
+  },
+  "/assets/img/uploads/aravind-eye-care-the-eleven-bed-clinic-with-six-free-beds.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/aravind-eye-care-the-eleven-bed-clinic-with-six-free-beds-265bc21e26-480.webp",
+        "width": 480,
+        "bytes": 23194
+      },
+      {
+        "src": "/assets/img/responsive/aravind-eye-care-the-eleven-bed-clinic-with-six-free-beds-265bc21e26-960.webp",
+        "width": 960,
+        "bytes": 95906
+      },
+      {
+        "src": "/assets/img/responsive/aravind-eye-care-the-eleven-bed-clinic-with-six-free-beds-265bc21e26-1600.webp",
+        "width": 1600,
+        "bytes": 138554
+      }
+    ]
   }
 }
