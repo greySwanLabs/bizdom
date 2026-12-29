@@ -11057,5 +11057,26 @@
         "bytes": 146576
       }
     ]
+  },
+  "/assets/img/uploads/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl-454f4ee85e-480.webp",
+        "width": 480,
+        "bytes": 30586
+      },
+      {
+        "src": "/assets/img/responsive/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl-454f4ee85e-960.webp",
+        "width": 960,
+        "bytes": 107288
+      },
+      {
+        "src": "/assets/img/responsive/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl-454f4ee85e-1600.webp",
+        "width": 1600,
+        "bytes": 140134
+      }
+    ]
   }
 }
