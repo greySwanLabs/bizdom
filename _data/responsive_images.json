@@ -10826,5 +10826,26 @@
         "bytes": 162132
       }
     ]
+  },
+  "/assets/img/uploads/a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business-11003e6ae1-480.webp",
+        "width": 480,
+        "bytes": 31698
+      },
+      {
+        "src": "/assets/img/responsive/a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business-11003e6ae1-960.webp",
+        "width": 960,
+        "bytes": 127622
+      },
+      {
+        "src": "/assets/img/responsive/a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business-11003e6ae1-1600.webp",
+        "width": 1600,
+        "bytes": 126258
+      }
+    ]
   }
 }
