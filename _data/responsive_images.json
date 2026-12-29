@@ -11141,5 +11141,26 @@
         "bytes": 165620
       }
     ]
+  },
+  "/assets/img/uploads/when-the-moon-was-blamed-for-madness.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-the-moon-was-blamed-for-madness-b60fd16fdd-480.webp",
+        "width": 480,
+        "bytes": 24318
+      },
+      {
+        "src": "/assets/img/responsive/when-the-moon-was-blamed-for-madness-b60fd16fdd-960.webp",
+        "width": 960,
+        "bytes": 101218
+      },
+      {
+        "src": "/assets/img/responsive/when-the-moon-was-blamed-for-madness-b60fd16fdd-1600.webp",
+        "width": 1600,
+        "bytes": 145578
+      }
+    ]
   }
 }
