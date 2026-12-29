@@ -11120,5 +11120,26 @@
         "bytes": 138554
       }
     ]
+  },
+  "/assets/img/uploads/why-air-conditioners-are-measured-in-tons-of-ice.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/why-air-conditioners-are-measured-in-tons-of-ice-c61c9d5c08-480.webp",
+        "width": 480,
+        "bytes": 30330
+      },
+      {
+        "src": "/assets/img/responsive/why-air-conditioners-are-measured-in-tons-of-ice-c61c9d5c08-960.webp",
+        "width": 960,
+        "bytes": 128886
+      },
+      {
+        "src": "/assets/img/responsive/why-air-conditioners-are-measured-in-tons-of-ice-c61c9d5c08-1600.webp",
+        "width": 1600,
+        "bytes": 165620
+      }
+    ]
   }
 }
