@@ -11015,5 +11015,26 @@
         "bytes": 131846
       }
     ]
+  },
+  "/assets/img/uploads/rajasthans-sweet-shops-that-outlived-their-maharajas.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/rajasthans-sweet-shops-that-outlived-their-maharajas-0a51499ab7-480.webp",
+        "width": 480,
+        "bytes": 41632
+      },
+      {
+        "src": "/assets/img/responsive/rajasthans-sweet-shops-that-outlived-their-maharajas-0a51499ab7-960.webp",
+        "width": 960,
+        "bytes": 126906
+      },
+      {
+        "src": "/assets/img/responsive/rajasthans-sweet-shops-that-outlived-their-maharajas-0a51499ab7-1600.webp",
+        "width": 1600,
+        "bytes": 189638
+      }
+    ]
   }
 }
