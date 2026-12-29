@@ -10931,5 +10931,26 @@
         "bytes": 190078
       }
     ]
+  },
+  "/assets/img/uploads/how-the-piramals-turned-a-cotton-mill-inheritance-into-a-372-billion-dollar-deal.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-the-piramals-turned-a-cotton-mill-inheritance-into-a-372-billion-dollar-deal-4ed5aee045-480.webp",
+        "width": 480,
+        "bytes": 38694
+      },
+      {
+        "src": "/assets/img/responsive/how-the-piramals-turned-a-cotton-mill-inheritance-into-a-372-billion-dollar-deal-4ed5aee045-960.webp",
+        "width": 960,
+        "bytes": 122898
+      },
+      {
+        "src": "/assets/img/responsive/how-the-piramals-turned-a-cotton-mill-inheritance-into-a-372-billion-dollar-deal-4ed5aee045-1600.webp",
+        "width": 1600,
+        "bytes": 187078
+      }
+    ]
   }
 }
