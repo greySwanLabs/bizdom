@@ -10889,5 +10889,26 @@
         "bytes": 128980
       }
     ]
+  },
+  "/assets/img/uploads/the-king-of-good-times-how-heineken-inherited-vijay-mallyas-biggest-brand.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-king-of-good-times-how-heineken-inherited-vijay-mallyas-biggest-brand-1ce2a28477-480.webp",
+        "width": 480,
+        "bytes": 34276
+      },
+      {
+        "src": "/assets/img/responsive/the-king-of-good-times-how-heineken-inherited-vijay-mallyas-biggest-brand-1ce2a28477-960.webp",
+        "width": 960,
+        "bytes": 132138
+      },
+      {
+        "src": "/assets/img/responsive/the-king-of-good-times-how-heineken-inherited-vijay-mallyas-biggest-brand-1ce2a28477-1600.webp",
+        "width": 1600,
+        "bytes": 134602
+      }
+    ]
   }
 }
