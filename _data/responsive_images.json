@@ -11078,5 +11078,26 @@
         "bytes": 140134
       }
     ]
+  },
+  "/assets/img/uploads/business-as-usual-a-catchphrase-born-again-in-wartime.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/business-as-usual-a-catchphrase-born-again-in-wartime-c3baf912c2-480.webp",
+        "width": 480,
+        "bytes": 28324
+      },
+      {
+        "src": "/assets/img/responsive/business-as-usual-a-catchphrase-born-again-in-wartime-c3baf912c2-960.webp",
+        "width": 960,
+        "bytes": 121870
+      },
+      {
+        "src": "/assets/img/responsive/business-as-usual-a-catchphrase-born-again-in-wartime-c3baf912c2-1600.webp",
+        "width": 1600,
+        "bytes": 150740
+      }
+    ]
   }
 }
