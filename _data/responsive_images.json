@@ -10910,5 +10910,26 @@
         "bytes": 134602
       }
     ]
+  },
+  "/assets/img/uploads/shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait-0e9aa98715-480.webp",
+        "width": 480,
+        "bytes": 38034
+      },
+      {
+        "src": "/assets/img/responsive/shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait-0e9aa98715-960.webp",
+        "width": 960,
+        "bytes": 126536
+      },
+      {
+        "src": "/assets/img/responsive/shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait-0e9aa98715-1600.webp",
+        "width": 1600,
+        "bytes": 190078
+      }
+    ]
   }
 }
