@@ -10847,5 +10847,26 @@
         "bytes": 126258
       }
     ]
+  },
+  "/assets/img/uploads/moradabad-the-mughal-town-that-makes-americas-christmas-decorations.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/moradabad-the-mughal-town-that-makes-americas-christmas-decorations-71e7b30477-480.webp",
+        "width": 480,
+        "bytes": 33282
+      },
+      {
+        "src": "/assets/img/responsive/moradabad-the-mughal-town-that-makes-americas-christmas-decorations-71e7b30477-960.webp",
+        "width": 960,
+        "bytes": 138472
+      },
+      {
+        "src": "/assets/img/responsive/moradabad-the-mughal-town-that-makes-americas-christmas-decorations-71e7b30477-1600.webp",
+        "width": 1600,
+        "bytes": 142988
+      }
+    ]
   }
 }
