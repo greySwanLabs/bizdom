@@ -11687,5 +11687,26 @@
         "bytes": 111670
       }
     ]
+  },
+  "/assets/img/uploads/four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own-63ac3ed6f2-480.webp",
+        "width": 480,
+        "bytes": 20690
+      },
+      {
+        "src": "/assets/img/responsive/four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own-63ac3ed6f2-960.webp",
+        "width": 960,
+        "bytes": 53590
+      },
+      {
+        "src": "/assets/img/responsive/four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own-63ac3ed6f2-1600.webp",
+        "width": 1600,
+        "bytes": 108188
+      }
+    ]
   }
 }
