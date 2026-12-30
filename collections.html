@@ -4,152 +4,246 @@ title: "Reading Collections"
 description: "Hand-picked trails through TheBizdom archive: curated reading collections on Indian business history."
 ---
 
-{% include bcl-styles.html %}
+<style>
+/* Let this page run edge to edge */
+.content, .post, .post-content.fullwidth { max-width: none; width: 100%; margin: 0; padding: 0; }
+.post { top: 0; }
+section.content { padding-top: var(--bd-header-h, 52px); }
+body > footer { margin-top: 0; }
+#bcl { --ink: #163936; --gut: max(20px, calc((100vw - 1320px) / 2)); font-family: "Titillium Web", Arial, sans-serif; color: var(--ink); text-align: left; font-size: 17px; line-height: 1.5; }
+#bcl *, #bcl *::before { box-sizing: border-box; }
+#bcl h1, #bcl h2, #bcl p, #bcl ol, #bcl ul, #bcl li { margin: 0; padding: 0; max-width: none; border: 0; font-family: inherit; text-align: left; color: inherit; }
+#bcl ol, #bcl ul { list-style: none; }
+#bcl li::before, #bcl li::marker { content: none; }
+#bcl a { color: inherit; text-decoration: none; border: 0; box-shadow: none; background-image: none; }
+#bcl button { font: inherit; color: inherit; background: none; border: 0; padding: 0; margin: 0; box-shadow: none; cursor: pointer; text-align: left; text-transform: none; letter-spacing: 0; }
+#bcl picture { display: block; }
+#bcl img { display: block; width: 100%; max-width: none; height: auto; aspect-ratio: 16 / 9; object-fit: cover; margin: 0; padding: 0; background: #fff; }
+#bcl :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 
-<div class="bcl">
+/* Opening: title beside a wall of nine trails */
+#bcl .bcl-hero { background: var(--bd-deep, #0F2A27); color: #fff; padding: 56px var(--gut) 64px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 56px; align-items: center; }
+#bcl h1 { font-size: clamp(2.6rem, 5vw, 4.2rem); line-height: 1; font-weight: 700; letter-spacing: -.02em; }
+#bcl .bcl-intro p { margin-top: 20px; font-size: 1.2rem; line-height: 1.5; color: #d5e6e2; max-width: 30em; }
+#bcl .bcl-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+#bcl .bcl-tile { display: block; background: var(--trail); color: var(--ink); border-radius: 6px; overflow: hidden; transition: transform .18s ease; }
+#bcl .bcl-tile span { display: block; padding: 8px 12px 10px; font-weight: 700; line-height: 1.2; }
+#bcl .bcl-tile:hover { transform: translateY(-4px); }
+
+/* One band per trail */
+#bcl .bcl-trail { background: var(--trail); padding: 56px 0 52px var(--gut); display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 48px; scroll-margin-top: var(--bd-header-h, 52px); }
+#bcl .bcl-dark { color: #fff; }
+#bcl .bcl-count { font-size: 1rem; line-height: 1.4; }
+#bcl h2 { font-size: clamp(1.9rem, 2.7vw, 2.4rem); line-height: 1.08; font-weight: 700; letter-spacing: -.015em; text-wrap: balance; }
+#bcl .bcl-trail h2 { margin-top: 6px; }
+#bcl h2 a:hover, #bcl .bcl-strip a:hover strong { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+#bcl .bcl-hook { margin-top: 14px; font-size: 1.06rem; line-height: 1.5; }
+#bcl .bcl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 20px; }
+#bcl .bcl-btn { display: inline-flex; align-items: center; min-height: 46px; padding: 8px 20px; border-radius: 6px; background: var(--ink); color: #fff; font-weight: 700; }
+#bcl .bcl-dark .bcl-btn, #bcl .bcl-foot .bcl-btn { background: #fff; color: var(--ink); }
+#bcl .bcl-btn:hover { opacity: .88; }
+#bcl .bcl-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+#bcl .bcl-ask { margin-top: 22px; }
+#bcl .bcl-ask p { font-weight: 700; font-size: 1rem; line-height: 1.4; }
+#bcl .bcl-ask button { display: block; width: 100%; padding: 8px 0; font-size: 1rem; line-height: 1.35; border-bottom: 1px solid color-mix(in srgb, currentColor 25%, transparent); }
+#bcl .bcl-ask button:last-child { border-bottom: 0; }
+#bcl .bcl-ask button:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* The shelf: story 1 large, the rest two deep, scrolling sideways */
+#bcl .bcl-shelf { min-width: 0; }
+#bcl .bcl-strip { --lead: 460px; display: grid; align-items: start; grid-auto-flow: column; grid-template-rows: auto auto; grid-template-columns: var(--lead); grid-auto-columns: 240px; gap: 22px 20px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; padding: 4px var(--gut) 4px 4px; }
+#bcl .bcl-strip::-webkit-scrollbar { display: none; }
+#bcl .bcl-strip li { scroll-snap-align: start; scroll-margin-left: 4px; min-width: 0; }
+#bcl .bcl-strip a { display: block; }
+#bcl .bcl-strip img { border-radius: 6px; }
+#bcl .bcl-strip small { display: block; margin-top: 8px; font-size: .88rem; line-height: 1.3; }
+#bcl .bcl-strip strong { display: block; margin-top: 2px; font-size: 1.02rem; line-height: 1.25; font-weight: 700; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+#bcl .bcl-strip .bcl-first { grid-row: 1 / span 2; }
+#bcl .bcl-first small { margin-top: 14px; font-size: 1rem; }
+#bcl .bcl-first strong { font-size: 1.6rem; line-height: 1.15; }
+#bcl .bcl-first em { display: block; margin-top: 8px; font-style: normal; font-size: 1.06rem; line-height: 1.45; }
+#bcl .bcl-end a { display: flex; align-items: center; aspect-ratio: 16 / 9; padding: 20px; border-radius: 6px; border: 2px solid currentColor; }
+#bcl .bcl-nav { display: flex; gap: 10px; margin: 18px 0 0 4px; }
+#bcl .bcl-nav button { width: 46px; height: 46px; border-radius: 50%; border: 2px solid currentColor; font-size: 1.2rem; line-height: 1; text-align: center; }
+#bcl .bcl-nav button:hover:not(:disabled) { background: var(--ink); border-color: var(--ink); color: #fff; }
+#bcl .bcl-nav button:disabled { opacity: .3; cursor: default; }
+#bcl .bcl-nav[hidden] { display: none; }
+
+/* Close */
+#bcl .bcl-foot { background: var(--bd-deep, #0F2A27); color: #fff; padding: 64px var(--gut); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 80px; }
+#bcl .bcl-foot p { margin-top: 10px; color: #d5e6e2; font-size: 1.06rem; line-height: 1.5; }
+#bcl .bcl-qs { margin: 14px 0 22px; }
+#bcl .bcl-qs button, #bcl .bcl-foot li a { display: block; width: 100%; padding: 10px 0; font-size: 1.1rem; line-height: 1.4; border-bottom: 1px solid rgba(255,255,255,.22); }
+#bcl .bcl-foot ul { margin-top: 14px; columns: 2; column-gap: 32px; }
+#bcl .bcl-foot li { break-inside: avoid; }
+#bcl .bcl-qs button:hover, #bcl .bcl-foot li a:hover { color: var(--bd-accent, #2EC4B6); }
+
+@media (max-width: 960px) {
+  #bcl .bcl-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 36px; padding-bottom: 36px; }
+  #bcl .bcl-trail { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 40px 0 32px; }
+  #bcl .bcl-info { display: contents; }
+  #bcl .bcl-info > * { margin-left: 20px; margin-right: 20px; }
+  #bcl .bcl-ask { order: 2; }
+  #bcl .bcl-shelf { margin-top: 22px; }
+  #bcl .bcl-strip { padding: 4px 20px; grid-auto-columns: 210px; gap: 18px 14px; }
+  #bcl .bcl-strip li { scroll-margin-left: 20px; }
+  #bcl .bcl-strip { --lead: min(78vw, 420px); }
+  #bcl .bcl-first strong { font-size: 1.4rem; }
+  #bcl .bcl-nav { display: none; }
+}
+@media (max-width: 600px) {
+  #bcl .bcl-intro p { font-size: 1.1rem; margin-top: 12px; }
+  #bcl .bcl-tiles { gap: 8px; }
+  #bcl .bcl-tile span { padding: 6px 7px 8px; font-size: .86rem; }
+  #bcl .bcl-foot { grid-template-columns: minmax(0, 1fr); padding-top: 44px; padding-bottom: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { #bcl * { transition: none; } }
+</style>
+
+<div class="bcl" id="bcl">
   <header class="bcl-hero">
-    <span class="bcl-eyebrow">TheBizdom Reading Room</span>
-    <h1>Reading Collections</h1>
-    <p class="bcl-sub">{{ site.data.collections | size }} curated trails through {{ site.posts.size }} stories of Indian business history. Read a trail from start to finish, or jump straight into the story that pulls you in.</p>
-    <div class="bcl-hero-meta">
-      <span>{{ site.data.collections | size }} curated trails</span>
-      <span>{{ site.posts.size }} stories in the archive</span>
-      <span>{{ site.data.pillars | size }} categories to explore</span>
+    <div class="bcl-intro">
+      <h1>Reading Collections</h1>
+      <p>{{ site.data.collections | size }} curated trails through {{ site.posts.size }} stories of Indian business history. Read a trail from start to finish, or jump straight into the story that pulls you in.</p>
     </div>
+    <nav class="bcl-tiles" aria-label="Jump to a collection">
+      {% for c in site.data.collections %}
+        {% assign tile_lead = false %}
+        {% assign first_slug = c.stories | first %}
+        {% for p in site.posts %}
+          {% assign tail = p.url | split: '/' | last %}
+          {% if tail == first_slug and tile_lead == false %}{% assign tile_lead = p %}{% endif %}
+        {% endfor %}
+        {% assign tile_img = c.tile_image %}
+        {% if tile_img == blank and tile_lead %}
+          {% assign tile_img = tile_lead.cover_plain | default: tile_lead.optimized_image | default: tile_lead.image %}
+        {% endif %}
+        <a class="bcl-tile{% if c.dark %} bcl-dark{% endif %}" style="--trail:{{ c.color }}" href="#{{ c.slug }}">
+          {% include responsive-image.html image=tile_img alt="" sizes="(min-width: 960px) 220px, 32vw" loading="eager" %}
+          <span>{{ c.tile_label | default: c.title }}</span>
+        </a>
+      {% endfor %}
+    </nav>
   </header>
 
-  <nav class="bcl-jump" aria-label="Jump to a collection">
-    <p class="bcl-jump-label">Jump to a trail</p>
-    <div class="bcl-jump-list">
-      {% for c in site.data.collections %}
-        {% case c.slug %}
-          {% when 'architecture-of-indian-capitalism' %}{% assign short_t = 'Indian Capitalism' %}
-          {% when 'clusters-that-built-india' %}{% assign short_t = 'Industrial Clusters' %}
-          {% when 'david-vs-goliath' %}{% assign short_t = 'David vs Goliath' %}
-          {% when 'merchants-and-trade-routes' %}{% assign short_t = 'Merchants & Trade' %}
-          {% when 'business-of-print-and-ideas' %}{% assign short_t = 'Print & Ideas' %}
-          {% when 'origin-stories-and-naming' %}{% assign short_t = 'Origins & Names' %}
-          {% when 'brand-wars-and-advertising' %}{% assign short_t = 'Brand Wars' %}
-          {% when 'computing-and-the-digital-turn' %}{% assign short_t = 'Computing' %}
-          {% when 'business-of-feeding-india' %}{% assign short_t = 'Feeding India' %}
-          {% else %}{% assign short_t = c.title %}
-        {% endcase %}
-        <a class="bcl-jump-chip" href="#{{ c.slug }}"><b>{{ forloop.index | prepend: '0' | slice: -2, 2 }}</b> {{ short_t }}</a>
-      {% endfor %}
-    </div>
-  </nav>
-
   {% for c in site.data.collections %}
+    {% assign first_slug = c.stories | first %}
     {% assign lead_post = false %}
-    {% assign lead_catlabel = '' %}
-    {% for s in c.stories %}
-      {% for p in site.posts %}
-        {% assign tail = p.url | split: '/' | last %}
-        {% if tail == s and lead_post == false %}
-          {% assign lead_post = p %}
-          {% include catlabel.html cat=p.category %}
-          {% assign lead_catlabel = catlabel %}
-        {% endif %}
-      {% endfor %}
+    {% for p in site.posts %}
+      {% assign tail = p.url | split: '/' | last %}
+      {% if tail == first_slug and lead_post == false %}{% assign lead_post = p %}{% endif %}
     {% endfor %}
-
-    <section class="bcl-card" id="{{ c.slug }}" aria-labelledby="bcl-h-{{ c.slug }}">
-      <div class="bcl-card-accent"></div>
-      <div class="bcl-body">
-        <div class="bcl-top">
-          <div>
-            <div class="bcl-meta">
-              <span class="bcl-pill bcl-pill-num">Trail {{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
-              <span class="bcl-pill bcl-pill-count">{{ c.stories.size }} stories</span>
-            </div>
-            <h2 id="bcl-h-{{ c.slug }}"><a class="bcl-title-link" href="{{ site.baseurl }}/collections/{{ c.slug }}/">{{ c.title }}</a></h2>
-            <p class="bcl-hook">{{ c.hook }}</p>
-            <div class="bcl-actions">
-              {% if lead_post %}
-                <a class="bcl-start" href="{{ lead_post.url | prepend: site.baseurl }}">Start with story 1 &rarr;</a>
-              {% endif %}
-              <a class="bcl-open-trail" href="{{ site.baseurl }}/collections/{{ c.slug }}/">Full trail &amp; share &rarr;</a><a class="bcl-more" href="{{ site.baseurl }}/tags/">Explore houses, communities &amp; regions &rarr;</a>
-            </div>
-          </div>
-
+    <section class="bcl-trail{% if c.dark %} bcl-dark{% endif %}" id="{{ c.slug }}" style="--trail:{{ c.color }}" aria-labelledby="h-{{ c.slug }}">
+      <div class="bcl-info">
+        <p class="bcl-count">Trail {{ forloop.index }} &middot; {{ c.stories.size }} stories</p>
+        <h2 id="h-{{ c.slug }}"><a href="{{ site.baseurl }}/collections/{{ c.slug }}/">{{ c.title }}</a></h2>
+        <p class="bcl-hook">{{ c.hook }}</p>
+        <div class="bcl-actions">
           {% if lead_post %}
-            <a class="bcl-lead" href="{{ lead_post.url | prepend: site.baseurl }}">
-              <div class="bcl-lead-img">
-                {% assign lead_image = lead_post.cover_plain | default: lead_post.optimized_image | default: lead_post.image %}
-                {% include responsive-image.html image=lead_image alt=lead_post.title sizes="(min-width: 861px) 272px, 132px" %}
-              </div>
-              <div class="bcl-lead-body">
-                <span class="bcl-lead-tag">Start here · {{ lead_catlabel }}</span>
-                <span class="bcl-lead-title">{{ lead_post.title }}</span>
-                {% if lead_post.description %}
-                  <p class="bcl-lead-desc">{{ lead_post.description | strip_html }}</p>
-                {% endif %}
-              </div>
-            </a>
+            <a class="bcl-btn" href="{{ lead_post.url | prepend: site.baseurl }}">Start with story 1</a>
           {% endif %}
+          <a class="bcl-link" href="{{ site.baseurl }}/collections/{{ c.slug }}/">Full trail and share</a>
         </div>
-
-        <ol class="bcl-grid">
+        <div class="bcl-ask">
+          <p>Ask the Archive</p>
+          <div>
+            {% for item in c.ask_items %}
+              <button type="button" data-ask-q="{{ item.q | escape }}">{{ item.label }}</button>
+            {% endfor %}
+            <button type="button" data-ask-open="1">Ask your own question</button>
+          </div>
+        </div>
+      </div>
+      <div class="bcl-shelf">
+        <ol class="bcl-strip" tabindex="0" aria-label="Stories in {{ c.title | escape }}">
           {% for s in c.stories %}
             {% assign sidx = forloop.index %}
-            {% if sidx == 1 %}{% continue %}{% endif %}
             {% for p in site.posts %}
               {% assign tail = p.url | split: '/' | last %}
               {% if tail == s %}
-                {% include catlabel.html cat=p.category %}
-                <li>
-                  <a class="bcl-row" href="{{ p.url | prepend: site.baseurl }}">
-                    <div class="bcl-thumb">
-                      {% assign row_image = p.cover_plain | default: p.optimized_image | default: p.image %}
-                      {% include responsive-image.html image=row_image alt=p.title sizes="76px" %}
-                    </div>
-                    <div class="bcl-row-text">
-                      <span class="bcl-row-meta"><span class="bcl-idx">{{ sidx | prepend: '0' | slice: -2, 2 }}</span>{{ catlabel }} &middot; {{ p.date | date: "%d %b %Y" }}</span>
-                      <span class="bcl-row-title">{{ p.title }}</span>
-                    </div>
-                  </a>
-                </li>
+                {% if sidx == 1 %}
+                  <li class="bcl-first"><a href="{{ p.url | prepend: site.baseurl }}">
+                    {% assign cover_img = p.cover_plain | default: p.optimized_image | default: p.image %}
+                    {% include responsive-image.html image=cover_img alt="" sizes="(min-width: 960px) 460px, 78vw" %}
+                    <small>Start here</small>
+                    <strong>{{ p.title }}</strong>
+                    {% if p.description %}<em>{{ p.description | strip_html }}</em>{% endif %}
+                  </a></li>
+                {% else %}
+                  {% include catlabel.html cat=p.category %}
+                  <li><a href="{{ p.url | prepend: site.baseurl }}">
+                    {% assign cover_img = p.cover_plain | default: p.optimized_image | default: p.image %}
+                    {% include responsive-image.html image=cover_img alt="" sizes="240px" %}
+                    <small>{{ sidx }} &middot; {{ catlabel }}</small>
+                    <strong>{{ p.title }}</strong>
+                  </a></li>
+                {% endif %}
               {% endif %}
             {% endfor %}
           {% endfor %}
+          {% assign rem_mod = c.stories.size | minus: 1 | modulo: 2 %}
+          {% if rem_mod == 1 %}
+            <li class="bcl-end"><a href="{{ site.baseurl }}/collections/{{ c.slug }}/"><strong>See all {{ c.stories.size }} stories on one page</strong></a></li>
+          {% endif %}
         </ol>
-
-        <div class="bcl-ask">
-          <div class="bcl-ask-head">
-            <p class="bcl-ask-label">Ask the Archive about this trail</p>
-            <button type="button" class="bcl-ask-own" data-ask-open="1">Ask your own question &rarr;</button>
-          </div>
-          <div class="bcl-ask-chips">
-            {% include collection-ask-chips.html slug=c.slug %}
-          </div>
+        <div class="bcl-nav">
+          <button aria-label="Previous stories in {{ c.title | escape }}" data-dir="-1" type="button">&larr;</button>
+          <button aria-label="More stories in {{ c.title | escape }}" data-dir="1" type="button">&rarr;</button>
         </div>
       </div>
     </section>
   {% endfor %}
 
-  <section class="bcl-browse" aria-labelledby="bcl-browse-title">
-    <h2 id="bcl-browse-title">Browse the archive another way</h2>
-    <p>Prefer a straight category view? Each pillar collects every story we have published in that section.</p>
-    <div class="bcl-browse-row">
-      {% for p in site.data.pillars %}
-        <a class="bcl-chip" href="{{ site.baseurl }}/category/{{ p.slug }}/">{{ p.short }}</a>
-      {% endfor %}
-      <a class="bcl-chip" href="{{ site.baseurl }}/tags/">Story atlas: eras, houses &amp; regions</a>
-    </div>
-  </section>
-
-  <section class="bcl-ask-main" aria-labelledby="bcl-ask-main-title">
-    <div class="bcl-ask-main-copy">
-      <h2 id="bcl-ask-main-title">Ask the Archive</h2>
-      <p>Hundreds of stories from Indian business history, searchable in plain English. Ask about a company, founder, era or brand war and get an answer with sources from the stories.</p>
-      <div class="bcl-ask-main-examples">
-        <button type="button" class="bcl-chip" data-ask-q="How did Fevicol become iconic?">How did Fevicol become iconic?</button>
-        <button type="button" class="bcl-chip" data-ask-q="How did Nirma compete with Surf?">How did Nirma compete with Surf?</button>
-        <button type="button" class="bcl-chip" data-ask-q="Who built India’s first steel plant?">Who built India’s first steel plant?</button>
-      </div>
-    </div>
-    <button type="button" class="bcl-open-btn" data-ask-open="1">Ask a question</button>
-  </section>
+  <section class="bcl-foot">
+<div>
+<h2>Ask the Archive</h2>
+<p>Ask about a company, founder, era or brand war and get an answer with sources from the stories.</p>
+<div class="bcl-qs">
+<button data-ask-q="How did Fevicol become iconic?" type="button">How did Fevicol become iconic?</button>
+<button data-ask-q="How did Nirma compete with Surf?" type="button">How did Nirma compete with Surf?</button>
+<button data-ask-q="Who built India’s first steel plant?" type="button">Who built India’s first steel plant?</button>
+</div>
+<button class="bcl-btn" data-ask-open="1" type="button">Ask a question</button>
+</div>
+<div>
+<h2>Browse another way</h2>
+<p>Each category collects every story we have published in that section.</p>
+<ul>{% for p in site.data.pillars %}<li><a href="{{ site.baseurl }}/category/{{ p.slug }}/">{{ p.short }}</a></li>{% endfor %}<li><a href="{{ site.baseurl }}/tags/">Story atlas: eras, houses &amp; regions</a></li></ul>
+</div>
+</section>
 </div>
 
-{% include bcl-ask-script.html %}
+<script>
+(function () {
+  var root = document.getElementById('bcl');
+  if (!root) return;
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  root.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b) return;
+    if (b.dataset.dir) {
+      var strip = b.closest('.bcl-shelf').querySelector('.bcl-strip');
+      strip.scrollBy({ left: b.dataset.dir * strip.clientWidth * 0.8, behavior: calm.matches ? 'auto' : 'smooth' });
+      return;
+    }
+    if (!window.BizdomAssistant) return;
+    if (b.dataset.askQ) window.BizdomAssistant.ask(b.dataset.askQ);
+    else if (b.dataset.askOpen) window.BizdomAssistant.open();
+  });
+
+  root.querySelectorAll('.bcl-shelf').forEach(function (shelf) {
+    var strip = shelf.querySelector('.bcl-strip');
+    var nav = shelf.querySelector('.bcl-nav');
+    function update() {
+      var max = strip.scrollWidth - strip.clientWidth;
+      nav.hidden = max < 8;
+      nav.children[0].disabled = strip.scrollLeft < 8;
+      nav.children[1].disabled = strip.scrollLeft > max - 8;
+    }
+    strip.addEventListener('scroll', update, { passive: true });
+    new ResizeObserver(update).observe(strip);
+    update();
+  });
+})();
+</script>
