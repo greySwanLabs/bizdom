@@ -11246,5 +11246,26 @@
         "bytes": 127796
       }
     ]
+  },
+  "/assets/img/uploads/officers-choice-the-budget-whisky-that-outlasted-two-liquor-empires.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/officers-choice-the-budget-whisky-that-outlasted-two-liquor-empires-e782c756b5-480.webp",
+        "width": 480,
+        "bytes": 22012
+      },
+      {
+        "src": "/assets/img/responsive/officers-choice-the-budget-whisky-that-outlasted-two-liquor-empires-e782c756b5-960.webp",
+        "width": 960,
+        "bytes": 84422
+      },
+      {
+        "src": "/assets/img/responsive/officers-choice-the-budget-whisky-that-outlasted-two-liquor-empires-e782c756b5-1600.webp",
+        "width": 1600,
+        "bytes": 138126
+      }
+    ]
   }
 }

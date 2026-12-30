@@ -1549,7 +1549,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait",
+   "slug": "officers-choice-the-budget-whisky-that-outlasted-two-liquor-empires",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -3175,6 +3175,20 @@
   {
    "slug": "the-parsis-and-the-making-of-bombays-newspaper-industry",
    "why": "Same reading path"
+  }
+ ],
+ "officers-choice-the-budget-whisky-that-outlasted-two-liquor-empires": [
+  {
+   "slug": "shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-battle-for-lt-the-chhabrias-ambanis-and-birlas",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "mcdowells-of-whisky-cola-and-pizzas",
+   "why": "Hand-picked"
   }
  ],
  "sugar-shakkar-cheeni-and-misri": [
