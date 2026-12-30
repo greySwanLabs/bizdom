@@ -11708,5 +11708,26 @@
         "bytes": 108188
       }
     ]
+  },
+  "/assets/img/uploads/firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist-27eae2f849-480.webp",
+        "width": 480,
+        "bytes": 22076
+      },
+      {
+        "src": "/assets/img/responsive/firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist-27eae2f849-960.webp",
+        "width": 960,
+        "bytes": 63366
+      },
+      {
+        "src": "/assets/img/responsive/firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist-27eae2f849-1600.webp",
+        "width": 1600,
+        "bytes": 142848
+      }
+    ]
   }
 }
