@@ -11729,5 +11729,26 @@
         "bytes": 142848
       }
     ]
+  },
+  "/assets/img/uploads/snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares-770b95f87a-480.webp",
+        "width": 480,
+        "bytes": 27224
+      },
+      {
+        "src": "/assets/img/responsive/snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares-770b95f87a-960.webp",
+        "width": 960,
+        "bytes": 72988
+      },
+      {
+        "src": "/assets/img/responsive/snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares-770b95f87a-1600.webp",
+        "width": 1600,
+        "bytes": 149938
+      }
+    ]
   }
 }
