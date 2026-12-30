@@ -2,6 +2,16 @@
 - slug: architecture-of-indian-capitalism
   title: "The Architecture of Indian Capitalism"
   hook: "Managing agencies, banks, oil shocks, stock exchanges and the institutions that quietly financed two centuries of Indian business."
+  tile_label: "Indian Capitalism"
+  color: "#E8CF9A"
+  tile_image: "/assets/img/uploads/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital.jpg"
+  ask_items:
+    - q: "Why did India pledge its gold reserves in 1991?"
+      label: "Why did India pledge its gold reserves in 1991?"
+    - q: "How did Udupi and Mangalore give India five banks?"
+      label: "How did Udupi and Mangalore give India five banks?"
+    - q: "Why does SEBI keep fighting kerb markets?"
+      label: "Why does SEBI keep fighting kerb markets?"
   stories:
     - the-business-of-managing-other-peoples-businesses
     - the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks
@@ -17,6 +27,16 @@
 - slug: clusters-that-built-india
   title: "Clusters That Built India"
   hook: "Small towns with world-class trades: perfume, textbooks, machine tools, locks, matches, jeans and coaching."
+  tile_label: "Industrial Clusters"
+  color: "#F2BF97"
+  tile_image: "/assets/img/uploads/alleppey-coir-how-kerala-floated-an-industry-on-coconut-fibre.jpg"
+  ask_items:
+    - q: "Why is mitti ka attar difficult to make during the monsoon?"
+      label: "Why is mitti ka attar hard to make in monsoon?"
+    - q: "How did Kota become India's coaching factory town?"
+      label: "How did Kota become a coaching town?"
+    - q: "How did Sivakasi become India's matchbox and fireworks capital?"
+      label: "How did Sivakasi build its matchbox empire?"
   stories:
     - kannauj-the-making-of-indias-perfume-industry
     - s-chand-and-the-textbook-publishers-of-delhi
@@ -34,6 +54,16 @@
 - slug: david-vs-goliath
   title: "David vs Goliath"
   hook: "The challenger brands and family firms that took on the giants and changed Indian marketing forever."
+  tile_label: "David vs Goliath"
+  color: "#A5D2EC"
+  tile_image: "/assets/img/uploads/parachute-ki-kasam-marico-vs-hindustan-lever.jpg"
+  ask_items:
+    - q: "How did Nirma compete with Surf on price?"
+      label: "How did Nirma compete with Surf on price?"
+    - q: "How did Balaji Wafers take on Lay's?"
+      label: "How did Balaji Wafers take on Lay's?"
+    - q: "How did Marico take on Hindustan Lever?"
+      label: "How did Marico take on Hindustan Lever?"
   stories:
     - parachute-ki-kasam-marico-vs-hindustan-lever
     - the-making-of-nirma
@@ -49,6 +79,16 @@
 - slug: merchants-and-trade-routes
   title: "Merchants & Trade Routes"
   hook: "Gujarati dhows, Chettiar bankers and Marwari firms: the networks that moved goods and credit across the Indian Ocean."
+  tile_label: "Merchants & Trade"
+  color: "#E0A07C"
+  tile_image: "/assets/img/uploads/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean.jpg"
+  ask_items:
+    - q: "How did Nattukottai Chettiars build a banking network across Southeast Asia?"
+      label: "How did Chettiars bank across Southeast Asia?"
+    - q: "How did Marwari firms rise in Calcutta's Burrabazar?"
+      label: "How did Marwaris rise in Burrabazar?"
+    - q: "How did Gujarati merchants trade from Cambay to Zanzibar?"
+      label: "How did trade run from Cambay to Zanzibar?"
   stories:
     - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
     - the-chettiars-bankers-across-the-bay-of-bengal
@@ -61,6 +101,16 @@
 - slug: business-of-print-and-ideas
   title: "The Business of Print & Ideas"
   hook: "Publishers, booksellers, printers and newspaper men: how reading became an industry in India."
+  tile_label: "Print & Ideas"
+  color: "#CDBBE8"
+  tile_image: "/assets/img/uploads/delhi-press.jpg"
+  ask_items:
+    - q: "How did Nawal Kishore build an empire of books in Lucknow?"
+      label: "How did Nawal Kishore build his book empire?"
+    - q: "What were the Great Indian Newspaper Wars?"
+      label: "What were the Great Indian Newspaper Wars?"
+    - q: "How did Ramoji Rao build Eenadu from chit funds?"
+      label: "How did Ramoji Rao build Eenadu?"
   stories:
     - the-great-indian-newspaper-wars
     - the-making-of-delhi-press
@@ -75,6 +125,16 @@
 - slug: origin-stories-and-naming
   title: "Origin Stories & Naming"
   hook: "Where names, inventions and everyday words got their start, from vanaspati to vacuum tubes."
+  tile_label: "Origins & Names"
+  color: "#F3C24B"
+  tile_image: "/assets/img/uploads/how-dada-became-dalda.jpg"
+  ask_items:
+    - q: "How did Dada become Dalda?"
+      label: "How did Dada become Dalda?"
+    - q: "How did Duke's soft drink get named after a cricket ball?"
+      label: "Why is Duke's named after a cricket ball?"
+    - q: "Where did Intel get its name?"
+      label: "Where did Intel get its name?"
   stories:
     - indian-brands-firangi-names
     - before-edison-there-was-swan
@@ -88,6 +148,17 @@
 - slug: brand-wars-and-advertising
   title: "Brand Wars & the Advertising Game"
   hook: "Radio shows, colour TV, film stars and court fights over a cartoon agent: how Indian companies learned to win the customer's attention."
+  tile_label: "Brand Wars"
+  color: "#8C1A1F"
+  tile_image: "/assets/img/uploads/1982-the-year-indian-advertising-changed-forever.jpg"
+  dark: true
+  ask_items:
+    - q: "How did Binaca Geetmala sell toothpaste?"
+      label: "How did Binaca Geetmala sell toothpaste?"
+    - q: "What was the Gems Bond battle of the two James Bonds?"
+      label: "Why did Gems Bond go to court?"
+    - q: "How did cricket ads persuade Indian adults to eat Cadbury Dairy Milk?"
+      label: "How did cricket sell Dairy Milk to adults?"
   stories:
     - rooh-afza-a-princess-a-newspaper-and-a-sharbat
     - a-radio-brand-binaca
@@ -103,6 +174,16 @@
 - slug: computing-and-the-digital-turn
   title: "Computing & the Digital Turn"
   hook: "From human computers in Bombay to apps built in Udupi: how India learned to compute, write code and move money on software."
+  tile_label: "Computing"
+  color: "#A3D3C4"
+  tile_image: "/assets/img/uploads/computer-point-the-licence-raj-computer-store.jpg"
+  ask_items:
+    - q: "How did a vanaspati company become Wipro's software business?"
+      label: "How did a vanaspati firm write software?"
+    - q: "How did C-DOT yellow PCO booths connect India before mobile phones?"
+      label: "How did yellow PCO booths connect India?"
+    - q: "How did India build UPI as a public payment network?"
+      label: "How did India build UPI?"
   stories:
     - when-computer-was-a-job-title
     - samarendra-kumar-mitra-and-the-making-of-indias-first-computer
@@ -118,6 +199,16 @@
 - slug: business-of-feeding-india
   title: "The Business of Feeding India"
   hook: "Butter, bakarwadi, two-minute noodles and the dosa trail: the dairies, kitchens and snack makers that fed a changing India."
+  tile_label: "Feeding India"
+  color: "#F7DF86"
+  tile_image: "/assets/img/uploads/polson-the-butter-brand-that-led-to-the-birth-of-amul.jpg"
+  ask_items:
+    - q: "How did Polson's butter monopoly lead to the birth of Amul?"
+      label: "How did Polson lead to the birth of Amul?"
+    - q: "How did Partition divide the Kissan fruit brand?"
+      label: "How did Partition divide Kissan?"
+    - q: "Why did Maggi vanish from Indian shelves for five months?"
+      label: "Why did Maggi vanish for five months?"
   stories:
     - polson-the-butter-brand-that-led-to-the-birth-of-amul
     - kissan-the-fruit-brand-that-partition-divided

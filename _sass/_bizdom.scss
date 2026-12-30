@@ -1759,3 +1759,18 @@ footer {
     margin-right: 0;
   }
 }
+
+/* Keep header dark on scroll across light pages so white logo and icons stay visible */
+body .bar-header {
+  background-color: #163936 !important;
+}
+
+body .bar-header .icon-menu,
+body .bar-header .icon-search {
+  fill: #fff !important;
+}
+
+body .bar-header .logo,
+body .bar-header .logo a {
+  color: #fff !important;
+}
