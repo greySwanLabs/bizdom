@@ -1,0 +1,40 @@
+{% case include.slug %}
+              {% when 'architecture-of-indian-capitalism' %}
+                <button type="button" class="bcl-chip" data-ask-q="Why did India pledge its gold reserves in 1991?">Why did India pledge its gold reserves in 1991?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Udupi and Mangalore give India five banks?">How did Udupi and Mangalore give India five banks?</button>
+                <button type="button" class="bcl-chip" data-ask-q="Why does SEBI keep fighting kerb markets?">Why does SEBI keep fighting kerb markets?</button>
+              {% when 'clusters-that-built-india' %}
+                <button type="button" class="bcl-chip" data-ask-q="Why is mitti ka attar difficult to make during the monsoon?">Why is mitti ka attar hard to make in monsoon?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Kota become India's coaching factory town?">How did Kota become a coaching town?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Sivakasi become India's matchbox and fireworks capital?">How did Sivakasi build its matchbox empire?</button>
+              {% when 'david-vs-goliath' %}
+                <button type="button" class="bcl-chip" data-ask-q="How did Nirma compete with Surf on price?">How did Nirma compete with Surf on price?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Balaji Wafers take on Lay's?">How did Balaji Wafers take on Lay's?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Marico take on Hindustan Lever?">How did Marico take on Hindustan Lever?</button>
+              {% when 'merchants-and-trade-routes' %}
+                <button type="button" class="bcl-chip" data-ask-q="How did Nattukottai Chettiars build a banking network across Southeast Asia?">How did Chettiars bank across Southeast Asia?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Marwari firms rise in Calcutta's Burrabazar?">How did Marwaris rise in Burrabazar?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Gujarati merchants trade from Cambay to Zanzibar?">How did trade run from Cambay to Zanzibar?</button>
+              {% when 'business-of-print-and-ideas' %}
+                <button type="button" class="bcl-chip" data-ask-q="How did Nawal Kishore build an empire of books in Lucknow?">How did Nawal Kishore build his book empire?</button>
+                <button type="button" class="bcl-chip" data-ask-q="What were the Great Indian Newspaper Wars?">What were the Great Indian Newspaper Wars?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Ramoji Rao build Eenadu from chit funds?">How did Ramoji Rao build Eenadu?</button>
+              {% when 'origin-stories-and-naming' %}
+                <button type="button" class="bcl-chip" data-ask-q="How did Dada become Dalda?">How did Dada become Dalda?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Duke's soft drink get named after a cricket ball?">Why is Duke's named after a cricket ball?</button>
+                <button type="button" class="bcl-chip" data-ask-q="Where did Intel get its name?">Where did Intel get its name?</button>
+              {% when 'brand-wars-and-advertising' %}
+                <button type="button" class="bcl-chip" data-ask-q="How did Binaca Geetmala sell toothpaste?">How did Binaca Geetmala sell toothpaste?</button>
+                <button type="button" class="bcl-chip" data-ask-q="What was the Gems Bond battle of the two James Bonds?">Why did Gems Bond go to court?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did cricket ads persuade Indian adults to eat Cadbury Dairy Milk?">How did cricket sell Dairy Milk to adults?</button>
+              {% when 'computing-and-the-digital-turn' %}
+                <button type="button" class="bcl-chip" data-ask-q="How did a vanaspati company become Wipro's software business?">How did a vanaspati firm write software?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did C-DOT yellow PCO booths connect India before mobile phones?">How did yellow PCO booths connect India?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did India build UPI as a public payment network?">How did India build UPI?</button>
+              {% when 'business-of-feeding-india' %}
+                <button type="button" class="bcl-chip" data-ask-q="How did Polson's butter monopoly lead to the birth of Amul?">How did Polson lead to the birth of Amul?</button>
+                <button type="button" class="bcl-chip" data-ask-q="How did Partition divide the Kissan fruit brand?">How did Partition divide Kissan?</button>
+                <button type="button" class="bcl-chip" data-ask-q="Why did Maggi vanish from Indian shelves for five months?">Why did Maggi vanish for five months?</button>
+              {% else %}
+                <button type="button" class="bcl-chip" data-ask-q="Tell me about {{ c.title }}">Tell me about {{ c.title }}</button>
+            {% endcase %}
