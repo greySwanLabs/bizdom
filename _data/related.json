@@ -55,6 +55,20 @@
    "why": "Hand-picked"
   }
  ],
+ "the-popcorn-brand-pvr-sold-to-the-maker-of-parachute": [
+  {
+   "slug": "two-acts",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-making-of-marico",
+   "why": "Hand-picked"
+  }
+ ],
  "the-railway-waiting-list-that-built-ixigo": [
   {
    "slug": "why-corporate-accounts-outlive-consumer-discounts-tci-cox-and-kings-and-the-ixigo-yatra-deal",
@@ -383,7 +397,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "slug": "the-popcorn-brand-pvr-sold-to-the-maker-of-parachute",
    "why": "Also about Consumer & Retail"
   },
   {
@@ -429,8 +443,8 @@
    "why": "Same reading path"
   },
   {
-   "slug": "salman-khan-and-campa-cola",
-   "why": "Same reading path"
+   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "why": "Also about Consumer & Retail"
   }
  ],
  "from-reverse-engineering-to-novel-molecules-the-making-of-wockhardts-zaynich": [
@@ -751,8 +765,8 @@
    "why": "Same reading path"
   },
   {
-   "slug": "brand-story-of-britannia",
-   "why": "From this story’s reading list"
+   "slug": "salman-khan-and-campa-cola",
+   "why": "Same reading path"
   }
  ],
  "angadias-the-men-who-carried-indias-merchant-wealth": [
@@ -5497,7 +5511,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-wartime-origins-of-fanta",
+   "slug": "brand-story-of-britannia",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -7397,7 +7411,7 @@
    "why": "Also about Food & Beverage"
   },
   {
-   "slug": "brand-story-of-britannia",
+   "slug": "the-wartime-origins-of-fanta",
    "why": "From this story’s reading list"
   },
   {

@@ -11603,5 +11603,26 @@
         "bytes": 110474
       }
     ]
+  },
+  "/assets/img/uploads/the-popcorn-brand-pvr-sold-to-the-maker-of-parachute.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-popcorn-brand-pvr-sold-to-the-maker-of-parachute-eb33fa6786-480.webp",
+        "width": 480,
+        "bytes": 21002
+      },
+      {
+        "src": "/assets/img/responsive/the-popcorn-brand-pvr-sold-to-the-maker-of-parachute-eb33fa6786-960.webp",
+        "width": 960,
+        "bytes": 56712
+      },
+      {
+        "src": "/assets/img/responsive/the-popcorn-brand-pvr-sold-to-the-maker-of-parachute-eb33fa6786-1600.webp",
+        "width": 1600,
+        "bytes": 116996
+      }
+    ]
   }
 }
