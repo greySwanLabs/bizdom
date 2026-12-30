@@ -11225,5 +11225,26 @@
         "bytes": 169226
       }
     ]
+  },
+  "/assets/img/uploads/the-industries-that-built-the-smartphone-before-it-existed.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-industries-that-built-the-smartphone-before-it-existed-bdfdea789d-480.webp",
+        "width": 480,
+        "bytes": 27768
+      },
+      {
+        "src": "/assets/img/responsive/the-industries-that-built-the-smartphone-before-it-existed-bdfdea789d-960.webp",
+        "width": 960,
+        "bytes": 99462
+      },
+      {
+        "src": "/assets/img/responsive/the-industries-that-built-the-smartphone-before-it-existed-bdfdea789d-1600.webp",
+        "width": 1600,
+        "bytes": 127796
+      }
+    ]
   }
 }

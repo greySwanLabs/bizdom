@@ -2561,6 +2561,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "the-industries-that-built-the-smartphone-before-it-existed": [
+  {
+   "slug": "the-eight-men-who-left-shockley",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-first-mobile-call-was-to-a-rival",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-invention-of-glass-and-its-hummingbird-effect",
+   "why": "Hand-picked"
+  }
+ ],
  "the-tomatoes-that-got-pepsi-into-india": [
   {
    "slug": "double-seven-indias-sarkari-cola",
@@ -4569,7 +4583,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-pakistan-went-mobile-before-india",
+   "slug": "the-industries-that-built-the-smartphone-before-it-existed",
    "why": "Also about Communication"
   },
   {
