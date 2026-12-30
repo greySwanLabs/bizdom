@@ -11330,5 +11330,26 @@
         "bytes": 143504
       }
     ]
+  },
+  "/assets/img/uploads/from-coca-colas-bottling-territories-to-flipkarts-delivery-routes.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-coca-colas-bottling-territories-to-flipkarts-delivery-routes-a55445873f-480.webp",
+        "width": 480,
+        "bytes": 34654
+      },
+      {
+        "src": "/assets/img/responsive/from-coca-colas-bottling-territories-to-flipkarts-delivery-routes-a55445873f-960.webp",
+        "width": 960,
+        "bytes": 126028
+      },
+      {
+        "src": "/assets/img/responsive/from-coca-colas-bottling-territories-to-flipkarts-delivery-routes-a55445873f-1600.webp",
+        "width": 1600,
+        "bytes": 143226
+      }
+    ]
   }
 }

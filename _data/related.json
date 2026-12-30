@@ -75,12 +75,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "nse-the-rs-10000-crore-matching-engine",
-   "why": "Also about Finance & Markets"
+   "slug": "from-coca-colas-bottling-territories-to-flipkarts-delivery-routes",
+   "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
-   "why": "Also about Consumer & Retail"
+   "slug": "nse-the-rs-10000-crore-matching-engine",
+   "why": "Also about Finance & Markets"
   }
  ],
  "forest-essentials-hotel-soap": [
@@ -191,7 +191,7 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "the-millennium-bug-that-built-an-industry",
+   "slug": "wipro-the-vanaspati-company-that-wrote-software",
    "why": "Same reading path"
   }
  ],
@@ -737,7 +737,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-stationmasters-son-and-asian-paints-rs-30-lakh-computer",
+   "slug": "the-millennium-bug-that-built-an-industry",
    "why": "Same reading path"
   }
  ],
@@ -1129,7 +1129,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "carona-the-forgotten-rival-of-bata",
+   "slug": "the-stationmasters-son-and-asian-paints-rs-30-lakh-computer",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -1437,7 +1437,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire",
+   "slug": "carona-the-forgotten-rival-of-bata",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -1723,11 +1723,11 @@
  ],
  "bandar-chhap-indias-original-charcoal-tooth-powder": [
   {
-   "slug": "carona-the-forgotten-rival-of-bata",
+   "slug": "nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire",
+   "slug": "carona-the-forgotten-rival-of-bata",
    "why": "From this story’s reading list"
   },
   {
@@ -1881,7 +1881,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "carona-the-forgotten-rival-of-bata",
+   "slug": "nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire",
    "why": "From this story’s reading list"
   },
   {
@@ -2249,7 +2249,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds",
+   "slug": "carona-the-forgotten-rival-of-bata",
    "why": "From this story’s reading list"
   }
  ],
@@ -2923,6 +2923,20 @@
   {
    "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
    "why": "Same reading path"
+  }
+ ],
+ "from-coca-colas-bottling-territories-to-flipkarts-delivery-routes": [
+  {
+   "slug": "flipkart-the-making-of-an-indian-retailer",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "where-2-technologies-the-sydney-desktop-app-that-became-google-maps",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "naspers-the-32-million-tencent-bet-and-indias-internet",
+   "why": "Hand-picked"
   }
  ],
  "hatsun-agro-the-ice-candy-seller-who-built-indias-largest-private-dairy": [
