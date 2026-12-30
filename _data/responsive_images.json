@@ -11645,5 +11645,26 @@
         "bytes": 131960
       }
     ]
+  },
+  "/assets/img/uploads/rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores-048e033477-480.webp",
+        "width": 480,
+        "bytes": 25234
+      },
+      {
+        "src": "/assets/img/responsive/rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores-048e033477-960.webp",
+        "width": 960,
+        "bytes": 71382
+      },
+      {
+        "src": "/assets/img/responsive/rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores-048e033477-1600.webp",
+        "width": 1600,
+        "bytes": 112404
+      }
+    ]
   }
 }
