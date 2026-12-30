@@ -11498,5 +11498,26 @@
         "bytes": 135096
       }
     ]
+  },
+  "/assets/img/uploads/the-shampoo-quiz-behind-hindustan-unilevers-rs-2955-crore-minimalist-bet.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-shampoo-quiz-behind-hindustan-unilevers-rs-2955-crore-minimalist-bet-74a42d0799-480.webp",
+        "width": 480,
+        "bytes": 17624
+      },
+      {
+        "src": "/assets/img/responsive/the-shampoo-quiz-behind-hindustan-unilevers-rs-2955-crore-minimalist-bet-74a42d0799-960.webp",
+        "width": 960,
+        "bytes": 50930
+      },
+      {
+        "src": "/assets/img/responsive/the-shampoo-quiz-behind-hindustan-unilevers-rs-2955-crore-minimalist-bet-74a42d0799-1600.webp",
+        "width": 1600,
+        "bytes": 106146
+      }
+    ]
   }
 }
