@@ -95,7 +95,7 @@ layout: main
             <h2 class="bd-zone-title">Curated Reading Paths<small>Hand-picked trails through the archive. Start anywhere, read in any order.</small></h2>
             <div class="bd-colgrid">
                 {% for c in site.data.collections %}
-                    <a class="bd-colcard" href="{{ site.baseurl }}/collections/#{{ c.slug }}">
+                    <a class="bd-colcard" href="{{ site.baseurl }}/collections/{{ c.slug }}/">
                         <span class="bd-count">{{ c.stories.size }} stories</span>
                         <h3>{{ c.title }}</h3>
                         <p>{{ c.hook }}</p>

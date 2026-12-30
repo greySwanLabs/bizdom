@@ -1,0 +1,20 @@
+<script>
+(function () {
+  function initBclAsk() {
+    var root = document.querySelector('.bcl');
+    if (!root || root.getAttribute('data-ask-bound') === '1') return;
+    root.setAttribute('data-ask-bound', '1');
+    root.addEventListener('click', function (e) {
+      var t = e.target && e.target.closest ? e.target.closest('button') : null;
+      if (!t || !root.contains(t)) return;
+      var q = t.getAttribute('data-ask-q');
+      var openOnly = t.getAttribute('data-ask-open');
+      if (!window.BizdomAssistant) return;
+      if (q) { window.BizdomAssistant.ask(q); }
+      else if (openOnly) { window.BizdomAssistant.open(); }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initBclAsk);
+  else initBclAsk();
+})();
+</script>
