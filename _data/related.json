@@ -933,7 +933,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres",
+   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
    "why": "Also about Auto & Mobility"
   }
  ],
@@ -1861,6 +1861,20 @@
    "why": "Also about Pharma & Healthcare"
   }
  ],
+ "reva-the-bangalore-electric-car-that-found-a-market-in-london": [
+  {
+   "slug": "ather-energy-the-scooter-that-took-five-years-to-reach-the-road",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "mahindra-and-mohammed-the-partner-who-went-to-pakistan",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "maruti-800-the-peoples-car-that-took-two-attempts",
+   "why": "Hand-picked"
+  }
+ ],
  "aligarh-the-making-of-indias-lock-industry": [
   {
    "slug": "rajkot-the-making-of-an-engineering-town",
@@ -2291,7 +2305,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "biocon-papaya-enzymes-to-insulin",
+   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
    "why": "Also about Technology"
   }
  ],
@@ -4657,7 +4671,7 @@
    "why": "Also about Communication"
   },
   {
-   "slug": "biocon-papaya-enzymes-to-insulin",
+   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
    "why": "Also about Technology"
   }
  ],
@@ -6337,7 +6351,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "infosys-seven-engineers-and-rs-10000",
+   "slug": "biocon-papaya-enzymes-to-insulin",
    "why": "Also about Technology"
   }
  ],
@@ -6421,7 +6435,7 @@
    "why": "Also about Textiles"
   },
   {
-   "slug": "jockey-there-is-only-one",
+   "slug": "siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres",
    "why": "Also about Textiles"
   }
  ],
@@ -6491,7 +6505,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "biocon-papaya-enzymes-to-insulin",
+   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
    "why": "Also about Technology"
   }
  ],
@@ -6561,7 +6575,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "infosys-seven-engineers-and-rs-10000",
+   "slug": "biocon-papaya-enzymes-to-insulin",
    "why": "Also about Technology"
   }
  ],

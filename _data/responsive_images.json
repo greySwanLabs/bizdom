@@ -11372,5 +11372,26 @@
         "bytes": 149242
       }
     ]
+  },
+  "/assets/img/uploads/reva-the-bangalore-electric-car-that-found-a-market-in-london.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/reva-the-bangalore-electric-car-that-found-a-market-in-london-c8d70e0bb3-480.webp",
+        "width": 480,
+        "bytes": 27500
+      },
+      {
+        "src": "/assets/img/responsive/reva-the-bangalore-electric-car-that-found-a-market-in-london-c8d70e0bb3-960.webp",
+        "width": 960,
+        "bytes": 97676
+      },
+      {
+        "src": "/assets/img/responsive/reva-the-bangalore-electric-car-that-found-a-market-in-london-c8d70e0bb3-1600.webp",
+        "width": 1600,
+        "bytes": 129010
+      }
+    ]
   }
 }
