@@ -11435,5 +11435,26 @@
         "bytes": 131040
       }
     ]
+  },
+  "/assets/img/uploads/baazee-vanished-its-people-shaped-indias-next-internet.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/baazee-vanished-its-people-shaped-indias-next-internet-7daaafca70-480.webp",
+        "width": 480,
+        "bytes": 20966
+      },
+      {
+        "src": "/assets/img/responsive/baazee-vanished-its-people-shaped-indias-next-internet-7daaafca70-960.webp",
+        "width": 960,
+        "bytes": 70474
+      },
+      {
+        "src": "/assets/img/responsive/baazee-vanished-its-people-shaped-indias-next-internet-7daaafca70-1600.webp",
+        "width": 1600,
+        "bytes": 121620
+      }
+    ]
   }
 }
