@@ -5095,6 +5095,20 @@
    "why": "Also about Food & Beverage"
   }
  ],
+ "when-aluminium-was-a-metal-fit-for-kings": [
+  {
+   "slug": "the-magical-mineral",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "before-tata-steel",
+   "why": "Hand-picked"
+  }
+ ],
  "butto-kristo-paul-co-the-counter-before-the-factory": [
   {
    "slug": "bengal-chemical-the-business-of-swadeshi",
@@ -7267,11 +7281,11 @@
  ],
  "the-business-of-manufacturing-doubt": [
   {
-   "slug": "when-london-lost-its-docks",
+   "slug": "when-aluminium-was-a-metal-fit-for-kings",
    "why": "Also about Commodities"
   },
   {
-   "slug": "americas-wheat-and-indias-congress-grass",
+   "slug": "when-london-lost-its-docks",
    "why": "Also about Commodities"
   },
   {
@@ -7373,7 +7387,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-london-lost-its-docks",
+   "slug": "when-aluminium-was-a-metal-fit-for-kings",
    "why": "Also about Commodities"
   }
  ],

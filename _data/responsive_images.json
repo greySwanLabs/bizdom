@@ -11183,5 +11183,26 @@
         "bytes": 263402
       }
     ]
+  },
+  "/assets/img/uploads/when-aluminium-was-a-metal-fit-for-kings.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-aluminium-was-a-metal-fit-for-kings-eafabada6d-480.webp",
+        "width": 480,
+        "bytes": 26446
+      },
+      {
+        "src": "/assets/img/responsive/when-aluminium-was-a-metal-fit-for-kings-eafabada6d-960.webp",
+        "width": 960,
+        "bytes": 107550
+      },
+      {
+        "src": "/assets/img/responsive/when-aluminium-was-a-metal-fit-for-kings-eafabada6d-1600.webp",
+        "width": 1600,
+        "bytes": 135512
+      }
+    ]
   }
 }
