@@ -11561,5 +11561,26 @@
         "bytes": 141692
       }
     ]
+  },
+  "/assets/img/uploads/swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business-4723faf1db-480.webp",
+        "width": 480,
+        "bytes": 27904
+      },
+      {
+        "src": "/assets/img/responsive/swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business-4723faf1db-960.webp",
+        "width": 960,
+        "bytes": 85184
+      },
+      {
+        "src": "/assets/img/responsive/swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business-4723faf1db-1600.webp",
+        "width": 1600,
+        "bytes": 131910
+      }
+    ]
   }
 }
