@@ -11351,5 +11351,26 @@
         "bytes": 143226
       }
     ]
+  },
+  "/assets/img/uploads/ather-energy-the-scooter-that-took-five-years-to-reach-the-road.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/ather-energy-the-scooter-that-took-five-years-to-reach-the-road-5cbf4d3c5a-480.webp",
+        "width": 480,
+        "bytes": 28834
+      },
+      {
+        "src": "/assets/img/responsive/ather-energy-the-scooter-that-took-five-years-to-reach-the-road-5cbf4d3c5a-960.webp",
+        "width": 960,
+        "bytes": 97428
+      },
+      {
+        "src": "/assets/img/responsive/ather-energy-the-scooter-that-took-five-years-to-reach-the-road-5cbf4d3c5a-1600.webp",
+        "width": 1600,
+        "bytes": 149242
+      }
+    ]
   }
 }
