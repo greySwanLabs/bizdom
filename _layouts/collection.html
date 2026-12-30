@@ -48,6 +48,7 @@ body > footer { margin-top: 0; }
 /* Ask list inside the hero */
 #bct .bct-ask { grid-column: 1; grid-row: 2; margin-top: 4px; max-width: 520px; }
 #bct .bct-ask p { font-weight: 700; font-size: 1rem; line-height: 1.4; }
+#bct .bct-ask-sub { margin: 4px 0 6px; font-size: .92rem; line-height: 1.4; opacity: .88; }
 #bct .bct-ask button { display: block; width: 100%; padding: 9px 0; font-size: 1rem; line-height: 1.35; border-bottom: 1px solid rgba(22,57,54,.22); }
 #bct .bct-dark .bct-ask button { border-bottom-color: rgba(255,255,255,.26); }
 #bct .bct-ask button:last-child { border-bottom: 0; }
@@ -177,6 +178,7 @@ body > footer { margin-top: 0; }
 
       <div class="bct-ask">
         <p>Ask the Archive about this trail</p>
+        <div class="bct-ask-sub">Hundreds of stories about Indian business, from trading houses to startups, searchable in plain English.</div>
         <div>
           {% for item in trail.ask_items %}
             <button type="button" data-ask-q="{{ item.q | escape }}">{{ item.label }}</button>

@@ -86,7 +86,7 @@
     '<svg class="bdb-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>' +
     "</button>" +
     '<div id="bd-panel" role="dialog" aria-label="Bizdom Assistant">' +
-    '<div id="bd-head"><strong>Bizdom Assistant</strong><span>Hundreds of stories on Indian business history</span></div>' +
+    '<div id="bd-head"><strong>Bizdom Assistant</strong><span>Hundreds of stories on Indian business, then and now</span></div>' +
     '<div id="bd-msgs" aria-live="polite"></div>' +
     '<div id="bd-suggest" role="listbox" aria-label="Suggested questions"></div>' +
     '<div id="bd-starters-wrap"><div id="bd-starters"></div><button type="button" class="bdb-more-btn" id="bd-more-chips">More question ideas ↻</button></div>' +

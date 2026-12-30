@@ -47,6 +47,12 @@ layout: main
             </div>
         </section>
 
+        <!-- Brand line strip (first page only) -->
+        <section class="bd-brandline" aria-label="About TheBizdom">
+          <p class="bd-brandline-main">{{ site.brand_line }}</p>
+          <p class="bd-brandline-sub"><a href="{{ site.baseurl }}/wipro-the-vanaspati-company-that-wrote-software/">Wipro sold vanaspati</a>, <a href="{{ site.baseurl }}/mrf-from-toy-balloons-to-indias-tyre-giant/">MRF made toy balloons</a> and <a href="{{ site.baseurl }}/swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business/">Swiggy was nearly a chain of hostels</a>. We tell the stories behind Indian business, from colonial trading houses to this year's IPOs.</p>
+        </section>
+
         <!-- Zone 2: Latest Dispatches -->
         <div class="bd-zone">
             <h2 class="bd-zone-title">Latest Dispatches<small>Fresh stories from the archive, newest first.</small></h2>
@@ -109,7 +115,7 @@ layout: main
             <div class="bd-ask">
                 <div class="bd-ask-copy">
                     <h3>Ask the Archive</h3>
-                    <p>Hundreds of stories from Indian business history, searchable in plain English. Try one of these questions or ask your own and get an answer with sources.</p>
+                    <p>Hundreds of stories about Indian business, from trading houses to startups, searchable in plain English. Try one of these questions or ask your own and get an answer with sources.</p>
                     <div class="bd-ask-examples">
                         <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('How did Fevicol become iconic?');}">How did Fevicol become iconic?</button>
                         <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('How did Nirma compete with Surf?');}">How did Nirma compete with Surf?</button>
@@ -211,7 +217,7 @@ layout: main
   "mainEntity": {
     "@type": "Blog",
     "name": {{ site.name | jsonify }},
-    "headline": {{ site.title | jsonify }},
+    "headline": {{ site.site_title | jsonify }},
     "description": {{ site.description | strip_html | jsonify }},
     "url": "{{ site.url }}{{ site.baseurl }}/",
     "inLanguage": "{{ site.language }}",

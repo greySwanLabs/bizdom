@@ -47,11 +47,20 @@ footer {
       font-weight: 700;
     }
 
+    .bd-footer-line {
+      margin: 0;
+      padding: 0;
+      color: #fff;
+      font-size: 1.25rem;
+      line-height: 1.3;
+      font-weight: 700;
+    }
+
     span {
-      color: rgba(#fff, 0.58);
-      font-size: rem(11px);
+      color: rgba(#fff, 0.78);
+      font-size: 13px;
       line-height: 1.55;
-      max-width: rem(340px);
+      max-width: 30rem;
     }
   }
 

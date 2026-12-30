@@ -4,7 +4,7 @@ layout: null
 ---
 # TheBizdom
 
-> TheBizdom (https://www.thebizdom.in/) is an independent publication of researched narrative stories on Indian business history: brands, business houses, founders, industrial clusters, markets, technologies and the culture around them.
+> TheBizdom (https://www.thebizdom.in/) is an independent publication of researched narrative stories on Indian business history, from colonial trading houses to today's startups and IPOs: brands, business houses, founders, industrial clusters, markets, technologies and the culture around them.
 
 This file is a machine-readable map of the archive for AI assistants and answer engines. All stories are published as static, server-rendered HTML (no login or JavaScript required to read the full text). Each article page includes a subtitle summary, publication date, category, era, taxonomy tags and internal links to related stories.
 

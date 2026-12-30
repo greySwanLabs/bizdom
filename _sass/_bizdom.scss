@@ -692,6 +692,40 @@ aside.see-also {
    Homepage curated zones (moved from the inline style block, then hardened)
    -------------------------------------------------------------------------- */
 
+.bd-brandline {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 32px 20px 0;
+  background: transparent;
+  color: #eaf2ef;
+  box-sizing: border-box;
+}
+
+.bd-brandline .bd-brandline-main {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+  line-height: 1.2;
+  font-weight: 700;
+  color: #fff;
+  max-width: none;
+}
+
+.bd-brandline .bd-brandline-sub {
+  margin: 10px 0 0;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.55;
+  max-width: 640px;
+  color: #d5e6e2;
+}
+
+.bd-brandline .bd-brandline-sub a {
+  color: var(--bd-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .bd-zone {
   max-width: 1060px;
   margin: 0 auto;
@@ -1103,6 +1137,10 @@ a.bd-chip {
 
 footer {
   margin-bottom: 0;
+
+  .footer-brand {
+    min-width: 0;
+  }
 
   .footer-brand span {
     font-size: 13px;
