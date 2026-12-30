@@ -11393,5 +11393,26 @@
         "bytes": 129010
       }
     ]
+  },
+  "/assets/img/uploads/pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet-b654d329e7-480.webp",
+        "width": 480,
+        "bytes": 25642
+      },
+      {
+        "src": "/assets/img/responsive/pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet-b654d329e7-960.webp",
+        "width": 960,
+        "bytes": 91210
+      },
+      {
+        "src": "/assets/img/responsive/pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet-b654d329e7-1600.webp",
+        "width": 1600,
+        "bytes": 142202
+      }
+    ]
   }
 }
