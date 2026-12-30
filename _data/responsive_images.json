@@ -11414,5 +11414,26 @@
         "bytes": 142202
       }
     ]
+  },
+  "/assets/img/uploads/nykaas-first-big-backer-was-a-merchant-navy-captain.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/nykaas-first-big-backer-was-a-merchant-navy-captain-a51ccfb12a-480.webp",
+        "width": 480,
+        "bytes": 30082
+      },
+      {
+        "src": "/assets/img/responsive/nykaas-first-big-backer-was-a-merchant-navy-captain-a51ccfb12a-960.webp",
+        "width": 960,
+        "bytes": 116574
+      },
+      {
+        "src": "/assets/img/responsive/nykaas-first-big-backer-was-a-merchant-navy-captain-a51ccfb12a-1600.webp",
+        "width": 1600,
+        "bytes": 131040
+      }
+    ]
   }
 }
