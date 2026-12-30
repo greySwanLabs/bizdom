@@ -11204,5 +11204,26 @@
         "bytes": 135512
       }
     ]
+  },
+  "/assets/img/uploads/the-failed-quinine-experiment-that-changed-the-business-of-colour.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-failed-quinine-experiment-that-changed-the-business-of-colour-0c4351df90-480.webp",
+        "width": 480,
+        "bytes": 31532
+      },
+      {
+        "src": "/assets/img/responsive/the-failed-quinine-experiment-that-changed-the-business-of-colour-0c4351df90-960.webp",
+        "width": 960,
+        "bytes": 128018
+      },
+      {
+        "src": "/assets/img/responsive/the-failed-quinine-experiment-that-changed-the-business-of-colour-0c4351df90-1600.webp",
+        "width": 1600,
+        "bytes": 169226
+      }
+    ]
   }
 }
