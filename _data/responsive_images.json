@@ -11540,5 +11540,26 @@
         "bytes": 133178
       }
     ]
+  },
+  "/assets/img/uploads/the-railway-waiting-list-that-built-ixigo.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-railway-waiting-list-that-built-ixigo-e7a03a2856-480.webp",
+        "width": 480,
+        "bytes": 27568
+      },
+      {
+        "src": "/assets/img/responsive/the-railway-waiting-list-that-built-ixigo-e7a03a2856-960.webp",
+        "width": 960,
+        "bytes": 89070
+      },
+      {
+        "src": "/assets/img/responsive/the-railway-waiting-list-that-built-ixigo-e7a03a2856-1600.webp",
+        "width": 1600,
+        "bytes": 141692
+      }
+    ]
   }
 }
