@@ -1,9 +1,11 @@
 # Site Settings
 name: TheBizdom
-title: TheBizdom | BIZ of the wisDOM
-description: "Stories from Indian business history: the brands, business houses,
-  markets, and people that shaped modern India. We are in the BIZness of spreading
-  wisDOM."
+title: TheBizdom
+site_title: "TheBizdom: The Stories Behind Indian Business, Then and Now"
+brand_line: "Every business was something else first."
+footer_text: "Wipro sold vanaspati, MRF made toy balloons and Swiggy was nearly a chain of hostels. We tell the stories behind Indian business, from colonial trading houses to this year's IPOs. In the BIZness of spreading wisDOM since 2005."
+feed_description: "Every business was something else first. The stories behind Indian business, from colonial trading houses to this year's IPOs."
+description: "How Indian companies, brands, families and towns became what they are, from colonial trading houses to this year's IPOs. Hundreds of stories."
 tags:
   - Indian Business History
   - Modern India
@@ -38,17 +40,20 @@ menu:
   - title: Frameworks
     url: https://fw.greyswanlabs.com/
 
+
 # Social Media Settings
 # Remove the item if you don't need it
 # Social Media Settings
 # Remove the item if you don't need it
 # (all social links removed; see footer.html for project links instead)
 
+
 # Posts Settings
 show_time_bar: true
 show_modal_on_exit: false
 show_modal_on_finish_post: false
 two_columns_layout: true
+
 
 # Advanced Settings
 baseurl: "" # the subpath of your site, e.g. /blog
@@ -59,6 +64,7 @@ google_analytics: "G-VLDC5J7T75"
 language: "en"
 categories_folder: category
 sent_message_url: "/contact/message-sent/"
+
 
 # Build settings
 markdown: kramdown

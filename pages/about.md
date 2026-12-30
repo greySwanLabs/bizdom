@@ -7,7 +7,7 @@ permalink: "/about/"
 
 ## Business has a memory
 
-TheBizdom is an independent archive of Indian business history. It tells the stories behind companies and brands, founders and business houses, industrial clusters, markets, technologies and the culture around them.
+Every business was something else first. TheBizdom is an independent archive of Indian business history, from colonial trading houses to this year's IPOs. It tells the stories behind companies and brands, founders and business houses, industrial clusters, markets, technologies and the culture around them.
 
 The archive now contains {{ site.posts.size }} stories. Some begin with a familiar name on a shop shelf. Others start with a port, a factory town, a trading community, a regulation or an old advertisement. Together, they trace how Indian enterprise has changed over time.
 

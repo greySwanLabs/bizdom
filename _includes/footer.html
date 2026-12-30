@@ -2,7 +2,8 @@
   <div class="footer-inner">
     <div class="footer-brand">
       <strong>THEBIZDOM</strong>
-      <span>{{ site.description }}</span>
+      <p class="bd-footer-line">{{ site.brand_line }}</p>
+      <span>{{ site.footer_text }}</span>
     </div>
     <div class="footer-meta">
       <nav class="footer-network" aria-label="Grey Swan Labs projects">
@@ -28,6 +29,7 @@
   "@type": "Organization",
   "name": {{ site.name | jsonify }},
   "description": {{ site.description | strip_html | jsonify }},
+  "slogan": {{ site.brand_line | jsonify }},
   "url": "{{ site.url }}{{ site.baseurl }}/",
   "logo": {
       "@type": "ImageObject",

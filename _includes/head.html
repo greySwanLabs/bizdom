@@ -7,14 +7,18 @@
     {% if page.layout == 'author' %}
         {% assign title = page.display_name %}
     {% elsif page.url == '/' or page.url == '/index.html' %}
-        {% assign title = 'TheBizdom: Stories from Indian Business History' %}
+        {% assign title = site.site_title %}
+    {% elsif paginator and paginator.page and paginator.page > 1 %}
+        {% assign title = 'All stories, page ' | append: paginator.page | append: ' | ' | append: site.name %}
+    {% elsif page.url == '/tags/' or page.url == '/tags' %}
+        {% assign title = 'Explore the archive | ' | append: site.name %}
     {% elsif page.title %}
         {% assign title = page.title | append: " | " | append: site.name %}
     {% else %}
-        {% assign title = site.title %}
+        {% assign title = site.name %}
     {% endif %}
 
-    {% assign image_path = page.image | default: '/assets/img/thebizdom-social-card.jpg' %}
+    {% assign image_path = page.image | default: '/assets/img/thebizdom-social-card-2.jpg' %}
     {% assign image = image_path | prepend: site.baseurl | prepend: site.url %}
     {% assign social_image_data = site.data.responsive_images[image_path] %}
     {% if social_image_data %}
@@ -24,7 +28,11 @@
         {% assign image_width = 1200 %}
         {% assign image_height = 630 %}
     {% endif %}
-    {% assign image_alt = page.title | default: 'TheBizdom: Stories from Indian Business History' %}
+    {% if page.image %}
+        {% assign image_alt = page.title | default: site.site_title %}
+    {% else %}
+        {% assign image_alt = 'TheBizdom: ' | append: site.brand_line %}
+    {% endif %}
     {% assign image_extension = image_path | split: '.' | last | downcase %}
     {% if image_extension == 'png' %}
         {% assign image_type = 'image/png' %}
@@ -35,10 +43,10 @@
     {% endif %}
 
     {% assign description = '' %}
-    {% if page.description %}
+    {% if paginator and paginator.page and paginator.page > 1 %}
+        {% assign description = site.description %}
+    {% elsif page.description %}
         {% assign description = page.description | strip_html | strip_newlines | truncate: 160 %}
-    {% elsif page.url == '/' or page.url == '/index.html' %}
-        {% assign description = 'Hundreds of stories about the brands, business houses, markets and people that shaped modern India.' %}
     {% else %}
         {% assign description = site.description %}
     {% endif %}
@@ -187,7 +195,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/styles.css' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
     {% if page.layout == 'post' %}<link rel="stylesheet" href="{{ '/assets/css/bd-story.css' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}">{% endif %}
     <link rel="canonical" href="{{ url }}">
-    <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | prepend: site.baseurl | prepend: site.url }}" />
+    <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ '/feed.xml' | prepend: site.baseurl | prepend: site.url }}" />
 
     <!-- Include extra styles -->
     {% include extra-css.html %}
