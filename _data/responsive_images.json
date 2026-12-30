@@ -11267,5 +11267,26 @@
         "bytes": 138126
       }
     ]
+  },
+  "/assets/img/uploads/when-indian-weavers-could-walk-away-from-the-east-india-company.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-indian-weavers-could-walk-away-from-the-east-india-company-741b94e7ec-480.webp",
+        "width": 480,
+        "bytes": 36190
+      },
+      {
+        "src": "/assets/img/responsive/when-indian-weavers-could-walk-away-from-the-east-india-company-741b94e7ec-960.webp",
+        "width": 960,
+        "bytes": 126930
+      },
+      {
+        "src": "/assets/img/responsive/when-indian-weavers-could-walk-away-from-the-east-india-company-741b94e7ec-1600.webp",
+        "width": 1600,
+        "bytes": 135052
+      }
+    ]
   }
 }
