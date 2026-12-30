@@ -11582,5 +11582,26 @@
         "bytes": 131910
       }
     ]
+  },
+  "/assets/img/uploads/ronnie-screwvala-backed-four-shopping-sites-only-lenskart-remained.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/ronnie-screwvala-backed-four-shopping-sites-only-lenskart-remained-570fc04e11-480.webp",
+        "width": 480,
+        "bytes": 22558
+      },
+      {
+        "src": "/assets/img/responsive/ronnie-screwvala-backed-four-shopping-sites-only-lenskart-remained-570fc04e11-960.webp",
+        "width": 960,
+        "bytes": 69302
+      },
+      {
+        "src": "/assets/img/responsive/ronnie-screwvala-backed-four-shopping-sites-only-lenskart-remained-570fc04e11-1600.webp",
+        "width": 1600,
+        "bytes": 110474
+      }
+    ]
   }
 }
