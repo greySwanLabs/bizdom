@@ -75,12 +75,26 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "from-coca-colas-bottling-territories-to-flipkarts-delivery-routes",
+   "slug": "the-rs-15-subscription-behind-rapidos-3-billion-rise",
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "nse-the-rs-10000-crore-matching-engine",
-   "why": "Also about Finance & Markets"
+   "slug": "from-coca-colas-bottling-territories-to-flipkarts-delivery-routes",
+   "why": "Also about Consumer & Retail"
+  }
+ ],
+ "the-rs-15-subscription-behind-rapidos-3-billion-rise": [
+  {
+   "slug": "tvs-a-century-of-engineering-and-an-unfinished-family-partition",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-story-of-zomato",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "from-coca-colas-bottling-territories-to-flipkarts-delivery-routes",
+   "why": "Hand-picked"
   }
  ],
  "forest-essentials-hotel-soap": [
@@ -2221,7 +2235,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "slug": "nse-the-rs-10000-crore-matching-engine",
    "why": "Same reading path"
   }
  ],

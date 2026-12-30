@@ -11519,5 +11519,26 @@
         "bytes": 106146
       }
     ]
+  },
+  "/assets/img/uploads/the-rs-15-subscription-behind-rapidos-3-billion-rise.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-rs-15-subscription-behind-rapidos-3-billion-rise-772ff76e97-480.webp",
+        "width": 480,
+        "bytes": 22316
+      },
+      {
+        "src": "/assets/img/responsive/the-rs-15-subscription-behind-rapidos-3-billion-rise-772ff76e97-960.webp",
+        "width": 960,
+        "bytes": 61116
+      },
+      {
+        "src": "/assets/img/responsive/the-rs-15-subscription-behind-rapidos-3-billion-rise-772ff76e97-1600.webp",
+        "width": 1600,
+        "bytes": 133178
+      }
+    ]
   }
 }
