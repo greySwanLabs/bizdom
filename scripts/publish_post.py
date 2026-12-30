@@ -537,20 +537,11 @@ def update_responsive_images_incremental():
     print(f"Incremental responsive images: added {added} new cover mappings.")
 
 
-def rebuild_knowledge(posts):
-    items = []
-    for p in posts:
-        items.append({
-            "title": p["title"],
-            "url": p["url"],
-            "date": p["date"],
-            "tags": [str(t) for t in (p["tags"] or [])],
-            "text": plain_text(p["body"])[:2400],
-        })
-    items.sort(key=lambda x: (x["date"], x["title"]), reverse=True)
-    out = ROOT / "assets" / "js" / "bizdom-knowledge.json"
-    out.write_text(json.dumps(items, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    return len(items)
+def rebuild_knowledge(posts=None):
+    """Delegate to scripts/build_ask_index.py so full text and the question bank stay consistent."""
+    subprocess.run([sys.executable, str(ROOT / "scripts" / "build_ask_index.py")], cwd=str(ROOT), check=True)
+    data = json.loads((ROOT / "assets" / "js" / "bizdom-knowledge.json").read_text(encoding="utf-8"))
+    return len(data)
 
 
 def parse_date(s, time_str="10:00"):
@@ -842,10 +833,11 @@ def main():
         meta["infographics"] = info_meta
     if merged.get("quiz"):
         meta["quiz"] = merged["quiz"]
+    _qhead = title.split(':')[0].strip()
     meta["questions"] = (merged.get("questions") or [
-        f"What is the story behind {title.split(':')[0]}?",
-        f"How did this business model make money?",
-        f"What does this story tell us about Indian industry?",
+        f"What is the story behind {_qhead}?",
+        f"What were the key turning points for {_qhead}?",
+        f"What drove the rise of {_qhead}?",
     ])[:3]
     meta["read_next"] = read_next
     if merged.get("sources"):

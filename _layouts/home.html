@@ -107,12 +107,24 @@ layout: main
         <!-- Zone 5: Ask the Archive -->
         <div class="bd-zone">
             <div class="bd-ask">
-                <div>
+                <div class="bd-ask-copy">
                     <h3>Ask the Archive</h3>
-                    <p>Hundreds of stories from Indian business history, searchable in plain English. Ask “Who built the first steel plant?” or “What caused the 1991 crisis?” and get an answer with sources.</p>
+                    <p>Hundreds of stories from Indian business history, searchable in plain English. Try one of these questions or ask your own and get an answer with sources.</p>
+                    <div class="bd-ask-examples">
+                        <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('How did Fevicol become iconic?');}">How did Fevicol become iconic?</button>
+                        <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('How did Nirma compete with Surf?');}">How did Nirma compete with Surf?</button>
+                        <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('Who built India’s first steel plant?');}">Who built India’s first steel plant?</button>
+                    </div>
                 </div>
                 <button type="button" onclick="if(window.BizdomAssistant){window.BizdomAssistant.open();}">Ask a question</button>
             </div>
+            <style>
+            .bd-ask .bd-ask-copy { flex: 1 1 420px; min-width: 0; }
+            .bd-ask .bd-ask-examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+            .bd-ask .bd-ask-chip { background: #f4faf9 !important; color: #0B6F66 !important; border: 1px solid rgba(11,111,102,0.28) !important; border-radius: 999px !important; padding: 8px 14px !important; font-size: 13.5px !important; font-weight: 600 !important; min-height: 44px; text-decoration: none !important; box-shadow: none !important; line-height: 1.35; }
+            .bd-ask .bd-ask-chip:hover, .bd-ask .bd-ask-chip:focus-visible { background: #0B6F66 !important; color: #fff !important; }
+            @media (max-width: 640px) { .bd-ask .bd-ask-copy { flex-basis: 100%; } .bd-ask .bd-ask-examples { flex-direction: column; align-items: stretch; } .bd-ask .bd-ask-chip { white-space: normal; text-align: left; } }
+            </style>
         </div>
         <div class="bd-zone" style="margin-top:1.2rem">
             <h2 class="bd-zone-title">From the Archive<small>Everything else, newest first.</small></h2>
