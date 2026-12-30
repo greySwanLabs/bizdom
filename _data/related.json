@@ -355,8 +355,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "polson-the-butter-brand-that-led-to-the-birth-of-amul",
-   "why": "Same reading path"
+   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "why": "Also about Consumer & Retail"
   },
   {
    "slug": "the-bombay-basement-and-the-ludhiana-oven",
@@ -2077,7 +2077,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "maggi-the-two-minute-noodle-that-vanished-for-five-months",
+   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
    "why": "Also about Consumer & Retail"
   },
   {
@@ -2217,7 +2217,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "kissan-the-fruit-brand-that-partition-divided",
+   "slug": "polson-the-butter-brand-that-led-to-the-birth-of-amul",
    "why": "Same reading path"
   },
   {
@@ -4463,6 +4463,20 @@
   {
    "slug": "the-bombay-basement-and-the-ludhiana-oven",
    "why": "Also about Consumer & Retail"
+  }
+ ],
+ "the-green-packet-that-took-tata-tea-past-hindustan-lever": [
+  {
+   "slug": "the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "how-hindustan-lever-survived-the-licence-raj",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "making-of-tea-capitalism-culture-and-more",
+   "why": "Hand-picked"
   }
  ],
  "of-lemons-automobiles-and-consumer-rights": [
@@ -6939,8 +6953,8 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "how-the-indus-valley-script-led-to-titan",
-   "why": "From this story’s reading list"
+   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "why": "Also about Consumer & Retail"
   }
  ],
  "einsteins-nobel-prize-and-the-physics-of-a-leaf": [

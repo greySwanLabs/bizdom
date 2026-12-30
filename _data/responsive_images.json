@@ -11288,5 +11288,26 @@
         "bytes": 135052
       }
     ]
+  },
+  "/assets/img/uploads/the-green-packet-that-took-tata-tea-past-hindustan-lever.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-green-packet-that-took-tata-tea-past-hindustan-lever-f5a920f3fb-480.webp",
+        "width": 480,
+        "bytes": 23632
+      },
+      {
+        "src": "/assets/img/responsive/the-green-packet-that-took-tata-tea-past-hindustan-lever-f5a920f3fb-960.webp",
+        "width": 960,
+        "bytes": 79264
+      },
+      {
+        "src": "/assets/img/responsive/the-green-packet-that-took-tata-tea-past-hindustan-lever-f5a920f3fb-1600.webp",
+        "width": 1600,
+        "bytes": 149010
+      }
+    ]
   }
 }
