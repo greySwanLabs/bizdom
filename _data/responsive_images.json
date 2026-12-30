@@ -11624,5 +11624,26 @@
         "bytes": 116996
       }
     ]
+  },
+  "/assets/img/uploads/blackbuck-built-a-rs-2235-crore-freight-business-then-it-bet-on-a-sticker.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/blackbuck-built-a-rs-2235-crore-freight-business-then-it-bet-on-a-sticker-81074a881c-480.webp",
+        "width": 480,
+        "bytes": 26432
+      },
+      {
+        "src": "/assets/img/responsive/blackbuck-built-a-rs-2235-crore-freight-business-then-it-bet-on-a-sticker-81074a881c-960.webp",
+        "width": 960,
+        "bytes": 80672
+      },
+      {
+        "src": "/assets/img/responsive/blackbuck-built-a-rs-2235-crore-freight-business-then-it-bet-on-a-sticker-81074a881c-1600.webp",
+        "width": 1600,
+        "bytes": 131960
+      }
+    ]
   }
 }
