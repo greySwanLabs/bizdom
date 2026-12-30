@@ -1279,11 +1279,11 @@
    "why": "Also about Technology"
   },
   {
-   "slug": "hcl-six-men-who-left-dcm",
-   "why": "From this story’s reading list"
+   "slug": "the-rs-1-lakh-audit-that-connected-naukri-and-zomato",
+   "why": "Also about Technology"
   },
   {
-   "slug": "noida-the-emergency-township-that-makes-indias-phones",
+   "slug": "hcl-six-men-who-left-dcm",
    "why": "From this story’s reading list"
   }
  ],
@@ -4657,7 +4657,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "bajaj-finance-emi-card",
+   "slug": "the-rs-1-lakh-audit-that-connected-naukri-and-zomato",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5403,6 +5403,20 @@
    "why": "Also about Pharma & Healthcare"
   }
  ],
+ "the-rs-1-lakh-audit-that-connected-naukri-and-zomato": [
+  {
+   "slug": "the-narrative-of-zomatos-ipo",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-story-of-zomato",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-rise-of-indias-business-directories",
+   "why": "Hand-picked"
+  }
+ ],
  "the-making-of-nirma": [
   {
    "slug": "the-soap-war-of-india",
@@ -5441,7 +5455,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-a-self-taught-ca-developed-popular-investing-platforms",
+   "slug": "bajaj-finance-emi-card",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5889,7 +5903,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "bajaj-finance-emi-card",
+   "slug": "how-a-self-taught-ca-developed-popular-investing-platforms",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -6253,7 +6267,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-a-self-taught-ca-developed-popular-investing-platforms",
+   "slug": "the-rs-1-lakh-audit-that-connected-naukri-and-zomato",
    "why": "Also about Finance & Markets"
   }
  ],

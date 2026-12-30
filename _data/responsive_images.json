@@ -11309,5 +11309,26 @@
         "bytes": 149010
       }
     ]
+  },
+  "/assets/img/uploads/the-rs-1-lakh-audit-that-connected-naukri-and-zomato.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-rs-1-lakh-audit-that-connected-naukri-and-zomato-1631d99e5e-480.webp",
+        "width": 480,
+        "bytes": 31194
+      },
+      {
+        "src": "/assets/img/responsive/the-rs-1-lakh-audit-that-connected-naukri-and-zomato-1631d99e5e-960.webp",
+        "width": 960,
+        "bytes": 114906
+      },
+      {
+        "src": "/assets/img/responsive/the-rs-1-lakh-audit-that-connected-naukri-and-zomato-1631d99e5e-1600.webp",
+        "width": 1600,
+        "bytes": 143504
+      }
+    ]
   }
 }
