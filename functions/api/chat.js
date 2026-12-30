@@ -345,42 +345,46 @@ function buildPostContext(pr, qa, idf, budget = 3700) {
 }
 
 function pickSuggestions(matches, message, history) {
-  const recentQs = new Set();
+  const recentRaw = new Set();
+  const recentCanon = new Set();
   for (const h of (history || [])) {
-    if (h && h.role === "user") for (const t of tokenize(String(h.content || ""))) recentQs.add(t);
+    if (h && h.role === "user") for (const t of tokenize(String(h.content || ""))) { recentRaw.add(t); recentCanon.add(canon(t)); }
   }
-  for (const t of tokenize(message)) recentQs.add(t);
+  for (const t of tokenize(message)) { recentRaw.add(t); recentCanon.add(canon(t)); }
 
-  const candidates = [];
-  for (const m of matches.slice(0, 4)) {
+  const genericQ = /^(What is the story behind|What were the key turning points for|What drove the rise of)\s/i;
+  const rankForStory = (m) => {
+    const scored = [];
     const qs = Array.isArray(m.qs) ? m.qs : [];
-    for (const q of qs) {
-      const s = String(q).trim();
-      if (!s.endsWith("?") || candidates.includes(s)) continue;
+    for (let i = 0; i < qs.length; i++) {
+      const s = String(qs[i]).trim();
+      if (!s.endsWith("?")) continue;
       const toks = tokenize(s);
-      if (!toks.length) continue;
-      let sharedRecent = 0;
-      for (const t of toks) if (recentQs.has(t)) sharedRecent++;
-      // avoid repeating a question the user essentially just asked
-      if (sharedRecent / toks.length > 0.8) continue;
-      candidates.push(s);
+      if (toks.length < 2) continue;
+      let shared = 0, sharedC = 0;
+      for (const t of toks) {
+        if (recentRaw.has(t)) shared++;
+        if (recentCanon.has(canon(t))) sharedC++;
+      }
+      // avoid repeating the question the user essentially just asked
+      if (sharedC / toks.length > 0.78) continue;
+      let score = sharedC * 4 - i * 0.25;
+      if (genericQ.test(s)) score -= 25;
+      scored.push({ s, score, generic: genericQ.test(s) });
     }
-  }
+    scored.sort((a, b) => b.score - a.score);
+    const nonGen = scored.filter(x => !x.generic).map(x => x.s);
+    return nonGen.length >= 2 ? nonGen : scored.map(x => x.s);
+  };
+
   const out = [];
-  // spread suggestions across different matched stories when possible
-  const buckets = matches.slice(0, 4).map(m => (m.qs || []).filter(q => String(q).endsWith("?") && candidates.includes(String(q).trim())).map(q => String(q).trim()));
-  let round = 0;
-  while (out.length < 3 && round < 5) {
-    for (const b of buckets) {
-      if (out.length >= 3) break;
-      if (b[round] && !out.includes(b[round])) out.push(b[round]);
-    }
-    round++;
-  }
-  for (const c of candidates) {
-    if (out.length >= 3) break;
-    if (!out.includes(c)) out.push(c);
-  }
+  const push = (q) => { if (q && !out.includes(q) && out.length < 3) out.push(q); };
+  const lists = matches.slice(0, 3).map(rankForStory);
+
+  // Prefer up to three specific follow-ups from the top-matched story, then the next closest
+  if (lists[0]) for (const q of lists[0]) push(q);
+  if (out.length < 3 && lists[1]) for (const q of lists[1]) push(q);
+  if (out.length < 3 && lists[2]) for (const q of lists[2]) push(q);
   return out.slice(0, 3);
 }
 
