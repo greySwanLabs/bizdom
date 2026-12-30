@@ -11666,5 +11666,26 @@
         "bytes": 112404
       }
     ]
+  },
+  "/assets/img/uploads/delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks-a8fc7d5c66-480.webp",
+        "width": 480,
+        "bytes": 20322
+      },
+      {
+        "src": "/assets/img/responsive/delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks-a8fc7d5c66-960.webp",
+        "width": 960,
+        "bytes": 53882
+      },
+      {
+        "src": "/assets/img/responsive/delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks-a8fc7d5c66-1600.webp",
+        "width": 1600,
+        "bytes": 111670
+      }
+    ]
   }
 }
