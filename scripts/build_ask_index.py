@@ -60,6 +60,10 @@ def head_of(title):
     t = re.sub(r"\s+", " ", str(title)).strip()
     if ":" in t:
         p = t.split(":")[0].strip()
+        if re.match(r"^(behind\b|the story of\b)", p, re.I):
+            suf = t.split(":", 1)[1].strip()
+            if 3 <= len(suf) <= 50:
+                return suf
         if 3 <= len(p) <= 45:
             return p
     h = re.split(r"\s+[—–]\s+|\s+-\s+", t)[0]
@@ -236,6 +240,12 @@ def cooccur_rival(bp, main_e, candidates, surname_like):
     return None
 
 
+def _freq_word(text, phrase):
+    if not phrase:
+        return 0
+    return len(re.findall(r"\b" + re.escape(phrase) + r"\b", text, re.I))
+
+
 def gen_questions(r, surname_like):
     title, cat, tags, fm, body, bp = r["title"], r["cat"], r["tags"], r["fm"], r["body"], r["bp"]
     head = head_of(title)
@@ -273,6 +283,7 @@ def gen_questions(r, surname_like):
         subj = person_in_title
     subj_person = looks_person(subj) or bool(person_in_title and subj == person_in_title)
 
+    clean_head = re.sub(r"^The Story of\s+", "", head, flags=re.I).strip()
     title_toks = []
     for m in re.finditer(r"\b([A-Z][A-Za-z0-9&-]{2,}(?: [A-Z][A-Za-z0-9&-]{1,}){0,2})\b", title):
         tok = m.group(1).strip()
@@ -327,46 +338,87 @@ def gen_questions(r, surname_like):
     if "licence raj" in tl_tags and near(bp, subj, r"licen[cs]e|FERA|import control|tariff|quota|government|permit", 260):
         qs.append(f"How did Licence Raj rules affect {subj}?")
 
-    qs.append(f"What is the story behind {mid_case(head)}?")
-    if is_simple_head and subj.lower() != head.lower():
-        qs.append(f"What is the story of {subj}?")
+    if clean_head.lower() != subj.lower() and not head.lower().startswith(("how ", "why ", "what ")):
+        qs.append(f"What is the origin of {mid_case(clean_head)}?" if re.search(r"origin|began|started|history", bp[:2500], re.I) else f"What is the story of {mid_case(clean_head)}?")
     qs.append(f"What were the key turning points for {subj}?")
 
     sec_qs = []
     for e in ents[:5]:
-        if e.lower() != subj.lower() and not looks_person(e):
+        if e.lower() != subj.lower() and not looks_person(e) and _freq_word(bp, e) >= 3:
             sec_qs.append(f"What is the story of {e}?")
 
     out, seen = [], set()
     for q in qs + sec_qs:
-        k = re.sub(r"\s+", " ", q.lower().strip()).rstrip("?.")
-        if k not in seen and 10 <= len(q) < 130:
+        q = re.sub(r"\s+", " ", q).strip()
+        k = q.lower().rstrip("?.")
+        if k not in seen and 10 <= len(q) < 130 and not re.search(r"\b(\w+)\s+\1\b", q, re.I):
             seen.add(k)
             out.append(q)
 
     uout, useen = [], set()
-    for q in qs:
-        if not q.endswith("?"):
-            continue
-        k = q.lower().strip()
-        if k not in useen and 10 <= len(q) < 125:
-            useen.add(k)
+    for q in out:
+        if q in [x for x in qs if x in out] and len(q) < 125 and q.lower() not in useen:
+            useen.add(q.lower())
             uout.append(q)
 
-    if len(uout) < 3:
-        cands = [
-            f"What is the story behind {mid_case(head)}?",
-            f"What were the key turning points for {subj}?",
-            f"What drove the rise of {subj}?",
-        ]
-        for q in cands:
-            if q.lower() not in useen:
-                useen.add(q.lower())
-                uout.append(q)
-            if len(uout) >= 3:
-                break
+    generic_q = re.compile(r"^(What is the story behind|What were the key turning points for|What drove the rise of)\s", re.I)
+    specific_u = [q for q in uout if not generic_q.match(q)]
+    generic_u = [q for q in uout if generic_q.match(q)]
 
-    return out[:12], uout[:5]
+    # Enrich posts that otherwise only have generic title questions with recurring named entities from the description
+    extra = []
+    if len(specific_u) < 3:
+        BAD_GEO_LANG = {"england", "britain", "london", "europe", "america", "world", "china", "japan", "france", "germany", "latin", "sanskrit", "greek"}
+        desc_pool = []
+        for m in PHR_RE.finditer(r["desc"] or ""):
+            ph = strip_poss(m.group(1).strip())
+            if ph.split()[0].lower() not in BAD and ph.lower() not in BAD_GEO_LANG:
+                desc_pool.append(ph)
+        for m in TOK_RE.finditer(r["desc"] or ""):
+            t = strip_poss(m.group(0))
+            if t.lower() not in BAD and t.lower() not in BAD_GEO_LANG and t.lower() not in SURNAMES_SKIP and t.lower() not in surname_like and len(t) >= 3:
+                desc_pool.append(t)
+        seen_e, ranked_e = set(), []
+        for e in desc_pool:
+            el = e.lower()
+            if el in seen_e:
+                continue
+            seen_e.add(el)
+            cnt = _freq_word(bp, e)
+            if cnt >= (4 if len(bp) > 2500 else 2):
+                # require a business context near the entity so language/historical concepts don't get 'company' questions
+                is_biz = near(bp, e, r"brand|company|business|firm|product|market|founded|established|factory|sold|manufactur", 260)
+                if not is_biz:
+                    continue
+                ranked_e.append((cnt, e, looks_person(e)))
+        ranked_e.sort(key=lambda x: -x[0])
+        extra = []
+        for cnt, e, is_p in ranked_e:
+            cand_q = (f"What were the most important business ventures of {e}?" if is_p else f"How did {e} get started?")
+            if cand_q.lower() not in {x.lower() for x in specific_u + extra}:
+                extra.append(cand_q)
+            cand_q2 = f"What drove the growth of {e}?" if not is_p else f"What is {e} best known for?"
+            if len(specific_u) + len(extra) < 4 and cand_q2.lower() not in {x.lower() for x in specific_u + extra}:
+                extra.append(cand_q2)
+            if len(specific_u) + len(extra) >= 4:
+                break
+        specific_u = specific_u + extra
+
+    uout_merged = specific_u + generic_u
+    for q in (f"What drove the growth of {subj}?", f"What challenges did {subj} face?"):
+        if len(uout_merged) >= 4:
+            break
+        if q.lower() not in {x.lower() for x in uout_merged}:
+            uout_merged.append(q)
+
+    out_merged = [q for q in uqs if q in out] + extra + [q for q in out if q not in uqs and q not in extra]
+    uout_final = list(uout_merged)
+    for fallback_q in (f"What is the origin of {clean_head}?", f"What is the business story of {subj}?"):
+        if len(uout_final) >= 4:
+            break
+        if fallback_q.lower() not in {x.lower() for x in uout_final} and fallback_q not in extra:
+            uout_final.append(fallback_q)
+    return out_merged[:12], uout_final[:5]
 
 
 def cap_text(paras, limit=18000):
@@ -403,13 +455,11 @@ def main():
             "qs": qs,
             "text": cap_text(r["paras"]),
         })
-        top3 = uqs[:3]
-        while len(top3) < 3:
-            cand = f"What is the story of {r['title']}?"
-            if cand not in top3:
-                top3.append(cand)
-            else:
-                top3.append(f"Tell me more about {r['title']}")
+        top3 = [q for q in uqs if q.endswith("?")][:3]
+        for q in [x for x in qs if x.endswith("?") and x not in top3]:
+            if len(top3) >= 3:
+                break
+            top3.append(q)
         data_map[r["url"]] = top3[:3]
 
     items.sort(key=lambda x: (x["date"], x["title"]), reverse=True)
