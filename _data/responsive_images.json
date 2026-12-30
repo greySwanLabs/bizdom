@@ -11162,5 +11162,26 @@
         "bytes": 145578
       }
     ]
+  },
+  "/assets/img/uploads/the-indian-trade-routes-hidden-in-the-english-dictionary.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-indian-trade-routes-hidden-in-the-english-dictionary-d7d295bfec-480.webp",
+        "width": 480,
+        "bytes": 47616
+      },
+      {
+        "src": "/assets/img/responsive/the-indian-trade-routes-hidden-in-the-english-dictionary-d7d295bfec-960.webp",
+        "width": 960,
+        "bytes": 139770
+      },
+      {
+        "src": "/assets/img/responsive/the-indian-trade-routes-hidden-in-the-english-dictionary-d7d295bfec-1600.webp",
+        "width": 1600,
+        "bytes": 263402
+      }
+    ]
   }
 }

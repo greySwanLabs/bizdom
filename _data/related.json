@@ -4181,7 +4181,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball",
+   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
    "why": "Also about Culture & History"
   }
  ],
@@ -4279,7 +4279,7 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "how-much-is-a-buttload",
+   "slug": "four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball",
    "why": "From this story’s reading list"
   }
  ],
@@ -4299,11 +4299,11 @@
  ],
  "four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball": [
   {
-   "slug": "fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary",
+   "slug": "how-much-is-a-buttload",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-much-is-a-buttload",
+   "slug": "fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary",
    "why": "From this story’s reading list"
   },
   {
@@ -5459,6 +5459,20 @@
    "why": "Also about FMCG"
   }
  ],
+ "the-indian-trade-routes-hidden-in-the-english-dictionary": [
+  {
+   "slug": "dungarees-the-bombay-connection",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "when-europe-distrusted-zero",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
+   "why": "Hand-picked"
+  }
+ ],
  "the-italian-origins-of-bisleri": [
   {
    "slug": "the-wartime-origins-of-fanta",
@@ -5623,7 +5637,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-indian-bankers-of-the-silk-road",
+   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
    "why": "Also about Commodities"
   }
  ],
@@ -6021,15 +6035,15 @@
  ],
  "how-rubber-got-its-name": [
   {
+   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
+   "why": "Also about Commodities"
+  },
+  {
    "slug": "the-ice-king-who-never-bought-an-ice-machine",
    "why": "Also about Commodities"
   },
   {
    "slug": "mr-parry-of-parrys-cornerwale",
-   "why": "Also about Commodities"
-  },
-  {
-   "slug": "thomas-lipton-the-man-who-invented-himself",
    "why": "Also about Commodities"
   }
  ],
@@ -6049,11 +6063,11 @@
  ],
  "mr-parry-of-parrys-cornerwale": [
   {
-   "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
+   "slug": "thomas-lipton-the-man-who-invented-himself",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "thomas-lipton-the-man-who-invented-himself",
+   "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
    "why": "From this story’s reading list"
   },
   {
@@ -6235,7 +6249,7 @@
    "why": "Also about Commodities"
   },
   {
-   "slug": "forbes-from-cotton-trading-to-aquaguard",
+   "slug": "the-indian-bankers-of-the-silk-road",
    "why": "Also about Commodities"
   },
   {
@@ -6561,7 +6575,7 @@
    "why": "Also about Commodities"
   },
   {
-   "slug": "how-rubber-got-its-name",
+   "slug": "thomas-lipton-the-man-who-invented-himself",
    "why": "Also about Commodities"
   }
  ],
