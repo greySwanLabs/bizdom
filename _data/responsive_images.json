@@ -11456,5 +11456,26 @@
         "bytes": 121620
       }
     ]
+  },
+  "/assets/img/uploads/trents-birth-certificate-belongs-to-a-cosmetics-company.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/trents-birth-certificate-belongs-to-a-cosmetics-company-360a764514-480.webp",
+        "width": 480,
+        "bytes": 31814
+      },
+      {
+        "src": "/assets/img/responsive/trents-birth-certificate-belongs-to-a-cosmetics-company-360a764514-960.webp",
+        "width": 960,
+        "bytes": 125320
+      },
+      {
+        "src": "/assets/img/responsive/trents-birth-certificate-belongs-to-a-cosmetics-company-360a764514-1600.webp",
+        "width": 1600,
+        "bytes": 147066
+      }
+    ]
   }
 }

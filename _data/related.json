@@ -85,15 +85,15 @@
  ],
  "forest-essentials-hotel-soap": [
   {
+   "slug": "trents-birth-certificate-belongs-to-a-cosmetics-company",
+   "why": "Also about Consumer & Retail"
+  },
+  {
    "slug": "campa-cola-pure-drinks",
    "why": "Also about Consumer & Retail"
   },
   {
    "slug": "nykaas-first-big-backer-was-a-merchant-navy-captain",
-   "why": "Also about Consumer & Retail"
-  },
-  {
-   "slug": "big-bazaar-and-dmart-two-ways-to-sell-to-india",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -149,7 +149,7 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "how-british-barracks-and-state-excise-made-india-a-strong-beer-market",
+   "slug": "big-bazaar-and-dmart-two-ways-to-sell-to-india",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -1368,6 +1368,20 @@
   },
   {
    "slug": "charak-the-shroff-brothers-and-ayurveda",
+   "why": "Hand-picked"
+  }
+ ],
+ "trents-birth-certificate-belongs-to-a-cosmetics-company": [
+  {
+   "slug": "the-making-of-lakme",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "big-bazaar-and-dmart-two-ways-to-sell-to-india",
    "why": "Hand-picked"
   }
  ],
@@ -7051,7 +7065,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "slug": "trents-birth-certificate-belongs-to-a-cosmetics-company",
    "why": "Also about Consumer & Retail"
   }
  ],
