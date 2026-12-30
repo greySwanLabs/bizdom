@@ -421,12 +421,12 @@
  ],
  "indias-rs-36000-crore-childhood-pantry": [
   {
-   "slug": "the-king-of-good-times-how-heineken-inherited-vijay-mallyas-biggest-brand",
+   "slug": "mokobara-launched-a-travel-brand-two-months-later-india-stopped-travelling",
    "why": "Also about Advertising"
   },
   {
-   "slug": "maggi-the-two-minute-noodle-that-vanished-for-five-months",
-   "why": "Also about Consumer & Retail"
+   "slug": "the-king-of-good-times-how-heineken-inherited-vijay-mallyas-biggest-brand",
+   "why": "Also about Advertising"
   },
   {
    "slug": "rajasthans-sweet-shops-that-outlived-their-maharajas",
@@ -1271,6 +1271,20 @@
   {
    "slug": "the-greek-trading-house-that-became-a-tata-company",
    "why": "Also about Tata"
+  }
+ ],
+ "mokobara-launched-a-travel-brand-two-months-later-india-stopped-travelling": [
+  {
+   "slug": "flipkart-the-making-of-an-indian-retailer",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
+   "why": "Hand-picked"
   }
  ],
  "niit-and-aptech-when-india-went-to-computer-class": [
@@ -2147,7 +2161,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "slug": "maggi-the-two-minute-noodle-that-vanished-for-five-months",
    "why": "Also about Consumer & Retail"
   },
   {
@@ -7065,7 +7079,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "trents-birth-certificate-belongs-to-a-cosmetics-company",
+   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
    "why": "Also about Consumer & Retail"
   }
  ],

@@ -11477,5 +11477,26 @@
         "bytes": 147066
       }
     ]
+  },
+  "/assets/img/uploads/mokobara-launched-a-travel-brand-two-months-later-india-stopped-travelling.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/mokobara-launched-a-travel-brand-two-months-later-india-stopped-travelling-63ac0fed6c-480.webp",
+        "width": 480,
+        "bytes": 26030
+      },
+      {
+        "src": "/assets/img/responsive/mokobara-launched-a-travel-brand-two-months-later-india-stopped-travelling-63ac0fed6c-960.webp",
+        "width": 960,
+        "bytes": 86510
+      },
+      {
+        "src": "/assets/img/responsive/mokobara-launched-a-travel-brand-two-months-later-india-stopped-travelling-63ac0fed6c-1600.webp",
+        "width": 1600,
+        "bytes": 135096
+      }
+    ]
   }
 }
