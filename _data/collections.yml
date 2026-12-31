@@ -12,29 +12,47 @@
       label: "How did Udupi and Mangalore give India five banks?"
     - q: "Why does SEBI keep fighting kerb markets?"
       label: "Why does SEBI keep fighting kerb markets?"
+  guide: "Start with the managing-agency story to see how a few promoters ran companies they owned only in part, then follow where the money came from. The trail moves from agency-house credit and gold loans to state banks and heavy industry, into the currency and oil shocks that strained India's foreign exchange, and closes on the stock market. For a shorter route, pair the 1991 gold pledge with Dhirubhai Ambani's 1977 public issue, which show state finances running short just as household equity money arrived."
+  stages:
+    - title: "Agency houses, banks and collateral"
+      short: "Credit & early banks"
+      count: 6
+      note: "These six stories follow the lender rather than the borrower, from Calcutta agency houses handling officers' savings to Udupi promoters founding banks and Muthoot lending against household gold. Read the Paisa Fund beside Bajaj Finance to compare one-paisa village subscriptions for a glass factory with a modern EMI card for scooter buyers."
+    - title: "The state as banker, owner and builder"
+      short: "State & heavy industry"
+      count: 7
+      note: "Nationalised banks, life insurance and ICICI pooled long-term funds, while Oil India, Bharatgas, electricity utilities and the atomic programme built industrial capacity. Set bank nationalisation beside CESC, which stayed in private hands under the Goenkas while fourteen large banks moved into state ownership."
+    - title: "The rupee, oil and foreign exchange"
+      short: "Rupee & forex"
+      count: 5
+      note: "Follow the currency itself: a silver crash in 1873, a one-rupee note born of a metal shortage, and a 1959 Gulf rupee that Indians at home could not legally spend. Oil shocks and the two 1991 gold shipments then show what happened when the import bill outran foreign exchange reserves."
+    - title: "The exchange and the parallel market"
+      short: "Stock market"
+      count: 3
+      note: "Finish here for the market end of the trail. The Bombay Stock Exchange's history, trading and badla credit on the unofficial kerb market, and Reliance's 1977 issue explain how share prices were set and what ordinary subscribers stood to lose when promoters failed to deliver."
   stories:
     - the-business-of-managing-other-peoples-businesses
+    - calcutta-agency-houses
+    - the-maharajas-merchants-and-poets-who-built-indias-banks
     - the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks
+    - the-paisa-fund-crowdfunding-indias-industrialisation
+    - muthoot-the-gold-loan-bankers-of-kerala
+    - bajaj-finance-emi-card
+    - the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital
+    - indian-life-insurance-sector
+    - the-origins-of-icici
+    - the-jungle-origins-of-indian-petroleum
+    - burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen
     - cesc-the-london-company-that-switched-on-calcutta
+    - the-industrial-children-of-indias-nuclear-programme
+    - the-panic-of-1873-and-indias-silver-rupee
+    - the-curious-history-of-the-one-rupee-note
+    - when-india-printed-a-rupee-that-indians-could-not-spend
     - the-price-of-a-barrel-indias-history-of-oil-shocks
     - when-india-pledged-its-gold
     - the-story-of-bombay-stock-exchange
     - kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
-    - the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital
-    - burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen
-    - the-industrial-children-of-indias-nuclear-programme
-    - calcutta-agency-houses
-    - the-panic-of-1873-and-indias-silver-rupee
-    - the-maharajas-merchants-and-poets-who-built-indias-banks
-    - muthoot-the-gold-loan-bankers-of-kerala
-    - the-paisa-fund-crowdfunding-indias-industrialisation
-    - indian-life-insurance-sector
-    - when-india-printed-a-rupee-that-indians-could-not-spend
-    - the-curious-history-of-the-one-rupee-note
-    - the-jungle-origins-of-indian-petroleum
-    - the-origins-of-icici
     - the-original-equity-cult-of-india
-    - bajaj-finance-emi-card
 
 - slug: clusters-that-built-india
   title: "Clusters That Built India"
@@ -49,31 +67,49 @@
       label: "How did Kota become a coaching town?"
     - q: "How did Sivakasi become India's matchbox and fireworks capital?"
       label: "How did Sivakasi build its matchbox empire?"
+  guide: "Kannauj opens the trail because its perfume trade depended on sandalwood oil, copper stills and family recipes that could not easily move elsewhere. Each stage asks a related question: did a cluster grow out of local soil and water, a particular cloth, a workshop skill, or a planned industrial estate? If you want to see old skills survive a shock, pair Margherita's plywood mills with Moradabad's brass engravers."
+  stages:
+    - title: "Land, water and raw material"
+      short: "Inputs & geography"
+      count: 5
+      note: "Dhule's cotton roads, canal irrigation in coastal Andhra, Margherita's timber and Alleppey's coconut fibre all turned a local resource into a factory town's trade. The pencil industry adds a useful twist: willow and cedar supplies from Kashmir had to compete with contract manufacturers in faraway Gujarat."
+    - title: "Muslin, banians, suitings and jeans"
+      short: "Cloth & clothing"
+      count: 5
+      note: "Read The Map Underneath first for the older geography of Dhaka muslin, Kasimbazar silk and Ludhiana hosiery, then follow four textile towns through different eras. Tiruppur and Bhiwandi faced dye-house shutdowns and the 1982 Bombay mill strike, while Bhilwara and Bellary built new synthetic and denim markets closer to their buyers."
+    - title: "Locks, brass, gems, tiles and print"
+      short: "Workshop crafts"
+      count: 6
+      note: "Aligarh's locks, Moradabad's brass ornaments, Surat's diamonds, Sivakasi's matchboxes and Morbi's ceramic tiles all came out of workshop skills spread across hundreds of small units. Surat's cutters now face lab-grown stones much as Moradabad once had to switch from brass to aluminium, while S. Chand shows Delhi's textbook trade clustering around publishers and school lists."
+    - title: "Engineering estates and planned townships"
+      short: "Factories & townships"
+      count: 7
+      note: "Rajkot's pump foundries, Kallidaikurichi's motorcycle merchants and Hosur's cross-border estate show industry spreading through suppliers and dealers before single factories mattered. Finish with Noida, company-built towns and the Singur to Sanand car plant move to compare private town building with competition between states for factories, and add Kota to see a factory town turn its classrooms into its main industry."
   stories:
     - kannauj-the-making-of-indias-perfume-industry
-    - s-chand-and-the-textbook-publishers-of-delhi
-    - royal-enfield-the-men-from-kallidaikurichi-part-1
-    - rajkot-the-making-of-an-engineering-town
-    - aligarh-the-making-of-indias-lock-industry
-    - sivakasi-indias-matchbox-fireworks-and-printing-capital
-    - hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop
-    - margherita-how-assams-tea-chests-built-indias-plywood-industry
-    - alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors
-    - bellarys-jeans-economy-from-british-army-uniforms-to-indias-denim-bazaars
-    - bhiwandis-second-act-from-power-looms-to-online-shopping
-    - kota-the-factory-town-that-took-to-teaching
-    - the-map-underneath
     - dhule-the-town-built-around-a-road-and-a-river
     - the-canals-that-made-coastal-andhras-industrialists
-    - when-indian-industrialists-built-their-own-towns
+    - margherita-how-assams-tea-chests-built-indias-plywood-industry
+    - alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors
+    - pulwama-to-umbergaon-the-making-of-indias-pencil-industry
+    - the-map-underneath
+    - tiruppur-the-making-of-indias-banian-town
     - bhilwara-the-rajasthan-town-that-clothed-indias-office-goers
+    - bellarys-jeans-economy-from-british-army-uniforms-to-indias-denim-bazaars
+    - bhiwandis-second-act-from-power-looms-to-online-shopping
+    - aligarh-the-making-of-indias-lock-industry
     - moradabad-the-mughal-town-that-makes-americas-christmas-decorations
     - surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock
-    - tiruppur-the-making-of-indias-banian-town
+    - sivakasi-indias-matchbox-fireworks-and-printing-capital
     - the-making-of-indias-ceramic-industry
-    - pulwama-to-umbergaon-the-making-of-indias-pencil-industry
+    - s-chand-and-the-textbook-publishers-of-delhi
+    - rajkot-the-making-of-an-engineering-town
+    - royal-enfield-the-men-from-kallidaikurichi-part-1
+    - hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop
     - noida-the-emergency-township-that-makes-indias-phones
+    - when-indian-industrialists-built-their-own-towns
     - singur-to-sanand-the-car-factory-that-changed-states
+    - kota-the-factory-town-that-took-to-teaching
 
 - slug: david-vs-goliath
   title: "David vs Goliath"
@@ -88,24 +124,42 @@
       label: "How did Balaji Wafers take on Lay's?"
     - q: "How did Marico take on Hindustan Lever?"
       label: "How did Marico take on Hindustan Lever?"
+  guide: "The opening Parachute story shows a founder refusing to sell out to Hindustan Lever; Nirma and Balaji then show cheaper packs and thicker dealer margins doing the rest of the work. Read the middle stages with an eye on the failures alongside the wins, because Dhara and Carona both lost heavy money against entrenched rivals. Jump to the final stage if you are more interested in breaking a monopoly's distribution network than in winning shelf space."
+  stages:
+    - title: "Detergent, soap and oil battles with Hindustan Lever"
+      short: "FMCG wars"
+      count: 4
+      note: "Four stories trace the fight between India's mass detergent and edible-oil sellers and the country's largest consumer goods company. Read the Soap War and Nirma's Rs 3.50-per-kg laundry detergent together, then see how HLL's own Rin brand and Mariwala's move from wholesale oils into branded packs shifted the ground."
+    - title: "Price packs, cartons and niche entries"
+      short: "Consumer challengers"
+      count: 6
+      note: "Challengers rarely beat a market leader on its favourite terms. Balaji sold more grammes of wafers for the price, Campa's owners kept reviving a cola after Coca-Cola returned, and VAHDAM bypassed auction channels to sell Darjeeling tea abroad. Dhara's Rs 272 crore loss and Swad's excise fight also show how expensive cartel and tax battles become."
+    - title: "Factories and freight against entrenched players"
+      short: "Industry challengers"
+      count: 5
+      note: "Walchand took on British shipping lines, Prabhu Dayal Agarwal's trucks took on railway freight and Keki Gharda manufactured farm chemicals in a rented shed. Pair Carona with Woodland to compare a rival of Bata that sank under shop losses with an exporter that rebuilt its business after its Soviet leather market vanished."
+    - title: "Breaking the grip on distribution and control"
+      short: "Monopoly breakers"
+      count: 4
+      note: "Gulshan Kumar used cheaper version recordings to loosen HMV's hold on cassette buyers, while four European airlines pooled their booking computers against Sabre. Rapido's Rs 15 daily subscription and the hostile bids for L&T show challengers attacking an incumbent's commission structure or shareholding base directly."
   stories:
     - parachute-ki-kasam-marico-vs-hindustan-lever
+    - the-soap-war-of-india
     - the-making-of-nirma
     - when-rin-became-its-own-competitor
-    - the-sardas-of-darjeeling-the-vahdam-story
-    - salman-khan-and-campa-cola
-    - carona-the-forgotten-rival-of-bata
-    - dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel
-    - balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays
-    - swad-the-indore-candy-that-had-to-prove-it-was-a-medicine
-    - woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand
-    - the-soap-war-of-india
     - the-making-of-marico
-    - walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars
     - campa-cola-pure-drinks
-    - gulshan-kumar-and-t-series-the-juice-seller-who-broke-hmvs-monopoly
-    - the-chemist-who-took-on-the-multinationals
+    - salman-khan-and-campa-cola
+    - the-sardas-of-darjeeling-the-vahdam-story
+    - swad-the-indore-candy-that-had-to-prove-it-was-a-medicine
+    - balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays
+    - dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel
+    - walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars
     - transport-corporation-of-india-the-truck-that-challenged-the-railways
+    - the-chemist-who-took-on-the-multinationals
+    - carona-the-forgotten-rival-of-bata
+    - woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand
+    - gulshan-kumar-and-t-series-the-juice-seller-who-broke-hmvs-monopoly
     - how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly
     - the-rs-15-subscription-behind-rapidos-3-billion-rise
     - the-battle-for-lt-the-chhabrias-ambanis-and-birlas
@@ -123,28 +177,46 @@
       label: "How did Marwaris rise in Burrabazar?"
     - q: "How did Gujarati merchants trade from Cambay to Zanzibar?"
       label: "How did trade run from Cambay to Zanzibar?"
+  guide: "This trail follows credit and goods along routes that often ignored modern borders, from Kalinga's ports and Chettiar offices in Burma to Sindhi shops in Lagos and Manila. Notice how much depended on instruments other than cash: partnership advances, the hundi bill of exchange and letters of credit honoured in distant bazaars. Readers short on time can pair Virji Vora with the angadia story to see how private trust survived political upheaval, then jump straight to the container story for the modern shipping network."
+  stages:
+    - title: "Spices, cloth and the Company's advance"
+      short: "Ocean trade & EIC"
+      count: 5
+      note: "Kalinga's coastal shipping and the pepper trade preceded European rule, and Surat's Virji Vora could still lend money to East India Company factors and outbid them for cargo. The Coromandel weavers and the Company's three armies mark the point where commercial contracts gave way to political compulsion."
+    - title: "Hundi credit and the inland merchant networks"
+      short: "Marwari credit & hundi"
+      count: 6
+      note: "The six stories here map the trading communities and paper credit instruments that moved money inside India and as far as Bukhara and Astrakhan. Tarachand Ghanshyamdas's opium-era hundi discounting and the angadia couriers who carried cash, gold and diamonds show how goods and settlement travelled through separate, specialised hands."
+    - title: "Port houses and overseas trading diasporas"
+      short: "Port & diaspora houses"
+      count: 5
+      note: "Chettiar banking offices across Southeast Asia and Sindhi trading posts from Lagos to Manila worked on family branches and repeat credit rather than local collateral. Pair Ralli Brothers and Forbes with the Madras merchant houses to see Greek and British trading firms turning commodity profits into long-lived companies."
+    - title: "Ships, factories and container ports"
+      short: "Shipping & containers"
+      count: 5
+      note: "Great Eastern Shipping began by chartering vessels for its sugar trade before buying ships, while Sumati Morarjee steered Scindia's liner services through independence and shipping nationalisation debates. The Somany and Essar stories trace traders moving into ceramics and marine berths, and the container essay explains how inland freight depots and Vizhinjam changed port economics."
   stories:
     - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
-    - the-chettiars-bankers-across-the-bay-of-bengal
+    - maritime-trade-orissa
+    - spices-a-chilli-and-pepper-story
+    - virji-vora-and-the-pepper-trade
+    - when-indian-weavers-could-walk-away-from-the-east-india-company
+    - when-a-trading-company-had-three-armies
+    - of-banias-agarwals-and-marwaris
     - shekhawati-region-hub-of-army-traders
     - how-the-marwaris-came-to-calcutta
     - tarachand-ghanshyamdas-the-great-marwari-firm
-    - the-somanys-the-gun-shop-and-oil-mill-behind-hindware-and-cera
-    - before-essar-became-essar
-    - maritime-trade-orissa
-    - virji-vora-and-the-pepper-trade
-    - spices-a-chilli-and-pepper-story
     - the-indian-bankers-of-the-silk-road
     - angadias-the-men-who-carried-indias-merchant-wealth
-    - of-banias-agarwals-and-marwaris
-    - when-indian-weavers-could-walk-away-from-the-east-india-company
-    - when-a-trading-company-had-three-armies
+    - the-chettiars-bankers-across-the-bay-of-bengal
     - the-sindhi-trading-routes-from-lagos-to-manila
     - the-greek-trading-house-that-became-a-tata-company
     - of-whisky-pumps-and-power-the-merchant-houses-of-madras
     - forbes-from-cotton-trading-to-aquaguard
-    - sumati-morarjee-the-lioness-of-indian-shipping
     - great-eastern-shipping-the-sugar-traders-who-bought-a-ship
+    - sumati-morarjee-the-lioness-of-indian-shipping
+    - the-somanys-the-gun-shop-and-oil-mill-behind-hindware-and-cera
+    - before-essar-became-essar
     - how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland
 
 - slug: business-of-print-and-ideas
@@ -160,27 +232,45 @@
       label: "What were the Great Indian Newspaper Wars?"
     - q: "How did Ramoji Rao build Eenadu from chit funds?"
       label: "How did Ramoji Rao build Eenadu?"
+  guide: "The newspaper wars of the big English dailies are only one part of India's reading industry. Much of what India read travelled by railway parcel or post: school guides, lithographed books, one-rupee Hindi novels, almanacs and comic books sold at platform stalls. To follow distribution, start with Nawal Kishore's presses and then read the Wheeler and Hind Pocket Books pieces side by side, since a cheap book means little unless a railway stall or postal scheme can deliver it."
+  stages:
+    - title: "Presses, almanacs and the paper trade"
+      short: "Presses & paper"
+      count: 5
+      note: "Nawal Kishore's Lucknow press and the Parsi printers of Bombay built commercial printing on textbooks, lithographed religious books and vernacular type. Two short detours explain the supplies and formats around them: the medieval origin of the word stationery, the panchang almanac's calendar system, and a London guidebook publisher that turned travel into a repeatable product."
+    - title: "One-rupee magazines, paperbacks and exam guides"
+      short: "Mass publishing"
+      count: 5
+      note: "Cheap paper and small prices opened reading to buyers whom bookshops priced out. Delhi Press built on a one-rupee Hindi monthly, Hind Pocket Books used a postal distribution scheme, and Rapidex and Navneet sold English-learning and exam help in millions of copies. Read Eenadu here to see district printing do for Telugu news what paperbacks did for Hindi fiction."
+    - title: "Railway stalls, bookshops and comic presses"
+      short: "Bookstalls & comics"
+      count: 6
+      note: "A.H. Wheeler's platform almirahs put books within reach of train passengers; independent shops such as Ram Advani's Hazratganj store served a city neighbourhood. The four comic and print stories then follow Uncle Pai, Lotpot's Lahore-to-Delhi press and Raj Comics turning railway stalls, lending libraries and Sivakasi's offset printing capacity into a children's publishing economy."
+    - title: "Tools for writing and looking things up"
+      short: "Writing tools"
+      count: 3
+      note: "Close with three short histories of how information was written down or found: printed business directories such as Thacker's and the Yellow Pages, the push for an Indian fountain pen and the ballpoint that replaced it, and the typewriter keyboard layout that survived onto smartphone screens."
   stories:
     - the-great-indian-newspaper-wars
-    - the-making-of-delhi-press
     - nawal-kishore-empire-of-books
-    - wheeler-higginbotham-railway-booksellers
+    - john-murrays-red-books-and-the-business-of-sightseeing
     - the-parsis-and-the-making-of-bombays-newspaper-industry
+    - why-stationery-and-stationary-sound-alike
+    - panchang-the-five-limbs-of-a-day
+    - the-making-of-delhi-press
+    - ramoji-rao-chits-pickles-and-eenadu
+    - the-one-rupee-book
+    - rapidex-the-paperback-that-sold-india-the-english-dream
+    - the-making-of-navneet
+    - wheeler-higginbotham-railway-booksellers
     - ram-advani-the-bookseller-of-hazratganj
     - the-comic-books-that-raised-a-generation
-    - ramoji-rao-chits-pickles-and-eenadu
-    - sivakasi-indias-matchbox-fireworks-and-printing-capital
     - mayapuri-the-press-that-gave-us-motu-patlu
-    - john-murrays-red-books-and-the-business-of-sightseeing
-    - the-making-of-navneet
-    - the-one-rupee-book
     - raj-comics-and-the-one-rupee-superhero-economy
-    - rapidex-the-paperback-that-sold-india-the-english-dream
+    - sivakasi-indias-matchbox-fireworks-and-printing-capital
     - the-rise-of-indias-business-directories
-    - why-stationery-and-stationary-sound-alike
     - the-fountain-pen-gandhi-asked-for
     - the-birth-of-the-typewriter
-    - panchang-the-five-limbs-of-a-day
 
 - slug: origin-stories-and-naming
   title: "Origin Stories & Naming"
@@ -195,27 +285,45 @@
       label: "Why is Duke's named after a cricket ball?"
     - q: "Where did Intel get its name?"
       label: "Where did Intel get its name?"
+  guide: "Some of these names were bought outright, like Havells in an Old Delhi shop, while others were accidents that stuck, such as Scotch tape or a bomb code-named a gadget. The trail separates brand names from ordinary words and product inventions so the causes do not blur together. Start with the Dalda and Häagen-Dazs stories if you want brand strategy, or jump to rubber, sugar and coconut if you prefer word histories."
+  stages:
+    - title: "Brand names chosen, borrowed or bought"
+      short: "Brand names"
+      count: 5
+      note: "Dalda got its name by adding a single letter to a Dutch importer's name, and Duke's soda borrowed the name of a cricket-ball maker after an 1888 tour of England. The other three show very different routes to a brand: an invented Danish-sounding label in the Bronx, a bought business name in Old Delhi and Silicon Valley's naming choices when Moore-Noyce sounded like 'more noise'."
+    - title: "Everyday words with older origins"
+      short: "Word origins"
+      count: 6
+      note: "Rubber began as something that rubbed pencil marks off paper, and sneakers took their name from a sole quiet enough to sneak in. The sugar piece traces Sanskrit sharkara through cheeni to Chinese sugar planters at the Hooghly, and pairs naturally with the origins of the word entrepreneur for readers who like tracing a word back to its trade."
+    - title: "Inventions that picked up a lasting name"
+      short: "Invention origins"
+      count: 5
+      note: "Joseph Swan's bulbs lit a theatre before Edison built a power network around his lamps, a reminder that first light and first commercial grid were different achievements. Portland cement was named after Dorset stone that it merely resembled, Fanta came out of wartime rationing in Germany, and chinos came from colonial military uniforms. End on Otis losing the Escalator trademark because the brand name became an ordinary word."
+    - title: "Names built to signal or to hide"
+      short: "Code & renames"
+      count: 3
+      note: "Three closing stories look at names with a specific job to do. TIPS stood for To Introduce Promising Singers, Fair & Lovely linked a skin-cream formula and its later rename to a changing market, and Los Alamos chose an innocent workshop word, gadget, to keep visitors and workmen guessing."
   stories:
     - indian-brands-firangi-names
-    - before-edison-there-was-swan
-    - why-sneakers-are-called-sneakers
     - how-dada-became-dalda
-    - the-motel-chain-that-sold-intel-its-name
     - dukes-the-soft-drink-named-after-a-cricket-ball
-    - sugar-shakkar-cheeni-and-misri
-    - fair-and-lovely-the-science-behind-a-2000-crore-brand
+    - haagen-dazs-a-name-that-means-nothing
+    - havells-the-name-that-came-with-the-purchase
+    - the-motel-chain-that-sold-intel-its-name
+    - why-sneakers-are-called-sneakers
+    - why-scotch-tape-is-called-scotch
     - how-rubber-got-its-name
     - how-the-coconut-got-its-name
+    - sugar-shakkar-cheeni-and-misri
     - the-origins-of-the-entrepreneur
+    - before-edison-there-was-swan
     - why-is-it-called-portland-cement
     - from-military-twill-to-everyday-trousers-how-chinos-got-their-name
     - the-wartime-origins-of-fanta
-    - haagen-dazs-a-name-that-means-nothing
-    - why-scotch-tape-is-called-scotch
     - when-escalator-was-a-brand-name
-    - the-bomb-they-called-the-gadget
-    - havells-the-name-that-came-with-the-purchase
     - how-tips-got-its-name
+    - fair-and-lovely-the-science-behind-a-2000-crore-brand
+    - the-bomb-they-called-the-gadget
 
 - slug: brand-wars-and-advertising
   title: "Brand Wars & the Advertising Game"
@@ -231,26 +339,44 @@
       label: "Why did Gems Bond go to court?"
     - q: "How did cricket ads persuade Indian adults to eat Cadbury Dairy Milk?"
       label: "How did cricket sell Dairy Milk to adults?"
+  guide: "Rooh Afza's link to a newspaper and a sharbat bottle is a useful reminder that Indian advertising grew out of medicine shops, princely patrons and neighbourhood faith in a remedy before television arrived. The trail moves roughly by medium and audience: print and cinema vans, radio and endorsement fees, the colour-television decade after 1982, and the long fights over characters, catchphrases and brand names. Readers interested in media economics rather than jingles should start with the newspaper wars and Times of India share-barter stories."
+  stages:
+    - title: "Tins, cinema vans and star testimonials"
+      short: "Early campaigns"
+      count: 5
+      note: "Dalda's travelling cinema van and Boroline's giveaway of a lakh tubes built familiarity where literacy was low and shopkeepers recommended by habit. Film-star testimonials for Lux soap and Godrej products carried that trust into print, while Fevicol first had to convince carpenters to give up hot animal glue before its television campaigns made the glue famous."
+    - title: "Radio sponsorship, print wars and barter deals"
+      short: "Radio & print media"
+      count: 5
+      note: "Binaca Geetmala on Radio Ceylon and Lata Mangeshkar's Glycodin commercial show what a borrowed voice could sell. Pair the newspaper circulation wars with The Times of India taking shares instead of cash to see the other side of the business: newspapers competing for readers, and media owners financing the very brands that bought their advertising space. Dabur's brush with doctors over Shriram Lagoo's endorsement adds the medical establishment's objection."
+    - title: "Colour television and the national audience"
+      short: "Colour TV era"
+      count: 6
+      note: "Doordarshan's 1982 colour launch and the serial Hum Log gave advertisers one large national audience, on which Parle's cold drinks, Campa's underwater commercial and the towel and biscuit stars all competed. Notice two quieter stories beside the celebrity ads: Crocin had to advertise a fever medicine as a painkiller, and Lux hosiery won a slogan in a chance line from B.R. Chopra."
+    - title: "Icons, jingles and courtroom fights"
+      short: "Icons & disputes"
+      count: 5
+      note: "Cadbury's borrowed James Bond campaign for Gems ended in a trademark dispute with an Indian confectioner, a legal sequel to the ad's popularity. The other four stories track what advertisers do with a winning device once they have it: Cadbury pitching chocolate to adults, Gwalior Suitings using three generations of Pataudis, Orient moving from PSPO to MS Dhoni, and Luna turning Piyush Pandey's jingle into a cultural hook."
   stories:
     - rooh-afza-a-princess-a-newspaper-and-a-sharbat
-    - a-radio-brand-binaca
-    - the-great-indian-newspaper-wars
-    - a-towel-a-biscuit-and-the-faces-that-sold-them
-    - 1982-the-year-indian-advertising-changed-forever
-    - parle-the-great-indian-fizz
-    - salman-khan-and-campa-cola
-    - gems-bond-and-the-battle-of-the-two-james-bonds
-    - cadbury-dairy-milk-the-chocolate-that-grew-up
-    - when-the-times-of-india-started-taking-shares-instead-of-cash
     - the-dalda-tin-that-went-to-the-movies
     - boroline-the-elephant-that-became-a-household-brand
     - the-beauty-soap-of-film-stars
-    - sticky-beginnings
-    - crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller
-    - lux-yeh-andar-ki-baat-hai
-    - dr-lagoo-dabur-and-the-business-of-medical-endorsements
-    - lata-mangeshkars-only-commercial
     - from-tagore-to-the-cinthol-man
+    - sticky-beginnings
+    - a-radio-brand-binaca
+    - lata-mangeshkars-only-commercial
+    - dr-lagoo-dabur-and-the-business-of-medical-endorsements
+    - the-great-indian-newspaper-wars
+    - when-the-times-of-india-started-taking-shares-instead-of-cash
+    - 1982-the-year-indian-advertising-changed-forever
+    - parle-the-great-indian-fizz
+    - salman-khan-and-campa-cola
+    - a-towel-a-biscuit-and-the-faces-that-sold-them
+    - lux-yeh-andar-ki-baat-hai
+    - crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller
+    - gems-bond-and-the-battle-of-the-two-james-bonds
+    - cadbury-dairy-milk-the-chocolate-that-grew-up
     - gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric
     - orient-fans-from-pspo-to-captain-cool
     - chal-meri-luna-the-moped-that-became-a-trophy
@@ -268,29 +394,47 @@
       label: "How did yellow PCO booths connect India?"
     - q: "How did India build UPI as a public payment network?"
       label: "How did India build UPI?"
+  guide: "The trail starts before silicon chips, when a computer was a person doing sums on paper, and follows the machines, programmers and networks that changed that job. The middle stages separate two different software booms: export outsourcing built on overseas contracts and cheap satellite links, and Indian-built software products and consumer internet businesses. If you mainly care about payments and exchanges, skip ahead to NSE and UPI after reading how Jio lowered the cost of mobile data."
+  stages:
+    - title: "From research machines to office PCs"
+      short: "Early computers"
+      count: 4
+      note: "Samarendra Kumar Mitra built a computer from wartime scrap at the Indian Statistical Institute while early business machines abroad were still doing a bakery's payroll. Asian Paints' Rs 30 lakh mainframe in 1969 and Computer Point's retail shops after the 1984 New Computer Policy show computing entering Indian factories and offices before home PCs were common."
+    - title: "The software export industry takes shape"
+      short: "IT & software exports"
+      count: 6
+      note: "IBM's 1978 exit and DCM's internal split pushed Wipro and HCL into computing, while seven engineers started Infosys with Rs 10,000 of borrowed household savings. Faqir Chand Kohli's early New York office for TCS, Texas Instruments' 1985 satellite link into Bangalore and the year-2000 date bug explain how coding for foreign clients became a large export business."
+    - title: "Software products and coders trained outside college"
+      short: "Products & skills"
+      count: 4
+      note: "Exports were only one path. Tally grew out of a trader's frustration with bookkeeping software, NIIT and Aptech franchised programming classes ahead of engineering colleges, Robosoft built apps from Udupi, and Zoho chose customers' subscription fees over venture capital and moved operations to Tenkasi."
+    - title: "Telecom networks, internet firms and digital rails"
+      short: "Internet & payments"
+      count: 7
+      note: "C-DOT's village exchanges and yellow public telephone booths came first, and Jio's 2016 data price war later put cheap internet on a phone. The seven stories then trace what got built on those networks: the first dot-com listings, Baazee's sale and legal fallout, Flipkart's retail scale, the National Stock Exchange's electronic matching engine and UPI's payment network."
   stories:
     - when-computer-was-a-job-title
     - samarendra-kumar-mitra-and-the-making-of-indias-first-computer
+    - the-stuffed-moose-the-teashop-and-the-first-business-computers
     - the-stationmasters-son-and-asian-paints-rs-30-lakh-computer
     - computer-point-the-department-store-that-introduced-india-to-personal-computers
-    - c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones
-    - wipro-the-vanaspati-company-that-wrote-software
-    - the-millennium-bug-that-built-an-industry
-    - robosoft-udupi-apple
-    - nse-the-rs-10000-crore-matching-engine
-    - upi-how-india-built-a-payment-network
-    - the-stuffed-moose-the-teashop-and-the-first-business-computers
     - hcl-six-men-who-left-dcm
+    - wipro-the-vanaspati-company-that-wrote-software
     - infosys-seven-engineers-and-rs-10000
     - faqir-chand-kohli-and-his-role-in-indias-it-revolution
     - the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore
+    - the-millennium-bug-that-built-an-industry
     - before-tally-was-tally
     - niit-and-aptech-when-india-went-to-computer-class
+    - robosoft-udupi-apple
+    - zoho-from-adventnet-to-tenkasi-without-venture-capital
+    - c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones
     - jio-2016-the-price-war-that-ended-indian-telecoms-crowd
     - rediff-and-sify-indias-first-dot-com-bubble
     - baazee-vanished-its-people-shaped-indias-next-internet
     - flipkart-the-making-of-an-indian-retailer
-    - zoho-from-adventnet-to-tenkasi-without-venture-capital
+    - nse-the-rs-10000-crore-matching-engine
+    - upi-how-india-built-a-payment-network
 
 - slug: business-of-feeding-india
   title: "The Business of Feeding India"
@@ -305,26 +449,44 @@
       label: "How did Partition divide Kissan?"
     - q: "Why did Maggi vanish from Indian shelves for five months?"
       label: "Why did Maggi vanish for five months?"
+  guide: "Polson's control over milk in Kaira district led directly to the cooperative revolt that created Amul, a good entry point into a food trail where who collects the raw material often decides who owns the brand. Later stages follow the kitchen outward: packaged drinks and staples, bakery and snack brands, and the restaurants and cafés that taught Indians to eat out. For a sharp comparison of how a commodity becomes a branded packet, pair the salt wars with Tata Tea's green packet."
+  stages:
+    - title: "Tea leaves, malt drinks and bottled water"
+      short: "Tea & drinks"
+      count: 4
+      note: "Plantation tea has a longer commodity history than Horlicks or Bisleri, but all four drinks had to win a place on the kitchen shelf rather than in a loose bazaar measure. Darbari Seth's low-cost green tea packet and his use of existing distribution routes explain how Tata Tea overtook Hindustan Lever in packaged tea."
+    - title: "Milk, oil and salt in sealed packs"
+      short: "Dairy & staples"
+      count: 5
+      note: "Hatsun's pushcart ice candies, Milky Mist's paneer pouches and Chitale's dairy collection and bakarwadi machines all depended on organising milk supply before selling a packaged product. Dhara's sealed edible-oil cartons and Tata Salt's iodised packets used the same logic against loose oil and gunny-sack salt, though Dhara's Rs 272 crore loss shows that packaging alone does not guarantee profit."
+    - title: "Biscuits, papad, bhujia and two-minute noodles"
+      short: "Packaged foods"
+      count: 7
+      note: "Jam from Punjab orchards, biscuits, papad rolled at home and Bikaner bhujia all started as regional foods before branded packets widened their market. Double Horse's rice and flour milling in Thrissur and MTR's move into packaged mixes show staple foods following the same path, while Maggi's five-month ban and return in 2015 is the clearest reminder of how quickly a packaged food brand can lose distribution."
+    - title: "Hotels, coffee houses and eating out"
+      short: "Restaurants & cafés"
+      count: 5
+      note: "Krishna Rao and Seetharama Rao carried Udupi cooking to Madras hotel dining rooms, while Indian Coffee House turned former Coffee Board canteens into cooperative cafés run by their waiters. The remaining stories cover the eating-out habits that grew around them: Rajasthan's princely sweet shops, the Frankie and Nirula's businesses that fed Indian cities before McDonald's, and Blue Tokai's specialty coffee roaster scaling up from Delhi."
   stories:
     - polson-the-butter-brand-that-led-to-the-birth-of-amul
-    - kissan-the-fruit-brand-that-partition-divided
-    - haldiram-their-man-and-women
-    - woodlands-and-dasaprakash-the-making-of-the-udupi-hotel
-    - hatsun-agro-the-ice-candy-seller-who-built-indias-largest-private-dairy
-    - dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel
-    - chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves
-    - a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds
-    - maggi-the-two-minute-noodle-that-vanished-for-five-months
-    - milky-mist-paneer
     - making-of-tea-capitalism-culture-and-more
-    - the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand
-    - the-italian-origins-of-bisleri
     - the-horlick-mountains
-    - the-fairytale-success-of-lijjat-papad
-    - brand-story-of-britannia
+    - the-italian-origins-of-bisleri
     - the-green-packet-that-took-tata-tea-past-hindustan-lever
-    - a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business
+    - hatsun-agro-the-ice-candy-seller-who-built-indias-largest-private-dairy
+    - milky-mist-paneer
+    - chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves
+    - dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel
+    - the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand
+    - kissan-the-fruit-brand-that-partition-divided
+    - brand-story-of-britannia
+    - the-fairytale-success-of-lijjat-papad
+    - haldiram-their-man-and-women
     - double-horse-from-the-rice-bazaars-of-thrissur
-    - rajasthans-sweet-shops-that-outlived-their-maharajas
+    - a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business
+    - maggi-the-two-minute-noodle-that-vanished-for-five-months
+    - woodlands-and-dasaprakash-the-making-of-the-udupi-hotel
     - indian-coffee-house-the-caf-run-by-its-waiters
+    - rajasthans-sweet-shops-that-outlived-their-maharajas
+    - a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds
     - blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai
