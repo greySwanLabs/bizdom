@@ -110,6 +110,25 @@ body > footer { margin-top: 0; }
   #bct .bct-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   #bct .bct-tile span { font-size: .9rem; padding: 7px 9px 9px; }
 }
+
+/* How to read this trail + stage sections */
+#bct .bct-guide { margin-top: 24px; padding: 24px 28px; border-radius: 8px; background: #ffffff; border: 1px solid rgba(22,57,54,.1); border-left: 5px solid var(--trail); }
+#bct .bct-guide-kicker { font-size: .86rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); }
+#bct .bct-guide-text { margin-top: 10px !important; font-size: 1.08rem; line-height: 1.6; max-width: 66em; }
+#bct .bct-stage-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+#bct .bct-jump { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(22,57,54,.2); background: var(--bd-paper, #FAF9F6); font-size: .92rem; font-weight: 600; line-height: 1.25; transition: background .15s ease; }
+#bct .bct-jump:hover { background: rgba(22,57,54,.07); }
+#bct .bct-jump-n { font-weight: 700; }
+#bct .bct-jump-lead { border-color: rgba(22,57,54,.45); }
+#bct .bct-feature { scroll-margin-top: calc(var(--bd-header-h, 52px) + 24px); }
+#bct .bct-stage { margin-top: 44px; padding-top: 30px; border-top: 1px solid rgba(22,57,54,.14); scroll-margin-top: calc(var(--bd-header-h, 52px) + 20px); }
+#bct .bct-stage-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+#bct .bct-stage-pill { display: inline-block; padding: 4px 11px; border-radius: 4px; font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #163936 !important; }
+#bct .bct-stage-range { font-size: .9rem; font-weight: 600; opacity: .78; }
+#bct .bct-stage-title { margin-top: 10px !important; font-size: clamp(1.4rem, 2.1vw, 1.85rem); line-height: 1.15; font-weight: 700; letter-spacing: -.01em; color: var(--ink) !important; }
+#bct .bct-stage-note { margin-top: 10px !important; max-width: 70em; font-size: 1.02rem; line-height: 1.58; }
+#bct .bct-stage ol.bct-grid { margin-top: 22px !important; }
+
 @media (prefers-reduced-motion: reduce) { #bct * { transition: none !important; } }
 </style>
 
@@ -195,13 +214,28 @@ body > footer { margin-top: 0; }
       <a class="bct-all-link" href="{{ site.baseurl }}/collections/">All {{ site.data.collections.size }} reading collections &rarr;</a>
     </div>
 
+    {% if trail.guide %}
+      <aside class="bct-guide" aria-label="How to read this trail">
+        <p class="bct-guide-kicker">How to read this trail</p>
+        <p class="bct-guide-text">{{ trail.guide }}</p>
+        {% if trail.stages %}
+          <nav class="bct-stage-nav" aria-label="Jump to a stage in this trail">
+            <a class="bct-jump bct-jump-lead" href="#bct-start">Story 1: Start here</a>
+            {% for st in trail.stages %}
+              <a class="bct-jump" href="#bct-stage-{{ forloop.index }}"><span class="bct-jump-n">Stage {{ forloop.index }}:</span> {{ st.short }}</a>
+            {% endfor %}
+          </nav>
+        {% endif %}
+      </aside>
+    {% endif %}
+
     {% for s in trail.stories limit:1 %}
       {% for p in site.posts %}
         {% assign tail = p.url | split: '/' | last %}
         {% if tail == s %}
           {% include catlabel.html cat=p.category %}
           {% assign cover_img = p.cover_plain | default: p.optimized_image | default: p.image %}
-          <article class="bct-feature">
+          <article class="bct-feature" id="bct-start">
             <a class="bct-feature-img" href="{{ p.url | prepend: site.baseurl }}" aria-label="{{ p.title | escape }}">
               {% include responsive-image.html image=cover_img alt="" sizes="(min-width: 960px) 640px, 100vw" loading="eager" %}
             </a>
@@ -216,25 +250,62 @@ body > footer { margin-top: 0; }
       {% endfor %}
     {% endfor %}
 
-    <ol class="bct-grid">
-      {% for s in trail.stories offset:1 %}
-        {% assign sidx = forloop.index | plus: 1 %}
-        {% for p in site.posts %}
-          {% assign tail = p.url | split: '/' | last %}
-          {% if tail == s %}
-            {% include catlabel.html cat=p.category %}
-            <li><a class="bct-card" href="{{ p.url | prepend: site.baseurl }}">
-              <div class="bct-thumb">
-                {% assign cover_img = p.cover_plain | default: p.optimized_image | default: p.image %}
-                {% include responsive-image.html image=cover_img alt="" sizes="(min-width: 960px) 410px, 46vw" %}
-              </div>
-              <small>{{ sidx }} &middot; {{ catlabel }}</small>
-              <strong>{{ p.title }}</strong>
-            </a></li>
-          {% endif %}
-        {% endfor %}
+    {% if trail.stages %}
+      {% assign stage_offset = 1 %}
+      {% for st in trail.stages %}
+        {% assign st_first_num = stage_offset | plus: 1 %}
+        {% assign st_last_num = stage_offset | plus: st.count %}
+        <section class="bct-stage" id="bct-stage-{{ forloop.index }}" aria-labelledby="bct-stage-h-{{ forloop.index }}">
+          <div class="bct-stage-meta">
+            <span class="bct-stage-pill">Stage {{ forloop.index }}</span>
+            <span class="bct-stage-range">Stories {{ st_first_num }} to {{ st_last_num }}</span>
+          </div>
+          <h3 class="bct-stage-title" id="bct-stage-h-{{ forloop.index }}">{{ st.title }}</h3>
+          {% if st.note %}<p class="bct-stage-note">{{ st.note }}</p>{% endif %}
+          <ol class="bct-grid">
+            {% assign stage_slice = trail.stories | slice: stage_offset, st.count %}
+            {% for s in stage_slice %}
+              {% assign sidx = stage_offset | plus: forloop.index0 | plus: 1 %}
+              {% for p in site.posts %}
+                {% assign tail = p.url | split: '/' | last %}
+                {% if tail == s %}
+                  {% include catlabel.html cat=p.category %}
+                  <li><a class="bct-card" href="{{ p.url | prepend: site.baseurl }}">
+                    <div class="bct-thumb">
+                      {% assign cover_img = p.cover_plain | default: p.optimized_image | default: p.image %}
+                      {% include responsive-image.html image=cover_img alt="" sizes="(min-width: 960px) 410px, 46vw" %}
+                    </div>
+                    <small>{{ sidx }} &middot; {{ catlabel }}</small>
+                    <strong>{{ p.title }}</strong>
+                  </a></li>
+                {% endif %}
+              {% endfor %}
+            {% endfor %}
+          </ol>
+        </section>
+        {% assign stage_offset = stage_offset | plus: st.count %}
       {% endfor %}
-    </ol>
+    {% else %}
+      <ol class="bct-grid">
+        {% for s in trail.stories offset:1 %}
+          {% assign sidx = forloop.index | plus: 1 %}
+          {% for p in site.posts %}
+            {% assign tail = p.url | split: '/' | last %}
+            {% if tail == s %}
+              {% include catlabel.html cat=p.category %}
+              <li><a class="bct-card" href="{{ p.url | prepend: site.baseurl }}">
+                <div class="bct-thumb">
+                  {% assign cover_img = p.cover_plain | default: p.optimized_image | default: p.image %}
+                  {% include responsive-image.html image=cover_img alt="" sizes="(min-width: 960px) 410px, 46vw" %}
+                </div>
+                <small>{{ sidx }} &middot; {{ catlabel }}</small>
+                <strong>{{ p.title }}</strong>
+              </a></li>
+            {% endif %}
+          {% endfor %}
+        {% endfor %}
+      </ol>
+    {% endif %}
   </section>
 
   <footer class="bct-foot">
