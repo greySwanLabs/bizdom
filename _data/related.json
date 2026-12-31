@@ -295,11 +295,11 @@
  ],
  "rain-bets-of-cotton-street": [
   {
-   "slug": "calcutta-agency-houses",
+   "slug": "the-general-who-lost-america-and-settled-bengals-land-revenue",
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "james-wilson-and-swadeshi-capital",
+   "slug": "calcutta-agency-houses",
    "why": "Also about Finance & Markets"
   },
   {
@@ -387,7 +387,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-second-hand-aeroplanes-that-built-indias-airlines",
+   "slug": "the-airline-that-became-an-evacuation-service",
    "why": "Also about Airlines"
   }
  ],
@@ -3537,7 +3537,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-women-who-knew-too-much",
+   "slug": "the-second-hand-aeroplanes-that-built-indias-airlines",
    "why": "Also about Technology"
   }
  ],
@@ -4355,16 +4355,16 @@
  ],
  "the-making-of-indias-wine-industry": [
   {
+   "slug": "the-year-india-bought-18000-tonnes-of-wheat-seed",
+   "why": "Also about Food & Beverage"
+  },
+  {
    "slug": "kokum-the-souring-agent-of-the-western-ghats",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-canals-that-made-coastal-andhras-industrialists",
+   "slug": "the-sugar-mills-left-behind-in-uganda",
    "why": "Also about Food & Beverage"
-  },
-  {
-   "slug": "the-map-underneath",
-   "why": "From this story’s reading list"
   }
  ],
  "mayapuri-the-press-that-gave-us-motu-patlu": [
@@ -4713,7 +4713,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-black-box-behind-television-ratings",
+   "slug": "the-immigration-law-that-made-indian-america",
    "why": "Also about Technology"
   }
  ],
@@ -4779,12 +4779,12 @@
    "why": "Also about Airlines"
   },
   {
-   "slug": "the-soap-war-of-india",
-   "why": "Same reading path"
+   "slug": "the-nuclear-suppliers-club-and-the-indian-factory",
+   "why": "Also about Technology"
   },
   {
-   "slug": "the-industries-that-built-the-smartphone-before-it-existed",
-   "why": "Also about Technology"
+   "slug": "the-soap-war-of-india",
+   "why": "Same reading path"
   }
  ],
  "the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament": [
@@ -4859,15 +4859,15 @@
  ],
  "the-making-of-sainik-schools": [
   {
+   "slug": "the-immigration-law-that-made-indian-america",
+   "why": "Also about Culture & History"
+  },
+  {
    "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   },
   {
    "slug": "an-apple-called-rambo",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball",
    "why": "From this story’s reading list"
   }
  ],
@@ -5035,7 +5035,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl",
+   "slug": "the-black-box-behind-television-ratings",
    "why": "Also about Technology"
   }
  ],
@@ -5249,6 +5249,20 @@
    "why": "Same reading path"
   }
  ],
+ "indias-shop-window-at-the-crystal-palace": [
+  {
+   "slug": "surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "how-cotton-shaped-our-world",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry",
+   "why": "Hand-picked"
+  }
+ ],
  "burberry-and-the-trench-coat": [
   {
    "slug": "why-lululemon-has-three-ls",
@@ -5273,7 +5287,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "ather-energy-the-scooter-that-took-five-years-to-reach-the-road",
+   "slug": "dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl",
    "why": "Also about Technology"
   }
  ],
@@ -5291,6 +5305,20 @@
    "why": "Also about Finance & Markets"
   }
  ],
+ "the-general-who-lost-america-and-settled-bengals-land-revenue": [
+  {
+   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-rulebook-written-after-a-famine",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-loan-behind-a-shipload-of-malabar-ivory",
+   "why": "Hand-picked"
+  }
+ ],
  "before-tata-steel": [
   {
    "slug": "the-steel-company-gandhi-helped-save",
@@ -5303,6 +5331,20 @@
   {
    "slug": "when-aluminium-was-a-metal-fit-for-kings",
    "why": "Also about Engineering"
+  }
+ ],
+ "the-indian-bead-in-a-grave-in-mesopotamia": [
+  {
+   "slug": "spices-a-chilli-and-pepper-story",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-loan-behind-a-shipload-of-malabar-ivory",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock",
+   "why": "Hand-picked"
   }
  ],
  "kent-from-oil-meters-to-water-purifiers": [
@@ -5331,6 +5373,20 @@
   {
    "slug": "the-businesses-that-crossed-the-radcliffe-line",
    "why": "Also about Culture & History"
+  }
+ ],
+ "the-airline-that-became-an-evacuation-service": [
+  {
+   "slug": "two-faces-of-indian-aviation-indigos-1000-engine-bet-and-the-ghost-of-modiluft",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-tata-shipping-line-that-lasted-a-year",
+   "why": "Hand-picked"
   }
  ],
  "havmor-from-karachi-to-ahmedabad": [
@@ -5375,6 +5431,20 @@
    "why": "Also about Consumer & Retail"
   }
  ],
+ "the-nuclear-suppliers-club-and-the-indian-factory": [
+  {
+   "slug": "before-tata-steel",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-steel-company-gandhi-helped-save",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
+   "why": "Hand-picked"
+  }
+ ],
  "the-origins-of-icici": [
   {
    "slug": "the-story-of-bombay-stock-exchange",
@@ -5401,6 +5471,20 @@
   {
    "slug": "the-motel-chain-that-sold-intel-its-name",
    "why": "Same reading path"
+  }
+ ],
+ "when-the-right-to-export-a-shirt-was-worth-money": [
+  {
+   "slug": "arvind-the-ahmedabad-mill-that-bet-on-denim",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms",
+   "why": "Hand-picked"
   }
  ],
  "who-financed-indias-early-cinema": [
@@ -5431,13 +5515,27 @@
    "why": "Same reading path"
   }
  ],
+ "the-labour-contractor-who-connected-kerala-to-the-gulf": [
+  {
+   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-indian-bankers-of-the-silk-road",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-magical-mineral",
+   "why": "Hand-picked"
+  }
+ ],
  "dungarees-the-bombay-connection": [
   {
    "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
    "why": "Also about Textiles"
   },
   {
-   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
+   "slug": "indias-shop-window-at-the-crystal-palace",
    "why": "Also about Textiles"
   },
   {
@@ -5473,6 +5571,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "the-sugar-mills-left-behind-in-uganda": [
+  {
+   "slug": "great-eastern-shipping-the-sugar-traders-who-bought-a-ship",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "mahindra-and-mohammed-the-partner-who-went-to-pakistan",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-leela-the-lace-exporter-who-built-palaces",
+   "why": "Hand-picked"
+  }
+ ],
  "before-bubble-wrap-was-packaging": [
   {
    "slug": "the-stationmasters-son-and-asian-paints-rs-30-lakh-computer",
@@ -5487,6 +5599,20 @@
    "why": "Also about Consumer & Retail"
   }
  ],
+ "the-year-india-bought-18000-tonnes-of-wheat-seed": [
+  {
+   "slug": "the-agricultural-origins-of-culture",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-rulebook-written-after-a-famine",
+   "why": "Hand-picked"
+  }
+ ],
  "when-computer-was-a-job-title": [
   {
    "slug": "samarendra-kumar-mitra-and-the-making-of-indias-first-computer",
@@ -5499,6 +5625,20 @@
   {
    "slug": "nse-the-rs-10000-crore-matching-engine",
    "why": "Same reading path"
+  }
+ ],
+ "the-immigration-law-that-made-indian-america": [
+  {
+   "slug": "infosys-seven-engineers-and-rs-10000",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-leela-the-lace-exporter-who-built-palaces",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "why": "Hand-picked"
   }
  ],
  "the-making-of-lakme": [
@@ -5595,7 +5735,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "sandwich-a-gamblers-meal",
+   "slug": "the-canals-that-made-coastal-andhras-industrialists",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -5619,11 +5759,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-indian-monsoon-story",
-   "why": "From this story’s reading list"
+   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
+   "why": "Also about Commodities"
   },
   {
-   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
+   "slug": "the-indian-monsoon-story",
    "why": "From this story’s reading list"
   }
  ],
@@ -5769,11 +5909,11 @@
  ],
  "the-iit-that-began-in-a-prison": [
   {
-   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
+   "slug": "the-immigration-law-that-made-indian-america",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "the-making-of-sainik-schools",
+   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
    "why": "Also about Culture & History"
   },
   {
@@ -5847,7 +5987,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "tobacco-as-a-cure",
+   "slug": "the-indian-bead-in-a-grave-in-mesopotamia",
    "why": "Also about Commodities"
   }
  ],
@@ -5959,7 +6099,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-great-crash-and-coffee",
+   "slug": "sandwich-a-gamblers-meal",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -6099,7 +6239,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist",
+   "slug": "ather-energy-the-scooter-that-took-five-years-to-reach-the-road",
    "why": "Also about Technology"
   }
  ],
@@ -6379,7 +6519,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers",
+   "slug": "firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist",
    "why": "Also about Technology"
   }
  ],
@@ -6753,7 +6893,7 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "calcutta-agency-houses",
+   "slug": "the-general-who-lost-america-and-settled-bengals-land-revenue",
    "why": "Also about Finance & Markets"
   },
   {
@@ -7205,7 +7345,7 @@
    "why": "Also about Textiles"
   },
   {
-   "slug": "siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres",
+   "slug": "when-the-right-to-export-a-shirt-was-worth-money",
    "why": "Also about Textiles"
   }
  ],
@@ -7233,7 +7373,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days",
+   "slug": "quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers",
    "why": "Also about Technology"
   }
  ],
@@ -7961,7 +8101,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-four-seasons-grill-room-and-the-economics-of-the-power-lunch",
+   "slug": "the-year-india-bought-18000-tonnes-of-wheat-seed",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -8177,11 +8317,11 @@
  ],
  "the-business-of-manufacturing-doubt": [
   {
-   "slug": "americas-wheat-and-indias-congress-grass",
+   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
    "why": "Also about Commodities"
   },
   {
-   "slug": "when-london-lost-its-docks",
+   "slug": "americas-wheat-and-indias-congress-grass",
    "why": "Also about Commodities"
   },
   {
@@ -8237,8 +8377,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones",
-   "why": "From this story’s reading list"
+   "slug": "the-industries-that-built-the-smartphone-before-it-existed",
+   "why": "Also about Communication"
   },
   {
    "slug": "from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry",
@@ -8289,11 +8429,11 @@
  ],
  "remembering-karl-marx": [
   {
-   "slug": "newton-the-guinea-and-the-year-2060",
+   "slug": "james-wilson-and-swadeshi-capital",
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "britain-india-sterling-balances",
+   "slug": "newton-the-guinea-and-the-year-2060",
    "why": "Also about Finance & Markets"
   },
   {
