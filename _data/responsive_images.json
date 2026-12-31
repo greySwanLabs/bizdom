@@ -11813,5 +11813,26 @@
         "bytes": 144678
       }
     ]
+  },
+  "/assets/img/uploads/third-wave-coffee-the-rs-5000-a-month-garage-that-became-a-rs-2000-crore-business.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/third-wave-coffee-the-rs-5000-a-month-garage-that-became-a-rs-2000-crore-business-fe61247966-480.webp",
+        "width": 480,
+        "bytes": 28530
+      },
+      {
+        "src": "/assets/img/responsive/third-wave-coffee-the-rs-5000-a-month-garage-that-became-a-rs-2000-crore-business-fe61247966-960.webp",
+        "width": 960,
+        "bytes": 75884
+      },
+      {
+        "src": "/assets/img/responsive/third-wave-coffee-the-rs-5000-a-month-garage-that-became-a-rs-2000-crore-business-fe61247966-1600.webp",
+        "width": 1600,
+        "bytes": 110574
+      }
+    ]
   }
 }
