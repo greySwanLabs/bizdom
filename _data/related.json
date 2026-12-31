@@ -1749,6 +1749,20 @@
    "why": "Same reading path"
   }
  ],
+ "quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers": [
+  {
+   "slug": "kota-the-factory-town-that-took-to-teaching",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-making-of-sainik-schools",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "infosys-seven-engineers-and-rs-10000",
+   "why": "Hand-picked"
+  }
+ ],
  "radico-khaitan-the-teetotaller-who-bought-a-distillery-for-rs-16-lakh": [
   {
    "slug": "the-house-of-allana-since-1865",
@@ -5077,7 +5091,7 @@
    "why": "Also about Communication"
   },
   {
-   "slug": "dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days",
+   "slug": "quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers",
    "why": "Also about Technology"
   }
  ],
@@ -5819,7 +5833,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares",
+   "slug": "dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days",
    "why": "Also about Technology"
   }
  ],
@@ -6057,7 +6071,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores",
+   "slug": "snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares",
    "why": "Also about Technology"
   }
  ],
@@ -6757,7 +6771,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks",
+   "slug": "rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores",
    "why": "Also about Technology"
   }
  ],

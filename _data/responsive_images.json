@@ -11834,5 +11834,26 @@
         "bytes": 110574
       }
     ]
+  },
+  "/assets/img/uploads/quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers-d2e9655ae7-480.webp",
+        "width": 480,
+        "bytes": 22766
+      },
+      {
+        "src": "/assets/img/responsive/quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers-d2e9655ae7-960.webp",
+        "width": 960,
+        "bytes": 54676
+      },
+      {
+        "src": "/assets/img/responsive/quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers-d2e9655ae7-1600.webp",
+        "width": 1600,
+        "bytes": 104920
+      }
+    ]
   }
 }
