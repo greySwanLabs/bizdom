@@ -12968,5 +12968,215 @@
         "bytes": 146180
       }
     ]
+  },
+  "/assets/img/uploads/the-penicillin-factory-that-india-built-with-the-united-nations.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-penicillin-factory-that-india-built-with-the-united-nations-8382c70c51-480.webp",
+        "width": 480,
+        "bytes": 28032
+      },
+      {
+        "src": "/assets/img/responsive/the-penicillin-factory-that-india-built-with-the-united-nations-8382c70c51-960.webp",
+        "width": 960,
+        "bytes": 67362
+      },
+      {
+        "src": "/assets/img/responsive/the-penicillin-factory-that-india-built-with-the-united-nations-8382c70c51-1600.webp",
+        "width": 1600,
+        "bytes": 116616
+      }
+    ]
+  },
+  "/assets/img/uploads/burma-bazaar-the-shops-that-came-home-from-rangoon.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/burma-bazaar-the-shops-that-came-home-from-rangoon-4e030f7e98-480.webp",
+        "width": 480,
+        "bytes": 34652
+      },
+      {
+        "src": "/assets/img/responsive/burma-bazaar-the-shops-that-came-home-from-rangoon-4e030f7e98-960.webp",
+        "width": 960,
+        "bytes": 89012
+      },
+      {
+        "src": "/assets/img/responsive/burma-bazaar-the-shops-that-came-home-from-rangoon-4e030f7e98-1600.webp",
+        "width": 1600,
+        "bytes": 117016
+      }
+    ]
+  },
+  "/assets/img/uploads/the-satellite-that-visited-2400-indian-villages.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-satellite-that-visited-2400-indian-villages-cfa5b01dbd-480.webp",
+        "width": 480,
+        "bytes": 26358
+      },
+      {
+        "src": "/assets/img/responsive/the-satellite-that-visited-2400-indian-villages-cfa5b01dbd-960.webp",
+        "width": 960,
+        "bytes": 66920
+      },
+      {
+        "src": "/assets/img/responsive/the-satellite-that-visited-2400-indian-villages-cfa5b01dbd-1600.webp",
+        "width": 1600,
+        "bytes": 118386
+      }
+    ]
+  },
+  "/assets/img/uploads/the-fire-that-interrupted-indias-chip-industry.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-fire-that-interrupted-indias-chip-industry-b610e6a696-480.webp",
+        "width": 480,
+        "bytes": 27246
+      },
+      {
+        "src": "/assets/img/responsive/the-fire-that-interrupted-indias-chip-industry-b610e6a696-960.webp",
+        "width": 960,
+        "bytes": 63662
+      },
+      {
+        "src": "/assets/img/responsive/the-fire-that-interrupted-indias-chip-industry-b610e6a696-1600.webp",
+        "width": 1600,
+        "bytes": 109812
+      }
+    ]
+  },
+  "/assets/img/uploads/the-electric-vehicle-that-arrived-in-parts.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-electric-vehicle-that-arrived-in-parts-216637b3a2-480.webp",
+        "width": 480,
+        "bytes": 31260
+      },
+      {
+        "src": "/assets/img/responsive/the-electric-vehicle-that-arrived-in-parts-216637b3a2-960.webp",
+        "width": 960,
+        "bytes": 77248
+      },
+      {
+        "src": "/assets/img/responsive/the-electric-vehicle-that-arrived-in-parts-216637b3a2-1600.webp",
+        "width": 1600,
+        "bytes": 133240
+      }
+    ]
+  },
+  "/assets/img/uploads/the-parsi-family-that-built-britains-ships.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-parsi-family-that-built-britains-ships-91710f48a2-480.webp",
+        "width": 480,
+        "bytes": 38568
+      },
+      {
+        "src": "/assets/img/responsive/the-parsi-family-that-built-britains-ships-91710f48a2-960.webp",
+        "width": 960,
+        "bytes": 108362
+      },
+      {
+        "src": "/assets/img/responsive/the-parsi-family-that-built-britains-ships-91710f48a2-1600.webp",
+        "width": 1600,
+        "bytes": 142326
+      }
+    ]
+  },
+  "/assets/img/uploads/indias-first-gramophone-record-factory.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/indias-first-gramophone-record-factory-c63c3f5c03-480.webp",
+        "width": 480,
+        "bytes": 30910
+      },
+      {
+        "src": "/assets/img/responsive/indias-first-gramophone-record-factory-c63c3f5c03-960.webp",
+        "width": 960,
+        "bytes": 79170
+      },
+      {
+        "src": "/assets/img/responsive/indias-first-gramophone-record-factory-c63c3f5c03-1600.webp",
+        "width": 1600,
+        "bytes": 135126
+      }
+    ]
+  },
+  "/assets/img/uploads/the-judge-who-rewrote-indias-patent-law.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-judge-who-rewrote-indias-patent-law-ed2f7f36dd-480.webp",
+        "width": 480,
+        "bytes": 32790
+      },
+      {
+        "src": "/assets/img/responsive/the-judge-who-rewrote-indias-patent-law-ed2f7f36dd-960.webp",
+        "width": 960,
+        "bytes": 87306
+      },
+      {
+        "src": "/assets/img/responsive/the-judge-who-rewrote-indias-patent-law-ed2f7f36dd-1600.webp",
+        "width": 1600,
+        "bytes": 114488
+      }
+    ]
+  },
+  "/assets/img/uploads/how-india-paid-the-soviet-union-in-rupees.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-india-paid-the-soviet-union-in-rupees-68caa1d9d4-480.webp",
+        "width": 480,
+        "bytes": 36832
+      },
+      {
+        "src": "/assets/img/responsive/how-india-paid-the-soviet-union-in-rupees-68caa1d9d4-960.webp",
+        "width": 960,
+        "bytes": 101654
+      },
+      {
+        "src": "/assets/img/responsive/how-india-paid-the-soviet-union-in-rupees-68caa1d9d4-1600.webp",
+        "width": 1600,
+        "bytes": 133636
+      }
+    ]
+  },
+  "/assets/img/uploads/ludhianas-sweaters-and-the-demise-of-the-soviet-union.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/ludhianas-sweaters-and-the-demise-of-the-soviet-union-47d45658e6-480.webp",
+        "width": 480,
+        "bytes": 37826
+      },
+      {
+        "src": "/assets/img/responsive/ludhianas-sweaters-and-the-demise-of-the-soviet-union-47d45658e6-960.webp",
+        "width": 960,
+        "bytes": 97868
+      },
+      {
+        "src": "/assets/img/responsive/ludhianas-sweaters-and-the-demise-of-the-soviet-union-47d45658e6-1600.webp",
+        "width": 1600,
+        "bytes": 127214
+      }
+    ]
   }
 }

@@ -70,6 +70,11 @@
               "date": "2022-10-08"
             },
             {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
+            },
+            {
               "title": "The Map Underneath",
               "url": "/the-map-underneath/",
               "date": "2022-08-14"
@@ -444,6 +449,11 @@
               "title": "When Indian Weavers Could Walk Away from the East India Company",
               "url": "/when-indian-weavers-could-walk-away-from-the-east-india-company/",
               "date": "2022-10-08 10:00:00 +0530"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "John Murray's Red Books and the Business of Sightseeing",
@@ -1092,9 +1102,19 @@
               "date": "2022-11-02"
             },
             {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
               "title": "The Indian Bankers of the Silk Road",
               "url": "/the-indian-bankers-of-the-silk-road/",
               "date": "2022-10-08"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "From Military Twill to Everyday Trousers: How Chinos Got Their Name",
@@ -3979,14 +3999,29 @@
               "date": "2022-12-09"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
               "title": "Mughal-e-Azam and the Friday Release",
               "url": "/mughal-e-azam-and-the-friday-release/",
               "date": "2022-11-19"
             },
             {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
               "title": "The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault",
               "url": "/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/",
               "date": "2022-11-02"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
             },
             {
               "title": "The Four Seasons Grill Room and the Economics of the Power Lunch",
@@ -3997,6 +4032,26 @@
               "title": "How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly",
               "url": "/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/",
               "date": "2022-09-12"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "Bretton Woods: The Making and Unmaking of an Economic Order",
@@ -5585,6 +5640,46 @@
               "date": "2023-04-11"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
+            },
+            {
               "title": "The Bond State Bank Sold to Indians Abroad",
               "url": "/the-bond-state-bank-sold-to-indians-abroad/",
               "date": "2022-05-26 11:00:00 +0530"
@@ -7006,9 +7101,19 @@
               "date": "2022-11-02"
             },
             {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
               "title": "The Four Seasons Grill Room and the Economics of the Power Lunch",
               "url": "/the-four-seasons-grill-room-and-the-economics-of-the-power-lunch/",
               "date": "2022-10-12"
+            },
+            {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
             },
             {
               "title": "How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly",
@@ -7024,6 +7129,16 @@
               "title": "The Map Underneath",
               "url": "/the-map-underneath/",
               "date": "2022-08-14"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "The Making of Sainik Schools",
@@ -11588,6 +11703,11 @@
               "date": "2025-04-11"
             },
             {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
+            },
+            {
               "title": "Of Lemons, Automobiles and Consumer Rights",
               "url": "/of-lemons-automobiles-and-consumer-rights/",
               "date": "2022-04-15"
@@ -11873,6 +11993,11 @@
               "title": "Murugappa: From Burma to Madras",
               "url": "/murugappa-from-burma-to-madras/",
               "date": "2023-03-03"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
             },
             {
               "title": "The Indian Bankers of the Silk Road",
@@ -12358,6 +12483,11 @@
               "date": "2023-10-28"
             },
             {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
+            },
+            {
               "title": "Sticky beginnings",
               "url": "/sticky-beginnings/",
               "date": "2022-05-12 09:00:00"
@@ -12457,6 +12587,11 @@
               "title": "The Greek Trading House That Became a Tata Company",
               "url": "/the-greek-trading-house-that-became-a-tata-company/",
               "date": "2026-04-08 10:00:00 +0530"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
             },
             {
               "title": "The Indian Cloth That Bought Indonesia's Spices",
@@ -12643,6 +12778,21 @@
               "title": "The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault",
               "url": "/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/",
               "date": "2022-11-02"
+            },
+            {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
             },
             {
               "title": "Kent: From Oil Meters to Water Purifiers",
@@ -12855,6 +13005,11 @@
               "title": "Keynes, the Fund Manager",
               "url": "/keynes-the-fund-manager/",
               "date": "2024-08-13"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
             },
             {
               "title": "The Making of Sainik Schools",
@@ -13117,6 +13272,11 @@
               "title": "When Escalator Was a Brand Name",
               "url": "/when-escalator-was-a-brand-name/",
               "date": "2022-12-13"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "Bhopal and the Name on the Factory Licence",
@@ -13877,6 +14037,11 @@
               "date": "2022-10-12"
             },
             {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
               "title": "The long journey of ‘ginger’",
               "url": "/the-long-journey-of-ginger/",
               "date": "2022-05-25 09:00:00"
@@ -14421,6 +14586,11 @@
               "date": "2022-10-12"
             },
             {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
               "title": "John Murray's Red Books and the Business of Sightseeing",
               "url": "/john-murrays-red-books-and-the-business-of-sightseeing/",
               "date": "2022-08-31"
@@ -14737,6 +14907,16 @@
               "date": "2022-12-09"
             },
             {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
+            },
+            {
               "title": "How India's Antibiotic Makers Became China's Customers",
               "url": "/how-indias-antibiotic-makers-became-chinas-customers/",
               "date": "2022-05-10 11:00:00 +0530"
@@ -14976,6 +15156,11 @@
               "title": "How Britain Came to Owe India a Billion Pounds",
               "url": "/britain-india-sterling-balances/",
               "date": "2023-03-18 14:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
             },
             {
               "title": "The Making of Sainik Schools",
@@ -15299,6 +15484,16 @@
               "date": "2023-05-09"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
               "title": "Jaquar: The Making of an Indian Bath Fittings Brand",
               "url": "/jaquar-the-making-of-an-indian-bath-fittings-brand/",
               "date": "2022-05-04"
@@ -15444,6 +15639,11 @@
               "title": "Apeejay: From Jalandhar to Park Street",
               "url": "/apeejay-from-jalandhar-to-park-street/",
               "date": "2023-05-04"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
             },
             {
               "title": "The Geologist Who Helped Build Jamshedpur",
@@ -15685,6 +15885,16 @@
               "title": "The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault",
               "url": "/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/",
               "date": "2022-11-02"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
             },
             {
               "title": "Bit and Byte",
@@ -15983,9 +16193,19 @@
               "date": "2023-08-08"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Weavers Could Walk Away from the East India Company",
               "url": "/when-indian-weavers-could-walk-away-from-the-east-india-company/",
               "date": "2022-10-08 10:00:00 +0530"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "From Military Twill to Everyday Trousers: How Chinos Got Their Name",
@@ -16368,6 +16588,11 @@
               "title": "Murugappa: From Burma to Madras",
               "url": "/murugappa-from-burma-to-madras/",
               "date": "2023-03-03"
+            },
+            {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
             },
             {
               "title": "Great Eastern Shipping: The Sugar Traders Who Bought a Ship",
@@ -16942,6 +17167,36 @@
               "title": "Kokum: The Souring Agent of the Western Ghats",
               "url": "/kokum-the-souring-agent-of-the-western-ghats/",
               "date": "2023-03-12"
+            },
+            {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "The Making of Sainik Schools",
@@ -17577,6 +17832,11 @@
               "date": "2023-08-09"
             },
             {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
+            },
+            {
               "title": "Giani: From Rabri Faluda to Ice Cream",
               "url": "/giani-from-rabri-faluda-to-ice-cream/",
               "date": "2022-05-13"
@@ -17813,9 +18073,44 @@
               "date": "2022-12-13"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
               "title": "The Indian Bankers of the Silk Road",
               "url": "/the-indian-bankers-of-the-silk-road/",
               "date": "2022-10-08"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "The Indian Cloth That Bought Indonesia's Spices",
@@ -18199,6 +18494,11 @@
               "date": "2022-09-14"
             },
             {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
+            },
+            {
               "title": "Bretton Woods: The Making and Unmaking of an Economic Order",
               "url": "/bretton-woods-the-making-and-unmaking-of-an-economic-order/",
               "date": "2022-07-16"
@@ -18420,6 +18720,11 @@
               "date": "2024-03-04"
             },
             {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
               "title": "The Indian Cloth That Bought Indonesia's Spices",
               "url": "/the-indian-cloth-that-bought-indonesias-spices/",
               "date": "2022-07-05 11:00:00 +0530"
@@ -18489,6 +18794,11 @@
               "title": "The Indian Bankers of the Silk Road",
               "url": "/the-indian-bankers-of-the-silk-road/",
               "date": "2022-10-08"
+            },
+            {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
             },
             {
               "title": "How India's Antibiotic Makers Became China's Customers",
@@ -18857,6 +19167,11 @@
               "title": "When Indian Weavers Could Walk Away from the East India Company",
               "url": "/when-indian-weavers-could-walk-away-from-the-east-india-company/",
               "date": "2022-10-08 10:00:00 +0530"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly",
@@ -19434,6 +19749,11 @@
               "title": "Lata Mangeshkar's Only Commercial",
               "url": "/lata-mangeshkars-only-commercial/",
               "date": "2022-12-09"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "How American Silver Became the Mughal Rupee",
@@ -20201,6 +20521,11 @@
               "date": "2023-05-04"
             },
             {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
               "title": "The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament",
               "url": "/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament/",
               "date": "2022-09-09"
@@ -20395,6 +20720,11 @@
               "title": "Swad: The Indore Candy That Had to Prove It Was a Medicine",
               "url": "/swad-the-indore-candy-that-had-to-prove-it-was-a-medicine/",
               "date": "2026-06-18"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
             },
             {
               "title": "Bhopal and the Name on the Factory Licence",
@@ -21041,6 +21371,11 @@
               "date": "2022-11-19"
             },
             {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
+            },
+            {
               "title": "The Map Underneath",
               "url": "/the-map-underneath/",
               "date": "2022-08-14"
@@ -21049,6 +21384,11 @@
               "title": "The Paisa Fund: Crowdfunding India's Industrialisation",
               "url": "/the-paisa-fund-crowdfunding-indias-industrialisation/",
               "date": "2022-08-08"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "The Bond State Bank Sold to Indians Abroad",
@@ -21514,6 +21854,16 @@
               "date": "2023-05-04"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
               "title": "The Map Underneath",
               "url": "/the-map-underneath/",
               "date": "2022-08-14"
@@ -21904,6 +22254,11 @@
               "title": "When Indian Weavers Could Walk Away from the East India Company",
               "url": "/when-indian-weavers-could-walk-away-from-the-east-india-company/",
               "date": "2022-10-08 10:00:00 +0530"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
             },
             {
               "title": "The Indian Cloth That Bought Indonesia's Spices",
@@ -22553,6 +22908,11 @@
               "title": "Ashok Leyland: The Legacy of Raghunandan Saran",
               "url": "/ashok-leyland-the-legacy-of-raghunandan-saran/",
               "date": "2025-04-11"
+            },
+            {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
             },
             {
               "title": "The Vespa Story: Bajaj, LML and the Italian Connection",
@@ -23231,6 +23591,11 @@
               "date": "2022-11-19"
             },
             {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
+            },
+            {
               "title": "The Paisa Fund: Crowdfunding India's Industrialisation",
               "url": "/the-paisa-fund-crowdfunding-indias-industrialisation/",
               "date": "2022-08-08"
@@ -23500,6 +23865,11 @@
               "title": "Vijay Mallya waited 20 years to buy Shaw Wallace. Its biggest beer went to his rival",
               "url": "/shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait/",
               "date": "2025-01-05 10:00:00 +0530"
+            },
+            {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
             },
             {
               "title": "The General Who Lost America and Settled Bengal's Land Revenue",
@@ -23814,6 +24184,11 @@
               "date": "2023-03-03"
             },
             {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Weavers Could Walk Away from the East India Company",
               "url": "/when-indian-weavers-could-walk-away-from-the-east-india-company/",
               "date": "2022-10-08 10:00:00 +0530"
@@ -24033,6 +24408,11 @@
               "title": "The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault",
               "url": "/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/",
               "date": "2022-11-02"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
             },
             {
               "title": "Where 2 Technologies: The Sydney Desktop App That Became Google Maps",
@@ -24536,6 +24916,11 @@
               "date": "2023-05-09"
             },
             {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
               "title": "Jaquar: The Making of an Indian Bath Fittings Brand",
               "url": "/jaquar-the-making-of-an-indian-bath-fittings-brand/",
               "date": "2022-05-04"
@@ -24788,6 +25173,16 @@
               "title": "How the Coconut Got Its Name",
               "url": "/how-the-coconut-got-its-name/",
               "date": "2022-11-22"
+            },
+            {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "From Military Twill to Everyday Trousers: How Chinos Got Their Name",
@@ -25386,6 +25781,11 @@
               "date": "2023-03-12"
             },
             {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
+            },
+            {
               "title": "How India's Antibiotic Makers Became China's Customers",
               "url": "/how-indias-antibiotic-makers-became-chinas-customers/",
               "date": "2022-05-10 11:00:00 +0530"
@@ -25661,6 +26061,11 @@
               "date": "2023-08-09"
             },
             {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
+            },
+            {
               "title": "Giani: From Rabri Faluda to Ice Cream",
               "url": "/giani-from-rabri-faluda-to-ice-cream/",
               "date": "2022-05-13"
@@ -25743,6 +26148,11 @@
               "title": "Kota: The Factory Town That Took to Teaching",
               "url": "/kota-the-factory-town-that-took-to-teaching/",
               "date": "2025-06-08"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
             },
             {
               "title": "The Making of Sainik Schools",
@@ -26058,6 +26468,11 @@
               "title": "When Escalator Was a Brand Name",
               "url": "/when-escalator-was-a-brand-name/",
               "date": "2022-12-13"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "Bhopal and the Name on the Factory Licence",
@@ -26488,6 +26903,11 @@
               "title": "How Britain Came to Owe India a Billion Pounds",
               "url": "/britain-india-sterling-balances/",
               "date": "2023-03-18 14:00:00 +0530"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
             },
             {
               "title": "The Paisa Fund: Crowdfunding India's Industrialisation",
@@ -27610,9 +28030,24 @@
               "date": "2022-11-26"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
               "title": "How the Coconut Got Its Name",
               "url": "/how-the-coconut-got-its-name/",
               "date": "2022-11-22"
+            },
+            {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
             },
             {
               "title": "The Four Seasons Grill Room and the Economics of the Power Lunch",
@@ -27620,9 +28055,19 @@
               "date": "2022-10-12"
             },
             {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
               "title": "From Military Twill to Everyday Trousers: How Chinos Got Their Name",
               "url": "/from-military-twill-to-everyday-trousers-how-chinos-got-their-name/",
               "date": "2022-09-14"
+            },
+            {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
             },
             {
               "title": "How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly",
@@ -27633,6 +28078,21 @@
               "title": "John Murray's Red Books and the Business of Sightseeing",
               "url": "/john-murrays-red-books-and-the-business-of-sightseeing/",
               "date": "2022-08-31"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
             },
             {
               "title": "Bretton Woods: The Making and Unmaking of an Economic Order",
@@ -28745,6 +29205,21 @@
               "date": "2023-08-26"
             },
             {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
+            },
+            {
               "title": "The Making of Sainik Schools",
               "url": "/the-making-of-sainik-schools/",
               "date": "2022-07-16"
@@ -28894,6 +29369,11 @@
               "title": "The Indian Bankers of the Silk Road",
               "url": "/the-indian-bankers-of-the-silk-road/",
               "date": "2022-10-08"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
             },
             {
               "title": "The Indian Cloth That Bought Indonesia's Spices",
@@ -29823,6 +30303,16 @@
               "date": "2022-11-19"
             },
             {
+              "title": "How India Paid the Soviet Union in Rupees",
+              "url": "/how-india-paid-the-soviet-union-in-rupees/",
+              "date": "2022-11-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
               "title": "The Four Seasons Grill Room and the Economics of the Power Lunch",
               "url": "/the-four-seasons-grill-room-and-the-economics-of-the-power-lunch/",
               "date": "2022-10-12"
@@ -29831,6 +30321,26 @@
               "title": "How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly",
               "url": "/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/",
               "date": "2022-09-12"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
+            },
+            {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "Bretton Woods: The Making and Unmaking of an Economic Order",
@@ -30540,6 +31050,11 @@
               "date": "2023-11-08"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
               "title": "The Bond State Bank Sold to Indians Abroad",
               "url": "/the-bond-state-bank-sold-to-indians-abroad/",
               "date": "2022-05-26 11:00:00 +0530"
@@ -30761,6 +31276,11 @@
               "date": "2023-03-03"
             },
             {
+              "title": "Burma Bazaar: The Shops That Came Home From Rangoon",
+              "url": "/burma-bazaar-the-shops-that-came-home-from-rangoon/",
+              "date": "2022-08-02 11:00:00 +0530"
+            },
+            {
               "title": "Of Whisky, Pumps and Power: The Merchant Houses of Madras",
               "url": "/of-whisky-pumps-and-power-the-merchant-houses-of-madras/",
               "date": "2022-04-09"
@@ -30840,6 +31360,11 @@
               "title": "Jain Irrigation: From Kerosene to Mango Pulp",
               "url": "/jain-irrigation-from-kerosene-to-mango-pulp/",
               "date": "2023-04-11"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "The Plague That Redrew Bombay",
@@ -30933,9 +31458,39 @@
               "date": "2025-05-15 10:00:00 +0530"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Weavers Could Walk Away from the East India Company",
               "url": "/when-indian-weavers-could-walk-away-from-the-east-india-company/",
               "date": "2022-10-08 10:00:00 +0530"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "How India's Antibiotic Makers Became China's Customers",
@@ -31265,6 +31820,16 @@
               "title": "Lata Mangeshkar's Only Commercial",
               "url": "/lata-mangeshkars-only-commercial/",
               "date": "2022-12-09"
+            },
+            {
+              "title": "The Judge Who Rewrote India's Patent Law",
+              "url": "/the-judge-who-rewrote-indias-patent-law/",
+              "date": "2022-10-25 11:00:00 +0530"
+            },
+            {
+              "title": "The Penicillin Factory That India Built With the United Nations",
+              "url": "/the-penicillin-factory-that-india-built-with-the-united-nations/",
+              "date": "2022-07-19 11:00:00 +0530"
             },
             {
               "title": "How India's Antibiotic Makers Became China's Customers",
@@ -31833,6 +32398,11 @@
               "date": "2022-11-02"
             },
             {
+              "title": "India's First Gramophone Record Factory",
+              "url": "/indias-first-gramophone-record-factory/",
+              "date": "2022-10-11 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Weavers Could Walk Away from the East India Company",
               "url": "/when-indian-weavers-could-walk-away-from-the-east-india-company/",
               "date": "2022-10-08 10:00:00 +0530"
@@ -31841,6 +32411,11 @@
               "title": "The Indian Bankers of the Silk Road",
               "url": "/the-indian-bankers-of-the-silk-road/",
               "date": "2022-10-08"
+            },
+            {
+              "title": "The Parsi Family That Built Britain's Ships",
+              "url": "/the-parsi-family-that-built-britains-ships/",
+              "date": "2022-09-27 11:00:00 +0530"
             },
             {
               "title": "From Military Twill to Everyday Trousers: How Chinos Got Their Name",
@@ -33084,6 +33659,16 @@
               "date": "2024-05-13"
             },
             {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
               "title": "The Map Underneath",
               "url": "/the-map-underneath/",
               "date": "2022-08-14"
@@ -33642,9 +34227,24 @@
               "date": "2022-11-02"
             },
             {
+              "title": "The Electric Vehicle That Arrived in Parts",
+              "url": "/the-electric-vehicle-that-arrived-in-parts/",
+              "date": "2022-09-13 11:00:00 +0530"
+            },
+            {
               "title": "How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly",
               "url": "/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/",
               "date": "2022-09-12"
+            },
+            {
+              "title": "The Fire That Interrupted India's Chip Industry",
+              "url": "/the-fire-that-interrupted-indias-chip-industry/",
+              "date": "2022-08-30 11:00:00 +0530"
+            },
+            {
+              "title": "The Satellite That Visited 2,400 Indian Villages",
+              "url": "/the-satellite-that-visited-2400-indian-villages/",
+              "date": "2022-08-16 11:00:00 +0530"
             },
             {
               "title": "How India's Antibiotic Makers Became China's Customers",
@@ -33919,6 +34519,11 @@
               "title": "Calico Mills: The Making of the Sarabhai Empire",
               "url": "/calico-mills-the-making-of-the-sarabhai-empire/",
               "date": "2023-10-18"
+            },
+            {
+              "title": "Ludhiana's Sweaters and the Demise of the Soviet Union",
+              "url": "/ludhianas-sweaters-and-the-demise-of-the-soviet-union/",
+              "date": "2022-11-23 11:00:00 +0530"
             },
             {
               "title": "When Indian Weavers Could Walk Away from the East India Company",

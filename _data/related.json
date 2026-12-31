@@ -187,12 +187,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-rocket-engine-india-could-buy-but-not-build",
-   "why": "Also about Engineering"
+   "slug": "the-electric-vehicle-that-arrived-in-parts",
+   "why": "Also about Auto & Mobility"
   },
   {
-   "slug": "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop",
-   "why": "From this story’s reading list"
+   "slug": "the-rocket-engine-india-could-buy-but-not-build",
+   "why": "Also about Engineering"
   }
  ],
  "upi-and-the-missing-refund": [
@@ -877,7 +877,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "hamamatsu-the-japanese-city-of-pianos-and-motorcycles",
+   "slug": "the-electric-vehicle-that-arrived-in-parts",
    "why": "Also about Auto & Mobility"
   }
  ],
@@ -1003,7 +1003,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "hyderabad-allwyn-ballot-boxes-to-indian-kitchen",
+   "slug": "hamamatsu-the-japanese-city-of-pianos-and-motorcycles",
    "why": "Also about Auto & Mobility"
   }
  ],
@@ -2053,7 +2053,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "luna-the-moped-that-motorised-india",
+   "slug": "hyderabad-allwyn-ballot-boxes-to-indian-kitchen",
    "why": "Also about Auto & Mobility"
   }
  ],
@@ -3887,7 +3887,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-american-silver-became-the-mughal-rupee",
+   "slug": "indias-first-gramophone-record-factory",
    "why": "Also about Culture & History"
   }
  ],
@@ -3901,7 +3901,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "the-parsi-family-that-built-britains-ships",
    "why": "Also about Culture & History"
   }
  ],
@@ -4013,7 +4013,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-plague-that-redrew-bombay",
+   "slug": "how-american-silver-became-the-mughal-rupee",
    "why": "Also about Culture & History"
   }
  ],
@@ -4293,7 +4293,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-decade-indias-population-fell",
+   "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   }
  ],
@@ -4573,7 +4573,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-bombay-refused-indias-time",
+   "slug": "the-plague-that-redrew-bombay",
    "why": "Also about Culture & History"
   }
  ],
@@ -4675,6 +4675,20 @@
    "why": "Also about Publishing & Media"
   }
  ],
+ "ludhianas-sweaters-and-the-demise-of-the-soviet-union": [
+  {
+   "slug": "bhiwandis-second-act-from-power-looms-to-online-shopping",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "dcm-the-delhi-cloth-mills-and-lala-shri-ram",
+   "why": "Hand-picked"
+  }
+ ],
  "how-the-coconut-got-its-name": [
   {
    "slug": "from-military-twill-to-everyday-trousers-how-chinos-got-their-name",
@@ -4703,6 +4717,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "how-india-paid-the-soviet-union-in-rupees": [
+  {
+   "slug": "before-tata-steel",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "axis-bank-from-uti-to-indias-affluent-banking-market",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms",
+   "why": "Hand-picked"
+  }
+ ],
  "the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault": [
   {
    "slug": "the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906",
@@ -4717,6 +4745,20 @@
    "why": "Also about Technology"
   }
  ],
+ "the-judge-who-rewrote-indias-patent-law": [
+  {
+   "slug": "lupin-the-flower-that-grew-in-barren-soil",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-german-connection-of-cipla",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational",
+   "why": "Hand-picked"
+  }
+ ],
  "the-four-seasons-grill-room-and-the-economics-of-the-power-lunch": [
   {
    "slug": "the-first-brandy",
@@ -4729,6 +4771,20 @@
   {
    "slug": "the-great-crash-and-coffee",
    "why": "From this story’s reading list"
+  }
+ ],
+ "indias-first-gramophone-record-factory": [
+  {
+   "slug": "the-making-of-br-chopras-mahabharat",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "sivakasi-indias-matchbox-fireworks-and-printing-capital",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "wheeler-higginbotham-railway-booksellers",
+   "why": "Hand-picked"
   }
  ],
  "the-indian-bankers-of-the-silk-road": [
@@ -4759,6 +4815,20 @@
    "why": "Hand-picked"
   }
  ],
+ "the-parsi-family-that-built-britains-ships": [
+  {
+   "slug": "the-tata-shipping-line-that-lasted-a-year",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "sumati-morarjee-the-lioness-of-indian-shipping",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry",
+   "why": "Hand-picked"
+  }
+ ],
  "from-military-twill-to-everyday-trousers-how-chinos-got-their-name": [
   {
    "slug": "how-the-coconut-got-its-name",
@@ -4773,18 +4843,32 @@
    "why": "From this story’s reading list"
   }
  ],
+ "the-electric-vehicle-that-arrived-in-parts": [
+  {
+   "slug": "singur-to-sanand-the-car-factory-that-changed-states",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop",
+   "why": "Hand-picked"
+  }
+ ],
  "how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly": [
   {
    "slug": "the-second-hand-aeroplanes-that-built-indias-airlines",
    "why": "Also about Airlines"
   },
   {
-   "slug": "the-nuclear-suppliers-club-and-the-indian-factory",
+   "slug": "the-fire-that-interrupted-indias-chip-industry",
    "why": "Also about Technology"
   },
   {
-   "slug": "the-soap-war-of-india",
-   "why": "Same reading path"
+   "slug": "the-satellite-that-visited-2400-indian-villages",
+   "why": "Also about Technology"
   }
  ],
  "the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament": [
@@ -4797,8 +4881,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-making-of-sainik-schools",
-   "why": "From this story’s reading list"
+   "slug": "the-decade-indias-population-fell",
+   "why": "Also about Culture & History"
   }
  ],
  "john-murrays-red-books-and-the-business-of-sightseeing": [
@@ -4813,6 +4897,34 @@
   {
    "slug": "panchang-the-five-limbs-of-a-day",
    "why": "Same reading path"
+  }
+ ],
+ "the-fire-that-interrupted-indias-chip-industry": [
+  {
+   "slug": "the-stuffed-moose-the-teashop-and-the-first-business-computers",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-industrial-children-of-indias-nuclear-programme",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-satellite-that-visited-2400-indian-villages": [
+  {
+   "slug": "the-millennium-bug-that-built-an-industry",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-stuffed-moose-the-teashop-and-the-first-business-computers",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "noida-the-emergency-township-that-makes-indias-phones",
+   "why": "Hand-picked"
   }
  ],
  "the-map-underneath": [
@@ -4841,6 +4953,34 @@
   {
    "slug": "the-parsis-of-bombay",
    "why": "From this story’s reading list"
+  }
+ ],
+ "burma-bazaar-the-shops-that-came-home-from-rangoon": [
+  {
+   "slug": "nilgiris-the-postman-who-built-a-supermarket-chain",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-dadhas-of-madras",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "of-whisky-pumps-and-power-the-merchant-houses-of-madras",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-penicillin-factory-that-india-built-with-the-united-nations": [
+  {
+   "slug": "the-german-connection-of-cipla",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-industrial-children-of-indias-nuclear-programme",
+   "why": "Hand-picked"
   }
  ],
  "bretton-woods-the-making-and-unmaking-of-an-economic-order": [
@@ -4923,7 +5063,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-american-silver-became-the-mughal-rupee",
+   "slug": "when-bombay-refused-indias-time",
    "why": "Also about Culture & History"
   }
  ],
@@ -4979,7 +5119,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-plague-that-redrew-bombay",
+   "slug": "how-american-silver-became-the-mughal-rupee",
    "why": "Also about Culture & History"
   }
  ],
@@ -5111,11 +5251,11 @@
  ],
  "of-lemons-automobiles-and-consumer-rights": [
   {
-   "slug": "the-gold-control-act-and-the-goldsmiths",
+   "slug": "burma-bazaar-the-shops-that-came-home-from-rangoon",
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "carona-and-industrial-licensing",
+   "slug": "the-gold-control-act-and-the-goldsmiths",
    "why": "Also about Consumer & Retail"
   },
   {
@@ -6053,7 +6193,7 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "the-immigration-law-that-made-indian-america",
+   "slug": "the-making-of-sainik-schools",
    "why": "Also about Culture & History"
   },
   {
@@ -6085,7 +6225,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-decade-indias-population-fell",
+   "slug": "the-plague-that-redrew-bombay",
    "why": "Also about Culture & History"
   }
  ],
@@ -6105,15 +6245,15 @@
  ],
  "history-of-face-cream": [
   {
+   "slug": "the-soap-war-of-india",
+   "why": "From this story’s reading list"
+  },
+  {
    "slug": "a-radio-brand-binaca",
    "why": "From this story’s reading list"
   },
   {
    "slug": "the-making-of-nirma",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-soap-war-of-india",
    "why": "From this story’s reading list"
   }
  ],
@@ -6547,7 +6687,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-bombay-refused-indias-time",
+   "slug": "the-decade-indias-population-fell",
    "why": "Also about Culture & History"
   }
  ],
@@ -7079,8 +7219,8 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "mr-parry-of-parrys-cornerwale",
-   "why": "From this story’s reading list"
+   "slug": "when-bombay-refused-indias-time",
+   "why": "Also about Culture & History"
   }
  ],
  "the-rulebook-written-after-a-famine": [
@@ -7135,7 +7275,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-landlords-and-merchant-houses-of-hazratganj",
+   "slug": "the-parsi-family-that-built-britains-ships",
    "why": "Also about Culture & History"
   }
  ],
@@ -7247,7 +7387,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-bombay-refused-indias-time",
+   "slug": "indias-first-gramophone-record-factory",
    "why": "Also about Culture & History"
   }
  ],
@@ -7807,7 +7947,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
+   "slug": "the-landlords-and-merchant-houses-of-hazratganj",
    "why": "Also about Culture & History"
   }
  ],
@@ -7933,7 +8073,7 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "the-plague-that-redrew-bombay",
+   "slug": "when-bombay-refused-indias-time",
    "why": "Also about Culture & History"
   }
  ],
@@ -8101,7 +8241,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-landlords-and-merchant-houses-of-hazratganj",
+   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
    "why": "Also about Culture & History"
   }
  ],
@@ -8283,7 +8423,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
+   "slug": "the-plague-that-redrew-bombay",
    "why": "Also about Culture & History"
   }
  ],
@@ -8297,7 +8437,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-bombay-refused-indias-time",
+   "slug": "the-parsi-family-that-built-britains-ships",
    "why": "Also about Culture & History"
   }
  ],
@@ -8423,8 +8563,8 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "discovering-x-rays",
-   "why": "From this story’s reading list"
+   "slug": "indias-first-gramophone-record-factory",
+   "why": "Also about Culture & History"
   }
  ],
  "why-sneakers-are-called-sneakers": [
@@ -8457,11 +8597,11 @@
  ],
  "the-business-of-manufacturing-doubt": [
   {
-   "slug": "the-gold-control-act-and-the-goldsmiths",
+   "slug": "how-india-paid-the-soviet-union-in-rupees",
    "why": "Also about Commodities"
   },
   {
-   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
+   "slug": "the-gold-control-act-and-the-goldsmiths",
    "why": "Also about Commodities"
   },
   {
@@ -8535,7 +8675,7 @@
    "why": "Also about Auto & Mobility"
   },
   {
-   "slug": "when-the-eiffel-tower-became-citroens-billboard",
+   "slug": "the-electric-vehicle-that-arrived-in-parts",
    "why": "Also about Auto & Mobility"
   }
  ],
@@ -8563,7 +8703,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "jain-irrigation-from-kerosene-to-mango-pulp",
+   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
    "why": "Also about Commodities"
   }
  ],
@@ -8629,7 +8769,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-birth-of-maserati",
+   "slug": "when-the-eiffel-tower-became-citroens-billboard",
    "why": "Also about Auto & Mobility"
   },
   {
@@ -8699,7 +8839,7 @@
    "why": "Also about Technology"
   },
   {
-   "slug": "the-eight-men-who-left-shockley",
+   "slug": "the-nuclear-suppliers-club-and-the-indian-factory",
    "why": "Also about Technology"
   },
   {
@@ -8737,11 +8877,11 @@
  ],
  "before-michelin-made-tyres": [
   {
-   "slug": "when-the-eiffel-tower-became-citroens-billboard",
+   "slug": "the-birth-of-maserati",
    "why": "Also about Auto & Mobility"
   },
   {
-   "slug": "the-birth-of-maserati",
+   "slug": "when-the-eiffel-tower-became-citroens-billboard",
    "why": "Also about Auto & Mobility"
   },
   {
