@@ -15,7 +15,6 @@ tags:
   - "Food & Beverage"
   - "Engineering"
   - "Bombay"
-  - "East Africa"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
@@ -29,6 +28,8 @@ business_types:
   - "Textiles & Apparel"
 regions:
   - "Global: Gulf & Africa"
+  - "Global: Burma & SE Asia"
+  - "Global: China & East Asia"
 ---
 
 In August 1947, Sindh became part of Pakistan. Unlike Punjabi and Bengali refugees, Sindhis had no corresponding province on the Indian side of the border. Many rebuilt their lives in Bombay, Ulhasnagar, Ahmedabad and elsewhere; others joined well-established overseas trading networks.

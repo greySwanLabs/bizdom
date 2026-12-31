@@ -14,10 +14,11 @@ tags:
 author: sidart
 main_era: Licence Raj (1947-1991)
 eras_covered:
-- Crown & Swadeshi (1858-1918)
-- War & Freedom (1919-1947)
-- Licence Raj (1947-1991)
-- Current (2010-)
+  - "Crown & Swadeshi (1858-1918)"
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
 business_types:
 - Media & Publishing
 regions:

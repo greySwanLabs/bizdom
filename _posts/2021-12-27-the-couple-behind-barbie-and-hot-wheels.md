@@ -1,7 +1,7 @@
 ---
 title: The couple behind Barbie and Hot Wheels
 author: sidart
-category: founders
+category: "brands"
 tags:
   - "Licence Raj"
   - "Consumer & Retail"

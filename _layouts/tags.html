@@ -2,6 +2,10 @@
 layout: minimal
 ---
 
+<style>
+.bd-taxonomy-entry { scroll-margin-top: 90px; }
+.bd-tag-alias { display: block; height: 0; margin: 0; padding: 0; overflow: hidden; }
+</style>
 <main class="bd-explore">
   <header class="bd-explore-head">
     <span class="bd-atlas-kicker">TheBizdom archive</span>
@@ -25,6 +29,7 @@ layout: minimal
       {% for entry in group.entries %}
       <details class="bd-taxonomy-entry" id="{{ entry.anchor }}">
         <summary><span>{{ entry.name }}</span><span>{{ entry.posts.size }} {% if entry.posts.size == 1 %}story{% else %}stories{% endif %}</span></summary>
+        {% for alias in entry.aliases %}<span id="{{ alias }}" class="bd-tag-alias" aria-hidden="true"></span>{% endfor %}
         <ul class="bd-taxonomy-list">
           {% for post in entry.posts %}
           <li><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a><time datetime="{{ post.date }}">{{ post.date | date: "%d %b %Y" }}</time></li>
@@ -40,15 +45,20 @@ layout: minimal
 <script>
 (function () {
   function openTarget() {
-    var target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+    var hash = window.location.hash.slice(1);
+    if (!hash) return;
+    var target = document.getElementById(decodeURIComponent(hash));
     if (!target) return;
     var current = target;
     while (current) {
       if (current.tagName === 'DETAILS') current.open = true;
       current = current.parentElement;
     }
+    var entry = target.closest ? target.closest('.bd-taxonomy-entry') : null;
+    (entry || target).scrollIntoView({ block: 'start' });
   }
   window.addEventListener('hashchange', openTarget);
+  window.addEventListener('load', openTarget);
   openTarget();
 }());
 </script>

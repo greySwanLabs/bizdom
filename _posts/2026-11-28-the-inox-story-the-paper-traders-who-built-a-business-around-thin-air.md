@@ -18,7 +18,7 @@ eras_covered:
 - LPG (1991-2010)
 - Current (2010-)
 communities:
-- Gujarati Jain
+  - "Jain"
 business_types:
 - Energy & Oil
 - Chemicals & Paints

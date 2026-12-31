@@ -13,6 +13,7 @@ author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"
 eras_covered:
+  - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_houses:

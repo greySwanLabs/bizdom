@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 category: tech
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Global"
 author: sidart
 paginate: false

@@ -7,8 +7,8 @@ image: /assets/img/uploads/samarendra-kumar-mitra-and-the-making-of-indias-first
 category: tech
 tags:
   - "Licence Raj"
-  - "Tata"
   - "Calcutta"
+  - "Technology"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

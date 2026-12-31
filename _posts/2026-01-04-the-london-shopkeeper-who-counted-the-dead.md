@@ -6,7 +6,7 @@ subtitle: "How London's weekly burial lists gave insurers a way to put a price o
 description: "How London's weekly burial lists gave insurers a way to put a price on age."
 image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
 optimized_image: "/assets/img/uploads/the-london-shopkeeper-who-counted-the-dead.jpg"
-category: markets
+category: "tech"
 tags:
   - "Pre-1947"
   - "Finance & Markets"
@@ -17,11 +17,9 @@ main_era: "Before 1757"
 eras_covered:
   - "Before 1757"
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
   - "Current (2010-)"
 business_types:
-  - "Capital Markets"
-  - "Media & Publishing"
+  - "Banking & Finance"
 regions:
   - "Global: UK & Europe"
 sources:

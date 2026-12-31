@@ -13,7 +13,6 @@ tags:
   - "Kerala"
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
   - "Licence Raj (1947-1991)"
 business_houses:
   - "BPL (Nambiar)"

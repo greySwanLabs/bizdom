@@ -6,7 +6,7 @@ subtitle: An eighteen-year-old London chemist trying to find a cure for malaria 
 description: An 18-year-old chemist's failed quinine experiment yielded mauveine, a purple dye that reshaped global dyes, Indian indigo, pharma and plastics.
 image: /assets/img/uploads/the-failed-quinine-experiment-that-changed-the-business-of-colour.jpg
 optimized_image: /assets/img/uploads/the-failed-quinine-experiment-that-changed-the-business-of-colour.jpg
-category: markets
+category: "tech"
 tags:
 - Pre-1947
 - Pharma & Healthcare

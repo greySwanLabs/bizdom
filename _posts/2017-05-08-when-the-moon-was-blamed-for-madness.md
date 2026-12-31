@@ -22,8 +22,9 @@ eras_covered:
 - Licence Raj (1947-1991)
 - Current (2010-)
 business_types:
-- Policy & Regulation
-- Pharma & Healthcare
+  - "Policy & Regulation"
+  - "Pharma & Healthcare"
+  - "Words & Ideas"
 regions:
 - All India
 - 'Global: UK & Europe'

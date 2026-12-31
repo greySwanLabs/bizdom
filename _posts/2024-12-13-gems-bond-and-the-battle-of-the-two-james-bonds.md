@@ -11,6 +11,8 @@ tags:
   - "Consumer & Retail"
   - "Publishing & Media"
   - "Current era"
+business_houses:
+  - "Cadbury (Mondelez)"
 author: "sidart"
 paginate: False
 main_era: "Current (2010-)"
@@ -21,7 +23,6 @@ eras_covered:
 business_types:
   - "Advertising & Brands"
   - "Food & Beverage"
-  - "Media & Publishing"
 regions:
   - "All India"
   - "Delhi NCR"

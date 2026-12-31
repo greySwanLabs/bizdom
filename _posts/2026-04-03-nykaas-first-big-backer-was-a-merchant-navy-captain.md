@@ -8,11 +8,11 @@ image: /assets/img/uploads/nykaas-first-big-backer-was-a-merchant-navy-captain.j
 optimized_image: /assets/img/uploads/nykaas-first-big-backer-was-a-merchant-navy-captain.jpg
 category: markets
 tags:
-- Current era
-- Finance & Markets
-- Consumer & Retail
-- FMCG & Personal Care
-- Commodities
+  - "Current era"
+  - "Finance & Markets"
+  - "Consumer & Retail"
+  - "FMCG"
+  - "Commodities"
 author: sidart
 paginate: false
 main_era: Current (2010-)

@@ -6,7 +6,7 @@ subtitle: For a period in British India, one could purchase an antimalarial medi
 description: For a period in British India, one could purchase an antimalarial medicine at the village post office.
 image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 optimized_image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
-category: brands
+category: "culture"
 tags:
   - "Pre-1947"
   - "Food & Beverage"
@@ -16,12 +16,13 @@ paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Food & Beverage"
   - "Pharma & Healthcare"
+  - "Tobacco & Liquor"
 regions:
   - "Global: UK & Europe"
+  - "All India"
 ---
 ---
 

@@ -15,7 +15,6 @@ paginate: false
 main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Media & Publishing"
 regions:

@@ -6,7 +6,7 @@ subtitle: How a bank collapse stranded Rudyard Kipling in the snow-covered hills
 description: How a bank collapse stranded Rudyard Kipling in the snow-covered hills of Vermont, where he wrote the adventures of Mowgli.
 image: /assets/img/uploads/the-indian-jungle-book-written-in-vermont.jpg
 optimized_image: /assets/img/uploads/the-indian-jungle-book-written-in-vermont.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Publishing & Media"

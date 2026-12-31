@@ -10,7 +10,9 @@ category: founders
 tags:
   - "Pre-1947"
   - "Commodities"
-  - "Gujarat"
+  - "Calcutta"
+business_houses:
+  - "Tarachand Ghanshyamdas"
 author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
@@ -23,7 +25,7 @@ business_types:
   - "Banking & Finance"
 regions:
   - "Rajasthan"
-  - "Gujarat"
+  - "Kolkata & Bengal"
 ---
 
 In my earlier post on [Shekhawati and the rise of the Marwaris](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/), I had written about how the fragmentation of Rajasthan into smaller princely estates created opportunities for merchants to become revenue collectors, moneylenders and suppliers to armies. Their occupations and places of origin also gave us several familiar [Indian business surnames](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/), including Kothari, Bhandari, Jhunjhunwala and Singhania.

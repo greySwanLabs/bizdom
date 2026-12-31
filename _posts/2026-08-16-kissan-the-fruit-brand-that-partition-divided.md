@@ -19,11 +19,11 @@ eras_covered:
   - "Licence Raj (1947-1991)"
 business_houses:
   - "UB (Mallya)"
+  - "Hindustan Lever (Unilever)"
 communities:
   - "British"
 business_types:
   - "Food & Beverage"
-  - "Transport & Logistics"
 regions:
   - "Punjab & Haryana"
   - "Karnataka"

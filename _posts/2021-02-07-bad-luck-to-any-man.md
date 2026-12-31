@@ -1,6 +1,6 @@
 ---
 title: Bad luck to any man
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"
@@ -15,12 +15,13 @@ description: Four nations have all claimed rightful ownership of it, while it in
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Gems & Jewellery"
   - "Crafts & Small Industry"
 regions:
   - "Global: UK & Europe"
+  - "Maharashtra"
+  - "Punjab & Haryana"
 ---
 ---
 

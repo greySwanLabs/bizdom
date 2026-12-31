@@ -19,7 +19,7 @@ eras_covered:
 business_houses:
   - "Sun Pharma (Shanghvi)"
 communities:
-  - "Gujarati Jain"
+  - "Marwari Jain"
 business_types:
   - "Pharma & Healthcare"
 regions:

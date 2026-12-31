@@ -20,7 +20,6 @@ eras_covered:
 business_houses:
   - "Walchand"
   - "Tata"
-  - "Premier (Walchand)"
 communities:
   - "Gujarati Jain"
   - "Parsi"

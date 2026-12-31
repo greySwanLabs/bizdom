@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/the-geologist-who-helped-build-jamshedpur.j
 category: founders
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bengal"
 author: sidart
 paginate: false

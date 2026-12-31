@@ -18,9 +18,9 @@ author: sidart
 main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
 business_types:
-  - "Media & Publishing"
-  - "Capital Markets"
+  - "Words & Ideas"
 regions:
   - "Global: UK & Europe"
 ---

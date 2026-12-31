@@ -11,6 +11,7 @@ tags:
   - "Pre-1947"
   - "Publishing & Media"
   - "North India"
+  - "Cinema"
 author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:

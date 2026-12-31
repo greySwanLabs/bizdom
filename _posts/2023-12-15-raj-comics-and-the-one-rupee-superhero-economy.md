@@ -9,7 +9,7 @@ optimized_image: "/assets/img/uploads/raj-comics-and-the-one-rupee-superhero-eco
 category: "brands"
 tags:
   - "Publishing & Media"
-  - "Culture"
+  - "Culture & History"
   - "Licence Raj"
   - "LPG era"
 author: "sidart"

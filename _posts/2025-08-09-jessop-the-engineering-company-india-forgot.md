@@ -8,11 +8,11 @@ image: /assets/img/uploads/jessop-the-engineering-company-india-forgot.jpg
 optimized_image: /assets/img/uploads/jessop-the-engineering-company-india-forgot.jpg
 category: founders
 tags:
-- Licence Raj
-- Heavy Engineering
-- Manufacturing
-- Calcutta
-- Bengal
+  - "Pre-1947"
+  - "Engineering"
+  - "Manufacturing"
+  - "Calcutta"
+  - "Bengal"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

@@ -4,7 +4,7 @@ title: "The Four Seasons Grill Room and the Economics of the Power Lunch"
 subtitle: "How a 1979 magazine feature and a Manhattan dining room turned midday meals into dealmaking"
 description: "How a 1979 magazine feature and a Manhattan dining room turned the midday meal into an instrument of corporate dealmaking."
 image: /assets/img/uploads/the-four-seasons-grill-room-and-the-economics-of-the-power-lunch.jpg
-category: markets
+category: "culture"
 tags:
   - "Licence Raj"
   - "Food & Beverage"

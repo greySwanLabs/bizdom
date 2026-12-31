@@ -1,5 +1,7 @@
 ---
 title: The Making of Navneet
+communities:
+  - "Kutchi"
 author: sidart
 category: brands
 date: 2017-06-05 10:00:00

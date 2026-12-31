@@ -1,7 +1,7 @@
 ---
 title: How Congress got its hand symbol
 author: sidart
-category: markets
+category: "culture"
 date: 2014-05-04 09:00:00
 layout: post
 image: /assets/img/uploads/congress-hand-symbol.jpg

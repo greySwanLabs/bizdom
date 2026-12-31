@@ -9,7 +9,7 @@ optimized_image: "/assets/img/uploads/the-making-of-indias-watch-industry.jpg"
 category: clusters
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
+  - "Engineering"
   - "South India"
 author: sidart
 paginate: false

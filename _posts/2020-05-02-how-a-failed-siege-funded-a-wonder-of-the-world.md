@@ -6,7 +6,7 @@ subtitle: "The Colossus of Rhodes was built from the proceeds of selling the sie
 description: "The Colossus of Rhodes was built from the proceeds of selling the siege equipment left behind by a retreating army."
 image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
 optimized_image: /assets/img/uploads/how-a-failed-siege-funded-a-wonder-of-the-world.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"
@@ -15,13 +15,11 @@ author: sidart
 paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Current (2010-)"
+  - "Before 1757"
 business_types:
-  - "Advertising & Brands"
+  - "Words & Ideas"
 regions:
-  - "Global: Americas"
+  - "Global: UK & Europe"
 ---
 ---
 

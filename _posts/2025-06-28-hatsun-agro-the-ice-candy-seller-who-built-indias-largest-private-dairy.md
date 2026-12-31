@@ -8,7 +8,9 @@ category: founders
 tags:
   - "Licence Raj"
   - "Madras"
-  - "Milk"
+  - "Food & Beverage"
+business_houses:
+  - "Hatsun"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

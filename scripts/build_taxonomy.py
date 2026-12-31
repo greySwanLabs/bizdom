@@ -1,7 +1,7 @@
 """Build the grouped archive explorer from story front matter.
 
-Legacy tag anchors are retained. New classification anchors use explicit
-prefixes so they cannot collide with old tags. No story content is changed.
+Legacy tag anchors are retained as canonical ids or empty alias anchors inside the
+target entry. No story content is changed.
 Run: python scripts/build_taxonomy.py
 """
 from collections import defaultdict
@@ -26,11 +26,88 @@ GROUPS = [
     ("regions", "Regions", "regions", "region", "Indian states, cities and international connections."),
 ]
 
+# Business houses renamed or merged in the 31 Dec 2026 taxonomy cleanup.
+HOUSE_RENAMES = {
+    "Reliance": "Reliance (Ambani)",
+    "Hindustan Motors (Birla)": "Birla",
+    "Premier (Walchand)": "Walchand",
+    "SmithKline Beecham": "GSK (Haleon)",
+    "GlaxoSmithKline": "GSK (Haleon)",
+    "Haleon": "GSK (Haleon)",
+    "Cadila Healthcare": "Zydus (Cadila Healthcare)",
+    "Zydus Wellness": "Zydus (Cadila Healthcare)",
+    "Siyaram": "Poddar (Siyaram, BKT)",
+    "Balkrishna Industries": "Poddar (Siyaram, BKT)",
+    "Kalyan / Malabar": "Malabar Gold",
+    "Goenka": "Goenka (RPG)",
+    "Khaitan": "Khaitan (Radico)",
+}
+
+# Old story tags merged into canonical story tags in the same cleanup.
+STORY_TAG_MERGES = {
+    "Agriculture & Plantations": "Agriculture",
+    "Army": "Defence",
+    "Bengal Renaissance": "Bengal",
+    "Kolkata & Bengal": "Bengal",
+    "Capital Markets": "Finance & Markets",
+    "Finance": "Finance & Markets",
+    "Confectionery": "Food & Beverage",
+    "Milk": "Food & Beverage",
+    "Liquor": "Food & Beverage",
+    "Consumer Durables & Electronics": "Consumer & Retail",
+    "Crafts & Small Industry": "Manufacturing",
+    "Culture": "Culture & History",
+    "Circus": "Culture & History",
+    "Musical Instruments": "Culture & History",
+    "Delhi NCR": "Delhi",
+    "Digboi": "Assam",
+    "East Africa": "Global",
+    "Engineering & Machinery": "Engineering",
+    "Heavy Engineering": "Engineering",
+    "FMCG & Personal Care": "FMCG",
+    "Newspapers": "Publishing & Media",
+    "Oil": "Energy",
+    "Tech": "Technology",
+    "Textiles & Apparel": "Textiles",
+    "Bihar": "North India",
+    "Uttar Pradesh": "North India",
+    "Udupi": "Karnataka",
+}
+
 
 def slugify(value):
     value = unicodedata.normalize("NFKD", value).encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", "-", value).strip("-")
 
+
+def liquid_slugify(value):
+    # Jekyll/Liquid slugify keeps UTF-8 letters such as e-acute (e.g. house-estée-lauder).
+    return re.sub(r"[^\w]+", "-", value.lower(), flags=re.UNICODE).strip("-")
+
+
+def extra_aliases(prefix, name):
+    head = (prefix + "-") if prefix else ""
+    uni = head + liquid_slugify(name)
+    asc = head + slugify(name)
+    return [uni] if uni != asc else []
+
+
+# (group_id, target_entry_name, [legacy_anchor_ids])
+LEGACY_ANCHOR_TARGETS = [
+    ("communities", "Hindu Gymkhana", ["house-hindu-gymkhana"]),
+    ("communities", "Poona Club", ["house-poona-club"]),
+    ("regions", "Madhya Pradesh & Chhattisgarh", ["region-madhya-pradesh"]),
+]
+for _old_house, _new_house in HOUSE_RENAMES.items():
+    LEGACY_ANCHOR_TARGETS.append(("business-houses", _new_house, ["house-" + slugify(_old_house)]))
+for _old_st, _new_st in STORY_TAG_MERGES.items():
+    LEGACY_ANCHOR_TARGETS.append(("story-tags", _new_st, [slugify(_old_st)]))
+
+legacy_by_entry = defaultdict(list)
+for _gid, _name, _anchors in LEGACY_ANCHOR_TARGETS:
+    for _a in _anchors:
+        if _a not in legacy_by_entry[(_gid, _name)]:
+            legacy_by_entry[(_gid, _name)].append(_a)
 
 posts = []
 for path in sorted((ROOT / "_posts").glob("*.md")):
@@ -66,22 +143,32 @@ for group_id, title, field, prefix, description in GROUPS:
         names.sort(key=str.casefold)
     entries = []
     for name in names:
-        entries.append({
+        entry = {
             "name": name,
             "anchor": prefix + "-" + slugify(name),
             "posts": sorted(buckets[name], key=lambda post: post["date"], reverse=True),
-        })
+        }
+        aliases = legacy_by_entry.get((group_id, name), []) + extra_aliases(prefix, name)
+        if aliases:
+            entry["aliases"] = aliases
+        entries.append(entry)
     output.append({"id": group_id, "title": title, "description": description, "entries": entries})
 
 legacy = defaultdict(list)
 for post in posts:
     for tag in post["tags"]:
         legacy[tag].append({key: post[key] for key in ("title", "url", "date")})
-legacy_entries = [{
-    "name": name,
-    "anchor": slugify(name),
-    "posts": sorted(legacy[name], key=lambda post: post["date"], reverse=True),
-} for name in sorted(legacy, key=str.casefold)]
+legacy_entries = []
+for name in sorted(legacy, key=str.casefold):
+    entry = {
+        "name": name,
+        "anchor": slugify(name),
+        "posts": sorted(legacy[name], key=lambda post: post["date"], reverse=True),
+    }
+    aliases = legacy_by_entry.get(("story-tags", name), []) + extra_aliases("", name)
+    if aliases:
+        entry["aliases"] = aliases
+    legacy_entries.append(entry)
 output.append({
     "id": "story-tags",
     "title": "Story tags",
@@ -89,14 +176,24 @@ output.append({
     "entries": legacy_entries,
 })
 
-anchors = [entry["anchor"] for group in output for entry in group["entries"]]
-if len(anchors) != len(set(anchors)):
-    duplicates = sorted({anchor for anchor in anchors if anchors.count(anchor) > 1})
-    raise ValueError(f"Duplicate taxonomy anchors: {duplicates}")
+canonical_ids = {g["id"] for g in output} | {e["anchor"] for g in output for e in g["entries"]}
+if len(canonical_ids) != len(output) + sum(len(g["entries"]) for g in output):
+    raise ValueError("Duplicate taxonomy group or entry anchors")
+alias_ids = []
+for group in output:
+    for entry in group["entries"]:
+        for alias in entry.get("aliases", []):
+            if alias in canonical_ids:
+                raise ValueError(f"Alias anchor collides with canonical id: {alias} on {entry['name']}")
+            alias_ids.append(alias)
+if len(alias_ids) != len(set(alias_ids)):
+    dupes = sorted({a for a in alias_ids if alias_ids.count(a) > 1})
+    raise ValueError(f"Duplicate alias anchors: {dupes}")
 
 path = ROOT / "_data" / "taxonomy.json"
 path.write_text(json.dumps({"groups": output}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"Stories: {len(posts)}")
 for group in output:
     print(f"{group['title']}: {len(group['entries'])}")
+print(f"Legacy anchor aliases: {len(alias_ids)}")
 print(f"Output: {path}")

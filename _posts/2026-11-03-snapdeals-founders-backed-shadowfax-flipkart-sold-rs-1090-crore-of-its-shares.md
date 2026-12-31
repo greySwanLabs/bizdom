@@ -8,11 +8,13 @@ image: /assets/img/uploads/snapdeals-founders-backed-shadowfax-flipkart-sold-rs-
 optimized_image: /assets/img/uploads/snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares.jpg
 category: founders
 tags:
-- Current era
-- Logistics
-- Technology
-- Finance & Markets
-- Delhi NCR
+  - "Current era"
+  - "Logistics"
+  - "Technology"
+  - "Finance & Markets"
+  - "Delhi"
+business_houses:
+  - "Flipkart"
 author: sidart
 paginate: false
 main_era: Current (2010-)

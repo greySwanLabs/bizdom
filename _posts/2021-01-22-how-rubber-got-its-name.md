@@ -17,9 +17,9 @@ main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Company Raj (1757-1857)"
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Agriculture & Plantations"
+  - "Words & Ideas"
 regions:
   - "Global: UK & Europe"
 ---

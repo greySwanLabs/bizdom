@@ -11,6 +11,7 @@ tags:
   - "Pre-1947"
   - "Culture & History"
   - "Bengal"
+  - "Education"
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

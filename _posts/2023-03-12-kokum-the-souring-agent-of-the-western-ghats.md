@@ -15,7 +15,6 @@ author: sidart
 paginate: false
 main_era: "Current (2010-)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
   - "Current (2010-)"
 business_types:
   - "Food & Beverage"

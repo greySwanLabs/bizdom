@@ -16,6 +16,7 @@ paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
   - "Current (2010-)"
 communities:

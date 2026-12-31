@@ -14,7 +14,6 @@ tags:
   - "Global"
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
 business_types:
   - "Telecom & IT"

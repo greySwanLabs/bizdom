@@ -10,7 +10,7 @@ optimized_image: "/assets/img/uploads/mysore-lamps-the-royal-factory-that-lit-th
 category: "brands"
 tags:
   - "Pre-1947"
-  - "Consumer Durables & Electronics"
+  - "Consumer & Retail"
   - "Karnataka"
 author: "sidart"
 paginate: False

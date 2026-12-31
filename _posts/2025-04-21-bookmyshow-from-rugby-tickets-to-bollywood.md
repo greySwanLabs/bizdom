@@ -11,6 +11,7 @@ tags:
   - "LPG era"
   - "Publishing & Media"
   - "Bombay"
+  - "Cinema"
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

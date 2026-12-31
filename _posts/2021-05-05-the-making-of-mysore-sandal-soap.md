@@ -15,7 +15,6 @@ tags:
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
   - "LPG (1991-2010)"
 business_types:
   - "FMCG & Personal Care"

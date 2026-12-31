@@ -21,9 +21,7 @@ eras_covered:
 - Licence Raj (1947-1991)
 - LPG (1991-2010)
 - Current (2010-)
-business_houses:
-- Raymond (Singhania)
-- Reliance
+business_houses: []
 business_types:
 - Textiles & Apparel
 - Advertising & Brands

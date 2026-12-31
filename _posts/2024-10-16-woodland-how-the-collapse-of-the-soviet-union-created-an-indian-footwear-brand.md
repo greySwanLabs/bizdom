@@ -20,8 +20,8 @@ eras_covered:
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_types:
-  - "Crafts & Small Industry"
   - "Retail & E-commerce"
+  - "Footwear & Leather"
 regions:
   - "Delhi NCR"
   - "Tamil Nadu"

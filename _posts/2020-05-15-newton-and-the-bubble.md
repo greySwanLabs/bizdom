@@ -18,7 +18,6 @@ eras_covered:
   - "Before 1757"
 business_types:
   - "Capital Markets"
-  - "Gems & Jewellery"
 regions:
   - "Global: UK & Europe"
 ---

@@ -6,7 +6,7 @@ description: Long before Ottoman and Arab did their Islamization, followed by We
   (before Pallavas) was the epicenter of this.
 image: "/assets/img/uploads/maritime-trade-orissa-74860b92.png"
 optimized_image: "/assets/img/uploads/maritime-trade-orissa-1f6f2778.png"
-category: clusters
+category: "markets"
 tags:
   - "Pre-1947"
   - "Commodities"
@@ -16,7 +16,6 @@ author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Before 1757"
-  - "War & Freedom (1919-1947)"
   - "Current (2010-)"
 business_types:
   - "Transport & Logistics"

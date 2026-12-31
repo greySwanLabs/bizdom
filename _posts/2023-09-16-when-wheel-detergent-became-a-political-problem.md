@@ -17,7 +17,6 @@ main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
-  - "Current (2010-)"
 business_types:
   - "FMCG & Personal Care"
   - "Policy & Regulation"

@@ -22,8 +22,7 @@ business_houses:
 communities:
 - Kutchi
 business_types:
-- FMCG & Personal Care
-- Energy & Oil
+  - "FMCG & Personal Care"
 regions:
 - Maharashtra
 - Kerala

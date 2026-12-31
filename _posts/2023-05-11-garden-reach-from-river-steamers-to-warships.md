@@ -6,10 +6,10 @@ subtitle: "How a Hooghly-side repair workshop for Ganges steamers became one of 
 description: "The story of GRSE — from the Rivers Steam Navigation Company and Garden Reach Workshops to INS Ajay, prefabricated bridges and the Dunagiri frigate."
 image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
 optimized_image: /assets/img/uploads/garden-reach-from-river-steamers-to-warships.jpg
-category: clusters
+category: "founders"
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bengal"
 author: sidart
 main_era: "Licence Raj (1947-1991)"

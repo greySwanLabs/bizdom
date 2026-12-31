@@ -8,11 +8,11 @@ image: /assets/img/uploads/daktar-burman-the-doctor-who-built-an-fmcg-empire.jpg
 optimized_image: /assets/img/uploads/daktar-burman-the-doctor-who-built-an-fmcg-empire.jpg
 category: founders
 tags:
-- Pre-1947
-- FMCG & Personal Care
-- Advertising
-- Calcutta
-- Consumer & Retail
+  - "Pre-1947"
+  - "FMCG"
+  - "Advertising"
+  - "Calcutta"
+  - "Consumer & Retail"
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

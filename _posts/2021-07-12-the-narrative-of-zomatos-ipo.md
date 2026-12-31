@@ -1,5 +1,7 @@
 ---
 title: The Narrative of Zomato's IPO
+regions:
+  - "Delhi NCR"
 author: sidart
 date: '2021-07-12 23:01:02'
 layout: post
@@ -16,7 +18,8 @@ main_era: Current (2010-)
 eras_covered:
 - Current (2010-)
 business_types:
-- Food & Beverage
+  - "Food & Beverage"
+  - "Capital Markets"
 sources:
 - title: Nitish Jain
   publisher: X / Twitter

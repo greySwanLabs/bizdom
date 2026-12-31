@@ -7,7 +7,7 @@ description: Shakuntala Devi was India’s prodigy, she never attended school in
   younger days, but grew up to become one of the greatest mathematicians.
 image: "/assets/img/uploads/the-women-who-knew-too-much-5d60bd6c.png"
 optimized_image: "/assets/img/uploads/the-women-who-knew-too-much-5d60bd6c.png"
-category: founders
+category: "culture"
 tags:
   - "Licence Raj"
   - "Technology"

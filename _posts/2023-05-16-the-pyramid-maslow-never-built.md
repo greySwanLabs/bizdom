@@ -17,7 +17,7 @@ eras_covered:
   - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
 business_types:
-  - "Media & Publishing"
+  - "Words & Ideas"
 regions:
   - "Global: Americas"
 ---

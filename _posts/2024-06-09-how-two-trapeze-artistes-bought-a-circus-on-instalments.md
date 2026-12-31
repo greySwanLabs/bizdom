@@ -9,7 +9,7 @@ optimized_image: "/assets/img/uploads/how-two-trapeze-artistes-bought-a-circus-o
 category: "culture"
 tags:
   - "Licence Raj"
-  - "Circus"
+  - "Culture & History"
   - "Cinema"
 author: "sidart"
 paginate: False

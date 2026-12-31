@@ -14,13 +14,13 @@ tags:
   - "Delhi"
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
   - "Current (2010-)"
 business_types:
   - "Media & Publishing"
 regions:
   - "All India"
+  - "Delhi NCR"
 ---
 ---
 

@@ -20,7 +20,8 @@ eras_covered:
 business_types:
 - Media & Publishing
 regions:
-- Global
+  - "Global"
+  - "Kolkata & Bengal"
 cover_alt: 'Vignette: The Little Vine That Became a Literary Form, illustrated for TheBizdom'
 key_facts:
 - label: Etymology

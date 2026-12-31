@@ -19,6 +19,7 @@ eras_covered:
   - "Current (2010-)"
 business_types:
   - "Policy & Regulation"
+  - "Words & Ideas"
 regions:
   - "Global: Americas"
 ---

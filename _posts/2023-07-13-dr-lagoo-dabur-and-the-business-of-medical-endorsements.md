@@ -18,8 +18,7 @@ eras_covered:
   - "Current (2010-)"
 business_houses:
   - "Burman (Dabur)"
-communities:
-  - "Bengali"
+communities: []
 business_types:
   - "Pharma & Healthcare"
   - "Advertising & Brands"

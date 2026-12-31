@@ -25,8 +25,8 @@ communities:
 - Parsi
 - Gujarati Jain
 business_types:
-- Engineering & Machinery
-- Cement, Construction & Real Estate
+  - "Engineering & Machinery"
+  - "Transport & Logistics"
 regions:
 - Maharashtra
 key_facts:

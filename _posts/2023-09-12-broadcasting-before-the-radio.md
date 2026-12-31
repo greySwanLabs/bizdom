@@ -6,7 +6,7 @@ subtitle: The word broadcast has its origins in agriculture, describing a method
 description: The word broadcast has its origins in agriculture, describing a method of sowing seeds by scattering them by hand across a field.
 image: /assets/img/uploads/broadcasting-before-the-radio.jpg
 optimized_image: /assets/img/uploads/broadcasting-before-the-radio.jpg
-category: tech
+category: "culture"
 tags:
   - "Pre-1947"
   - "Publishing & Media"
@@ -19,7 +19,7 @@ eras_covered:
   - "War & Freedom (1919-1947)"
 business_types:
   - "Media & Publishing"
-  - "Entertainment & Cinema"
+  - "Words & Ideas"
 regions:
   - "Global: UK & Europe"
 ---

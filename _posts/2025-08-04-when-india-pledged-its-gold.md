@@ -22,6 +22,7 @@ business_types:
   - "Banking & Finance"
 regions:
   - "Global: UK & Europe"
+  - "All India"
 sources:
   - title: "Gold: The Golden Safe Haven"
     publisher: "TheGreySwan"

@@ -21,6 +21,7 @@ business_types:
   - "Food & Beverage"
 regions:
   - "All India"
+  - "Maharashtra"
 ---
 ---
 In 2008, childhood friends opened their first Hokey Pokey ice cream parlour in Bandra, Mumbai, with chef Ganesh Krishnamoorthy, who specialised in Italian gelato. Their earlier business idea, incidentally, involved recycling IT equipment.

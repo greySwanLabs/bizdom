@@ -8,10 +8,10 @@ image: /assets/img/uploads/orient-fans-from-pspo-to-captain-cool.jpg
 optimized_image: /assets/img/uploads/orient-fans-from-pspo-to-captain-cool.jpg
 category: brands
 tags:
-- LPG era
-- Advertising
-- Consumer Durables & Electronics
-- Calcutta
+  - "LPG era"
+  - "Advertising"
+  - "Consumer & Retail"
+  - "Calcutta"
 author: sidart
 paginate: false
 main_era: LPG (1991-2010)

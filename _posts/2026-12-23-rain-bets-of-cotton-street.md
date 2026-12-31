@@ -11,15 +11,12 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "Calcutta"
-  - "Capital Markets"
 author: "sidart"
 paginate: False
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
   - "Current (2010-)"
 communities:
   - "Marwari"

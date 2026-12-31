@@ -15,7 +15,6 @@ author: sidart
 paginate: false
 main_era: "Current (2010-)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
   - "Current (2010-)"
 business_types:

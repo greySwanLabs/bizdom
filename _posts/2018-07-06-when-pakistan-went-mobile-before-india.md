@@ -16,15 +16,13 @@ author: sidart
 paginate: false
 main_era: LPG (1991-2010)
 eras_covered:
-- War & Freedom (1919-1947)
-- Licence Raj (1947-1991)
-- LPG (1991-2010)
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
 business_types:
 - Telecom & IT
 regions:
-- Global
-- 'Global: Pakistan & Bangladesh'
-- 'Global: China & East Asia'
+  - "Global: Pakistan & Bangladesh"
+  - "Global: China & East Asia"
 cover_alt: When Pakistan Went Mobile Before India, illustrated for TheBizdom
 key_facts:
 - label: Paktel licence

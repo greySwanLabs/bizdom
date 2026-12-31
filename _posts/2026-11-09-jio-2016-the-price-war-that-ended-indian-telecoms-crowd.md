@@ -19,6 +19,7 @@ eras_covered:
   - "Current (2010-)"
 business_houses:
   - "Reliance (Ambani)"
+  - "Bharti"
 communities:
   - "Gujarati"
 business_types:

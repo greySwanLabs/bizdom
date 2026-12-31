@@ -12,7 +12,7 @@ tags:
 - Consumer & Retail
 - Food & Beverage
 - Finance & Markets
-- Delhi NCR
+- Delhi
 author: sidart
 paginate: false
 main_era: Current (2010-)

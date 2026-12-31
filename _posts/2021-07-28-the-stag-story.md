@@ -16,8 +16,6 @@ description: This is the story of how India’s first umbrella brand came to be.
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
 business_types:
   - "Crafts & Small Industry"
 regions:

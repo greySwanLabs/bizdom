@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/shyam-steel-the-beriwalas-of-howrah.jpg
 category: founders
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bengal"
 author: sidart
 main_era: "Licence Raj (1947-1991)"

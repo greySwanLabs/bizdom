@@ -8,10 +8,10 @@ image: /assets/img/uploads/the-canals-that-made-coastal-andhras-industrialists.j
 optimized_image: /assets/img/uploads/the-canals-that-made-coastal-andhras-industrialists.jpg
 category: clusters
 tags:
-- Pre-1947
-- Cinema
-- Agriculture & Plantations
-- Food & Beverage
+  - "Pre-1947"
+  - "Cinema"
+  - "Agriculture"
+  - "Food & Beverage"
 author: sidart
 paginate: false
 main_era: War & Freedom (1919-1947)

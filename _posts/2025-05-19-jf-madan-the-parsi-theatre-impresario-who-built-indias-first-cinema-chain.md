@@ -8,7 +8,6 @@ category: culture
 tags:
   - "Pre-1947"
   - "Bombay"
-  - "Parsi"
   - "Cinema"
 author: sidart
 paginate: false

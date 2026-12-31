@@ -13,7 +13,6 @@ tags:
   - "Bombay"
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
   - "Licence Raj (1947-1991)"
 communities:
   - "Sindhi"
@@ -22,6 +21,7 @@ business_types:
   - "Entertainment & Cinema"
 regions:
   - "All India"
+  - "Maharashtra"
 ---
 ---
 

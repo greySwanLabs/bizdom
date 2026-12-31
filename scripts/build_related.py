@@ -12,10 +12,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ERAS = ['Pre-1947', 'Licence Raj', 'LPG era', 'Current era']
 SCOPE = {'Global', 'India'}
 PLACES = {'Bombay', 'Calcutta', 'Madras', 'Delhi', 'Bengal', 'Gujarat', 'Kerala',
-          'Karnataka', 'Tamil Nadu', 'TamilNadu', 'Punjab', 'Pune', 'Assam',
-          'Uttar Pradesh', 'South India', 'North India', 'Indian Ocean',
-          'East Africa', 'Indore', 'Kota', 'Digboi', 'Udupi', 'Goa', 'Sivakasi',
-          'Bhiwandi', 'Rajkot', 'Jamnagar', 'Ahmedabad', 'Ludhiana', 'Kanpur'}
+          'Karnataka', 'Tamil Nadu', 'Punjab', 'Pune', 'Assam', 'Maharashtra',
+          'South India', 'North India', 'Indian Ocean'}
 CATLABEL = {'brands': 'Brands & Battles', 'founders': 'Founders & Houses',
             'clusters': 'Clusters', 'markets': 'Markets', 'tech': 'Tech', 'culture': 'Culture'}
 

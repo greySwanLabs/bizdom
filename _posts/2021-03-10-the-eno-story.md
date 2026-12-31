@@ -16,8 +16,6 @@ description: The brand ENO began in the 19th century in the port city of Newcast
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Current (2010-)"
 business_types:
   - "Pharma & Healthcare"
 regions:

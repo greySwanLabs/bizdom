@@ -10,7 +10,7 @@ optimized_image: /assets/img/uploads/the-shroffs-a-family-that-shaped-indias-che
 category: founders
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bombay"
 author: sidart
 paginate: false
@@ -23,6 +23,7 @@ business_types:
 regions:
   - "Gujarat"
   - "Maharashtra"
+  - "Punjab & Haryana"
 ---
 ---
 

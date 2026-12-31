@@ -13,12 +13,11 @@ description: 'How Glass changed our world with it''s Hummingbird effect: An inno
 category: tech
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Global"
 main_era: "Before 1757"
 eras_covered:
   - "Before 1757"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Engineering & Machinery"
   - "Crafts & Small Industry"

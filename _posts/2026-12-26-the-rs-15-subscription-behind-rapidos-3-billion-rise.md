@@ -18,8 +18,7 @@ paginate: false
 main_era: Current (2010-)
 eras_covered:
 - Current (2010-)
-business_houses:
-- TVS
+business_houses: []
 business_types:
 - Transport & Logistics
 - Retail & E-commerce

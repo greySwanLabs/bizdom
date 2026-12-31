@@ -14,7 +14,6 @@ tags:
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Food & Beverage"
 regions:

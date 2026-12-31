@@ -9,8 +9,8 @@ optimized_image: /assets/img/uploads/nerolac-the-british-tata-and-japanese-conne
 category: brands
 tags:
   - "Licence Raj"
-  - "FMCG"
   - "Bombay"
+  - "Consumer & Retail"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

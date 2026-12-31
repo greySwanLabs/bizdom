@@ -8,11 +8,10 @@ image: /assets/img/uploads/nilgiris-the-postman-who-built-a-supermarket-chain.jp
 optimized_image: /assets/img/uploads/nilgiris-the-postman-who-built-a-supermarket-chain.jpg
 category: brands
 tags:
-- Licence Raj
-- Consumer & Retail
-- Food & Beverage
-- Milk
-- Karnataka
+  - "Licence Raj"
+  - "Consumer & Retail"
+  - "Food & Beverage"
+  - "Karnataka"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

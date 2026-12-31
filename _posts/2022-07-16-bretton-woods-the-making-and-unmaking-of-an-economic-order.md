@@ -18,7 +18,6 @@ eras_covered:
   - "Licence Raj (1947-1991)"
 business_types:
   - "Banking & Finance"
-  - "Gems & Jewellery"
 regions:
   - "Global: Americas"
 ---

@@ -18,10 +18,10 @@ paginate: False
 main_era: "LPG (1991-2010)"
 eras_covered:
   - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
 business_houses:
   - "Lalbhai"
-  - "Sarabhai"
 communities:
   - "Gujarati Jain"
 business_types:

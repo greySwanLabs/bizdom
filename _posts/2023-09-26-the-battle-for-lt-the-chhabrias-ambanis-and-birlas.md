@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/the-battle-for-lt-the-chhabrias-ambanis-and
 category: founders
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bombay"
 author: sidart
 main_era: "Licence Raj (1947-1991)"

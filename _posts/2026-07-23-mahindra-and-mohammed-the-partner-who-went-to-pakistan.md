@@ -8,7 +8,7 @@ category: founders
 tags:
   - "Licence Raj"
   - "Auto & Mobility"
-  - "Heavy Engineering"
+  - "Engineering"
   - "India"
   - "Punjab"
   - "Bombay"

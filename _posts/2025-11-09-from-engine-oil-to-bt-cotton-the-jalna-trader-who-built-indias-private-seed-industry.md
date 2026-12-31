@@ -8,10 +8,10 @@ image: /assets/img/uploads/from-engine-oil-to-bt-cotton-the-jalna-trader-who-bui
 optimized_image: /assets/img/uploads/from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry.jpg
 category: founders
 tags:
-- Licence Raj
-- Agriculture & Plantations
-- Maharashtra
-- Technology
+  - "Licence Raj"
+  - "Agriculture"
+  - "Maharashtra"
+  - "Technology"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)
@@ -19,9 +19,7 @@ eras_covered:
 - Licence Raj (1947-1991)
 - LPG (1991-2010)
 - Current (2010-)
-business_houses:
-- Burmah Shell
-- ITC
+business_houses: []
 communities:
 - Marwari
 business_types:

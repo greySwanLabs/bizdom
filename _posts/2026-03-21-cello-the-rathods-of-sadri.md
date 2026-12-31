@@ -15,8 +15,9 @@ tags:
 author: sidart
 main_era: Current (2010-)
 eras_covered:
-- Licence Raj (1947-1991)
-- Current (2010-)
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
 communities:
 - Marwari Jain
 business_types:

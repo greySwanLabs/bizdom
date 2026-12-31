@@ -9,9 +9,9 @@ image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
 optimized_image: /assets/img/uploads/india-cements-the-bankers-of-kallidaikurichi.jpg
 category: founders
 tags:
-- Licence Raj
-- Heavy Engineering
-- Madras
+  - "Licence Raj"
+  - "Engineering"
+  - "Madras"
 author: sidart
 main_era: Licence Raj (1947-1991)
 eras_covered:

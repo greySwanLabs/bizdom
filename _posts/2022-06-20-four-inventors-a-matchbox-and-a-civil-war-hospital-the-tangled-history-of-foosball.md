@@ -4,7 +4,7 @@ title: "Four Inventors, a Matchbox and a Civil War Hospital: The Tangled History
 subtitle: "How table football emerged across Britain, France, Spain, and Germany before acquiring an Americanised name"
 description: "How table football emerged across Britain, France, Spain, and Germany through parallel inventions before acquiring an Americanised name."
 image: /assets/img/uploads/four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball.jpg
-category: "tech"
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"
@@ -16,10 +16,11 @@ eras_covered:
   - "War & Freedom (1919-1947)"
   - "Current (2010-)"
 business_types:
-  - "Pharma & Healthcare"
   - "Crafts & Small Industry"
+  - "Sports Goods & Sport"
 regions:
   - "Global: Americas"
+  - "Global: UK & Europe"
 ---
 
 Walk into an office breakout room or college hostel and you will likely find a foosball table, built around rows of miniature players bolted to sliding metal rods. Unlike board games tied to a single inventor or company, table football emerged through parallel inventions across four countries, driven by patent disputes, wartime hospitals, and postwar military deployments.

@@ -8,11 +8,10 @@ image: /assets/img/uploads/how-british-barracks-and-state-excise-made-india-a-st
 optimized_image: /assets/img/uploads/how-british-barracks-and-state-excise-made-india-a-strong-beer-market.jpg
 category: brands
 tags:
-- Current era
-- Food & Beverage
-- FMCG
-- Finance & Markets
-- Karnataka
+  - "Current era"
+  - "Food & Beverage"
+  - "Finance & Markets"
+  - "Karnataka"
 author: sidart
 paginate: false
 main_era: Current (2010-)
@@ -25,8 +24,8 @@ eras_covered:
 business_houses:
 - UB (Mallya)
 business_types:
-- Food & Beverage
-- FMCG & Personal Care
+  - "Food & Beverage"
+  - "Tobacco & Liquor"
 regions:
 - Karnataka
 - Himachal & Uttarakhand

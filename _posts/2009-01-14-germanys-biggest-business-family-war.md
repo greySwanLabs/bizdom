@@ -20,7 +20,7 @@ eras_covered:
   - "Licence Raj (1947-1991)"
 business_types:
   - "Sports Goods & Sport"
-  - "Crafts & Small Industry"
+  - "Footwear & Leather"
 regions:
   - "Global: UK & Europe"
 ---

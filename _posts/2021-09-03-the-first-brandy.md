@@ -8,7 +8,7 @@ subtitle: History of brandy, brandy 'aqua vitae' or the water of life, Arnaldus 
   Villanova
 description: The spirit distilled from the fermented juice of fruit, called brandy,
   is among the most important beverages in the world.
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Food & Beverage"
@@ -16,12 +16,12 @@ tags:
 main_era: "Before 1757"
 eras_covered:
   - "Before 1757"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Food & Beverage"
   - "Pharma & Healthcare"
+  - "Tobacco & Liquor"
 regions:
-  - "Global: Americas"
+  - "Global: UK & Europe"
 ---
 ---
 

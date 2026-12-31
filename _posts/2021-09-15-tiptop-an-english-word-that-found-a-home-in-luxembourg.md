@@ -15,10 +15,10 @@ author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
+  - "Before 1757"
   - "Current (2010-)"
 business_types:
-  - "Entertainment & Cinema"
+  - "Words & Ideas"
 regions:
   - "Global: UK & Europe"
 ---

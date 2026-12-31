@@ -19,7 +19,8 @@ eras_covered:
 business_houses:
   - "Bata"
 business_types:
-  - "Crafts & Small Industry"
+  - "Footwear & Leather"
+  - "Retail & E-commerce"
 regions:
   - "Maharashtra"
 ---

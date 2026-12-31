@@ -8,7 +8,7 @@ image: /assets/img/uploads/charak-the-shroff-brothers-and-ayurveda.jpg
 optimized_image: /assets/img/uploads/charak-the-shroff-brothers-and-ayurveda.jpg
 category: brands
 tags:
-  - "Current era"
+  - "Licence Raj"
   - "Pharma & Healthcare"
   - "Bombay"
 author: sidart

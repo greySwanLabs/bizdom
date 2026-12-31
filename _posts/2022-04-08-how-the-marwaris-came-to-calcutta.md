@@ -17,7 +17,6 @@ main_era: "Before 1757"
 eras_covered:
   - "Before 1757"
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
 business_houses:
   - "Birla"
 communities:

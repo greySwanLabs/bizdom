@@ -18,8 +18,7 @@ eras_covered:
   - "Before 1757"
   - "Company Raj (1757-1857)"
 business_types:
-  - "Steel, Metals & Mining"
-  - "Gems & Jewellery"
+  - "Banking & Finance"
 regions:
   - "Global: UK & Europe"
 ---

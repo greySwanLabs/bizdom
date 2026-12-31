@@ -8,11 +8,11 @@ image: /assets/img/uploads/four-blue-dart-veterans-built-a-rs-7000-crore-courier
 optimized_image: /assets/img/uploads/four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own.jpg
 category: founders
 tags:
-- Current era
-- Logistics
-- Technology
-- Finance & Markets
-- Delhi NCR
+  - "Current era"
+  - "Logistics"
+  - "Technology"
+  - "Finance & Markets"
+  - "Delhi"
 author: sidart
 paginate: false
 main_era: Current (2010-)

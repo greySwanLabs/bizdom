@@ -10,7 +10,7 @@ category: brands
 tags:
   - "Licence Raj"
   - "Food & Beverage"
-  - "Bombay"
+  - "Maharashtra"
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
@@ -18,7 +18,6 @@ eras_covered:
   - "Current (2010-)"
 business_types:
   - "Food & Beverage"
-  - "Textiles & Apparel"
 regions:
   - "Maharashtra"
 ---

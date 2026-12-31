@@ -2,11 +2,11 @@
 title: The foot soldiers
 layout: post
 date: '2021-09-29 11:30:00'
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"
-  - "Madras"
+  - "Global"
 author: sidart
 image: "/assets/img/uploads/the-foot-soldiers-30b9f0b0.png"
 subtitle: One who goes before to prepare or open up the way for others to follow.
@@ -14,13 +14,11 @@ description: In the advance guard of every reform movement are enthusiasts who w
   with untiring zeal. And they are known as 'The Pioneer'.
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+  - "Before 1757"
 business_types:
-  - "Policy & Regulation"
+  - "Words & Ideas"
 regions:
-  - "Tamil Nadu"
+  - "Global: UK & Europe"
 ---
 ---
 

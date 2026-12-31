@@ -8,11 +8,11 @@ image: /assets/img/uploads/delhivery-started-with-dinner-orders-then-it-bet-rs-1
 optimized_image: /assets/img/uploads/delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks.jpg
 category: founders
 tags:
-- Current era
-- Logistics
-- Technology
-- Finance & Markets
-- Delhi NCR
+  - "Current era"
+  - "Logistics"
+  - "Technology"
+  - "Finance & Markets"
+  - "Delhi"
 author: sidart
 paginate: false
 main_era: Current (2010-)

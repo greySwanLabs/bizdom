@@ -24,8 +24,9 @@ communities:
 business_types:
 - Food & Beverage
 regions:
-- Rajasthan
-- Kolkata & Bengal
+  - "Rajasthan"
+  - "Kolkata & Bengal"
+  - "Delhi NCR"
 sources:
 - title: Prabhu Shankar Agarwal
   publisher: Scroll

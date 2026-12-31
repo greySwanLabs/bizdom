@@ -6,7 +6,7 @@ subtitle: "How Hyderabad Allwyn turned a princely state's industrial ambitions i
 description: "How Hyderabad Allwyn turned a princely state's industrial ambitions into buses, refrigerators, scooters and watches, before its businesses were dismantled in the 1990s."
 image: "/assets/img/uploads/hyderabad-allwyn-ballot-boxes-to-indian-kitchen.jpg"
 optimized_image: "/assets/img/uploads/hyderabad-allwyn-ballot-boxes-to-indian-kitchen.jpg"
-category: "clusters"
+category: "brands"
 tags:
   - "Licence Raj"
   - "LPG era"

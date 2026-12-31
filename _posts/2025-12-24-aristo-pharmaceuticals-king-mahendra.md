@@ -8,10 +8,10 @@ image: /assets/img/uploads/aristo-pharmaceuticals-king-mahendra.jpg
 optimized_image: /assets/img/uploads/aristo-pharmaceuticals-king-mahendra.jpg
 category: founders
 tags:
-- Licence Raj
-- Pharma & Healthcare
-- Bombay
-- Bihar
+  - "Licence Raj"
+  - "Pharma & Healthcare"
+  - "Bombay"
+  - "North India"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

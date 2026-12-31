@@ -9,10 +9,8 @@ optimized_image: "/assets/img/uploads/the-jungle-origins-of-indian-petroleum.jpg
 category: "markets"
 tags:
   - "Pre-1947"
-  - "Digboi"
-  - "Oil"
-  - "Energy"
   - "Assam"
+  - "Energy"
 author: "sidart"
 paginate: False
 main_era: "Crown & Swadeshi (1858-1918)"

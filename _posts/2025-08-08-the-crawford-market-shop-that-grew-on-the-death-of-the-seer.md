@@ -6,7 +6,7 @@ subtitle: How India's conversion to the metric system turned E.G. Kantawalla, an
 description: How India's switch from seers and maunds to the metric system turned Bombay importer E.G. Kantawalla into Eagle, the weighing-scale maker.
 image: /assets/img/uploads/the-crawford-market-shop-that-grew-on-the-death-of-the-seer.jpg
 optimized_image: /assets/img/uploads/the-crawford-market-shop-that-grew-on-the-death-of-the-seer.jpg
-category: clusters
+category: "brands"
 tags:
 - Licence Raj
 - Consumer & Retail

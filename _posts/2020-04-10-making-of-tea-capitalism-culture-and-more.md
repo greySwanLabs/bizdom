@@ -14,7 +14,8 @@ tags:
 - Global
 main_era: Company Raj (1757-1857)
 eras_covered:
-- Company Raj (1757-1857)
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
 business_types:
 - Food & Beverage
 regions:

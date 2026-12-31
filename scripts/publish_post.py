@@ -85,7 +85,7 @@ ERA_ORDER = [
 
 REGION_ALIASES = {
     "bombay": "Maharashtra", "mumbai": "Maharashtra", "pune": "Maharashtra", "maharashtra": "Maharashtra",
-    "indore": "Madhya Pradesh", "bhopal": "Madhya Pradesh", "mp": "Madhya Pradesh",
+    "indore": "Madhya Pradesh & Chhattisgarh", "bhopal": "Madhya Pradesh & Chhattisgarh", "mp": "Madhya Pradesh & Chhattisgarh", "madhya pradesh": "Madhya Pradesh & Chhattisgarh", "madhya pradesh & chhattisgarh": "Madhya Pradesh & Chhattisgarh", "chhattisgarh": "Madhya Pradesh & Chhattisgarh", "raipur": "Madhya Pradesh & Chhattisgarh", "durg": "Madhya Pradesh & Chhattisgarh",
     "calcutta": "Kolkata & Bengal", "kolkata": "Kolkata & Bengal", "bengal": "Kolkata & Bengal", "west bengal": "Kolkata & Bengal",
     "delhi": "Delhi NCR", "new delhi": "Delhi NCR", "ncr": "Delhi NCR", "gurgaon": "Delhi NCR", "gurugram": "Delhi NCR", "noida": "Delhi NCR",
     "madras": "Tamil Nadu", "chennai": "Tamil Nadu", "tamilnadu": "Tamil Nadu", "tamil nadu": "Tamil Nadu",
@@ -121,7 +121,24 @@ BTYPE_ALIASES = {
     "logistics": "Transport & Logistics", "transport & logistics": "Transport & Logistics",
     "steel": "Steel, Metals & Mining", "steel, metals & mining": "Steel, Metals & Mining",
     "aviation": "Aviation", "airlines": "Aviation", "chemicals": "Chemicals & Paints", "chemicals & paints": "Chemicals & Paints",
+    "footwear & leather": "Footwear & Leather", "footwear": "Footwear & Leather", "words & ideas": "Words & Ideas",
 }
+
+
+STORY_TAG_ALIASES = {
+    "agriculture & plantations": "Agriculture", "army": "Defence",
+    "bengal renaissance": "Bengal", "kolkata & bengal": "Bengal",
+    "capital markets": "Finance & Markets", "finance": "Finance & Markets",
+    "confectionery": "Food & Beverage", "milk": "Food & Beverage", "liquor": "Food & Beverage",
+    "consumer durables & electronics": "Consumer & Retail", "crafts & small industry": "Manufacturing",
+    "culture": "Culture & History", "circus": "Culture & History", "musical instruments": "Culture & History",
+    "delhi ncr": "Delhi", "digboi": "Assam", "east africa": "Global",
+    "engineering & machinery": "Engineering", "heavy engineering": "Engineering",
+    "fmcg & personal care": "FMCG", "newspapers": "Publishing & Media", "oil": "Energy",
+    "tech": "Technology", "textiles & apparel": "Textiles",
+    "bihar": "North India", "uttar pradesh": "North India", "udupi": "Karnataka",
+}
+REMOVED_STORY_TAGS = {"bata", "parsi", "tata", "tagore", "merchant houses", "kota", "indore"}
 
 
 def slugify(text):
@@ -703,6 +720,16 @@ def main():
         main_era = main_era or ERA_MAP[era_key][1]
     if era_tag and era_tag not in tags:
         tags.insert(0, era_tag)
+    # Canonicalise merged story tags and drop retired story tags; never emit duplicates.
+    clean_tags = []
+    for t in tags:
+        tl = t.lower().strip()
+        if tl in REMOVED_STORY_TAGS:
+            continue
+        mapped_t = STORY_TAG_ALIASES.get(tl, t)
+        if mapped_t not in clean_tags:
+            clean_tags.append(mapped_t)
+    tags = clean_tags
 
     posts = load_all_posts()
     by_slug = {p["slug"]: p for p in posts}

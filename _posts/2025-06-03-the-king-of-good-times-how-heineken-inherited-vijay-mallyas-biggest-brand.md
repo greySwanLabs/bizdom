@@ -8,11 +8,10 @@ image: /assets/img/uploads/the-king-of-good-times-how-heineken-inherited-vijay-m
 optimized_image: /assets/img/uploads/the-king-of-good-times-how-heineken-inherited-vijay-mallyas-biggest-brand.jpg
 category: brands
 tags:
-- Current era
-- Food & Beverage
-- FMCG
-- Advertising
-- Karnataka
+  - "Current era"
+  - "Food & Beverage"
+  - "Advertising"
+  - "Karnataka"
 author: sidart
 paginate: false
 main_era: Current (2010-)
@@ -26,9 +25,9 @@ business_houses:
 - UB (Mallya)
 - Heineken
 business_types:
-- Food & Beverage
-- FMCG & Personal Care
-- Advertising & Brands
+  - "Food & Beverage"
+  - "Advertising & Brands"
+  - "Tobacco & Liquor"
 regions:
 - Karnataka
 - Andhra & Telangana

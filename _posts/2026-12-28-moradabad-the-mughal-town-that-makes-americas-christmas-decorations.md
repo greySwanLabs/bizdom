@@ -8,25 +8,25 @@ image: /assets/img/uploads/moradabad-the-mughal-town-that-makes-americas-christm
 optimized_image: /assets/img/uploads/moradabad-the-mughal-town-that-makes-americas-christmas-decorations.jpg
 category: clusters
 tags:
-- Pre-1947
-- Consumer & Retail
-- Commodities
-- Engineering
+  - "Current era"
+  - "Consumer & Retail"
+  - "Commodities"
+  - "Engineering"
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-- Before 1757
-- Company Raj (1757-1857)
-- Crown & Swadeshi (1858-1918)
-- Licence Raj (1947-1991)
-- LPG (1991-2010)
-- Current (2010-)
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "Current (2010-)"
 business_types:
 - Crafts & Small Industry
 - Steel, Metals & Mining
 regions:
-- Uttar Pradesh
+  - "Uttar Pradesh"
+  - "Global: Americas"
 cover_alt: 'Moradabad: The Mughal Town That Makes America''s Christmas Decorations, illustrated for TheBizdom'
 key_facts:
 - label: Festive exports

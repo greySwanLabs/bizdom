@@ -18,9 +18,10 @@ eras_covered:
   - "Current (2010-)"
 business_types:
   - "Banking & Finance"
-  - "Capital Markets"
+  - "Policy & Regulation"
 regions:
   - "Global: Gulf & Africa"
+  - "Global: UK & Europe"
 ---
 ---
 

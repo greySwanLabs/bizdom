@@ -9,8 +9,8 @@ optimized_image: "/assets/img/uploads/sumati-morarjee-the-lioness-of-indian-ship
 category: founders
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
   - "Bombay"
+  - "Logistics"
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"
@@ -19,6 +19,7 @@ eras_covered:
   - "Licence Raj (1947-1991)"
 communities:
   - "Gujarati"
+  - "Bhatia"
 business_types:
   - "Transport & Logistics"
 regions:

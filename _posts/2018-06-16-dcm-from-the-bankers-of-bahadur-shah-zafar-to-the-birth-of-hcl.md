@@ -8,11 +8,11 @@ image: /assets/img/uploads/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-bir
 optimized_image: /assets/img/uploads/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl.jpg
 category: founders
 tags:
-- Licence Raj
-- Delhi
-- Textiles
-- Technology
-- Finance
+  - "Licence Raj"
+  - "Delhi"
+  - "Textiles"
+  - "Technology"
+  - "Finance & Markets"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

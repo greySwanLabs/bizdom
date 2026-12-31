@@ -16,6 +16,7 @@ main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
 business_types:
   - "Sports Goods & Sport"
 regions:

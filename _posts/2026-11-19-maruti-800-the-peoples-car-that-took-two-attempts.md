@@ -22,7 +22,6 @@ eras_covered:
   - "Current (2010-)"
 business_houses:
   - "Maruti Suzuki"
-  - "Shri Ram (DCM)"
 communities:
   - "Punjabi"
 business_types:

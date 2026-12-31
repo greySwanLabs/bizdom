@@ -8,9 +8,9 @@ image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-
 optimized_image: /assets/img/uploads/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks.jpg
 category: clusters
 tags:
-- Pre-1947
-- Finance
-- Udupi
+  - "Pre-1947"
+  - "Finance & Markets"
+  - "Karnataka"
 author: sidart
 paginate: false
 main_era: War & Freedom (1919-1947)

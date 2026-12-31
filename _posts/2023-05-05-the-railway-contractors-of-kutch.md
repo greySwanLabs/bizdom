@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/railway-contractors-of-kutch.jpg
 category: founders
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Gujarat"
 author: sidart
 main_era: "War & Freedom (1919-1947)"

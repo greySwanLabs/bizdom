@@ -8,10 +8,10 @@ image: /assets/img/uploads/when-aluminium-was-a-metal-fit-for-kings.jpg
 optimized_image: /assets/img/uploads/when-aluminium-was-a-metal-fit-for-kings.jpg
 category: markets
 tags:
-- Licence Raj
-- Commodities
-- Heavy Engineering
-- Global
+  - "Pre-1947"
+  - "Commodities"
+  - "Engineering"
+  - "Global"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

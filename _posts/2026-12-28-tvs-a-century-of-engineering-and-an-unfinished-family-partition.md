@@ -13,6 +13,8 @@ tags:
 - Tamil Nadu
 - Madras
 - Manufacturing
+communities:
+  - "Tamil Brahmin"
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

@@ -3,7 +3,7 @@ title: 'Shekhawati region: Hub of Army & Traders'
 date: '2020-06-20 00:23:05'
 author: sidart
 layout: post
-category: clusters
+category: "founders"
 tags:
   - "Pre-1947"
   - "Finance & Markets"

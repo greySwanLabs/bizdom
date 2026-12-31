@@ -11,8 +11,10 @@ tags:
   - "Pre-1947"
   - "Gujarat"
   - "Finance & Markets"
-  - "Agriculture & Plantations"
+  - "Agriculture"
   - "Indian Ocean"
+business_houses:
+  - "East India Company"
 author: "sidart"
 paginate: False
 main_era: "Before 1757"
@@ -22,7 +24,6 @@ eras_covered:
 
 communities:
   - "Gujarati"
-  - "Chettiar"
 business_types:
   - "Banking & Finance"
   - "Agriculture & Plantations"

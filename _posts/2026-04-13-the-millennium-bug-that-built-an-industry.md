@@ -25,6 +25,7 @@ business_types:
   - "Telecom & IT"
 regions:
   - "Global: Americas"
+  - "All India"
 sources:
   - title: "The Death of the In-Between"
     publisher: "TheGreySwan"

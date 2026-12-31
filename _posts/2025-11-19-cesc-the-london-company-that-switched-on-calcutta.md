@@ -17,13 +17,12 @@ eras_covered:
   - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
 business_houses:
-  - "Goenka"
+  - "Goenka (RPG)"
 communities:
   - "Marwari"
   - "British"
 business_types:
   - "Energy & Oil"
-  - "Consumer Durables & Electronics"
 regions:
   - "Kolkata & Bengal"
 ---

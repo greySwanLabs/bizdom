@@ -6,7 +6,7 @@ subtitle: "How one-paisa contributions from villages financed one of India's ear
 description: "How one-paisa contributions from villages financed one of India's earliest indigenous glass factories."
 image: /assets/img/uploads/the-paisa-fund-crowdfunding-indias-industrialisation.jpg
 optimized_image: /assets/img/uploads/the-paisa-fund-crowdfunding-indias-industrialisation.jpg
-category: founders
+category: "markets"
 tags:
   - "Pre-1947"
   - "Finance & Markets"
@@ -17,7 +17,6 @@ main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
-  - "Current (2010-)"
 business_types:
   - "Crafts & Small Industry"
   - "Capital Markets"

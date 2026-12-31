@@ -11,7 +11,7 @@ tags:
   - "Pre-1947"
   - "Bengal"
   - "Calcutta"
-  - "Culture"
+  - "Culture & History"
 author: "sidart"
 paginate: False
 main_era: "Crown & Swadeshi (1858-1918)"

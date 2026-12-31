@@ -8,9 +8,11 @@ image: /assets/img/uploads/swadeshi-movement-371ec32c.png
 optimized_image: /assets/img/uploads/swadeshi-movement-673b7c4e.png
 category: markets
 tags:
-- Pre-1947
-- Publishing & Media
-- Bengal
+  - "Pre-1947"
+  - "Bengal"
+  - "Textiles"
+business_houses:
+  - "Tata"
 author: sidart
 main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
