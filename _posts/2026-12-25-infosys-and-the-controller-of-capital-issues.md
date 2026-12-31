@@ -11,7 +11,7 @@ tags:
   - "LPG era"
   - "Finance & Markets"
   - "Karnataka"
-  - "Tech"
+  - "Technology"
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"

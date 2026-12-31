@@ -15,12 +15,12 @@ author: sidart
 paginate: false
 main_era: "Company Raj (1757-1857)"
 eras_covered:
+  - "Before 1757"
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
   - "Current (2010-)"
 business_types:
-  - "Gems & Jewellery"
   - "Capital Markets"
+  - "Banking & Finance"
 regions:
   - "Global: UK & Europe"
 ---

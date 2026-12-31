@@ -29,6 +29,7 @@ business_types:
 regions:
   - "Punjab & Haryana"
   - "Global: Americas"
+  - "Delhi NCR"
 ---
 
 In 1937, two cousins in Amritsar, Ranbir Singh and Gurbax Singh, started a small pharmaceutical distribution firm representing Japanese drugmaker Shionogi. Blending their own names, they called it Ranbaxy. Fifteen years later, the business ran into debt and defaulted on a loan from a wealthier cousin, Bhai Mohan Singh (1917-2006), a businessman from Rawalpindi who had built his fortune in construction and finance before Partition. On 1 August 1952, Bhai Mohan Singh bought Ranbaxy for Rs 2.5 lakh.

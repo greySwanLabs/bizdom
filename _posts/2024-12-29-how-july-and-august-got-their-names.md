@@ -16,10 +16,9 @@ paginate: false
 main_era: "Before 1757"
 eras_covered:
   - "Before 1757"
-  - "War & Freedom (1919-1947)"
   - "Current (2010-)"
 business_types:
-  - "Media & Publishing"
+  - "Words & Ideas"
 regions:
   - "Global: UK & Europe"
 ---

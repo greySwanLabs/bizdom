@@ -12,6 +12,8 @@ tags:
   - "LPG era"
   - "Technology"
   - "India"
+business_houses:
+  - "Modi"
 author: sidart
 main_era: "LPG (1991-2010)"
 eras_covered:

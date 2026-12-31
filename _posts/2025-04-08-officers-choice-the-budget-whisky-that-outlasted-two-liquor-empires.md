@@ -8,11 +8,10 @@ image: /assets/img/uploads/officers-choice-the-budget-whisky-that-outlasted-two-
 optimized_image: /assets/img/uploads/officers-choice-the-budget-whisky-that-outlasted-two-liquor-empires.jpg
 category: brands
 tags:
-- LPG era
-- Food & Beverage
-- FMCG
-- Liquor
-- Calcutta
+  - "LPG era"
+  - "Food & Beverage"
+  - "FMCG"
+  - "Calcutta"
 author: sidart
 paginate: false
 main_era: LPG (1991-2010)

@@ -9,19 +9,16 @@ optimized_image: "/assets/img/uploads/milky-mist-paneer.jpg"
 category: "founders"
 tags:
   - "Current era"
-  - "Milk"
-  - "Tamil Nadu"
   - "Food & Beverage"
+  - "Tamil Nadu"
 author: "sidart"
 paginate: False
 main_era: "Current (2010-)"
 eras_covered:
-  - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_houses:
   - "Milky Mist"
-  - "Hatsun"
 business_types:
   - "Food & Beverage"
 regions:

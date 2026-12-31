@@ -1,7 +1,7 @@
 ---
 title: The origins of alcohol proof
 author: sidart
-category: markets
+category: "culture"
 date: 2021-08-25 09:00:00
 layout: post
 image: /assets/img/uploads/alcohol-proof.jpg
@@ -14,12 +14,13 @@ tags:
 main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Food & Beverage"
   - "Policy & Regulation"
+  - "Tobacco & Liquor"
+  - "Words & Ideas"
 regions:
-  - "Global: Americas"
+  - "Global: UK & Europe"
 ---
 ---
 

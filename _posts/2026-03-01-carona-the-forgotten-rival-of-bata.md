@@ -20,10 +20,9 @@ eras_covered:
 business_houses:
   - "Bata"
 communities:
-  - "Czech"
   - "Jain"
 business_types:
-  - "Crafts & Small Industry"
+  - "Footwear & Leather"
 regions:
   - "Maharashtra"
 ---

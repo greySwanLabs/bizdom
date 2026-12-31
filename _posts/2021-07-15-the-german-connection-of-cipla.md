@@ -11,6 +11,7 @@ tags:
   - "Pre-1947"
   - "Pharma & Healthcare"
   - "Global"
+  - "Bombay"
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"
@@ -20,6 +21,7 @@ business_types:
   - "Pharma & Healthcare"
 regions:
   - "Global: UK & Europe"
+  - "Maharashtra"
 ---
 
 In 1924, when the family of Khwaja Abdul Hamied raised money to send him to England to pursue higher studies in chemistry, he had other plans. Hamied changed ships and headed for Germany, which had emerged as one of the world's leading centres of chemical research and manufacturing.

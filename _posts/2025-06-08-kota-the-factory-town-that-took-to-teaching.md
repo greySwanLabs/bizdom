@@ -9,7 +9,6 @@ optimized_image: "/assets/img/uploads/kota-the-factory-town-that-took-to-teachin
 category: "clusters"
 tags:
   - "Licence Raj"
-  - "Kota"
   - "Industrial Clusters"
   - "Education"
 author: "sidart"

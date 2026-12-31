@@ -8,7 +8,7 @@ image: "/assets/img/uploads/hamamatsu-the-japanese-city-of-pianos-and-motorcycle
 optimized_image: "/assets/img/uploads/hamamatsu-the-japanese-city-of-pianos-and-motorcycles.jpg"
 category: "clusters"
 tags:
-  - "Current era"
+  - "Licence Raj"
   - "Auto & Mobility"
   - "Engineering"
 author: "sidart"

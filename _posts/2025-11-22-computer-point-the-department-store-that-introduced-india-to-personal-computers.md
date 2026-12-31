@@ -7,7 +7,7 @@ image: /assets/img/uploads/computer-point-the-licence-raj-computer-store.jpg
 category: "tech"
 tags:
   - "Licence Raj"
-  - "Tech"
+  - "Technology"
   - "Bombay"
 author: sidart
 paginate: false

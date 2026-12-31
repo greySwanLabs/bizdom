@@ -6,7 +6,7 @@ subtitle: "According to one account, the rickshaw was invented around 1869 by Re
 description: "According to one account, the rickshaw was invented around 1869 by Reverend Jonathan Goble, an American Baptist missionary living in Yokohama, Japan."
 image: /assets/img/uploads/the-japanese-origins-of-the-rickshaw.jpg
 optimized_image: /assets/img/uploads/the-japanese-origins-of-the-rickshaw.jpg
-category: tech
+category: "culture"
 tags:
   - "Pre-1947"
   - "Auto & Mobility"
@@ -18,10 +18,11 @@ eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
 business_types:
-  - "Automobiles"
   - "Transport & Logistics"
 regions:
   - "Global: China & East Asia"
+  - "Kolkata & Bengal"
+  - "Himachal & Uttarakhand"
 ---
 
 According to one account, the rickshaw was invented around 1869 by Reverend Jonathan Goble (also referred to as Jonathan Scobie), an American Baptist missionary living in Yokohama, Japan, who wanted a convenient means of transporting his ailing wife.

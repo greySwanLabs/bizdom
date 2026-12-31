@@ -8,11 +8,11 @@ image: /assets/img/uploads/rivigo-cut-a-three-day-truck-journey-to-24-hours-it-s
 optimized_image: /assets/img/uploads/rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores.jpg
 category: founders
 tags:
-- Current era
-- Logistics
-- Technology
-- Finance & Markets
-- Delhi NCR
+  - "Current era"
+  - "Logistics"
+  - "Technology"
+  - "Finance & Markets"
+  - "Delhi"
 author: sidart
 paginate: false
 main_era: Current (2010-)

@@ -1,5 +1,7 @@
 ---
 title: Before Alkem Laboratories
+business_houses:
+  - "Alkem"
 author: sidart
 category: brands
 date: 2021-06-16 09:00:00

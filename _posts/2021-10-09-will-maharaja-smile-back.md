@@ -6,8 +6,7 @@ image: "/assets/img/uploads/will-maharaja-smile-back-00b33665.jpg"
 category: founders
 tags:
   - "Pre-1947"
-  - "Auto & Mobility"
-  - "Global"
+  - "Airlines"
 subtitle: Air India story goes back to pre-independent India in the 1930s, all driven
   by a passionaied JRD Tata.
 description: In 1953, the government passed the Air Corporations Act, giving birth

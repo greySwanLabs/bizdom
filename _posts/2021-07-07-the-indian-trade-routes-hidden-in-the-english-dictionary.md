@@ -21,8 +21,9 @@ eras_covered:
 - Company Raj (1757-1857)
 - Crown & Swadeshi (1858-1918)
 business_types:
-- Textiles & Apparel
-- Commodities
+  - "Textiles & Apparel"
+  - "Commodities"
+  - "Words & Ideas"
 regions:
 - 'Global: UK & Europe'
 - 'Global: Burma & SE Asia'

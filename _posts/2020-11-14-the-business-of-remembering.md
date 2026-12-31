@@ -6,7 +6,7 @@ subtitle: "How an Ayurvedic herb became a commercial product for India's examina
 description: "How an Ayurvedic herb became a commercial product for India's examination-conscious households."
 image: /assets/img/uploads/the-business-of-remembering.jpg
 optimized_image: /assets/img/uploads/the-business-of-remembering.jpg
-category: clusters
+category: "brands"
 tags:
   - "LPG era"
   - "Pharma & Healthcare"
@@ -16,7 +16,6 @@ paginate: false
 main_era: "LPG (1991-2010)"
 eras_covered:
   - "LPG (1991-2010)"
-  - "Current (2010-)"
 business_types:
   - "Pharma & Healthcare"
 regions:

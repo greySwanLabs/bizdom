@@ -9,7 +9,7 @@ category: brands
 tags:
   - "Licence Raj"
   - "Commodities"
-  - "East Africa"
+  - "Global"
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:

@@ -9,7 +9,6 @@ tags:
   - "Current era"
   - "Technology"
   - "Finance & Markets"
-  - "Finance"
   - "India"
 author: sidart
 paginate: false

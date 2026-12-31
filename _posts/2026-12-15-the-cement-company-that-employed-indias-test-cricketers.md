@@ -8,10 +8,9 @@ image: /assets/img/uploads/the-cement-company-that-employed-indias-test-crickete
 optimized_image: /assets/img/uploads/the-cement-company-that-employed-indias-test-cricketers.jpg
 category: brands
 tags:
-- Licence Raj
-- Bombay
-- Tata
-- Finance & Markets
+  - "Licence Raj"
+  - "Bombay"
+  - "Finance & Markets"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

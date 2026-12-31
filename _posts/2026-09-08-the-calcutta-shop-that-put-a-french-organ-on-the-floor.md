@@ -8,12 +8,11 @@ image: /assets/img/uploads/the-calcutta-shop-that-put-a-french-organ-on-the-floo
 optimized_image: /assets/img/uploads/the-calcutta-shop-that-put-a-french-organ-on-the-floor.jpg
 category: culture
 tags:
-- Pre-1947
-- Calcutta
-- Musical Instruments
-- Bengal Renaissance
-- Tagore
-- Manufacturing
+  - "Pre-1947"
+  - "Calcutta"
+  - "Culture & History"
+  - "Bengal"
+  - "Manufacturing"
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

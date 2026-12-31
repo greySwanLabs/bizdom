@@ -10,7 +10,8 @@ category: brands
 tags:
   - "Licence Raj"
   - "Consumer & Retail"
-  - "Delhi"
+  - "Advertising"
+  - "Publishing & Media"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
@@ -19,8 +20,9 @@ eras_covered:
 business_types:
   - "Advertising & Brands"
   - "Consumer Durables & Electronics"
+  - "Media & Publishing"
 regions:
-  - "Delhi NCR"
+  - "All India"
 ---
 
 In November 1982, New Delhi hosted the ninth Asian Games. For Indian businesses, however, the Games marked the beginning of something far more consequential than an international sporting event.

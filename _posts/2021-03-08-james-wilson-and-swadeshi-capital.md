@@ -11,7 +11,6 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "Calcutta"
-  - "Tata"
 author: "sidart"
 paginate: False
 main_era: "Crown & Swadeshi (1858-1918)"

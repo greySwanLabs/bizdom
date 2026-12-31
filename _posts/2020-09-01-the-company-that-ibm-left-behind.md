@@ -1,5 +1,7 @@
 ---
 title: The company that IBM left behind
+business_houses:
+  - "Tata"
 author: sidart
 category: tech
 tags:

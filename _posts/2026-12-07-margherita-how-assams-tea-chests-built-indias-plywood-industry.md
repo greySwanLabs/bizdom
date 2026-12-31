@@ -7,7 +7,7 @@ image: /assets/img/uploads/margherita-how-assams-tea-chests-built-indias-plywood
 category: clusters
 tags:
   - "Pre-1947"
-  - "Crafts & Small Industry"
+  - "Manufacturing"
   - "Assam"
 author: sidart
 paginate: false
@@ -16,9 +16,9 @@ eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
 business_types:
-  - "Food & Beverage"
   - "Transport & Logistics"
   - "Crafts & Small Industry"
+  - "Agriculture & Plantations"
 regions:
   - "North East"
 ---

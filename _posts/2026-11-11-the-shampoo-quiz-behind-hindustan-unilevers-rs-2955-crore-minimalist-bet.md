@@ -8,11 +8,11 @@ image: /assets/img/uploads/the-shampoo-quiz-behind-hindustan-unilevers-rs-2955-c
 optimized_image: /assets/img/uploads/the-shampoo-quiz-behind-hindustan-unilevers-rs-2955-crore-minimalist-bet.jpg
 category: brands
 tags:
-- Current era
-- FMCG & Personal Care
-- Consumer & Retail
-- Advertising
-- Finance & Markets
+  - "Current era"
+  - "FMCG"
+  - "Consumer & Retail"
+  - "Advertising"
+  - "Finance & Markets"
 author: sidart
 paginate: false
 main_era: Current (2010-)

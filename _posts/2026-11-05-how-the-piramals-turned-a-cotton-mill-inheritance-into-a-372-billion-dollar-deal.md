@@ -13,6 +13,8 @@ tags:
 - Consumer & Retail
 - Finance & Markets
 - Bombay
+communities:
+  - "Marwari"
 author: sidart
 paginate: false
 main_era: Current (2010-)

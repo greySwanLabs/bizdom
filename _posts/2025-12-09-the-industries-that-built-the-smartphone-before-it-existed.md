@@ -8,19 +8,18 @@ image: /assets/img/uploads/the-industries-that-built-the-smartphone-before-it-ex
 optimized_image: /assets/img/uploads/the-industries-that-built-the-smartphone-before-it-existed.jpg
 category: tech
 tags:
-- LPG era
-- Technology
-- Communication
-- Manufacturing
-- Global
+  - "Licence Raj"
+  - "Technology"
+  - "Communication"
+  - "Manufacturing"
+  - "Global"
 author: sidart
 paginate: false
 main_era: LPG (1991-2010)
 eras_covered:
-- Crown & Swadeshi (1858-1918)
-- War & Freedom (1919-1947)
-- Licence Raj (1947-1991)
-- LPG (1991-2010)
+  - "Crown & Swadeshi (1858-1918)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
 business_types:
 - Telecom & IT
 - Consumer Durables & Electronics

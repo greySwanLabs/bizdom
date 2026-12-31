@@ -11,7 +11,7 @@ optimized_image: "/assets/img/uploads/how-jindals-mastered-steel-8b5d43f4.png"
 category: founders
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Gujarat"
 author: sidart
 main_era: "Licence Raj (1947-1991)"

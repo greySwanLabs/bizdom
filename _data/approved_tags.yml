@@ -1,0 +1,343 @@
+# Approved taxonomy lists for Part 6 story-data validation.
+# Update deliberately when adding a genuinely new house, community, type or region.
+categories:
+- brands
+- founders
+- clusters
+- markets
+- tech
+- culture
+eras:
+- Pre-1947
+- Licence Raj
+- LPG era
+- Current era
+detailed_eras:
+- Before 1757
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
+story_tags:
+- Advertising
+- Agriculture
+- Airlines
+- Assam
+- Auto & Mobility
+- Bengal
+- Bombay
+- Calcutta
+- Cinema
+- Commodities
+- Communication
+- Consumer & Retail
+- Culture & History
+- Current era
+- Defence
+- Delhi
+- Education
+- Energy
+- Engineering
+- Finance & Markets
+- FMCG
+- Food & Beverage
+- Global
+- Gujarat
+- India
+- Indian Ocean
+- Industrial Clusters
+- Karnataka
+- Kerala
+- Licence Raj
+- Logistics
+- LPG era
+- Madras
+- Maharashtra
+- Manufacturing
+- North India
+- Pharma & Healthcare
+- Pre-1947
+- Publishing & Media
+- Pune
+- Punjab
+- South India
+- Tamil Nadu
+- Technology
+- Textiles
+business_houses:
+- ACC
+- Adani
+- Alkem
+- Amul (GCMMF)
+- Andhra Sugars
+- Apeejay
+- Aravind Eye Care
+- Aristo Pharmaceuticals
+- Ashok Leyland
+- Asian Paints
+- Bajaj
+- Bata
+- Bharti
+- Bikanervala
+- Birla
+- Biyani (Future)
+- BPL (Nambiar)
+- Burmah Shell
+- Burman (Dabur)
+- Cadbury (Mondelez)
+- Cadila Pharmaceuticals
+- Carrier
+- Cipla (Hamied)
+- Dalmia
+- Damani (DMart)
+- Dr. Reddy's
+- East India Company
+- Escorts (Nanda)
+- Estée Lauder
+- Firodia
+- Flipkart
+- Forest Essentials
+- Glenmark
+- Godrej
+- Goenka (RPG)
+- GSK (Haleon)
+- Gurwala (Bukshi Ram Mohan Lal)
+- Haldiram (Agarwal)
+- Hatsun
+- Havells (Gupta)
+- Heineken
+- Hindustan Lever (Unilever)
+- HLL Lifecare
+- IndiaMART
+- Indian Express (Goenka)
+- IndiGo
+- ISGEC Heavy Engineering
+- ITC
+- Jessop
+- Jindal
+- KCP Group
+- Khaitan (Radico)
+- Kirloskar
+- Lakshmi Mishthan Bhandar
+- Lalbhai
+- Larsen & Toubro
+- Lava International
+- Lijjat
+- LNJ Bhilwara Group
+- Lupin
+- Mafatlal
+- Mahaveer Rabri Bhandar
+- Mahindra
+- Malabar Gold
+- Mammen Mappillai (MRF)
+- Marico (Mariwala)
+- Maruti Suzuki
+- Milky Mist
+- Modi
+- MTR (Maiya)
+- Munjal (Hero)
+- Murthy (Infosys)
+- Murugappa
+- Muthoot
+- Nadar (HCL)
+- Nilgiris
+- Nirma (Patel)
+- Oberoi
+- Orkla
+- Parle (Chauhan)
+- Pidilite (Parekh)
+- Piramal
+- Poddar (Siyaram, BKT)
+- Premji (Wipro)
+- Pustak Mahal
+- Ramoji
+- Ranbaxy (Singh)
+- Raymond (Singhania)
+- Reliance (Ambani)
+- Robosoft
+- Ruia (Essar)
+- SABMiller
+- Sahara
+- Sangam India
+- Sarabhai
+- Sassoon
+- Sedemac
+- Serum (Poonawalla)
+- Shapoorji Pallonji
+- Shaw Wallace
+- Shri Ram (DCM)
+- Singhania (JK)
+- Somany
+- Spark Minda
+- Sun Pharma (Shanghvi)
+- Surajmull Nagarmull
+- T-Series (Kumar)
+- Tarachand Ghanshyamdas
+- Tata
+- Thapar
+- The Hindu (Kasturi)
+- Times Group (Jain)
+- Torrent (Mehta)
+- TTK
+- TVS
+- UB (Mallya)
+- Uno Minda
+- Wadia
+- Walchand
+- Williamson Magor
+- Windlass
+- Wockhardt (Khorakiwala)
+- Zoho (Vembu)
+- Zydus (Cadila Healthcare)
+communities:
+- Baghdadi Jewish
+- Bania
+- Bengali
+- Bhatia
+- Bohra
+- British
+- Chettiar
+- Czech
+- Danish
+- Gujarati
+- Gujarati Jain
+- Hindu Gymkhana
+- Jain
+- Khoja
+- Konkani
+- Kutchi
+- Maharashtrian
+- Maharashtrian Jain
+- Malayali
+- Marwari
+- Marwari Jain
+- Nadar
+- Parsi
+- Poona Club
+- Punjabi
+- Sindhi
+- Syrian Christian
+- Tamil Brahmin
+- Telugu
+business_types:
+- Advertising & Brands
+- Agriculture & Plantations
+- Automobiles
+- Aviation
+- Banking & Finance
+- Capital Markets
+- Cement, Construction & Real Estate
+- Chemicals & Paints
+- Commodities
+- Consumer Durables & Electronics
+- Crafts & Small Industry
+- Education
+- Energy & Oil
+- Engineering & Machinery
+- Entertainment & Cinema
+- FMCG & Personal Care
+- Food & Beverage
+- Footwear & Leather
+- Gems & Jewellery
+- Hotels & Hospitality
+- Media & Publishing
+- Pharma & Healthcare
+- Policy & Regulation
+- Retail & E-commerce
+- Sports Goods & Sport
+- Steel, Metals & Mining
+- Telecom & IT
+- Textiles & Apparel
+- Tobacco & Liquor
+- Transport & Logistics
+- Words & Ideas
+regions:
+- All India
+- Andhra & Telangana
+- Bihar & Jharkhand
+- Delhi NCR
+- Global
+- 'Global: Americas'
+- 'Global: Burma & SE Asia'
+- 'Global: China & East Asia'
+- 'Global: Gulf & Africa'
+- 'Global: Pakistan & Bangladesh'
+- 'Global: UK & Europe'
+- Goa
+- Gujarat
+- Himachal & Uttarakhand
+- Jammu & Kashmir
+- Karnataka
+- Kerala
+- Kolkata & Bengal
+- Madhya Pradesh & Chhattisgarh
+- Maharashtra
+- North East
+- Odisha
+- Punjab & Haryana
+- Rajasthan
+- Tamil Nadu
+- Uttar Pradesh
+banned:
+  tags:
+  - Agriculture & Plantations
+  - Army
+  - Bengal Renaissance
+  - Kolkata & Bengal
+  - Capital Markets
+  - Finance
+  - Confectionery
+  - Milk
+  - Liquor
+  - Consumer Durables & Electronics
+  - Crafts & Small Industry
+  - Culture
+  - Circus
+  - Musical Instruments
+  - Delhi NCR
+  - Digboi
+  - East Africa
+  - Engineering & Machinery
+  - Heavy Engineering
+  - FMCG & Personal Care
+  - Newspapers
+  - Oil
+  - Tech
+  - Textiles & Apparel
+  - Bihar
+  - Uttar Pradesh
+  - Udupi
+  - Bata
+  - Parsi
+  - Tata
+  - Tagore
+  - Merchant Houses
+  - Kota
+  - Indore
+  business_houses:
+  - Reliance
+  - Hindustan Motors (Birla)
+  - Premier (Walchand)
+  - SmithKline Beecham
+  - GlaxoSmithKline
+  - Haleon
+  - Cadila Healthcare
+  - Zydus Wellness
+  - Siyaram
+  - Balkrishna Industries
+  - Kalyan / Malabar
+  - Goenka
+  - Khaitan
+  - Essel Group
+  - Harrods
+  - Selfridges
+  - Tribhovandas Bhimji Zaveri
+  - Poona Club
+  - Hindu Gymkhana
+  - Bombay Baroda and Central India Railway
+  communities: []
+  business_types: []
+  regions:
+  - Madhya Pradesh

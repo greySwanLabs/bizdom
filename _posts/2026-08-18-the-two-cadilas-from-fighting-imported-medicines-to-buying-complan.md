@@ -20,9 +20,8 @@ eras_covered:
 - LPG (1991-2010)
 - Current (2010-)
 business_houses:
-- Cadila Pharmaceuticals
-- Cadila Healthcare
-- Zydus Wellness
+  - "Cadila Pharmaceuticals"
+  - "Zydus (Cadila Healthcare)"
 business_types:
 - Pharma & Healthcare
 - FMCG & Personal Care

@@ -10,7 +10,6 @@ category: "markets"
 tags:
   - "Pre-1947"
   - "Finance & Markets"
-  - "Tata"
   - "Global"
 author: "sidart"
 paginate: False

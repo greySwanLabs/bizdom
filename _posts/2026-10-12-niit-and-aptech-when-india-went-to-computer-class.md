@@ -11,6 +11,7 @@ tags:
   - "India"
   - "Delhi"
   - "Bombay"
+  - "Education"
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"
@@ -22,6 +23,7 @@ business_houses:
   - "Nadar (HCL)"
 business_types:
   - "Telecom & IT"
+  - "Education"
 regions:
   - "Maharashtra"
   - "Delhi NCR"

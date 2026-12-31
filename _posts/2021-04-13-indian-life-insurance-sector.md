@@ -22,6 +22,7 @@ business_types:
   - "Banking & Finance"
 regions:
   - "All India"
+  - "Kolkata & Bengal"
 ---
 ---
 

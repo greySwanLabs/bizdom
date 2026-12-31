@@ -6,7 +6,7 @@ subtitle: "How Bertha Benz borrowed a chemist's counter to make the automobile p
 description: "How Bertha Benz borrowed a chemist's counter to make the automobile practical, a problem Indian telecom companies later solved through kirana shops."
 image: "/assets/img/uploads/the-worlds-first-petrol-station-sold-stain-remover.jpg"
 optimized_image: "/assets/img/uploads/the-worlds-first-petrol-station-sold-stain-remover.jpg"
-category: "founders"
+category: "tech"
 tags:
   - "Pre-1947"
   - "Auto & Mobility"

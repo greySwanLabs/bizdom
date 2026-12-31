@@ -15,6 +15,7 @@ author: sidart
 paginate: false
 business_houses:
   - "Tata"
+  - "IndiaMART"
 main_era: "LPG (1991-2010)"
 eras_covered:
   - "Licence Raj (1947-1991)"
@@ -25,6 +26,7 @@ business_types:
   - "Media & Publishing"
 regions:
   - "Global: UK & Europe"
+  - "All India"
 sources:
   - title: "The Inversion Point"
     publisher: "TheGreySwan"

@@ -10,8 +10,8 @@ category: "brands"
 tags:
   - "Current era"
   - "Consumer & Retail"
-  - "FMCG & Personal Care"
-  - "Delhi NCR"
+  - "FMCG"
+  - "Delhi"
 author: "sidart"
 paginate: False
 main_era: "Current (2010-)"

@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/the-godrej-brothers-from-locks-to-ballot-bo
 category: founders
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bombay"
 author: sidart
 paginate: false

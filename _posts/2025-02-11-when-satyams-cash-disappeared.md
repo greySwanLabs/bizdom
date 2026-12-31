@@ -15,7 +15,6 @@ author: sidart
 paginate: false
 main_era: "Current (2010-)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_houses:

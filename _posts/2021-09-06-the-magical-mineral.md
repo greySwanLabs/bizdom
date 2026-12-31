@@ -1,7 +1,7 @@
 ---
 title: The magical mineral
 author: sidart
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Commodities"
@@ -19,6 +19,7 @@ eras_covered:
   - "Current (2010-)"
 business_types:
   - "Gems & Jewellery"
+  - "Words & Ideas"
 regions:
   - "Global"
 ---

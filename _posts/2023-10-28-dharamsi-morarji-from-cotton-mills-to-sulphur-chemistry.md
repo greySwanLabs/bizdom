@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/dharamsi-morarji-from-cotton-mills-to-sulph
 category: founders
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bombay"
 author: sidart
 main_era: "War & Freedom (1919-1947)"
@@ -20,8 +20,8 @@ eras_covered:
 communities:
   - "Bhatia"
 business_types:
-  - "Engineering & Machinery"
   - "Textiles & Apparel"
+  - "Chemicals & Paints"
 regions:
   - "Maharashtra"
 ---

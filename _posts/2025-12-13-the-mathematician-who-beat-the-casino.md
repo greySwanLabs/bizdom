@@ -18,6 +18,7 @@ eras_covered:
   - "Licence Raj (1947-1991)"
 business_types:
   - "Telecom & IT"
+  - "Capital Markets"
 regions:
   - "Global"
 sources:

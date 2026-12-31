@@ -11,6 +11,7 @@ tags:
   - "Licence Raj"
   - "Culture & History"
   - "India"
+  - "Education"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

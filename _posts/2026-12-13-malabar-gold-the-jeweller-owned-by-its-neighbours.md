@@ -18,7 +18,7 @@ eras_covered:
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_houses:
-  - "Kalyan / Malabar"
+  - "Malabar Gold"
 communities:
   - "Malayali"
 business_types:

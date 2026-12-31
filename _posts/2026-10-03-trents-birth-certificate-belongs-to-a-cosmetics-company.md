@@ -8,11 +8,10 @@ image: /assets/img/uploads/trents-birth-certificate-belongs-to-a-cosmetics-compa
 optimized_image: /assets/img/uploads/trents-birth-certificate-belongs-to-a-cosmetics-company.jpg
 category: brands
 tags:
-- LPG era
-- Consumer & Retail
-- FMCG & Personal Care
-- Textiles & Apparel
-- Tata
+  - "LPG era"
+  - "Consumer & Retail"
+  - "FMCG"
+  - "Textiles"
 author: sidart
 paginate: false
 main_era: LPG (1991-2010)

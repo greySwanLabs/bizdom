@@ -25,7 +25,8 @@ business_houses:
   - "TTK"
   - "Hindustan Lever (Unilever)"
   - "Cadbury (Mondelez)"
-  - "Zydus Wellness"
+  - "Zydus (Cadila Healthcare)"
+  - "GSK (Haleon)"
 business_types:
   - "Food & Beverage"
   - "Pharma & Healthcare"

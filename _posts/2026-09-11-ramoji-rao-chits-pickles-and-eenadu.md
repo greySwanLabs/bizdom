@@ -28,6 +28,8 @@ communities:
 business_types:
   - "Food & Beverage"
   - "Entertainment & Cinema"
+  - "Media & Publishing"
+  - "Banking & Finance"
 regions:
   - "Andhra & Telangana"
 ---

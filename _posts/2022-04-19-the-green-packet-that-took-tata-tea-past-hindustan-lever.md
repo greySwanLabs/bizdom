@@ -8,11 +8,10 @@ image: /assets/img/uploads/the-green-packet-that-took-tata-tea-past-hindustan-le
 optimized_image: /assets/img/uploads/the-green-packet-that-took-tata-tea-past-hindustan-lever.jpg
 category: brands
 tags:
-- LPG era
-- FMCG
-- Tata
-- Food & Beverage
-- Consumer & Retail
+  - "LPG era"
+  - "FMCG"
+  - "Food & Beverage"
+  - "Consumer & Retail"
 author: sidart
 paginate: false
 main_era: LPG (1991-2010)

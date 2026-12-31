@@ -12,6 +12,8 @@ tags:
 - Auto & Mobility
 - Advertising
 - Cinema
+business_houses:
+  - "Firodia"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

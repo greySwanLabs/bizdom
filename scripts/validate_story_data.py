@@ -1,4 +1,4 @@
-"""Validate optional story blocks before Jekyll renders the shared layout."""
+"""Validate optional story blocks and Part 6 taxonomy rules before Jekyll renders the shared layout."""
 from pathlib import Path
 import re
 import sys
@@ -6,6 +6,23 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 errors = []
+warnings = []
+
+approved_path = ROOT / "_data" / "approved_tags.yml"
+if not approved_path.is_file():
+    raise SystemExit("Missing _data/approved_tags.yml required for Part 6 taxonomy validation")
+APPROVED = yaml.safe_load(approved_path.read_text(encoding="utf-8")) or {}
+APPROVED_FIELDS = {
+    "tags": "story_tags",
+    "business_houses": "business_houses",
+    "communities": "communities",
+    "business_types": "business_types",
+    "regions": "regions",
+}
+BANNED = APPROVED.get("banned") or {}
+BROAD_ERAS = set(APPROVED.get("eras") or [])
+VALID_ERAS_FULL = set(APPROVED.get("detailed_eras") or [])
+
 for path in sorted((ROOT / "_posts").glob("*.md")):
     raw = path.read_text(encoding="utf-8-sig")
     match = re.match(r"^---\s*\n(.*?)\n---\s*\n(.*)$", raw, re.S)
@@ -17,10 +34,58 @@ for path in sorted((ROOT / "_posts").glob("*.md")):
     except yaml.YAMLError as exc:
         errors.append(f"{path.name}: {exc}")
         continue
+    if not isinstance(meta, dict):
+        errors.append(f"{path.name}: front matter is not a mapping")
+        continue
+
+    # Part 6 rule 7: required category, era, business type and region; no repeated tags;
+    # banned (retired/merged) names fail the build; unlisted new names print a warning.
+    category = meta.get("category")
+    if category not in (APPROVED.get("categories") or []):
+        errors.append(f"{path.name}: missing or invalid category {category!r}")
+
+    tags = meta.get("tags") or []
+    if not isinstance(tags, list) or not tags:
+        errors.append(f"{path.name}: missing or invalid tags list")
+        tags = []
+
+    for field in ("tags", "business_houses", "communities", "business_types", "regions", "eras_covered"):
+        vals = meta.get(field)
+        if vals is None:
+            vals = []
+        if isinstance(vals, str):
+            vals = [vals]
+        if not isinstance(vals, list):
+            errors.append(f"{path.name}: {field} must be a list")
+            continue
+        if len(vals) != len(set(map(str, vals))):
+            errors.append(f"{path.name}: repeated tag/value in {field}")
+        for v in vals:
+            if field in BANNED and v in BANNED[field]:
+                errors.append(f"{path.name}: retired or merged {field} value {v!r} is not allowed")
+            approved_key = APPROVED_FIELDS.get(field)
+            if approved_key and v not in (APPROVED.get(approved_key) or []):
+                warnings.append(f"{path.name}: unapproved {field} value {v!r} (add to _data/approved_tags.yml if intentional)")
+
+    if not (set(tags) & BROAD_ERAS):
+        errors.append(f"{path.name}: missing era tag (one of {sorted(BROAD_ERAS)})")
+
+    for required_field in ("business_types", "regions"):
+        rvals = meta.get(required_field) or []
+        if isinstance(rvals, str):
+            rvals = [rvals]
+        if not rvals:
+            errors.append(f"{path.name}: missing {required_field}")
+
+    for ev in (meta.get("eras_covered") or []):
+        if ev not in VALID_ERAS_FULL:
+            errors.append(f"{path.name}: invalid detailed era in eras_covered: {ev!r}")
+    if meta.get("main_era") and meta["main_era"] not in VALID_ERAS_FULL:
+        errors.append(f"{path.name}: invalid main_era: {meta['main_era']!r}")
+
     body = match.group(2)
     heading_ids = set(re.findall(r"^#{2,3}\s+(.+?)\s*$", body, re.M))
     # Match Jekyll's ordinary GitHub-style heading slug for the supplied ids.
-    rendered = raw.lower()
     for item in meta.get("infographics") or []:
         target = item.get("before", "")
         heading_pattern = re.compile(r"^#{2,3}\s+(.+)$", re.M)
@@ -50,7 +115,10 @@ for path in sorted((ROOT / "_posts").glob("*.md")):
         if quiz.get("answer") not in (quiz.get("options") or []):
             errors.append(f"{path.name}: quiz answer is not one of its options")
 
+for w in warnings:
+    print("TAXONOMY WARNING: " + w, file=sys.stderr)
+
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(f"Story-data validation failed: {len(errors)} problem(s)")
-print("Story front matter, infographic targets and optional blocks are valid.")
+print(f"Story front matter, taxonomy rules and optional blocks are valid ({len(warnings)} taxonomy warning(s)).")

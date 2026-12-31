@@ -15,7 +15,6 @@ subtitle: The discussion between M.O.Matthai, the secretary to Pt.Nehru, and K.A
   in Delhi led to the beginning of Lakme.
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
   - "Current (2010-)"

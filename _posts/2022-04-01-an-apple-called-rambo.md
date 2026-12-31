@@ -1,11 +1,12 @@
 ---
 title: An apple called Rambo
 author: sidart
-category: markets
+category: "culture"
 tags:
   - "Licence Raj"
   - "Culture & History"
   - "Global"
+  - "Cinema"
 date: '2022-04-01 09:00:00'
 layout: post
 image: /assets/img/uploads/rambo-apple.jpg

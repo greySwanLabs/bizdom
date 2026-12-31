@@ -10,12 +10,12 @@ optimized_image: /assets/img/uploads/portland-cement.jpg
 description: How Portland cement got its name from Dorset limestone rather than Oregon, Joseph Aspdin's 1824 patent, and the early days of India's cement industry — from a failed Madras seashell venture to Tata's Porbandar factory.
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Global"
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
+  - "Crown & Swadeshi (1858-1918)"
 business_types:
   - "Engineering & Machinery"
   - "Cement, Construction & Real Estate"

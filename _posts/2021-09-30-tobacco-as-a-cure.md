@@ -1,7 +1,7 @@
 ---
 title: Tobacco as a cure
 author: sidart
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Commodities"
@@ -14,8 +14,7 @@ description: Believe it or not, smoking was actually touted as a treatment for a
   by physicians in the mid-19th century.
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Current (2010-)"
+  - "Crown & Swadeshi (1858-1918)"
 business_types:
   - "Tobacco & Liquor"
 regions:

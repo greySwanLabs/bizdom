@@ -18,7 +18,6 @@ eras_covered:
   - "Current (2010-)"
 business_types:
   - "Banking & Finance"
-  - "Capital Markets"
 regions:
   - "All India"
 ---

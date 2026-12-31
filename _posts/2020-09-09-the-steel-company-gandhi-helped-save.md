@@ -10,12 +10,13 @@ optimized_image: /assets/img/uploads/steel-company-gandhi.jpg
 description: How Gandhi persuaded Jamnalal Bajaj and Jeewanlal Shah to buy Mukand Iron & Steel Works in 1939 with little due diligence — and how the company survived losing its Lahore factory to Partition to become a speciality-steel maker.
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bombay"
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
 business_houses:
   - "Bajaj"

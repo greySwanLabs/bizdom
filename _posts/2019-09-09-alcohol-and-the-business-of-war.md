@@ -19,6 +19,7 @@ eras_covered:
 business_types:
   - "Food & Beverage"
   - "Policy & Regulation"
+  - "Tobacco & Liquor"
 regions:
   - "Global: UK & Europe"
 ---

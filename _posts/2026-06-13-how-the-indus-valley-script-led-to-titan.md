@@ -21,7 +21,6 @@ business_houses:
 communities:
   - "Parsi"
 business_types:
-  - "Media & Publishing"
   - "Consumer Durables & Electronics"
 regions:
   - "Karnataka"

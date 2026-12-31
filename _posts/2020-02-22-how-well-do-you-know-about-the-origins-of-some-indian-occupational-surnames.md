@@ -11,13 +11,18 @@ tags:
 - Pre-1947
 - Culture & History
 - India
+eras_covered:
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
+  - "Crown & Swadeshi (1858-1918)"
 author: sidart
 paginate: false
 regions:
 - All India
 business_types:
-- Banking & Finance
-- Crafts & Small Industry
+  - "Banking & Finance"
+  - "Crafts & Small Industry"
+  - "Words & Ideas"
 communities:
 - Parsi
 - Marwari

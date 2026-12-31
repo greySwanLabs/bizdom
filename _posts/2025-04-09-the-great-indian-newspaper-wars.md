@@ -11,7 +11,6 @@ tags:
   - "LPG era"
   - "Publishing & Media"
   - "Advertising"
-  - "Newspapers"
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"
@@ -28,7 +27,6 @@ business_houses:
   - "Birla"
   - "Indian Express (Goenka)"
   - "The Hindu (Kasturi)"
-  - "Essel Group"
 communities:
   - "Parsi"
   - "Jain"

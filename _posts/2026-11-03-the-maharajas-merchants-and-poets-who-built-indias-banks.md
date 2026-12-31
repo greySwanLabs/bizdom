@@ -10,7 +10,6 @@ tags:
   - "Pre-1947"
   - "India"
   - "Finance & Markets"
-  - "Finance"
   - "Bombay"
   - "Punjab"
   - "Gujarat"
@@ -21,6 +20,7 @@ main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
 business_houses:
   - "Sassoon"
 communities:
@@ -31,6 +31,8 @@ business_types:
 regions:
   - "Maharashtra"
   - "Tamil Nadu"
+  - "Punjab & Haryana"
+  - "Rajasthan"
 ---
 
 On 15 August 1907, exactly forty years before Independence, Indian Bank opened for business in Madras. Bank of India had started a year earlier in Bombay, with a prominent member of the Sassoon family among its promoters. These names would eventually stand beside one another on the uniform signboards of public-sector banking. The people who founded them, and the commercial circumstances in which they were created, were remarkably different.

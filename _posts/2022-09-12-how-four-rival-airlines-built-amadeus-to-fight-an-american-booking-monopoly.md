@@ -4,7 +4,7 @@ title: "How Four Rival Airlines Built Amadeus to Fight an American Booking Monop
 subtitle: "Why Air France, Lufthansa, Iberia, and SAS pooled their reservation systems in 1987"
 description: "Why Air France, Lufthansa, Iberia, and SAS pooled their reservation systems in 1987 to fight Sabre's grip on travel agents' terminals."
 image: /assets/img/uploads/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly.jpg
-category: markets
+category: "tech"
 tags:
   - "Licence Raj"
   - "Airlines"

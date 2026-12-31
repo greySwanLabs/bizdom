@@ -9,8 +9,8 @@ optimized_image: /assets/img/uploads/great-eastern-shipping-the-sugar-traders-wh
 category: founders
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
   - "Bombay"
+  - "Logistics"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

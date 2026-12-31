@@ -13,6 +13,8 @@ tags:
 - Commodities
 - Indian Ocean
 - Manufacturing
+business_houses:
+  - "East India Company"
 author: sidart
 paginate: false
 main_era: Before 1757

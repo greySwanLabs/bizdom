@@ -6,7 +6,7 @@ subtitle: "From Bhimji Parekh's 1670 printing press request to Fardoonji Marzban
 description: "How the Parsis built Bombay's newspaper industry: Gujarati type in the Bombay Courier, Fardoonji Marzban's Bombay Samachar (1822), Jam-e-Jamshed, Rast Goftar, and the lineage of The Times of India."
 image: /assets/img/uploads/the-parsis-and-the-making-of-bombays-newspaper-industry.jpg
 optimized_image: /assets/img/uploads/the-parsis-and-the-making-of-bombays-newspaper-industry.jpg
-category: clusters
+category: "founders"
 tags:
   - "Pre-1947"
   - "Publishing & Media"
@@ -16,7 +16,6 @@ main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Before 1757"
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
 communities:
   - "Parsi"
 business_types:

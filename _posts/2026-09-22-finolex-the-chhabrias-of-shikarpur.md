@@ -8,15 +8,16 @@ image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
 optimized_image: /assets/img/uploads/finolex-the-chhabrias-of-shikarpur.jpg
 category: founders
 tags:
-- Licence Raj
-- Heavy Engineering
-- Bombay
+  - "Licence Raj"
+  - "Engineering"
+  - "Pune"
 author: sidart
 main_era: Licence Raj (1947-1991)
 eras_covered:
-- War & Freedom (1919-1947)
-- Licence Raj (1947-1991)
-- LPG (1991-2010)
+  - "War & Freedom (1919-1947)"
+  - "Licence Raj (1947-1991)"
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
 communities:
 - Sindhi
 business_types:

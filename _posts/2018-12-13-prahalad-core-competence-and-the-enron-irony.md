@@ -11,7 +11,6 @@ tags:
   - "LPG era"
   - "Finance & Markets"
   - "Consumer & Retail"
-  - "Tata"
   - "Tamil Nadu"
 author: "sidart"
 paginate: False

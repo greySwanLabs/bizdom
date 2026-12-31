@@ -4,7 +4,7 @@ author: sidart
 category: founders
 tags:
   - "Licence Raj"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bombay"
 date: '2020-08-18 09:00:00'
 layout: post

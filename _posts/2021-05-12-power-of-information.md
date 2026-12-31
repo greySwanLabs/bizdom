@@ -16,10 +16,10 @@ paginate: false
 main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
+  - "Crown & Swadeshi (1858-1918)"
 business_types:
   - "Capital Markets"
-  - "Textiles & Apparel"
+  - "Media & Publishing"
 regions:
   - "Global: UK & Europe"
 ---

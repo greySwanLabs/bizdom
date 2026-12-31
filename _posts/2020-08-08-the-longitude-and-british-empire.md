@@ -8,14 +8,14 @@ image: /assets/img/uploads/the-longitude-and-british-empire-090ae583.png
 optimized_image: /assets/img/uploads/the-longitude-and-british-empire-090ae583.png
 category: tech
 tags:
-- Pre-1947
-- Heavy Engineering
-- Global
+  - "Pre-1947"
+  - "Engineering"
+  - "Global"
 author: sidart
 main_era: Before 1757
 eras_covered:
-- Before 1757
-- War & Freedom (1919-1947)
+  - "Before 1757"
+  - "Company Raj (1757-1857)"
 business_types:
 - Engineering & Machinery
 - Crafts & Small Industry

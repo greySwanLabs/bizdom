@@ -11,6 +11,8 @@ tags:
   - "Pre-1947"
   - "Finance & Markets"
   - "Bengal"
+business_houses:
+  - "East India Company"
 author: sidart
 paginate: false
 main_era: "Company Raj (1757-1857)"
@@ -21,7 +23,7 @@ eras_covered:
   - "War & Freedom (1919-1947)"
   - "Current (2010-)"
 business_types:
-  - "Capital Markets"
+  - "Policy & Regulation"
 regions:
   - "Kolkata & Bengal"
   - "Maharashtra"

@@ -21,10 +21,7 @@ eras_covered:
 - LPG (1991-2010)
 - Current (2010-)
 business_houses:
-- Piramal
-- SmithKline Beecham
-- GlaxoSmithKline
-- Haleon
+  - "GSK (Haleon)"
 business_types:
 - Pharma & Healthcare
 - Advertising & Brands

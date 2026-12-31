@@ -15,7 +15,6 @@ main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Automobiles"
   - "Agriculture & Plantations"

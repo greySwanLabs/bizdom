@@ -18,6 +18,7 @@ eras_covered:
   - "War & Freedom (1919-1947)"
 business_houses:
   - "Shapoorji Pallonji"
+  - "Tata"
 business_types:
   - "Textiles & Apparel"
   - "Consumer Durables & Electronics"

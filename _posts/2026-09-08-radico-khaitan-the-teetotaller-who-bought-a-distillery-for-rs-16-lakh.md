@@ -11,8 +11,7 @@ category: "founders"
 tags:
   - "LPG era"
   - "Food & Beverage"
-  - "Liquor"
-  - "Uttar Pradesh"
+  - "North India"
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"
@@ -21,7 +20,7 @@ eras_covered:
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_houses:
-  - "Khaitan"
+  - "Khaitan (Radico)"
 communities:
   - "Marwari"
 business_types:

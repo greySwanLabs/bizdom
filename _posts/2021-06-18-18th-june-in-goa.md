@@ -5,7 +5,7 @@ layout: post
 date: '2021-06-18 00:00:40'
 subtitle: On a monsoon day, 15 years before Goa was free.
 image: "/assets/img/uploads/18th-june-in-goa-f2f4bd8c.jpg"
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"

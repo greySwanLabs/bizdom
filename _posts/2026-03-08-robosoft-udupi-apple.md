@@ -10,7 +10,6 @@ category: "tech"
 tags:
   - "LPG era"
   - "Technology"
-  - "Udupi"
   - "Karnataka"
 author: "sidart"
 paginate: False

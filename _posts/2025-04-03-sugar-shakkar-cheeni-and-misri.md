@@ -6,7 +6,7 @@ subtitle: "What the many Indian names for sugar reveal about our trade with Chin
 description: "The etymology of sugar — from Sanskrit Sharkara to candy, cheeni and misri — and the story of Tong Atchew, the Chinese sugar mill at Achipur and the Chinese of Calcutta."
 image: /assets/img/uploads/sugar-shakkar-cheeni-and-misri.jpg
 optimized_image: /assets/img/uploads/sugar-shakkar-cheeni-and-misri.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Commodities"
@@ -17,6 +17,7 @@ eras_covered:
   - "Company Raj (1757-1857)"
 business_types:
   - "Agriculture & Plantations"
+  - "Words & Ideas"
 regions:
   - "Kolkata & Bengal"
   - "Global: China & East Asia"

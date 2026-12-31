@@ -8,11 +8,11 @@ image: /assets/img/uploads/the-okhla-in-noida.jpg
 optimized_image: /assets/img/uploads/the-okhla-in-noida.jpg
 category: clusters
 tags:
-- Licence Raj
-- Manufacturing
-- Industrial Clusters
-- Delhi NCR
-- Tech
+  - "Licence Raj"
+  - "Manufacturing"
+  - "Industrial Clusters"
+  - "Delhi"
+  - "Technology"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

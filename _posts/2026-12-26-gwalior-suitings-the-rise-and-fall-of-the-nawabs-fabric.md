@@ -20,15 +20,14 @@ eras_covered:
 - LPG (1991-2010)
 - Current (2010-)
 business_houses:
-- Birla
-- Raymond (Singhania)
+  - "Birla"
 business_types:
 - Textiles & Apparel
 - Advertising & Brands
 regions:
-- Madhya Pradesh
-- Maharashtra
-- Punjab & Haryana
+  - "Madhya Pradesh & Chhattisgarh"
+  - "Maharashtra"
+  - "Punjab & Haryana"
 cover_alt: 'Gwalior Suitings: The Rise and Fall of the Nawab''s Fabric, illustrated for TheBizdom'
 key_facts:
 - label: Origins

@@ -9,7 +9,7 @@ optimized_image: /assets/img/uploads/godrej-from-anchor-locks-to-ballot-boxes.jp
 category: founders
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Bombay"
 author: sidart
 main_era: "Crown & Swadeshi (1858-1918)"

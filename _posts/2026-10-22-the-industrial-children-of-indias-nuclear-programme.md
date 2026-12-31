@@ -8,9 +8,9 @@ image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.j
 optimized_image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.jpg
 category: tech
 tags:
-- Licence Raj
-- Heavy Engineering
-- Bombay
+  - "Licence Raj"
+  - "Engineering"
+  - "Bombay"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)
@@ -29,7 +29,8 @@ business_types:
 - Engineering & Machinery
 - Energy & Oil
 regions:
-- Maharashtra
+  - "Maharashtra"
+  - "Andhra & Telangana"
 sources:
 - title: The Nuclear Fallout
   publisher: Reflections-shivanand Blogspot

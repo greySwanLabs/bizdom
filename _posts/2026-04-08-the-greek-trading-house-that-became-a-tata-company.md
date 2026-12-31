@@ -8,13 +8,11 @@ image: /assets/img/uploads/the-greek-trading-house-that-became-a-tata-company.jp
 optimized_image: /assets/img/uploads/the-greek-trading-house-that-became-a-tata-company.jpg
 category: founders
 tags:
-- Pre-1947
-- Calcutta
-- Bengal
-- Commodities
-- Merchant Houses
-- Tata
-- Agriculture
+  - "Pre-1947"
+  - "Calcutta"
+  - "Bengal"
+  - "Commodities"
+  - "Agriculture"
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
@@ -30,12 +28,12 @@ business_types:
 - Commodities
 - Agriculture & Plantations
 regions:
-- Kolkata & Bengal
-- Maharashtra
-- Tamil Nadu
-- Uttar Pradesh
-- 'Global: Pakistan & Bangladesh'
-- Global
+  - "Kolkata & Bengal"
+  - "Maharashtra"
+  - "Tamil Nadu"
+  - "Uttar Pradesh"
+  - "Global: Pakistan & Bangladesh"
+  - "Global: UK & Europe"
 cover_alt: The Greek Trading House That Became a Tata Company, illustrated for TheBizdom
 key_facts:
 - label: First Indian office

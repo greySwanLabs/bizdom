@@ -8,12 +8,11 @@ image: /assets/img/uploads/when-india-printed-a-rupee-that-indians-could-not-spe
 optimized_image: /assets/img/uploads/when-india-printed-a-rupee-that-indians-could-not-spend.jpg
 category: markets
 tags:
-- Licence Raj
-- Finance & Markets
-- Finance
-- Commodities
-- Global
-- Indian Ocean
+  - "Licence Raj"
+  - "Finance & Markets"
+  - "Commodities"
+  - "Global"
+  - "Indian Ocean"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

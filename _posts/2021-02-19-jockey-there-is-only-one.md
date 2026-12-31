@@ -23,6 +23,7 @@ business_types:
   - "Textiles & Apparel"
 regions:
   - "Global: Americas"
+  - "Karnataka"
 ---
 ---
 

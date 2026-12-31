@@ -6,7 +6,7 @@ subtitle: "The popular story behind the sandwich involves a British aristocrat, 
 description: "The popular story behind the sandwich involves a British aristocrat, a gambling table and a servant."
 image: "/assets/img/uploads/sandwich-a-gamblers-meal.jpg"
 optimized_image: "/assets/img/uploads/sandwich-a-gamblers-meal.jpg"
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Food & Beverage"
@@ -16,9 +16,9 @@ paginate: false
 main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Food & Beverage"
+  - "Words & Ideas"
 regions:
   - "Global: UK & Europe"
 ---

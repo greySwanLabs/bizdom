@@ -1,7 +1,7 @@
 ---
 title: The lyricist who hit the jackpot
 author: sidart
-category: markets
+category: "culture"
 date: 2021-07-15 09:00:00
 layout: post
 image: /assets/img/uploads/rajendra-krishan-jackpot.jpg
@@ -14,7 +14,6 @@ tags:
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
 business_types:
   - "Media & Publishing"
   - "Policy & Regulation"

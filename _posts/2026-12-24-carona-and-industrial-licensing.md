@@ -24,6 +24,7 @@ communities:
 business_types:
   - "Policy & Regulation"
   - "Automobiles"
+  - "Footwear & Leather"
 regions:
   - "All India"
 ---

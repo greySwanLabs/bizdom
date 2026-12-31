@@ -22,8 +22,7 @@ communities:
 - Parsi
 - Gujarati Jain
 business_types:
-- Capital Markets
-- Textiles & Apparel
+  - "Capital Markets"
 regions:
 - Maharashtra
 sources:

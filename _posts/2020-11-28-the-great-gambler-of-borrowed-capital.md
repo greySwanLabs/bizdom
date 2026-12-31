@@ -23,6 +23,7 @@ business_houses:
   - "Sahara"
 business_types:
   - "Capital Markets"
+  - "Banking & Finance"
 regions:
   - "Uttar Pradesh"
   - "Kolkata & Bengal"

@@ -6,14 +6,14 @@ subtitle: How racial restrictions on land ownership and immigration brought toge
 description: How California's Alien Land Law and citizenship bans pushed Punjabi farmers and Mexican families into a shared farming culture in America's valleys.
 image: /assets/img/uploads/when-punjab-met-mexico-in-the-fields-of-california.jpg
 optimized_image: /assets/img/uploads/when-punjab-met-mexico-in-the-fields-of-california.jpg
-category: clusters
+category: "culture"
 tags:
-- Pre-1947
-- Punjab
-- Global
-- Agriculture & Plantations
-- Food & Beverage
-- Culture & History
+  - "Pre-1947"
+  - "Punjab"
+  - "Global"
+  - "Agriculture"
+  - "Food & Beverage"
+  - "Culture & History"
 author: sidart
 paginate: false
 main_era: War & Freedom (1919-1947)

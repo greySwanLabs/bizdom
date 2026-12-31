@@ -6,7 +6,7 @@ subtitle: "In 1917, Henry Nelson McKinney, an American advertising agent working
 description: "In 1917, Henry Nelson McKinney, an American advertising agent working for N.W. Ayer & Son, is said to have popularised the term 'sneakers' while working on an advertising campaign for Keds."
 image: /assets/img/uploads/why-sneakers-are-called-sneakers.jpg
 optimized_image: /assets/img/uploads/why-sneakers-are-called-sneakers.jpg
-category: brands
+category: "culture"
 tags:
   - "Pre-1947"
   - "Consumer & Retail"
@@ -18,7 +18,8 @@ eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
 business_types:
-  - "Crafts & Small Industry"
+  - "Footwear & Leather"
+  - "Words & Ideas"
 regions:
   - "Global: Americas"
 ---

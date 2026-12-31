@@ -11,6 +11,7 @@ tags:
   - "Pre-1947"
   - "Publishing & Media"
   - "Global"
+  - "Cinema"
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"

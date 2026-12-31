@@ -16,9 +16,8 @@ paginate: false
 main_era: "Before 1757"
 eras_covered:
   - "Before 1757"
-  - "War & Freedom (1919-1947)"
 business_types:
-  - "Agriculture & Plantations"
+  - "Words & Ideas"
 regions:
   - "Global"
 ---

@@ -1,7 +1,7 @@
 ---
 title: History of face cream
 author: sidart
-category: brands
+category: "culture"
 tags:
   - "Pre-1947"
   - "FMCG"
@@ -15,8 +15,7 @@ description: One of the first people who used cold cream was Galen, a physician 
   in second century Greece. He made it by mixing white wax and olive oil.
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
+  - "Before 1757"
   - "Current (2010-)"
 business_types:
   - "FMCG & Personal Care"

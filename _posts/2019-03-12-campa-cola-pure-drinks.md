@@ -10,7 +10,7 @@ category: "brands"
 tags:
   - "Licence Raj"
   - "Food & Beverage"
-  - "Delhi NCR"
+  - "Delhi"
   - "Consumer & Retail"
 author: "sidart"
 paginate: False
@@ -20,7 +20,7 @@ eras_covered:
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_houses:
-  - "Reliance"
+  - "Reliance (Ambani)"
 business_types:
   - "Food & Beverage"
 regions:

@@ -10,7 +10,7 @@ category: founders
 tags:
   - "Licence Raj"
   - "Engineering"
-  - "Bombay"
+  - "Pune"
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

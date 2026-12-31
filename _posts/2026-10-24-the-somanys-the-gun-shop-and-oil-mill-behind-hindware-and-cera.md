@@ -10,11 +10,12 @@ category: "founders"
 tags:
   - "Licence Raj"
   - "Consumer & Retail"
-  - "Kolkata & Bengal"
+  - "Bengal"
 author: "sidart"
 paginate: False
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
+  - "Crown & Swadeshi (1858-1918)"
   - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
   - "Current (2010-)"

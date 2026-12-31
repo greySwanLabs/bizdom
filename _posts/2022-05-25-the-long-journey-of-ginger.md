@@ -1,11 +1,11 @@
 ---
 title: The long journey of ‘ginger’
 author: sidart
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Commodities"
-  - "Kerala"
+  - "Global"
 date: '2022-05-25 09:00:00'
 layout: post
 image: /assets/img/uploads/ginger-journey.jpg
@@ -16,12 +16,13 @@ description: "The English word for ginger carries an Indian passport. From Prakr
   travelled with the spice trade."
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
+  - "Before 1757"
 business_types:
   - "Food & Beverage"
+  - "Words & Ideas"
 regions:
-  - "Kerala"
+  - "All India"
+  - "Global: UK & Europe"
 ---
 ---
 

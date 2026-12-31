@@ -14,15 +14,14 @@ tags:
 author: sidart
 main_era: Current (2010-)
 eras_covered:
-- War & Freedom (1919-1947)
-- LPG (1991-2010)
-- Current (2010-)
+  - "LPG (1991-2010)"
+  - "Current (2010-)"
 business_types:
 - Telecom & IT
 - Steel, Metals & Mining
 regions:
-- Rajasthan
-- Odisha
+  - "Odisha"
+  - "Madhya Pradesh & Chhattisgarh"
 sources:
 - title: X / Twitter reference
   publisher: X / Twitter

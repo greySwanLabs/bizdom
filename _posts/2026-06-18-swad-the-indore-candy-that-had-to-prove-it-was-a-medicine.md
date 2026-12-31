@@ -11,8 +11,7 @@ category: "brands"
 tags:
   - "LPG era"
   - "Consumer & Retail"
-  - "Confectionery"
-  - "Indore"
+  - "Food & Beverage"
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"
@@ -24,7 +23,7 @@ business_types:
   - "Food & Beverage"
   - "Pharma & Healthcare"
 regions:
-  - "Madhya Pradesh"
+  - "Madhya Pradesh & Chhattisgarh"
 ---
 
 In July 1992, the Madhya Pradesh High Court was called upon to settle a rather unusual commercial dispute. Was Swad, the popular sweet-and-sour digestive drop manufactured in Indore, an Ayurvedic medicine or simply a sugar confectionery?

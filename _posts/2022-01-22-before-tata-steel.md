@@ -9,7 +9,7 @@ optimized_image: "/assets/img/uploads/before-tata-steel.jpg"
 category: "founders"
 tags:
   - "Pre-1947"
-  - "Heavy Engineering"
+  - "Engineering"
   - "Madras"
 author: sidart
 paginate: false

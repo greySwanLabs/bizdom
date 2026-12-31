@@ -23,6 +23,7 @@ business_types:
   - "Food & Beverage"
 regions:
   - "All India"
+  - "Maharashtra"
 ---
 ---
 

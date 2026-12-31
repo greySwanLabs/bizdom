@@ -15,7 +15,6 @@ author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
   - "LPG (1991-2010)"
 business_houses:
   - "Marico (Mariwala)"
@@ -24,7 +23,6 @@ communities:
   - "Kutchi"
 business_types:
   - "FMCG & Personal Care"
-  - "Energy & Oil"
 regions:
   - "All India"
 ---

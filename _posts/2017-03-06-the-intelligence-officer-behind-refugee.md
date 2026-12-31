@@ -8,10 +8,9 @@ image: /assets/img/uploads/the-intelligence-officer-behind-refugee.jpg
 optimized_image: /assets/img/uploads/the-intelligence-officer-behind-refugee.jpg
 category: culture
 tags:
-- Licence Raj
-- Cinema
-- Parsi
-- Publishing & Media
+  - "Licence Raj"
+  - "Cinema"
+  - "Publishing & Media"
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

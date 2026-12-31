@@ -6,7 +6,7 @@ subtitle: For centuries, physicians attributed diseases to poisonous vapours ema
 description: For centuries, physicians attributed diseases to poisonous vapours emanating from decomposing organic matter, stagnant water, sewage and dead bodies.
 image: /assets/img/uploads/miasma-when-bad-air-was-blamed-for-disease.jpg
 optimized_image: /assets/img/uploads/miasma-when-bad-air-was-blamed-for-disease.jpg
-category: tech
+category: "culture"
 tags:
   - "Pre-1947"
   - "Pharma & Healthcare"
@@ -17,10 +17,8 @@ main_era: "Company Raj (1757-1857)"
 eras_covered:
   - "Company Raj (1757-1857)"
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Pharma & Healthcare"
-  - "Tobacco & Liquor"
 regions:
   - "Global: UK & Europe"
 ---

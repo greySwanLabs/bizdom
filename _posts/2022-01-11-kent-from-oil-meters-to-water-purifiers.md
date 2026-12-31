@@ -8,7 +8,7 @@ image: /assets/img/uploads/kent-from-oil-meters-to-water-purifiers.jpg
 optimized_image: /assets/img/uploads/kent-from-oil-meters-to-water-purifiers.jpg
 category: brands
 tags:
-  - "Licence Raj"
+  - "LPG era"
   - "Consumer & Retail"
   - "Delhi"
 author: sidart
@@ -21,6 +21,7 @@ business_types:
   - "Consumer Durables & Electronics"
 regions:
   - "All India"
+  - "Delhi NCR"
 ---
 ---
 In 1975, Mahesh Gupta graduated in mechanical engineering from IIT Kanpur and subsequently underwent training at the Indian Institute of Petroleum, Dehradun. He joined Indian Oil Corporation in 1978, working in its technical services division.

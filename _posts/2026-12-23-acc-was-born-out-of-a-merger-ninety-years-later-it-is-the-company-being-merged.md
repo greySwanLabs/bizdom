@@ -8,10 +8,9 @@ image: /assets/img/uploads/acc-was-born-out-of-a-merger-ninety-years-later-it-is
 optimized_image: /assets/img/uploads/acc-was-born-out-of-a-merger-ninety-years-later-it-is-the-company-being-merged.jpg
 category: markets
 tags:
-- Current era
-- Finance & Markets
-- Tata
-- Bombay
+  - "Current era"
+  - "Finance & Markets"
+  - "Bombay"
 author: sidart
 paginate: false
 main_era: Current (2010-)

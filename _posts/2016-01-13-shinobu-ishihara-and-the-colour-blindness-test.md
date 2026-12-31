@@ -19,9 +19,8 @@ eras_covered:
   - "War & Freedom (1919-1947)"
 business_types:
   - "Pharma & Healthcare"
-  - "Media & Publishing"
 regions:
-  - "Global: UK & Europe"
+  - "Global: China & East Asia"
 ---
 ---
 

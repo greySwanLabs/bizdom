@@ -15,7 +15,6 @@ author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
   - "LPG (1991-2010)"
   - "Current (2010-)"
 business_types:

@@ -18,7 +18,7 @@ eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"
 business_types:
-  - "Energy & Oil"
+  - "Words & Ideas"
 regions:
   - "Global: UK & Europe"
 ---

@@ -21,8 +21,7 @@ eras_covered:
 - LPG (1991-2010)
 - Current (2010-)
 business_houses:
-- Siyaram
-- Balkrishna Industries
+  - "Poddar (Siyaram, BKT)"
 business_types:
 - Textiles & Apparel
 - Advertising & Brands

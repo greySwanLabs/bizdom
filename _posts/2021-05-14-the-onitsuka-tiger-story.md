@@ -18,7 +18,7 @@ eras_covered:
   - "Licence Raj (1947-1991)"
   - "Current (2010-)"
 business_types:
-  - "Crafts & Small Industry"
+  - "Footwear & Leather"
 regions:
   - "Global: China & East Asia"
 ---

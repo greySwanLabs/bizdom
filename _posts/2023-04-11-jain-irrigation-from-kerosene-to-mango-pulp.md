@@ -10,7 +10,7 @@ category: founders
 tags:
   - "Licence Raj"
   - "Commodities"
-  - "Bombay"
+  - "Maharashtra"
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
@@ -18,7 +18,7 @@ eras_covered:
   - "LPG (1991-2010)"
   - "Current (2010-)"
 communities:
-  - "Gujarati Jain"
+  - "Marwari Jain"
 business_types:
   - "Agriculture & Plantations"
   - "Food & Beverage"

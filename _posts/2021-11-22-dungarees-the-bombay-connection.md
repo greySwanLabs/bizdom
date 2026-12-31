@@ -6,7 +6,7 @@ subtitle: "The garment we know as dungarees owes its name to Dongri, one of the 
 description: "The garment we know as dungarees owes its name to Dongri, one of the oldest localities of Bombay."
 image: /assets/img/uploads/dungarees-the-bombay-connection.jpg
 optimized_image: /assets/img/uploads/dungarees-the-bombay-connection.jpg
-category: brands
+category: "culture"
 tags:
   - "Pre-1947"
   - "Textiles"
@@ -17,7 +17,6 @@ main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Before 1757"
   - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Textiles & Apparel"
 regions:

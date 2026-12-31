@@ -6,7 +6,7 @@ subtitle: In nineteenth-century England, swag was part of the vocabulary of thie
 description: In nineteenth-century England, swag was part of the vocabulary of thieves, referring to stolen goods.
 image: /assets/img/uploads/the-story-of-swag.jpg
 optimized_image: /assets/img/uploads/the-story-of-swag.jpg
-category: markets
+category: "culture"
 tags:
   - "Pre-1947"
   - "Culture & History"
@@ -18,10 +18,9 @@ eras_covered:
   - "Company Raj (1757-1857)"
   - "War & Freedom (1919-1947)"
 business_types:
-  - "Food & Beverage"
-  - "Cement, Construction & Real Estate"
+  - "Words & Ideas"
 regions:
-  - "Global: Americas"
+  - "Global: UK & Europe"
 ---
 ---
 

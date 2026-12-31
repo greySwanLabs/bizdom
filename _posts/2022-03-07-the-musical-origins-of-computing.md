@@ -15,8 +15,8 @@ author: sidart
 paginate: false
 main_era: "Company Raj (1757-1857)"
 eras_covered:
+  - "Before 1757"
   - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
 business_types:
   - "Textiles & Apparel"
   - "Engineering & Machinery"
