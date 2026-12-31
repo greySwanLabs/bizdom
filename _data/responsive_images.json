@@ -12107,5 +12107,26 @@
         "bytes": 147746
       }
     ]
+  },
+  "/assets/img/uploads/the-landlords-and-merchant-houses-of-hazratganj.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-landlords-and-merchant-houses-of-hazratganj-809615f1b8-480.webp",
+        "width": 480,
+        "bytes": 39610
+      },
+      {
+        "src": "/assets/img/responsive/the-landlords-and-merchant-houses-of-hazratganj-809615f1b8-960.webp",
+        "width": 960,
+        "bytes": 132188
+      },
+      {
+        "src": "/assets/img/responsive/the-landlords-and-merchant-houses-of-hazratganj-809615f1b8-1600.webp",
+        "width": 1600,
+        "bytes": 148226
+      }
+    ]
   }
 }
