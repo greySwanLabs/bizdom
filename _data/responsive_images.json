@@ -11792,5 +11792,26 @@
         "bytes": 85484
       }
     ]
+  },
+  "/assets/img/uploads/blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai-ed2623be75-480.webp",
+        "width": 480,
+        "bytes": 31880
+      },
+      {
+        "src": "/assets/img/responsive/blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai-ed2623be75-960.webp",
+        "width": 960,
+        "bytes": 110916
+      },
+      {
+        "src": "/assets/img/responsive/blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai-ed2623be75-1600.webp",
+        "width": 1600,
+        "bytes": 144678
+      }
+    ]
   }
 }
