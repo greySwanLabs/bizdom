@@ -11855,5 +11855,26 @@
         "bytes": 104920
       }
     ]
+  },
+  "/assets/img/uploads/raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn-ca6f916d2b-480.webp",
+        "width": 480,
+        "bytes": 25414
+      },
+      {
+        "src": "/assets/img/responsive/raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn-ca6f916d2b-960.webp",
+        "width": 960,
+        "bytes": 67902
+      },
+      {
+        "src": "/assets/img/responsive/raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn-ca6f916d2b-1600.webp",
+        "width": 1600,
+        "bytes": 133592
+      }
+    ]
   }
 }
