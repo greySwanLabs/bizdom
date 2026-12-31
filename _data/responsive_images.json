@@ -11750,5 +11750,26 @@
         "bytes": 149938
       }
     ]
+  },
+  "/assets/img/uploads/dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days-dee7981cd3-480.webp",
+        "width": 480,
+        "bytes": 21706
+      },
+      {
+        "src": "/assets/img/responsive/dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days-dee7981cd3-960.webp",
+        "width": 960,
+        "bytes": 63542
+      },
+      {
+        "src": "/assets/img/responsive/dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days-dee7981cd3-1600.webp",
+        "width": 1600,
+        "bytes": 143908
+      }
+    ]
   }
 }
