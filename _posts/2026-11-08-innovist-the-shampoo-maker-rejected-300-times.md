@@ -41,7 +41,7 @@ infographics:
   tall: /assets/img/uploads/innovist-the-shampoo-maker-rejected-300-times-graphic-1-tall.jpg
   alt: Timeline of Innovist from Bare Anatomy's 2019 launch backed by Sauce VC at a Rs 25 crore valuation, the 2022 rebrand to Innovist after dropping personalisation and making sanitisers during the pandemic, the Rs 136 crore April 2025 round led by ICICI Venture in which Accel exited at about seven times its investment, to FY26 revenue of Rs 686 crore and Rs 22 crore net profit
   caption: 'Source: Dates and figures as given in this story.'
-- before: loral-buys-another-haircare-business
+- before: loreal-buys-another-haircare-business
   image: /assets/img/uploads/innovist-the-shampoo-maker-rejected-300-times-graphic-2.jpg
   tall: /assets/img/uploads/innovist-the-shampoo-maker-rejected-300-times-graphic-2-tall.jpg
   alt: 'Three cards describing the three consumer brands acquired by L''Oréal: Bare Anatomy (launched in 2019 with personalised formulas and relaunched as standardised haircare), Chemist at Play (launched in 2021-22 and expanded into skincare and body care) and SunScoop (focused on sun protection), all sharing manufacturing and procurement'
@@ -127,7 +127,7 @@ Accel, an investor since 2021, sold its entire holding during the round, reporte
 
 By FY26, Innovist's operating revenue had reached Rs 686 crore, up from Rs 247 crore the previous year. Net profit stood at approximately Rs 22 crore.
 
-## L’Oréal buys another haircare business
+## L'Oreal buys another haircare business
 
 In 1904, Alfred Amour [Garnier](https://www.thebizdom.in/the-origins-of-garnier/) established Laboratoires Garnier in France, selling a plant-based hair lotion. L’Oréal acquired the company in 1965, eventually building Garnier into one of its largest mass-market beauty brands.
 
