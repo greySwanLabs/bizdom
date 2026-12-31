@@ -68,12 +68,9 @@ read_next:
 - when-europe-distrusted-zero
 - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
 sources:
-- title: Henry Yule and Arthur Coke Burnell, Hobson-Jobson (1886; 1903 edition), as cited
-  publisher: Hobson-Jobson Anglo-Indian dictionary
-- title: French restrictions on printed cottons (1686), Calico Act (1700) and further restrictions (1721), as cited
-  publisher: European textile trade records
-- title: Biographical accounts of Sake Dean Mahomed, the Hindoostane Coffee House (1810) and royal shampooing appointments, as cited
-  publisher: Historical and biographical records
+- html: 'Henry Yule and Arthur Coke Burnell, Hobson-Jobson (1886; 1903 edition): <a href="https://www.gutenberg.org/ebooks/58529" target="_blank" rel="noopener noreferrer">Hobson-Jobson</a>, Project Gutenberg'
+- html: 'French restrictions on printed cottons (1686), Calico Act (1700) and further restrictions (1721): <a href="https://irep.ntu.ac.uk/id/eprint/28315/1/Gillian.Crosby-PhD%20thesis%202016.pdf" target="_blank" rel="noopener noreferrer">First Impressions: The Prohibition on Printed Calicoes in France</a>, Gillian Crosby, Nottingham Trent University; <a href="https://en.wikipedia.org/wiki/Calico_Acts" target="_blank" rel="noopener noreferrer">Calico Acts</a>, Wikipedia'
+- html: 'Biographical accounts of Sake Dean Mahomed, the Hindoostane Coffee House (1810) and royal shampooing appointments: <a href="https://brightonmuseums.org.uk/discovery/history-stories/sake-dean-mahomed-brighton-resident-and-regency-entrepreneur/" target="_blank" rel="noopener noreferrer">Sake Dean Mahomed</a>, Brighton &amp; Hove Museums'
 ---
 
 In 1803, the Soho Mint near Birmingham manufactured copper coins for the East India Company's Madras Presidency. On one side appeared the Company's coat of arms; on the other was an unusual denomination: **XX CASH**.

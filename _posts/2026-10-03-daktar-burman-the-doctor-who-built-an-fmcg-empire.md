@@ -70,10 +70,8 @@ read_next:
 - baidyanath-the-legacy-of-ayurveda
 - charak-the-shroff-brothers-and-ayurveda
 sources:
-- title: 'Dabur corporate history: 1884 founding, 1896 plant, 1919 laboratories, 1936 incorporation and product launches'
-  publisher: Company history and brand archives, as cited in this story
-- title: 'Corporate filings and deal announcements: 1994 IPO, 1998 professional CEO, Balsara (2005), Fem Care (2009), Badshah (2023) and FY26 results'
-  publisher: Company filings and announcements, as cited in this story
+- html: 'Dabur corporate history: 1884 founding, 1896 plant, 1919 laboratories, 1936 incorporation and product launches: <a href="https://www.dabur.com/our-story" target="_blank" rel="noopener noreferrer">Our story</a>, Dabur; <a href="https://www.goodreturns.in/company/dabur-india/history.html" target="_blank" rel="noopener noreferrer">Dabur India company history</a>, Goodreturns'
+- html: 'Corporate filings and deal announcements: 1994 IPO, 1998 professional CEO, Balsara (2005), Badshah (2023) and FY26 results: <a href="https://www.dabur.com/our-story" target="_blank" rel="noopener noreferrer">Dabur company milestones</a>, Dabur; <a href="https://www.indiainfoline.com/news/mergers-acquisitions/dabur-india-completes-acquisition-of-51-stake-in-badshah-masala" target="_blank" rel="noopener noreferrer">Badshah Masala acquisition, 2023</a>, India Infoline; <a href="https://www.dabur.com/press-releases/Dabur-Q4-2025-26-Net-Profit-Surges" target="_blank" rel="noopener noreferrer">FY26 results</a>, Dabur'
 - title: 'Market and court reports on the Patanjali rivalry: price comparisons, September 2020 growth and Delhi High Court order (November 2025)'
   publisher: Contemporary press and court reporting, as cited in this story
 ---

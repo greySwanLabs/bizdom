@@ -70,12 +70,9 @@ read_next:
 - the-railway-contractors-of-kutch
 - americas-wheat-and-indias-congress-grass
 sources:
-- title: 'California and the Oriental: Japanese, Chinese and Hindus (1920)'
-  publisher: California State Board of Control report to Governor William Stephens
-- title: United States v. Bhagat Singh Thind (1923)
-  publisher: US Supreme Court ruling
-- title: Research documenting 378 Punjabi intermarriages in California, 1913-1949
-  publisher: Karen Leonard, as cited in this story
+- html: 'California and the Oriental: Japanese, Chinese and Hindus (1920), California State Board of Control report to Governor William Stephens: <a href="https://archive.org/details/californiaorient00cali" target="_blank" rel="noopener noreferrer">Read the report</a>, Internet Archive'
+- html: 'United States v. Bhagat Singh Thind (1923), US Supreme Court ruling: <a href="https://www.govinfo.gov/content/pkg/USREPORTS-261/pdf/USREPORTS-261-204.pdf" target="_blank" rel="noopener noreferrer">Read the judgment</a>, US Government Publishing Office'
+- html: 'Research documenting 378 Punjabi intermarriages in California, 1913-1949, Karen Leonard: <a href="https://punjabidiaspora.ucdavis.edu/mexican-american-wives-of-punjabi-pioneers/" target="_blank" rel="noopener noreferrer">Mexican-American wives of Punjabi pioneers</a>, UC Davis'
 ---
 
 2,099 acres. That was the amount of Californian farmland owned by immigrants classified as 'Hindus' in a report submitted by the California State Board of Control to Governor William Stephens in 1920.

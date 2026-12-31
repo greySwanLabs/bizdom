@@ -69,8 +69,7 @@ sources:
   publisher: Company history records, as cited in this story
 - title: Orient's 2006 MS Dhoni endorsement deal, RK Swamy BBDO campaign and 2006-07 sales targets
   publisher: Contemporary advertising reports, as cited in this story
-- title: Orient Electric demerger (2017), listing (2018) and FY26 revenue figures
-  publisher: Company filings and reports, as cited in this story
+- html: 'Orient Electric demerger (2017), listing (2018) and FY26 revenue figures: <a href="https://orientelectric.com/pages/about-us" target="_blank" rel="noopener noreferrer">About us</a>, Orient Electric; <a href="https://www.screener.in/company/ORIENTELEC/consolidated/" target="_blank" rel="noopener noreferrer">Orient Electric financials</a>, Screener'
 ---
 
 Those who grew up watching television in the 1990s would probably remember Orient Fans' advertisement in which a prospective fan buyer's ignorance of PSPO became a matter of public astonishment.

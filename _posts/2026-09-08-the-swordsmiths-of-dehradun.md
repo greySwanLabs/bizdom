@@ -71,12 +71,9 @@ read_next:
 - the-250-year-arc-behind-sagar-defences-3409-crore-ipo
 - aristo-pharmaceuticals-king-mahendra
 sources:
-- title: Windlass Steelcrafts founding, Gurkha khukri contracts, US acquisitions and film credits
-  publisher: Company history and production credits, as cited in this story
-- title: Lord of Battles and Dehradun historical armour and costume suppliers
-  publisher: Company profiles, as cited in this story
-- title: Windlas Biotech IPO (2021), customer base and FY26 revenue figures; Royal Armouries collaboration
-  publisher: Company financial disclosures and institutional notes, as cited in this story
+- html: 'Windlass Steelcrafts founding, Gurkha khukri contracts, US acquisitions and film credits: <a href="https://www.windlass.com/?p=1863" target="_blank" rel="noopener noreferrer">Company history</a>, Windlass Steelcrafts; <a href="https://www.museumreplicas.com/aboutus" target="_blank" rel="noopener noreferrer">About us</a>, Museum Replicas; <a href="https://www.business-standard.com/article/beyond-business/doon-valley-battle-gear-shines-in-hollywood-108041701022_1.html" target="_blank" rel="noopener noreferrer">Doon Valley battle gear shines in Hollywood</a>, Business Standard'
+- html: 'Lord of Battles company profile: <a href="https://yourstory.com/2017/05/lord-of-battles" target="_blank" rel="noopener noreferrer">Lord of Battles</a>, YourStory'
+- html: 'Windlas Biotech listing (2021) and FY26 revenue figures; Royal Armouries collaboration: <a href="https://nsearchives.nseindia.com/corporate/WINDLAS_21052026171943_20260521_Investor_Presentation_F.pdf" target="_blank" rel="noopener noreferrer">Investor presentation, May 2026</a>, Windlas Biotech; <a href="https://www.royalarmouries.org/entertainment-and-ip/recent-projects/windlass-steelcrafts" target="_blank" rel="noopener noreferrer">Windlass Steelcrafts collaboration</a>, Royal Armouries'
 ---
 
 In September 2005, Wilkinson Sword ceased manufacturing swords in Britain. The company, whose name most consumers now associate with shaving blades, had a long history of supplying swords to the British military. Following its factory closure, much of its manufacturing equipment was acquired by Weyersberg, Kirschbaum & Co. (WKC) of Solingen, Germany.

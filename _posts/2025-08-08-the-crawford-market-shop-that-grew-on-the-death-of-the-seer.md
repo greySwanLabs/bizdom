@@ -68,8 +68,7 @@ read_next:
 - hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition
 - nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire
 sources:
-- title: Standards of Weights and Measures Act, 1956
-  publisher: Government of India (presidential assent 28 December 1956)
+- html: 'Standards of Weights and Measures Act, 1956, Government of India (presidential assent 28 December 1956): <a href="https://www.latestlaws.com/mobile/app/bare-acts/118473" target="_blank" rel="noopener noreferrer">Text of the Act</a>, Latest Laws'
 - title: First National Sample Survey of weights and measures (1950)
   publisher: Government of India, as cited in this story
 - title: Company history of E.G. Kantawalla and Eagle weighing instruments

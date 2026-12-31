@@ -74,12 +74,9 @@ read_next:
 - the-making-of-an-agrochemical-giant-from-india
 - how-the-marwaris-came-to-calcutta
 sources:
-- title: London commercial directory listing of Ralli and Petrocochino (1823)
-  publisher: Historical commercial directory, as cited in this story
-- title: 'Rallis India corporate history: 1948 incorporation and 1962 Tata-Fisons shareholding'
-  publisher: Company records, as cited in this story
-- title: Tata Chemicals shareholding in Rallis India as of March 2026
-  publisher: Shareholding disclosure, as cited in this story
+- html: 'London commercial directory listing of Ralli and Petrocochino (1823): <a href="https://www.christopherlong.co.uk/per/rallibros.html" target="_blank" rel="noopener noreferrer">Ralli Brothers</a>, Christopher Long'
+- html: 'Rallis India corporate history: 1948 incorporation and 1962 Tata-Fisons shareholding: <a href="https://www.rallis.com/dar-2022-23/making-a-difference-over-generation.php" target="_blank" rel="noopener noreferrer">Making a difference over generations</a>, Rallis India'
+- html: 'Tata Chemicals shareholding in Rallis India as of March 2026: <a href="https://www.screener.in/company/RALLIS/" target="_blank" rel="noopener noreferrer">Rallis India shareholding</a>, Screener'
 ---
 
 On Hare Street, close to Calcutta's Metcalfe Hall, stands an imposing stone-clad building that once housed Ralli Brothers. Given the popularity of Ralli's sherbets and syrups in Bengal, one might assume a connection between the two businesses.

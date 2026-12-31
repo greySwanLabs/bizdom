@@ -73,8 +73,7 @@ sources:
   publisher: Family accounts, as cited in this story
 - title: M. Chenniappan's Bangalore expansion, Brigade Road outlet (1939), Erode dairy (1962) and supermarket launch (1971)
   publisher: Company history and family accounts, as cited in this story
-- title: Actis acquisition (2006), Future Consumer Enterprise purchase (2014) and AVA Cholayil Healthcare transaction (2023-2024)
-  publisher: Reported deal values and transaction announcements, as cited in this story
+- html: 'Actis acquisition (2006), Future Consumer Enterprise purchase (2014) and AVA Cholayil Healthcare transaction (2023-2024): <a href="https://www.avcj.com/avcj/news/50628/actis-exits-indian-retailer-nilgiris-to-future-group" target="_blank" rel="noopener noreferrer">Actis exits Nilgiris</a>, AVCJ; <a href="https://www.business-standard.com/article/companies/future-group-acquires-supermarket-chain-nilgiris-114112100162_1.html" target="_blank" rel="noopener noreferrer">Future Group acquires Nilgiris</a>, Business Standard; <a href="https://cornerofficejournal.com/news/deals/future-consumer-says-deal-to-sell-diary-arm-terminated" target="_blank" rel="noopener noreferrer">Nilgiris sale terminated</a>, Corner Office Journal'
 ---
 
 In 1905, a shortage of butter in the Coonoor-Ooty region presented a business opportunity to S. Muthuswamy Mudaliar, a postal runner who carried letters between Wellington and Coonoor.

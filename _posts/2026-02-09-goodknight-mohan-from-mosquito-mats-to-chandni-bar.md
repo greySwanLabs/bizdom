@@ -69,8 +69,7 @@ sources:
   publisher: Founder interviews, as cited in this story
 - title: Godrej acquisition of Transelektra, 1995 Sara Lee partnership and 2010 stake buyout; Nisaba Godrej's 2023 remarks
   publisher: Deal records and public remarks, as cited in this story
-- title: Goodknight Films / Shogun Films production history and Chandni Bar (2001) budget and National Film Awards
-  publisher: Film credits and awards records, as cited in this story
+- html: 'Goodknight Films / Shogun Films production history and Chandni Bar (2001) budget and National Film Awards: <a href="https://www.wikiwand.com/en/articles/Shogun_Films" target="_blank" rel="noopener noreferrer">Shogun Films</a>, Wikiwand; <a href="https://en.wikipedia.org/wiki/Chandni_Bar" target="_blank" rel="noopener noreferrer">Chandni Bar</a>, Wikipedia'
 ---
 
 In 1994, [Hindustan Lever](https://www.thebizdom.in/how-hindustan-lever-survived-the-licence-raj/) came close to acquiring one of India's most promising household insecticide businesses. When negotiations stalled, the investment banker handling the transaction, Uday Kotak, approached [Adi Godrej](https://www.thebizdom.in/godrej-from-anchor-locks-to-ballot-boxes/). The company in question was Transelektra Domestic Products, founded by an electrical engineer from Kerala named R. Mohan.

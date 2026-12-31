@@ -69,8 +69,7 @@ read_next:
 sources:
 - title: Grasim Industries Annual Report 2001-02
   publisher: Grasim Industries Limited
-- title: Gwalior Rayon and Grasim corporate history records
-  publisher: Aditya Birla Group
+- html: 'Gwalior Rayon and Grasim corporate history records: <a href="https://www.adityabirla.com/en/media/stories/grasim-milestones.html" target="_blank" rel="noopener noreferrer">Grasim milestones</a>, Aditya Birla Group'
 - title: Saif Ali Khan interview on his first brand endorsement (2023)
   publisher: Interview as cited in this story
 ---

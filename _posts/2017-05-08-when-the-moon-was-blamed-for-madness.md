@@ -68,12 +68,10 @@ read_next:
 - when-calculation-meant-counting-pebbles
 - vignette-the-little-vine-that-became-a-literary-form
 sources:
-- title: Latin Vulgate and Greek Gospel of Matthew references to lunaticus and selene, as cited
-  publisher: Biblical textual sources
+- html: 'Latin Vulgate and Greek Gospel of Matthew references to lunaticus and selene: <a href="https://www.blueletterbible.org/lexicon/g4583/vul/tr" target="_blank" rel="noopener noreferrer">Strong''s G4583, with the Vulgate verses</a>, Blue Letter Bible'
 - title: Blackstone's Commentaries on the Laws of England and Indian mental health statutes (1912, 1987, 2017), as cited
   publisher: Legal history and statute records
-- title: Section 12 and first illustration of the Indian Contract Act, 1872 and the 2019 Swiss study of 17,966 psychiatric cases, as cited
-  publisher: Indian statute text and psychiatric research record
+- html: 'Section 12 and first illustration of the Indian Contract Act, 1872 and the 2019 Swiss study of 17,966 psychiatric cases: <a href="https://www.advocatekhoj.com/library/bareacts/indiancontract/12.php" target="_blank" rel="noopener noreferrer">Indian Contract Act, section 12</a>, Advocate Khoj; <a href="https://smw.ch/index.php/smw/article/view/2616" target="_blank" rel="noopener noreferrer">Is it the moon?</a>, Swiss Medical Weekly'
 ---
 
 The connection between the moon and madness is embedded in the English language. The word *lunatic* comes from the Latin *lunaticus*, derived from *luna*, meaning moon. The underlying belief was that the [waxing and waning of the moon](https://www.thebizdom.in/panchang-the-five-limbs-of-a-day/) influenced the mental condition of certain individuals, causing periodic disturbances in their behaviour.

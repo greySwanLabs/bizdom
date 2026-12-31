@@ -65,12 +65,9 @@ read_next:
 - a-radio-brand-binaca
 - the-soap-war-of-india
 sources:
-- title: Arthur C. Nielsen company founding (1923) and early industrial market research
-  publisher: Company history, as cited in this story
-- title: Audimeter acquisition from MIT professors Robert Elder and Louis Woodruff (1936)
-  publisher: Patent and licensing history, as cited in this story
-- title: 'Nielsen ratings milestones: SIA (1971), daily ratings (1973) and People Meter (1987)'
-  publisher: Company product history, as cited in this story
+- html: 'Arthur C. Nielsen company founding (1923) and early industrial market research: <a href="https://sites.nielsen.com/timelines/our-history/" target="_blank" rel="noopener noreferrer">Our history</a>, Nielsen'
+- html: 'Audimeter acquisition from MIT professors Robert Elder and Louis Woodruff (1936): <a href="https://www.museum.tv/radio-encyclopedia/audimeter" target="_blank" rel="noopener noreferrer">Audimeter</a>, Museum of Broadcast Communications'
+- html: 'Nielsen ratings milestones: SIA (1971), daily ratings (1973) and People Meter (1987): <a href="https://sites.nielsen.com/timelines/our-history/" target="_blank" rel="noopener noreferrer">Our history</a>, Nielsen'
 ---
 
 In 1923, an American engineer named Arthur C. Nielsen borrowed $45,000 to establish a business in Chicago. His initial customers were manufacturers of industrial equipment, including conveyor belts and turbine generators, for whom he conducted product performance tests and market surveys.

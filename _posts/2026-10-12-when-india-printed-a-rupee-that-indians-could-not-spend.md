@@ -69,8 +69,7 @@ read_next:
 - the-curious-history-of-the-one-rupee-note
 - the-panic-of-1873-and-indias-silver-rupee
 sources:
-- title: Heritage Auctions Hong Kong sale of a 1959 Rs 100 HAJ note (7 December 2024)
-  publisher: Heritage Auctions, as cited in this story
+- html: 'Heritage Auctions Hong Kong sale of a 1959 Rs 100 HAJ note (7 December 2024): <a href="https://www.numismaticnews.net/paper-money/hajj-pilgrim-bank-note-journeys-to-high-bid" target="_blank" rel="noopener noreferrer">Hajj pilgrim bank note journeys to high bid</a>, Numismatic News'
 - title: Rajya Sabha statement on currency exports and conversions (30 April 1959)
   publisher: Babubhai M. Chinai, as cited in this story
 - title: World Bank report on Indian currency in circulation in the Gulf
