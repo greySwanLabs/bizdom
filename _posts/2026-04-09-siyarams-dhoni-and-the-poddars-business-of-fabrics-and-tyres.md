@@ -72,8 +72,7 @@ sources:
   publisher: Company records and brand accounts, as cited in this story
 - title: MSD launch (2006), F2F Lucknow opening (November 2006) and Kahani Karigar Ki campaign (2022)
   publisher: Brand and campaign announcements, as cited in this story
-- title: Siyaram FY26 income and revenue mix; Balkrishna Industries (BKT) incorporation, tyre entry and export footprint
-  publisher: Financial results and company filings, as cited in this story
+- html: 'Siyaram FY26 income and revenue mix; Balkrishna Industries (BKT) tyre entry and export footprint: <a href="https://www.freepressjournal.in/business/siyaram-silk-mills-reports-161-total-income-growth-in-q4-pat-up-306" target="_blank" rel="noopener noreferrer">Siyaram FY26 results</a>, Free Press Journal; <a href="https://www.bkt-tires.com/en/about-us" target="_blank" rel="noopener noreferrer">About BKT</a>, BKT; <a href="https://en.wikipedia.org/wiki/Balkrishna_Industries" target="_blank" rel="noopener noreferrer">Balkrishna Industries</a>, Wikipedia'
 ---
 
 In 2006, Siyaram Silk Mills appointed [Mahendra Singh Dhoni](https://www.thebizdom.in/orient-fans-from-pspo-to-captain-cool/) as the brand ambassador for its new range of menswear called MSD. Interestingly, the three letters stood not for the Indian cricketer's name but for *Monday to Sunday Dressing*. The collection offered everything from formal shirts and trousers to casual and evening wear.

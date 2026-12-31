@@ -63,12 +63,10 @@ read_next:
 - the-vespa-story-bajaj-lml-and-the-italian-connection
 - 1982-the-year-indian-advertising-changed-forever
 sources:
-- title: Arun Firodia and H.K. Firodia accounts of Kinetic Luna's origin and launch
-  publisher: Founder recollections and company history, as cited in this story
+- html: 'Arun Firodia and H.K. Firodia accounts of Kinetic Luna''s origin and launch: <a href="https://kineticindia.com/?p=31" target="_blank" rel="noopener noreferrer">The Luna story</a>, Kinetic Engineering'
 - title: Ogilvy & Mather Chal Meri Luna campaign credits and Piyush Pandey's cricket record
   publisher: Advertising campaign archives, as cited in this story
-- title: Kinetic Green electric Luna launch (February 2024) and Rs 69,990 price
-  publisher: Company launch announcement, as cited in this story
+- html: 'Kinetic Green electric Luna launch (February 2024) and Rs 69,990 price: <a href="https://www.autocarpro.in/news/kinetic-green-launches-e-luna-at-rs-69990-119092" target="_blank" rel="noopener noreferrer">Kinetic Green launches e-Luna</a>, Autocar Professional'
 ---
 
 In the 1970s, one way of acquiring a brand-new Luna moped was to excel at cricket. Another was to top the Secondary School Certificate (SSC) examination in Maharashtra. Arun Firodia, the man behind the [Kinetic Luna](https://www.thebizdom.in/luna-the-moped-that-motorised-india/), gave away his mopeds to outstanding students and Man of the Match winners at domestic cricket tournaments. Among the cricketers he recalled receiving a Luna were Salim Durani, Farokh Engineer, B.S. Chandrasekhar and Sandeep Patil.

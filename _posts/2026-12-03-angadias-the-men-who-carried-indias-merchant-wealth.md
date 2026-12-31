@@ -79,8 +79,7 @@ sources:
   publisher: Records cited in this story
 - title: Thomas Timberg's study of Tarachand Ghanshyamdas records
   publisher: Thomas Timberg, as cited in this story
-- title: RBI Monetary Museum hundi specimen (Rs 2,000, Jaipur to Patna)
-  publisher: Reserve Bank of India Monetary Museum, as cited in this story
+- html: 'RBI Monetary Museum hundi specimen (Rs 2,000, Jaipur to Patna): <a href="https://www.rbi.org.in/Scripts/ms_hundies.aspx" target="_blank" rel="noopener noreferrer">Hundies</a>, Reserve Bank of India'
 ---
 
 In Gujarati, the word *aangad* refers to valuables entrusted to someone for transportation. The person entrusted with carrying them is called an *aangadiyo* (આંગડિયો).

@@ -65,8 +65,7 @@ sources:
   publisher: Telecom licensing history, as cited in this story
 - title: 'Bell Labs AMPS and cellular milestones: Douglas Ring (1947), Japan (1979), NMT (1981), Ameritech (1983)'
   publisher: Bell Labs and telecom history, as cited in this story
-- title: China Mobile acquisition of Millicom's Paktel stake (2007) and Zong rebrand (2008)
-  publisher: Company transaction records, as cited in this story
+- html: 'China Mobile acquisition of Millicom''s Paktel stake (2007) and Zong rebrand (2008): <a href="https://www.financeasia.com/article/china-mobile-connects-to-pakistan/71710" target="_blank" rel="noopener noreferrer">China Mobile connects to Pakistan</a>, FinanceAsia; <a href="https://en.wikipedia.org/wiki/Paktel" target="_blank" rel="noopener noreferrer">Paktel</a>, Wikipedia'
 ---
 
 On 19 April 1990, the Pakistani government granted a cellular telephone licence to Paktel. Another company, Pakcom, operating under the brand name Instaphone, also entered the market that year. Both used analogue mobile technology. India was still five years away from making its [first commercial cellular phone call](https://www.thebizdom.in/the-first-mobile-call-was-to-a-rival/).

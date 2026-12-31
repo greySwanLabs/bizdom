@@ -71,8 +71,7 @@ sources:
   publisher: Company records and filings, as cited in this story
 - title: 'Advertising records: Gavaskar Take the World in Your Stride campaign, Dinesh Karthik March 2021 confirmation and April 2000 endorsement commentary'
   publisher: Contemporary advertising reports and interviews, as cited in this story
-- title: Woollen production closure (1 June 2019), FY2026 turnover and 30 November 2026 board proposal to demerge into Dinesh Felts Limited
-  publisher: Company announcements, as cited in this story
+- html: 'Woollen production closure (1 June 2019), FY2026 turnover and 30 November 2026 board proposal to demerge into Dinesh Felts Limited: <a href="https://bseindia.com/xml-data/corpfiling/AttachHis/fe69f82b-736e-4029-972e-e1f8ecda7add.pdf" target="_blank" rel="noopener noreferrer">Letter to BSE, 1 June 2019</a>, Shri Dinesh Mills; <a href="https://www.multibagg.ai/market-pulse/articles/shri-dinesh-mills-demerger-scheme-cmx3apbzg001m2hphh3q38ff5" target="_blank" rel="noopener noreferrer">Demerger scheme, November 2026</a>, Multibagg'
 ---
 
 When Dinesh Karthik was born in June 1985, his father, Krishna Kumar, was an ardent admirer of Sunil Gavaskar. His admiration extended to a brand of suitings that the Indian opener endorsed.

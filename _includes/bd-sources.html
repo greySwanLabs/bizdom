@@ -3,7 +3,7 @@
   <h2 id="bd-src-title">Sources</h2>
   <ol>
     {%- for s in page.sources %}
-    <li>{% if s.url %}<a href="{{ s.url | escape }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }}</a>{% else %}{{ s.title | escape }}{% endif %}{% if s.publisher %}, {{ s.publisher | escape }}{% endif %}</li>
+    <li>{% if s.html %}{{ s.html }}{% else %}{% if s.url %}<a href="{{ s.url | escape }}" target="_blank" rel="noopener noreferrer">{{ s.title | escape }}</a>{% else %}{{ s.title | escape }}{% endif %}{% if s.publisher %}, {{ s.publisher | escape }}{% endif %}{% endif %}</li>
     {%- endfor %}
   </ol>
 </section>

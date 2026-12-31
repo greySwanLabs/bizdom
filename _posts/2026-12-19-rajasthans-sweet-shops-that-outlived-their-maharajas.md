@@ -76,8 +76,7 @@ read_next:
 sources:
 - title: Family histories and accounts of LMB, Mahaveer Rabri Bhandar and Chaturbhuj Rameshchand, as cited in this story
   publisher: Family and local accounts
-- title: Historical accounts of Jaipur's 1727 foundation and merchant settlement under Sawai Jai Singh II, as cited
-  publisher: Jaipur history accounts
+- html: 'Historical accounts of Jaipur''s 1727 foundation and merchant settlement under Sawai Jai Singh II: <a href="https://www.business-standard.com/article/beyond-business/centuries-of-princely-treats-108061401031_1.html" target="_blank" rel="noopener noreferrer">Centuries of princely treats</a>, Business Standard'
 - title: Local accounts of Bikaner Namkeen Bhandar, Chhotu Motu Joshi and Uday Lal Misthan Bhandar, as cited
   publisher: Local histories
 ---

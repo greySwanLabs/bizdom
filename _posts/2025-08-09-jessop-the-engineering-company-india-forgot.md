@@ -74,8 +74,7 @@ read_next:
 sources:
 - title: Butterley Company historical records and Derbyshire Record Office correspondence; Lohe Ka Pul bridge records
   publisher: Archival records, as cited in this story
-- title: Braithwaite Burn & Jessop construction records and Howrah Bridge opening details (3 February 1943)
-  publisher: Company and port authority records, as cited in this story
+- html: 'Braithwaite Burn &amp; Jessop construction records and Howrah Bridge opening details (3 February 1943): <a href="https://www.bbjconst.com/about-us.html" target="_blank" rel="noopener noreferrer">About BBJ</a>, Braithwaite Burn &amp; Jessop; <a href="https://www.tata.com/newsroom/tata-steel-howrah-bridge-icon-in-steel" target="_blank" rel="noopener noreferrer">Howrah Bridge: icon in steel</a>, Tata'
 - title: Jessop nationalisation (1973), BBUNL transfer (1986), 2003 privatisation figures and 2017 Calcutta High Court winding-up order
   publisher: Government and court records, as cited in this story
 ---

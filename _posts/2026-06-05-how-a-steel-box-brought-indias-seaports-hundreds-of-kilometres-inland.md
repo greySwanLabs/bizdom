@@ -73,8 +73,7 @@ read_next:
 - great-eastern-shipping-the-sugar-traders-who-bought-a-ship
 - transport-corporation-of-india-the-truck-that-challenged-the-railways
 sources:
-- title: Malcom McLean and the Ideal X voyage (26 April 1956)
-  publisher: Shipping container history, as cited in this story
+- html: 'Malcom McLean and the Ideal X voyage (26 April 1956): <a href="https://transportgeography.org/contents/chapter1/the-setting-of-global-transportation-systems/idealx-first-containeriship-1956/" target="_blank" rel="noopener noreferrer">Ideal-X, first containership, 1956</a>, The Geography of Transport Systems'
 - title: Container Corporation of India network figures to March 2026
   publisher: CONCOR, as cited in this story
 - title: Government estimates on maritime freight and Bharat Container Shipping Line

@@ -69,8 +69,7 @@ read_next:
 - how-cotton-shaped-our-world
 - americas-wheat-and-indias-congress-grass
 sources:
-- title: Kathage and Qaim (2012) study of 533 Bt cotton farming households
-  publisher: Journal study of 2002-2008 data, as cited in this story
+- html: 'Kathage and Qaim (2012) study of 533 Bt cotton farming households: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3406847" target="_blank" rel="noopener noreferrer">Economic impacts and impact dynamics of Bt cotton in India</a>, PNAS'
 - title: Cotton Seeds Price (Control) Order, 2015 and royalty revisions to 2020
   publisher: Government of India regulations, as cited in this story
 - title: Parliamentary record on unauthorised NB-151 Bt cotton acreage in Gujarat (2001)

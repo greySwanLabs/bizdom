@@ -70,10 +70,8 @@ read_next:
 sources:
 - title: Curly Tales interview with Hemamalini (Hema) Maiya (2025)
   publisher: Curly Tales
-- title: MTR Foods and Orkla acquisition records (2007, 2021)
-  publisher: Orkla
-- title: Orkla India listing and FY26 revenue figures as cited in this story
-  publisher: Orkla India
+- html: 'MTR Foods and Orkla acquisition records (2007, 2021): <a href="https://www.orkla.com/media/press-releases/2007/orkla-acquires-mtr-foods-in-india/" target="_blank" rel="noopener noreferrer">Orkla acquires MTR Foods, 2007</a>, Orkla; <a href="https://www.orkla.com/media/press-releases/2021/orkla-has-completed-a-substantial-acquisition-in-indian-spices-and-food-product/" target="_blank" rel="noopener noreferrer">Eastern Condiments acquisition completed, 2021</a>, Orkla'
+- html: 'Orkla India listing and FY26 revenue figures: <a href="https://www.orkla.com/media/press-releases/2025/orkla-asa-initial-public-offering-of-orkla-india-limited-completed/" target="_blank" rel="noopener noreferrer">Orkla India listing completed, 2025</a>, Orkla; <a href="https://smestreet.in/infocus/orkla-india-fy26-revenue-rises-48-to-rs-2509-crore-11853798" target="_blank" rel="noopener noreferrer">Orkla India FY26 revenue</a>, SME Street'
 ---
 
 During the Emergency, the government fixed the price of a dosa at 50 paise. At Bangalore's Mavalli Tiffin Rooms (MTR), the butter that went into preparing a dosa alone cost 50 paise. The restaurant had been charging Rs 1.50.

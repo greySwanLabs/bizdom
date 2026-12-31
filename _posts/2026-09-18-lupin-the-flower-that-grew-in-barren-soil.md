@@ -66,8 +66,7 @@ read_next:
 - the-making-of-indias-generic-medicines-market
 - ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational
 sources:
-- title: Lupin founding history (1968), 2010 Desh Bandhu Gupta interview recollections and FY26 sales and R&D disclosures
-  publisher: Company accounts and reported interviews, as cited in this story
+- html: 'Lupin founding history (1968), 2010 Desh Bandhu Gupta interview recollections and FY26 sales and R&amp;D disclosures: <a href="https://www.businesstoday.in/magazine/features/guru-of-generics/story/5661.html" target="_blank" rel="noopener noreferrer">Guru of generics, 2010</a>, Business Today; <a href="https://www.lupin.com/media/press-releases/lupin-fy-2026-and-q4-fy-2026-results" target="_blank" rel="noopener noreferrer">FY2026 results</a>, Lupin; <a href="https://www.lupin.com/about-us/our-story" target="_blank" rel="noopener noreferrer">Our story</a>, Lupin'
 - title: 'US expansion records: Suprax launch (2004), leadership transition (2013) and Gavis and Novel acquisition (2015)'
   publisher: Company filings and announcements, as cited in this story
 - title: Lupin Life Sciences transfer, Huminsulin rights (2024), and Zydus, Gan & Lee and Galenicum licensing announcements (2025-2026)

@@ -60,10 +60,8 @@ read_next:
 - the-curious-history-of-the-one-rupee-note
 - the-one-rupee-book
 sources:
-- title: Etymology of vignette from Old French vigne and medieval manuscript border decoration
-  publisher: Etymological and manuscript history, as cited in this story
-- title: French Academy dictionary (1694) definition of vignette as small engraving
-  publisher: Academie francaise dictionary record, as cited in this story
+- html: 'Etymology of vignette from Old French vigne and medieval manuscript border decoration: <a href="https://www.etymonline.com/word/vignette" target="_blank" rel="noopener noreferrer">Vignette</a>, Online Etymology Dictionary'
+- html: 'French Academy dictionary (1694) definition of vignette as small engraving: <a href="https://www.dictionnaire-academie.fr/article/A1V0097-05" target="_blank" rel="noopener noreferrer">Vignette, 1694 edition</a>, Académie française'
 - title: Bank of Bengal nineteenth-century Commerce vignette notes and Swiss motorway vignette toll permit
   publisher: Currency and Swiss toll records, as cited in this story
 ---

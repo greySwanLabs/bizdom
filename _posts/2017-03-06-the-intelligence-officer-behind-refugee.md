@@ -65,8 +65,7 @@ read_next:
 - tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna
 - the-parsis-of-bombay
 sources:
-- title: 'Keki N. Daruwalla biography: birth (1937), IPS career (1958), Joint Intelligence Committee chairmanship (1995)'
-  publisher: Author biography records, as cited in this story
+- html: 'Keki N. Daruwalla biography: birth (1937), IPS career (1958), Joint Intelligence Committee chairmanship (1995): <a href="https://www.tribuneindia.com/news/india/keki-daruwalla-a-cop-and-keeper-of-nations-conscience" target="_blank" rel="noopener noreferrer">Keki Daruwalla: a cop and keeper of nation''s conscience</a>, The Tribune'
 - title: Love Across the Salt Desert in Sword and Abyss (1979) and J.P. Dutta's Refugee (2000)
   publisher: Publication and film credits, as cited in this story
 - title: Daruwalla's remarks at Chandigarh Book Fair (2013), awards and death (September 2024)
