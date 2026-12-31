@@ -173,11 +173,11 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "infosys-seven-engineers-and-rs-10000",
-   "why": "From this story’s reading list"
+   "slug": "how-cdsl-caught-up-with-nsdl",
+   "why": "Also about Finance & Markets"
   },
   {
-   "slug": "when-india-pledged-its-gold",
+   "slug": "infosys-seven-engineers-and-rs-10000",
    "why": "From this story’s reading list"
   }
  ],
@@ -215,11 +215,11 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "the-businesses-that-crossed-the-radcliffe-line",
+   "slug": "federal-bank-how-keralas-remittance-business-financed-its-expansion",
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai",
+   "slug": "the-businesses-that-crossed-the-radcliffe-line",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -229,7 +229,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "woodlands-and-dasaprakash-the-making-of-the-udupi-hotel",
+   "slug": "blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai",
    "why": "Same reading path"
   },
   {
@@ -243,12 +243,12 @@
    "why": "Same reading path"
   },
   {
-   "slug": "upi-and-the-missing-refund",
-   "why": "Also about Finance & Markets"
+   "slug": "baazee-vanished-its-people-shaped-indias-next-internet",
+   "why": "Same reading path"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
-   "why": "Same reading path"
+   "slug": "upi-and-the-missing-refund",
+   "why": "Also about Finance & Markets"
   }
  ],
  "acc-was-born-out-of-a-merger-ninety-years-later-it-is-the-company-being-merged": [
@@ -310,11 +310,11 @@
  "singur-to-sanand-the-car-factory-that-changed-states": [
   {
    "slug": "pulwama-to-umbergaon-the-making-of-indias-pencil-industry",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "mrf-from-toy-balloons-to-indias-tyre-giant",
@@ -366,14 +366,14 @@
  "the-dalda-tin-that-went-to-the-movies": [
   {
    "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-comic-books-that-raised-a-generation",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "cadbury-dairy-milk-the-chocolate-that-grew-up",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-comic-books-that-raised-a-generation",
    "why": "From this story’s reading list"
   }
  ],
@@ -401,22 +401,22 @@
    "why": "Same reading path"
   },
   {
-   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "slug": "bajaj-finance-emi-card",
    "why": "Same reading path"
   }
  ],
  "maggi-the-two-minute-noodle-that-vanished-for-five-months": [
   {
+   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
+   "why": "Same reading path"
+  },
+  {
    "slug": "cadbury-dairy-milk-the-chocolate-that-grew-up",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-popcorn-brand-pvr-sold-to-the-maker-of-parachute",
-   "why": "Also about Consumer & Retail"
-  },
-  {
-   "slug": "the-bombay-basement-and-the-ludhiana-oven",
-   "why": "Also about Consumer & Retail"
+   "slug": "blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai",
+   "why": "Same reading path"
   }
  ],
  "rajasthans-sweet-shops-that-outlived-their-maharajas": [
@@ -443,22 +443,22 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "bajaj-finance-emi-card",
+   "slug": "pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet",
    "why": "Also about Finance & Markets"
   }
  ],
  "cadbury-dairy-milk-the-chocolate-that-grew-up": [
   {
+   "slug": "the-dalda-tin-that-went-to-the-movies",
+   "why": "Same reading path"
+  },
+  {
    "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
    "why": "Same reading path"
   },
   {
-   "slug": "parle-the-great-indian-fizz",
+   "slug": "crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller",
    "why": "Same reading path"
-  },
-  {
-   "slug": "the-green-packet-that-took-tata-tea-past-hindustan-lever",
-   "why": "Also about Consumer & Retail"
   }
  ],
  "from-reverse-engineering-to-novel-molecules-the-making-of-wockhardts-zaynich": [
@@ -491,15 +491,15 @@
  ],
  "1982-the-year-indian-advertising-changed-forever": [
   {
+   "slug": "gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric",
+   "why": "Same reading path"
+  },
+  {
    "slug": "the-great-indian-newspaper-wars",
    "why": "Same reading path"
   },
   {
-   "slug": "gems-bond-and-the-battle-of-the-two-james-bonds",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
+   "slug": "the-dalda-tin-that-went-to-the-movies",
    "why": "Same reading path"
   }
  ],
@@ -519,11 +519,11 @@
  ],
  "the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital": [
   {
-   "slug": "the-story-of-bombay-stock-exchange",
+   "slug": "the-maharajas-merchants-and-poets-who-built-indias-banks",
    "why": "Same reading path"
   },
   {
-   "slug": "kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market",
+   "slug": "the-origins-of-icici",
    "why": "Same reading path"
   },
   {
@@ -561,16 +561,16 @@
  ],
  "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop": [
   {
+   "slug": "singur-to-sanand-the-car-factory-that-changed-states",
+   "why": "Same reading path"
+  },
+  {
    "slug": "tvs-the-bus-company-of-madurai",
    "why": "From this story’s reading list"
   },
   {
    "slug": "the-paycheques-behind-indias-test-cricket",
    "why": "From this story’s reading list"
-  },
-  {
-   "slug": "rajkot-the-making-of-an-engineering-town",
-   "why": "Same reading path"
   }
  ],
  "the-cement-company-that-employed-indias-test-cricketers": [
@@ -590,11 +590,11 @@
  "surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock": [
   {
    "slug": "pulwama-to-umbergaon-the-making-of-indias-pencil-industry",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "moradabad-the-mughal-town-that-makes-americas-christmas-decorations",
-   "why": "Also about Commodities"
+   "why": "Same reading path"
   },
   {
    "slug": "the-inox-story-the-paper-traders-who-built-a-business-around-thin-air",
@@ -625,8 +625,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-mineral-sands-of-travancore",
-   "why": "From this story’s reading list"
+   "slug": "manappurams-return-to-gold",
+   "why": "Also about Commodities"
   }
  ],
  "the-sample-bags-that-built-indias-drugmakers": [
@@ -660,15 +660,15 @@
  "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean": [
   {
    "slug": "the-indian-bankers-of-the-silk-road",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "how-the-marwaris-came-to-calcutta",
    "why": "Same reading path"
   },
   {
-   "slug": "the-indian-monsoon-story",
-   "why": "From this story’s reading list"
+   "slug": "the-greek-trading-house-that-became-a-tata-company",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "why": "Same reading path"
   }
  ],
  "the-brands-behind-indias-walls": [
@@ -719,49 +719,49 @@
    "why": "Same reading path"
   },
   {
-   "slug": "polson-the-butter-brand-that-led-to-the-birth-of-amul",
-   "why": "From this story’s reading list"
+   "slug": "why-scotch-tape-is-called-scotch",
+   "why": "Same reading path"
   },
   {
-   "slug": "why-sneakers-are-called-sneakers",
+   "slug": "havells-the-name-that-came-with-the-purchase",
    "why": "Same reading path"
   }
  ],
  "the-fountain-pen-gandhi-asked-for": [
   {
    "slug": "the-comic-books-that-raised-a-generation",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-paycheques-behind-indias-test-cricket",
-   "why": "From this story’s reading list"
+   "slug": "rapidex-the-paperback-that-sold-india-the-english-dream",
+   "why": "Same reading path"
   },
   {
-   "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
-   "why": "From this story’s reading list"
+   "slug": "the-one-rupee-book",
+   "why": "Same reading path"
   }
  ],
  "pulwama-to-umbergaon-the-making-of-indias-pencil-industry": [
   {
-   "slug": "dcm-the-delhi-cloth-mills-and-lala-shri-ram",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "noida-the-emergency-township-that-makes-indias-phones",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "moradabad-the-mughal-town-that-makes-americas-christmas-decorations",
-   "why": "Also about Consumer & Retail"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "dcm-the-delhi-cloth-mills-and-lala-shri-ram",
+   "why": "From this story’s reading list"
   }
  ],
  "margherita-how-assams-tea-chests-built-indias-plywood-industry": [
   {
-   "slug": "aligarh-the-making-of-indias-lock-industry",
+   "slug": "when-indian-industrialists-built-their-own-towns",
    "why": "Same reading path"
   },
   {
-   "slug": "kannauj-the-making-of-indias-perfume-industry",
+   "slug": "aligarh-the-making-of-indias-lock-industry",
    "why": "Same reading path"
   },
   {
@@ -817,11 +817,11 @@
    "why": "Same reading path"
   },
   {
-   "slug": "gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh",
-   "why": "Also about Finance & Markets"
+   "slug": "baazee-vanished-its-people-shaped-indias-next-internet",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-millennium-bug-that-built-an-industry",
+   "slug": "jio-2016-the-price-war-that-ended-indian-telecoms-crowd",
    "why": "Same reading path"
   }
  ],
@@ -859,11 +859,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-dalda-tin-that-went-to-the-movies",
-   "why": "Also about Cinema"
+   "slug": "the-fountain-pen-gandhi-asked-for",
+   "why": "Same reading path"
   },
   {
-   "slug": "ramoji-rao-chits-pickles-and-eenadu",
+   "slug": "rapidex-the-paperback-that-sold-india-the-english-dream",
    "why": "Same reading path"
   }
  ],
@@ -925,15 +925,15 @@
  ],
  "the-making-of-delhi-press": [
   {
-   "slug": "ramoji-rao-chits-pickles-and-eenadu",
+   "slug": "mayapuri-the-press-that-gave-us-motu-patlu",
    "why": "Same reading path"
   },
   {
-   "slug": "mayapuri-the-press-that-gave-us-motu-patlu",
-   "why": "From this story’s reading list"
+   "slug": "the-one-rupee-book",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-comic-books-that-raised-a-generation",
+   "slug": "ramoji-rao-chits-pickles-and-eenadu",
    "why": "Same reading path"
   }
  ],
@@ -943,7 +943,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "bhiwandis-second-act-from-power-looms-to-online-shopping",
+   "slug": "noida-the-emergency-township-that-makes-indias-phones",
    "why": "Same reading path"
   },
   {
@@ -954,29 +954,29 @@
  "rediff-and-sify-indias-first-dot-com-bubble": [
   {
    "slug": "jio-2016-the-price-war-that-ended-indian-telecoms-crowd",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "niit-and-aptech-when-india-went-to-computer-class",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "who-funded-indian-cinema",
-   "why": "Also about Publishing & Media"
+   "slug": "faqir-chand-kohli-and-his-role-in-indias-it-revolution",
+   "why": "Same reading path"
   }
  ],
  "muthoot-the-gold-loan-bankers-of-kerala": [
+  {
+   "slug": "bajaj-finance-emi-card",
+   "why": "Same reading path"
+  },
   {
    "slug": "ramoji-rao-chits-pickles-and-eenadu",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-pursuit-of-gold",
-   "why": "From this story’s reading list"
+   "slug": "the-business-of-managing-other-peoples-businesses",
+   "why": "Same reading path"
   }
  ],
  "ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit": [
@@ -1027,7 +1027,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "bellarys-jeans-economy-from-british-army-uniforms-to-indias-denim-bazaars",
+   "slug": "bhilwara-the-rajasthan-town-that-clothed-indias-office-goers",
    "why": "Same reading path"
   },
   {
@@ -1083,7 +1083,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "bellarys-jeans-economy-from-british-army-uniforms-to-indias-denim-bazaars",
+   "slug": "tiruppur-the-making-of-indias-banian-town",
    "why": "Same reading path"
   },
   {
@@ -1101,14 +1101,14 @@
    "why": "Also about Auto & Mobility"
   },
   {
-   "slug": "mrf-from-toy-balloons-to-indias-tyre-giant",
-   "why": "Also about Auto & Mobility"
+   "slug": "singur-to-sanand-the-car-factory-that-changed-states",
+   "why": "Same reading path"
   }
  ],
  "a-towel-a-biscuit-and-the-faces-that-sold-them": [
   {
    "slug": "the-dalda-tin-that-went-to-the-movies",
-   "why": "Also about Cinema"
+   "why": "Same reading path"
   },
   {
    "slug": "the-comic-books-that-raised-a-generation",
@@ -1150,15 +1150,15 @@
  "jio-2016-the-price-war-that-ended-indian-telecoms-crowd": [
   {
    "slug": "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault",
-   "why": "From this story’s reading list"
+   "slug": "rediff-and-sify-indias-first-dot-com-bubble",
+   "why": "Same reading path"
   },
   {
    "slug": "faqir-chand-kohli-and-his-role-in-indias-it-revolution",
-   "why": "Also about Technology"
+   "why": "Same reading path"
   }
  ],
  "the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms": [
@@ -1206,15 +1206,15 @@
  "zoho-from-adventnet-to-tenkasi-without-venture-capital": [
   {
    "slug": "before-tally-was-tally",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "tiruppur-the-making-of-indias-banian-town",
-   "why": "From this story’s reading list"
+   "slug": "the-millennium-bug-that-built-an-industry",
+   "why": "Same reading path"
   },
   {
-   "slug": "apollo-the-hospital-that-needed-an-import-licence",
-   "why": "From this story’s reading list"
+   "slug": "infosys-seven-engineers-and-rs-10000",
+   "why": "Same reading path"
   }
  ],
  "how-the-piramals-turned-a-cotton-mill-inheritance-into-a-372-billion-dollar-deal": [
@@ -1237,11 +1237,11 @@
    "why": "Same reading path"
   },
   {
-   "slug": "how-hindustan-lever-survived-the-licence-raj",
-   "why": "From this story’s reading list"
+   "slug": "the-making-of-marico",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-sardas-of-darjeeling-the-vahdam-story",
+   "slug": "the-chemist-who-took-on-the-multinationals",
    "why": "Same reading path"
   }
  ],
@@ -1262,15 +1262,15 @@
  "the-maharajas-merchants-and-poets-who-built-indias-banks": [
   {
    "slug": "the-story-of-bombay-stock-exchange",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "the-original-equity-cult-of-india",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-businesses-that-crossed-the-radcliffe-line",
-   "why": "Also about Finance & Markets"
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Same reading path"
   }
  ],
  "the-sindhi-trading-routes-from-lagos-to-manila": [
@@ -1279,12 +1279,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition",
-   "why": "From this story’s reading list"
+   "slug": "before-essar-became-essar",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-crawford-market-shop-that-grew-on-the-death-of-the-seer",
-   "why": "Also about Consumer & Retail"
+   "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
+   "why": "Same reading path"
   }
  ],
  "hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition": [
@@ -1303,15 +1303,15 @@
  ],
  "the-business-of-managing-other-peoples-businesses": [
   {
-   "slug": "the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital",
+   "slug": "indian-life-insurance-sector",
    "why": "Same reading path"
   },
   {
-   "slug": "indian-life-insurance-sector",
-   "why": "From this story’s reading list"
+   "slug": "calcutta-agency-houses",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "slug": "muthoot-the-gold-loan-bankers-of-kerala",
    "why": "Same reading path"
   }
  ],
@@ -1329,10 +1329,24 @@
    "why": "Also about Consumer & Retail"
   }
  ],
+ "how-cdsl-caught-up-with-nsdl": [
+  {
+   "slug": "kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-narrative-of-zomatos-ipo",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "infosys-and-the-controller-of-capital-issues",
+   "why": "Hand-picked"
+  }
+ ],
  "the-somanys-the-gun-shop-and-oil-mill-behind-hindware-and-cera": [
   {
-   "slug": "metro-shoes-the-shoe-shop-named-after-a-bombay-cinema",
-   "why": "From this story’s reading list"
+   "slug": "the-sindhi-trading-routes-from-lagos-to-manila",
+   "why": "Same reading path"
   },
   {
    "slug": "how-the-marwaris-came-to-calcutta",
@@ -1359,16 +1373,30 @@
  ],
  "indias-largest-business-houses-1939": [
   {
-   "slug": "the-parsi-merchant-who-owned-powai",
+   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "of-whisky-pumps-and-power-the-merchant-houses-of-madras",
+   "slug": "the-parsi-merchant-who-owned-powai",
    "why": "From this story’s reading list"
   },
   {
    "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
    "why": "Also about Finance & Markets"
+  }
+ ],
+ "shriram-finance-and-the-second-hand-truck": [
+  {
+   "slug": "bajaj-finance-emi-card",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "tvs-the-bus-company-of-madurai",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "mahindra-and-mohammed-the-partner-who-went-to-pakistan",
+   "why": "Hand-picked"
   }
  ],
  "a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business": [
@@ -1409,36 +1437,36 @@
    "why": "Same reading path"
   },
   {
-   "slug": "woodlands-and-dasaprakash-the-making-of-the-udupi-hotel",
+   "slug": "rajasthans-sweet-shops-that-outlived-their-maharajas",
    "why": "Same reading path"
   }
  ],
  "sivakasi-indias-matchbox-fireworks-and-printing-capital": [
   {
+   "slug": "tiruppur-the-making-of-indias-banian-town",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "pulwama-to-umbergaon-the-making-of-indias-pencil-industry",
+   "why": "Same reading path"
+  },
+  {
    "slug": "the-comic-books-that-raised-a-generation",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "margherita-how-assams-tea-chests-built-indias-plywood-industry",
    "why": "Same reading path"
   }
  ],
  "when-indian-industrialists-built-their-own-towns": [
   {
    "slug": "dhule-the-town-built-around-a-road-and-a-river",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "noida-the-emergency-township-that-makes-indias-phones",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "royal-enfield-the-men-from-kallidaikurichi-part-1",
+   "why": "Same reading path"
   }
  ],
  "mokobara-launched-a-travel-brand-two-months-later-india-stopped-travelling": [
@@ -1458,15 +1486,15 @@
  "niit-and-aptech-when-india-went-to-computer-class": [
   {
    "slug": "rediff-and-sify-indias-first-dot-com-bubble",
-   "why": "Also about Technology"
-  },
-  {
-   "slug": "the-rs-1-lakh-audit-that-connected-naukri-and-zomato",
-   "why": "Also about Technology"
+   "why": "Same reading path"
   },
   {
    "slug": "hcl-six-men-who-left-dcm",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "computer-point-the-department-store-that-introduced-india-to-personal-computers",
+   "why": "Same reading path"
   }
  ],
  "when-india-printed-a-rupee-that-indians-could-not-spend": [
@@ -1485,16 +1513,16 @@
  ],
  "hcl-six-men-who-left-dcm": [
   {
-   "slug": "noida-the-emergency-township-that-makes-indias-phones",
-   "why": "From this story’s reading list"
+   "slug": "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore",
+   "why": "Same reading path"
   },
   {
-   "slug": "dcm-the-delhi-cloth-mills-and-lala-shri-ram",
-   "why": "From this story’s reading list"
+   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "why": "Same reading path"
   },
   {
-   "slug": "motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector",
-   "why": "From this story’s reading list"
+   "slug": "faqir-chand-kohli-and-his-role-in-indias-it-revolution",
+   "why": "Same reading path"
   }
  ],
  "dcm-the-delhi-cloth-mills-and-lala-shri-ram": [
@@ -1525,6 +1553,20 @@
    "why": "Hand-picked"
   }
  ],
+ "the-software-bill-that-held-back-mcx": [
+  {
+   "slug": "nse-the-rs-10000-crore-matching-engine",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-story-of-bombay-stock-exchange",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "infosys-and-the-controller-of-capital-issues",
+   "why": "Hand-picked"
+  }
+ ],
  "blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai": [
   {
    "slug": "penny-universities-the-coffeehouses-of-london",
@@ -1551,6 +1593,20 @@
   {
    "slug": "the-comic-books-that-raised-a-generation",
    "why": "Also about Cinema"
+  }
+ ],
+ "karur-vysya-banks-return-to-small-business": [
+  {
+   "slug": "muthoot-the-gold-loan-bankers-of-kerala",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "murugappa-from-burma-to-madras",
+   "why": "Hand-picked"
   }
  ],
  "daktar-burman-the-doctor-who-built-an-fmcg-empire": [
@@ -1595,18 +1651,32 @@
    "why": "Hand-picked"
   }
  ],
+ "federal-bank-how-keralas-remittance-business-financed-its-expansion": [
+  {
+   "slug": "muthoot-the-gold-loan-bankers-of-kerala",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Hand-picked"
+  }
+ ],
  "noida-the-emergency-township-that-makes-indias-phones": [
+  {
+   "slug": "pulwama-to-umbergaon-the-making-of-indias-pencil-industry",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "aligarh-the-making-of-indias-lock-industry",
+   "why": "Same reading path"
+  },
   {
    "slug": "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore",
    "why": "From this story’s reading list"
-  },
-  {
-   "slug": "hero-the-munjals-of-kamalia",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "pulwama-to-umbergaon-the-making-of-indias-pencil-industry",
-   "why": "Also about Engineering"
   }
  ],
  "rp-goenka-indias-original-takeover-tycoon": [
@@ -1623,6 +1693,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "city-union-bank-kumbakonams-business-of-lending-to-merchants": [
+  {
+   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "muthoot-the-gold-loan-bankers-of-kerala",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "murugappa-from-burma-to-madras",
+   "why": "Hand-picked"
+  }
+ ],
  "biocon-papaya-enzymes-to-insulin": [
   {
    "slug": "serum-institute-the-horse-breeders-who-made-vaccines",
@@ -1637,14 +1721,28 @@
    "why": "Also about Technology"
   }
  ],
- "boroline-the-elephant-that-became-a-household-brand": [
+ "kotak-mahindra-bank-the-finance-company-inside-a-bank": [
   {
-   "slug": "kissan-the-fruit-brand-that-partition-divided",
-   "why": "From this story’s reading list"
+   "slug": "mahindra-and-mohammed-the-partner-who-went-to-pakistan",
+   "why": "Hand-picked"
   },
   {
-   "slug": "fair-and-lovely-the-science-behind-a-2000-crore-brand",
-   "why": "From this story’s reading list"
+   "slug": "infosys-and-the-controller-of-capital-issues",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "bajaj-finance-emi-card",
+   "why": "Hand-picked"
+  }
+ ],
+ "boroline-the-elephant-that-became-a-household-brand": [
+  {
+   "slug": "gems-bond-and-the-battle-of-the-two-james-bonds",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "orient-fans-from-pspo-to-captain-cool",
+   "why": "Same reading path"
   },
   {
    "slug": "indian-coffee-house-the-caf-run-by-its-waiters",
@@ -1675,21 +1773,21 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
+   "slug": "rajkot-the-making-of-an-engineering-town",
    "why": "Also about Engineering"
   }
  ],
  "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks": [
   {
-   "slug": "the-story-of-bombay-stock-exchange",
+   "slug": "the-panic-of-1873-and-indias-silver-rupee",
    "why": "Same reading path"
   },
   {
-   "slug": "the-business-of-managing-other-peoples-businesses",
+   "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
    "why": "Same reading path"
   },
   {
-   "slug": "when-india-pledged-its-gold",
+   "slug": "the-curious-history-of-the-one-rupee-note",
    "why": "Same reading path"
   }
  ],
@@ -1735,6 +1833,20 @@
    "why": "Hand-picked"
   }
  ],
+ "the-truck-loans-behind-sundaram-finance": [
+  {
+   "slug": "ashok-leyland-the-legacy-of-raghunandan-saran",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "tvs-a-century-of-engineering-and-an-unfinished-family-partition",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "bajaj-finance-emi-card",
+   "why": "Hand-picked"
+  }
+ ],
  "serum-institute-the-horse-breeders-who-made-vaccines": [
   {
    "slug": "infosys-seven-engineers-and-rs-10000",
@@ -1745,8 +1857,22 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "ather-energy-the-scooter-that-took-five-years-to-reach-the-road",
+   "slug": "gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh",
    "why": "Also about Technology"
+  }
+ ],
+ "axis-bank-from-uti-to-indias-affluent-banking-market": [
+  {
+   "slug": "the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-origins-of-icici",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "upi-how-india-built-a-payment-network",
+   "why": "Hand-picked"
   }
  ],
  "when-punjab-met-mexico-in-the-fields-of-california": [
@@ -1835,15 +1961,15 @@
  ],
  "tiruppur-the-making-of-indias-banian-town": [
   {
-   "slug": "jockey-there-is-only-one",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "dhule-the-town-built-around-a-road-and-a-river",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "apollo-the-hospital-that-needed-an-import-licence",
+   "slug": "bellarys-jeans-economy-from-british-army-uniforms-to-indias-denim-bazaars",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "jockey-there-is-only-one",
    "why": "From this story’s reading list"
   }
  ],
@@ -1873,6 +1999,20 @@
   {
    "slug": "karkhana-zinda-tilismath-since-1920",
    "why": "From this story’s reading list"
+  }
+ ],
+ "manappurams-return-to-gold": [
+  {
+   "slug": "alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "bajaj-finance-emi-card",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Hand-picked"
   }
  ],
  "firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist": [
@@ -1905,30 +2045,30 @@
  ],
  "wipro-the-vanaspati-company-that-wrote-software": [
   {
+   "slug": "infosys-seven-engineers-and-rs-10000",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore",
+   "why": "Same reading path"
+  },
+  {
    "slug": "the-stationmasters-son-and-asian-paints-rs-30-lakh-computer",
    "why": "Same reading path"
-  },
-  {
-   "slug": "robosoft-udupi-apple",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "infosys-seven-engineers-and-rs-10000",
-   "why": "From this story’s reading list"
   }
  ],
  "gulshan-kumar-and-t-series-the-juice-seller-who-broke-hmvs-monopoly": [
   {
-   "slug": "pvr-the-transport-family-that-built-indias-multiplex-habit",
-   "why": "Also about Cinema"
+   "slug": "transport-corporation-of-india-the-truck-that-challenged-the-railways",
+   "why": "Same reading path"
   },
   {
-   "slug": "tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna",
-   "why": "From this story’s reading list"
+   "slug": "the-battle-for-lt-the-chhabrias-ambanis-and-birlas",
+   "why": "Same reading path"
   },
   {
-   "slug": "how-two-trapeze-artistes-bought-a-circus-on-instalments",
-   "why": "From this story’s reading list"
+   "slug": "campa-cola-pure-drinks",
+   "why": "Same reading path"
   }
  ],
  "pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet": [
@@ -1997,8 +2137,8 @@
    "why": "Same reading path"
   },
   {
-   "slug": "oberoi-the-clerk-who-bought-clarkes",
-   "why": "From this story’s reading list"
+   "slug": "rajasthans-sweet-shops-that-outlived-their-maharajas",
+   "why": "Same reading path"
   }
  ],
  "bandar-chhap-indias-original-charcoal-tooth-powder": [
@@ -2007,7 +2147,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "carona-the-forgotten-rival-of-bata",
+   "slug": "fair-and-lovely-the-science-behind-a-2000-crore-brand",
    "why": "From this story’s reading list"
   },
   {
@@ -2046,43 +2186,43 @@
  "infosys-seven-engineers-and-rs-10000": [
   {
    "slug": "faqir-chand-kohli-and-his-role-in-indias-it-revolution",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "biocon-papaya-enzymes-to-insulin",
-   "why": "Also about Technology"
+   "why": "Same reading path"
   },
   {
    "slug": "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "why": "Same reading path"
   }
  ],
  "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore": [
   {
-   "slug": "where-2-technologies-the-sydney-desktop-app-that-became-google-maps",
-   "why": "From this story’s reading list"
+   "slug": "jio-2016-the-price-war-that-ended-indian-telecoms-crowd",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906",
-   "why": "From this story’s reading list"
+   "slug": "rediff-and-sify-indias-first-dot-com-bubble",
+   "why": "Same reading path"
   },
   {
-   "slug": "how-a-1962-pune-diesel-engine-joint-venture-became-an-accidental-ai-stock",
-   "why": "Also about Engineering"
+   "slug": "hcl-six-men-who-left-dcm",
+   "why": "Same reading path"
   }
  ],
  "the-panic-of-1873-and-indias-silver-rupee": [
   {
-   "slug": "the-silver-gambler-and-the-quiet-millionaire",
-   "why": "Also about Commodities"
+   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "why": "Same reading path"
   },
   {
-   "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
-   "why": "Also about Commodities"
+   "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
+   "why": "Same reading path"
   },
   {
-   "slug": "indias-largest-business-houses-1939",
-   "why": "Also about Finance & Markets"
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Same reading path"
   }
  ],
  "oberoi-the-clerk-who-bought-clarkes": [
@@ -2101,12 +2241,12 @@
  ],
  "mahindra-and-mohammed-the-partner-who-went-to-pakistan": [
   {
-   "slug": "sonalika-of-wheat-and-tractors",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "hero-the-munjals-of-kamalia",
    "why": "Also about Auto & Mobility"
+  },
+  {
+   "slug": "sonalika-of-wheat-and-tractors",
+   "why": "From this story’s reading list"
   },
   {
    "slug": "the-paycheques-behind-indias-test-cricket",
@@ -2157,11 +2297,11 @@
  ],
  "aligarh-the-making-of-indias-lock-industry": [
   {
-   "slug": "rajkot-the-making-of-an-engineering-town",
+   "slug": "the-making-of-indias-ceramic-industry",
    "why": "Same reading path"
   },
   {
-   "slug": "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop",
+   "slug": "rajkot-the-making-of-an-engineering-town",
    "why": "Same reading path"
   },
   {
@@ -2189,7 +2329,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire",
+   "slug": "carona-the-forgotten-rival-of-bata",
    "why": "From this story’s reading list"
   },
   {
@@ -2245,7 +2385,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel",
+   "slug": "campa-cola-pure-drinks",
    "why": "Same reading path"
   },
   {
@@ -2326,10 +2466,10 @@
  "rajkot-the-making-of-an-engineering-town": [
   {
    "slug": "the-making-of-indias-ceramic-industry",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop",
+   "slug": "singur-to-sanand-the-car-factory-that-changed-states",
    "why": "Same reading path"
   },
   {
@@ -2409,16 +2549,16 @@
  ],
  "indian-coffee-house-the-caf-run-by-its-waiters": [
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
-   "why": "Also about Consumer & Retail"
-  },
-  {
-   "slug": "the-businesses-that-crossed-the-radcliffe-line",
-   "why": "Also about Consumer & Retail"
-  },
-  {
    "slug": "double-horse-from-the-rice-bazaars-of-thrissur",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "rajasthans-sweet-shops-that-outlived-their-maharajas",
+   "why": "Same reading path"
   }
  ],
  "motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector": [
@@ -2441,11 +2581,11 @@
    "why": "Same reading path"
   },
   {
-   "slug": "computer-point-the-department-store-that-introduced-india-to-personal-computers",
+   "slug": "zoho-from-adventnet-to-tenkasi-without-venture-capital",
    "why": "Same reading path"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "slug": "infosys-seven-engineers-and-rs-10000",
    "why": "Same reading path"
   }
  ],
@@ -2497,11 +2637,11 @@
    "why": "Same reading path"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "slug": "baazee-vanished-its-people-shaped-indias-next-internet",
    "why": "Same reading path"
   },
   {
-   "slug": "samarendra-kumar-mitra-and-the-making-of-indias-first-computer",
+   "slug": "wipro-the-vanaspati-company-that-wrote-software",
    "why": "Same reading path"
   }
  ],
@@ -2535,16 +2675,16 @@
  ],
  "walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars": [
   {
-   "slug": "vinod-sarafs-bet-on-the-chemical-behind-ibuprofen",
-   "why": "From this story’s reading list"
+   "slug": "the-chemist-who-took-on-the-multinationals",
+   "why": "Same reading path"
   },
   {
-   "slug": "ajit-kerkar-the-man-who-built-the-taj-group",
-   "why": "From this story’s reading list"
+   "slug": "the-battle-for-lt-the-chhabrias-ambanis-and-birlas",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-paycheques-behind-indias-test-cricket",
-   "why": "Also about Auto & Mobility"
+   "slug": "the-rs-15-subscription-behind-rapidos-3-billion-rise",
+   "why": "Same reading path"
   }
  ],
  "chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves": [
@@ -2557,7 +2697,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "haldiram-their-man-and-women",
+   "slug": "indian-coffee-house-the-caf-run-by-its-waiters",
    "why": "Same reading path"
   }
  ],
@@ -2613,8 +2753,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
-   "why": "Also about Technology"
+   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
+   "why": "Same reading path"
   }
  ],
  "robosoft-udupi-apple": [
@@ -2623,11 +2763,11 @@
    "why": "Same reading path"
   },
   {
-   "slug": "when-computer-was-a-job-title",
+   "slug": "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore",
    "why": "Same reading path"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "slug": "infosys-seven-engineers-and-rs-10000",
    "why": "Same reading path"
   }
  ],
@@ -2651,7 +2791,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "salman-khan-and-campa-cola",
+   "slug": "campa-cola-pure-drinks",
    "why": "Same reading path"
   },
   {
@@ -2689,11 +2829,11 @@
  ],
  "bellarys-jeans-economy-from-british-army-uniforms-to-indias-denim-bazaars": [
   {
-   "slug": "alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors",
+   "slug": "dhule-the-town-built-around-a-road-and-a-river",
    "why": "Same reading path"
   },
   {
-   "slug": "bhiwandis-second-act-from-power-looms-to-online-shopping",
+   "slug": "tiruppur-the-making-of-indias-banian-town",
    "why": "Same reading path"
   },
   {
@@ -2703,11 +2843,11 @@
  ],
  "burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen": [
   {
-   "slug": "cesc-the-london-company-that-switched-on-calcutta",
+   "slug": "the-jungle-origins-of-indian-petroleum",
    "why": "Same reading path"
   },
   {
-   "slug": "the-price-of-a-barrel-indias-history-of-oil-shocks",
+   "slug": "cesc-the-london-company-that-switched-on-calcutta",
    "why": "Same reading path"
   },
   {
@@ -2739,7 +2879,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
+   "slug": "the-crawford-market-shop-that-grew-on-the-death-of-the-seer",
    "why": "Also about Engineering"
   }
  ],
@@ -2767,8 +2907,8 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "havells-the-name-that-came-with-the-purchase",
-   "why": "Also about Consumer & Retail"
+   "slug": "spark-minda-and-the-minda-family-split",
+   "why": "Also about Auto & Mobility"
   }
  ],
  "the-okhla-in-noida": [
@@ -2913,11 +3053,11 @@
  ],
  "the-mathematician-who-beat-the-casino": [
   {
-   "slug": "when-europe-distrusted-zero",
+   "slug": "samarendra-kumar-mitra-and-the-making-of-indias-first-computer",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "samarendra-kumar-mitra-and-the-making-of-indias-first-computer",
+   "slug": "when-europe-distrusted-zero",
    "why": "From this story’s reading list"
   },
   {
@@ -2959,11 +3099,11 @@
    "why": "Same reading path"
   },
   {
-   "slug": "samarendra-kumar-mitra-and-the-making-of-indias-first-computer",
+   "slug": "niit-and-aptech-when-india-went-to-computer-class",
    "why": "Same reading path"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "slug": "faqir-chand-kohli-and-his-role-in-indias-it-revolution",
    "why": "Same reading path"
   }
  ],
@@ -2983,11 +3123,11 @@
  ],
  "cesc-the-london-company-that-switched-on-calcutta": [
   {
-   "slug": "the-price-of-a-barrel-indias-history-of-oil-shocks",
+   "slug": "the-jungle-origins-of-indian-petroleum",
    "why": "Same reading path"
   },
   {
-   "slug": "burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen",
+   "slug": "the-price-of-a-barrel-indias-history-of-oil-shocks",
    "why": "Same reading path"
   },
   {
@@ -3011,16 +3151,16 @@
  ],
  "transport-corporation-of-india-the-truck-that-challenged-the-railways": [
   {
-   "slug": "great-eastern-shipping-the-sugar-traders-who-bought-a-ship",
-   "why": "Also about Logistics"
+   "slug": "gulshan-kumar-and-t-series-the-juice-seller-who-broke-hmvs-monopoly",
+   "why": "Same reading path"
   },
   {
-   "slug": "shyam-steel-the-beriwalas-of-howrah",
-   "why": "From this story’s reading list"
+   "slug": "the-battle-for-lt-the-chhabrias-ambanis-and-birlas",
+   "why": "Same reading path"
   },
   {
-   "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
-   "why": "Also about Logistics"
+   "slug": "salman-khan-and-campa-cola",
+   "why": "Same reading path"
   }
  ],
  "a-tale-of-two-mayfairs": [
@@ -3081,11 +3221,11 @@
  ],
  "samarendra-kumar-mitra-and-the-making-of-indias-first-computer": [
   {
-   "slug": "when-computer-was-a-job-title",
+   "slug": "the-stuffed-moose-the-teashop-and-the-first-business-computers",
    "why": "Same reading path"
   },
   {
-   "slug": "computer-point-the-department-store-that-introduced-india-to-personal-computers",
+   "slug": "when-computer-was-a-job-title",
    "why": "Same reading path"
   },
   {
@@ -3103,7 +3243,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "two-faces-of-indian-aviation-indigos-1000-engine-bet-and-the-ghost-of-modiluft",
+   "slug": "pvr-the-transport-family-that-built-indias-multiplex-habit",
    "why": "Also in Delhi"
   }
  ],
@@ -3127,12 +3267,12 @@
    "why": "Same reading path"
   },
   {
-   "slug": "chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves",
-   "why": "Same reading path"
+   "slug": "nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire",
+   "why": "From this story’s reading list"
   },
   {
-   "slug": "ajit-kerkar-the-man-who-built-the-taj-group",
-   "why": "From this story’s reading list"
+   "slug": "blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai",
+   "why": "Same reading path"
   }
  ],
  "roorkee-and-the-making-of-indias-engineering-colleges": [
@@ -3155,11 +3295,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "vijay-sales-the-40-square-foot-shop",
+   "slug": "ajit-kerkar-the-man-who-built-the-taj-group",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "ajit-kerkar-the-man-who-built-the-taj-group",
+   "slug": "vijay-sales-the-40-square-foot-shop",
    "why": "From this story’s reading list"
   }
  ],
@@ -3169,11 +3309,11 @@
    "why": "Same reading path"
   },
   {
-   "slug": "wheeler-higginbotham-railway-booksellers",
+   "slug": "john-murrays-red-books-and-the-business-of-sightseeing",
    "why": "Same reading path"
   },
   {
-   "slug": "the-great-indian-newspaper-wars",
+   "slug": "wheeler-higginbotham-railway-booksellers",
    "why": "Same reading path"
   }
  ],
@@ -3183,12 +3323,12 @@
    "why": "Same reading path"
   },
   {
-   "slug": "milky-mist-paneer",
+   "slug": "double-horse-from-the-rice-bazaars-of-thrissur",
    "why": "Same reading path"
   },
   {
-   "slug": "mcdowells-of-whisky-cola-and-pizzas",
-   "why": "From this story’s reading list"
+   "slug": "rajasthans-sweet-shops-that-outlived-their-maharajas",
+   "why": "Same reading path"
   }
  ],
  "ram-advani-the-bookseller-of-hazratganj": [
@@ -3197,35 +3337,35 @@
    "why": "Same reading path"
   },
   {
-   "slug": "the-parsis-and-the-making-of-bombays-newspaper-industry",
+   "slug": "mayapuri-the-press-that-gave-us-motu-patlu",
    "why": "Same reading path"
   },
   {
-   "slug": "the-great-indian-newspaper-wars",
+   "slug": "the-birth-of-the-typewriter",
    "why": "Same reading path"
   }
  ],
  "the-jungle-origins-of-indian-petroleum": [
   {
    "slug": "cesc-the-london-company-that-switched-on-calcutta",
-   "why": "Also about Energy"
+   "why": "Same reading path"
   },
   {
    "slug": "the-price-of-a-barrel-indias-history-of-oil-shocks",
-   "why": "Also about Energy"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-agricultural-origins-of-culture",
-   "why": "From this story’s reading list"
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Same reading path"
   }
  ],
  "the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand": [
   {
-   "slug": "the-making-of-nirma",
-   "why": "From this story’s reading list"
+   "slug": "a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-soap-war-of-india",
+   "slug": "the-making-of-nirma",
    "why": "From this story’s reading list"
   },
   {
@@ -3277,15 +3417,15 @@
  ],
  "when-india-pledged-its-gold": [
   {
+   "slug": "indian-life-insurance-sector",
+   "why": "Same reading path"
+  },
+  {
    "slug": "kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market",
    "why": "Same reading path"
   },
   {
-   "slug": "the-business-of-managing-other-peoples-businesses",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "slug": "bajaj-finance-emi-card",
    "why": "Same reading path"
   }
  ],
@@ -3313,7 +3453,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "maggi-the-two-minute-noodle-that-vanished-for-five-months",
+   "slug": "the-fairytale-success-of-lijjat-papad",
    "why": "Same reading path"
   }
  ],
@@ -3333,25 +3473,25 @@
  ],
  "flipkart-the-making-of-an-indian-retailer": [
   {
-   "slug": "the-couple-who-changed-supermarket-shopping",
-   "why": "From this story’s reading list"
+   "slug": "before-tally-was-tally",
+   "why": "Same reading path"
   },
   {
-   "slug": "before-bubble-wrap-was-packaging",
-   "why": "From this story’s reading list"
+   "slug": "the-stationmasters-son-and-asian-paints-rs-30-lakh-computer",
+   "why": "Same reading path"
   },
   {
-   "slug": "ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit",
-   "why": "Also about Consumer & Retail"
+   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "why": "Same reading path"
   }
  ],
  "kota-the-factory-town-that-took-to-teaching": [
   {
-   "slug": "s-chand-and-the-textbook-publishers-of-delhi",
+   "slug": "the-making-of-indias-ceramic-industry",
    "why": "Same reading path"
   },
   {
-   "slug": "kannauj-the-making-of-indias-perfume-industry",
+   "slug": "bhilwara-the-rajasthan-town-that-clothed-indias-office-goers",
    "why": "Same reading path"
   },
   {
@@ -3439,7 +3579,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "indian-coffee-house-the-caf-run-by-its-waiters",
+   "slug": "federal-bank-how-keralas-remittance-business-financed-its-expansion",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -3481,22 +3621,22 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-panic-of-1873-and-indias-silver-rupee",
+   "slug": "the-silver-gambler-and-the-quiet-millionaire",
    "why": "Also about Commodities"
   }
  ],
  "when-rin-became-its-own-competitor": [
   {
+   "slug": "the-making-of-marico",
+   "why": "Same reading path"
+  },
+  {
    "slug": "parachute-ki-kasam-marico-vs-hindustan-lever",
    "why": "Same reading path"
   },
   {
-   "slug": "sticky-beginnings",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-dalda-tin-that-went-to-the-movies",
-   "why": "Also about FMCG"
+   "slug": "the-battle-for-lt-the-chhabrias-ambanis-and-birlas",
+   "why": "Same reading path"
   }
  ],
  "cotton-railways-and-the-making-of-bombay": [
@@ -3519,26 +3659,26 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "royal-enfield-the-men-from-kallidaikurichi-part-1",
+   "slug": "mrf-from-toy-balloons-to-indias-tyre-giant",
    "why": "Also about Auto & Mobility"
   },
   {
-   "slug": "lambretta-from-milan-to-lucknow",
+   "slug": "the-truck-loans-behind-sundaram-finance",
    "why": "Also about Auto & Mobility"
   }
  ],
  "dhule-the-town-built-around-a-road-and-a-river": [
   {
    "slug": "the-making-of-indias-ceramic-industry",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors",
+   "why": "Same reading path"
   },
   {
    "slug": "kalol-kapadia-mills-the-forgotten-origins-of-sintex",
    "why": "From this story’s reading list"
-  },
-  {
-   "slug": "bhilwara-the-rajasthan-town-that-clothed-indias-office-goers",
-   "why": "Also about Textiles"
   }
  ],
  "the-great-indian-newspaper-wars": [
@@ -3547,7 +3687,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "the-making-of-delhi-press",
+   "slug": "rapidex-the-paperback-that-sold-india-the-english-dream",
    "why": "Same reading path"
   },
   {
@@ -3571,30 +3711,30 @@
  ],
  "sugar-shakkar-cheeni-and-misri": [
   {
+   "slug": "how-rubber-got-its-name",
+   "why": "Same reading path"
+  },
+  {
    "slug": "how-the-marwaris-came-to-calcutta",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "williamson-magor-victim-of-a-massive-debt-trap",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "surajmull-nagarmull-the-marwari-acquisition-empire",
-   "why": "From this story’s reading list"
+   "slug": "how-the-coconut-got-its-name",
+   "why": "Same reading path"
   }
  ],
  "the-making-of-indias-ceramic-industry": [
   {
+   "slug": "rajkot-the-making-of-an-engineering-town",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "pulwama-to-umbergaon-the-making-of-indias-pencil-industry",
+   "why": "Same reading path"
+  },
+  {
    "slug": "how-jindals-mastered-steel",
    "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-railway-contractors-of-kutch",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "rajkot-the-making-of-an-engineering-town",
-   "why": "Also about Engineering"
   }
  ],
  "godrej-from-anchor-locks-to-ballot-boxes": [
@@ -3631,7 +3771,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "baazee-vanished-its-people-shaped-indias-next-internet",
+   "slug": "pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet",
    "why": "Also about Consumer & Retail"
   },
   {
@@ -3649,17 +3789,17 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "slug": "swadeshi-movement",
    "why": "Also about Textiles"
   }
  ],
  "when-satyams-cash-disappeared": [
   {
-   "slug": "before-tally-was-tally",
+   "slug": "the-women-who-knew-too-much",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-women-who-knew-too-much",
+   "slug": "before-tally-was-tally",
    "why": "From this story’s reading list"
   },
   {
@@ -3687,26 +3827,26 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "to-decide-is-to-cut-off",
+   "slug": "the-agricultural-origins-of-culture",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
    "why": "Also about Culture & History"
   }
  ],
  "double-horse-from-the-rice-bazaars-of-thrissur": [
   {
-   "slug": "double-seven-indias-sarkari-cola",
-   "why": "From this story’s reading list"
+   "slug": "a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business",
+   "why": "Same reading path"
   },
   {
-   "slug": "hokey-pokey-the-origins-of-epigamia",
-   "why": "From this story’s reading list"
+   "slug": "the-fairytale-success-of-lijjat-papad",
+   "why": "Same reading path"
   },
   {
-   "slug": "gin-tonic-and-the-british-empire",
-   "why": "From this story’s reading list"
+   "slug": "indian-coffee-house-the-caf-run-by-its-waiters",
+   "why": "Same reading path"
   }
  ],
  "gems-bond-and-the-battle-of-the-two-james-bonds": [
@@ -3719,7 +3859,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "a-radio-brand-binaca",
+   "slug": "the-dalda-tin-that-went-to-the-movies",
    "why": "Same reading path"
   }
  ],
@@ -3733,7 +3873,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
+   "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   }
  ],
@@ -3747,21 +3887,21 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
    "why": "Also about Culture & History"
   }
  ],
  "c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones": [
   {
-   "slug": "the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906",
-   "why": "From this story’s reading list"
+   "slug": "the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore",
+   "why": "Same reading path"
   },
   {
-   "slug": "where-2-technologies-the-sydney-desktop-app-that-became-google-maps",
-   "why": "From this story’s reading list"
+   "slug": "jio-2016-the-price-war-that-ended-indian-telecoms-crowd",
+   "why": "Same reading path"
   },
   {
-   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "slug": "hcl-six-men-who-left-dcm",
    "why": "Same reading path"
   }
  ],
@@ -3775,7 +3915,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "the-comic-books-that-raised-a-generation",
+   "slug": "the-fountain-pen-gandhi-asked-for",
    "why": "Same reading path"
   }
  ],
@@ -3809,15 +3949,15 @@
  ],
  "woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand": [
   {
+   "slug": "campa-cola-pure-drinks",
+   "why": "Same reading path"
+  },
+  {
    "slug": "kent-from-oil-meters-to-water-purifiers",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "jaquar-the-making-of-an-indian-bath-fittings-brand",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays",
+   "slug": "the-rs-15-subscription-behind-rapidos-3-billion-rise",
    "why": "Same reading path"
   }
  ],
@@ -3837,11 +3977,11 @@
  ],
  "keynes-the-fund-manager": [
   {
-   "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
+   "slug": "the-pursuit-of-gold",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-pursuit-of-gold",
+   "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
    "why": "From this story’s reading list"
   },
   {
@@ -3859,7 +3999,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
+   "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   }
  ],
@@ -3873,7 +4013,7 @@
    "why": "Also about Cinema"
   },
   {
-   "slug": "bookmyshow-from-rugby-tickets-to-bollywood",
+   "slug": "who-funded-indian-cinema",
    "why": "Also about Cinema"
   }
  ],
@@ -3887,17 +4027,17 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
+   "slug": "the-making-of-sainik-schools",
    "why": "Also about Culture & History"
   }
  ],
  "nerolac-the-british-tata-and-japanese-connection": [
   {
-   "slug": "the-making-of-lakme",
+   "slug": "sticky-beginnings",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "sticky-beginnings",
+   "slug": "the-making-of-lakme",
    "why": "From this story’s reading list"
   },
   {
@@ -3950,29 +4090,29 @@
  "virji-vora-and-the-pepper-trade": [
   {
    "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
-   "why": "Also about Finance & Markets"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-maharajas-merchants-and-poets-who-built-indias-banks",
-   "why": "Also about Finance & Markets"
+   "slug": "of-banias-agarwals-and-marwaris",
+   "why": "Same reading path"
   }
  ],
  "the-chettiars-bankers-across-the-bay-of-bengal": [
   {
-   "slug": "shekhawati-region-hub-of-army-traders",
+   "slug": "of-banias-agarwals-and-marwaris",
    "why": "Same reading path"
   },
   {
-   "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
+   "slug": "the-indian-bankers-of-the-silk-road",
    "why": "Same reading path"
   },
   {
    "slug": "virji-vora-and-the-pepper-trade",
-   "why": "Also about Finance & Markets"
+   "why": "Same reading path"
   }
  ],
  "the-malhotras-and-the-making-of-topaz": [
@@ -3985,7 +4125,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-making-of-marico",
+   "slug": "when-indias-cigarette-giant-sold-condoms",
    "why": "Also about FMCG"
   }
  ],
@@ -4005,30 +4145,30 @@
  ],
  "raj-comics-and-the-one-rupee-superhero-economy": [
   {
-   "slug": "1982-the-year-indian-advertising-changed-forever",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-paycheques-behind-indias-test-cricket",
-   "why": "Also about Culture & History"
-  },
-  {
    "slug": "the-comic-books-that-raised-a-generation",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-making-of-navneet",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "john-murrays-red-books-and-the-business-of-sightseeing",
+   "why": "Same reading path"
   }
  ],
  "forbes-from-cotton-trading-to-aquaguard": [
   {
-   "slug": "the-making-of-an-agrochemical-giant-from-india",
-   "why": "From this story’s reading list"
+   "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-forgotten-silk-mills-of-bombay",
-   "why": "From this story’s reading list"
+   "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
+   "why": "Same reading path"
   },
   {
-   "slug": "jain-irrigation-from-kerosene-to-mango-pulp",
-   "why": "From this story’s reading list"
+   "slug": "spices-a-chilli-and-pepper-story",
+   "why": "Same reading path"
   }
  ],
  "gin-tonic-and-the-british-empire": [
@@ -4037,12 +4177,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "amrut-from-the-army-canteen-to-scotland",
+   "slug": "mcdowells-of-whisky-cola-and-pizzas",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-first-brandy",
-   "why": "Also about Food & Beverage"
+   "slug": "amrut-from-the-army-canteen-to-scotland",
+   "why": "From this story’s reading list"
   }
  ],
  "ajit-kerkar-the-man-who-built-the-taj-group": [
@@ -4061,11 +4201,11 @@
  ],
  "lifebuoy-and-the-curious-case-of-tatas-ok-soap": [
   {
-   "slug": "the-making-of-lakme",
+   "slug": "sticky-beginnings",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-making-of-marico",
+   "slug": "the-making-of-lakme",
    "why": "From this story’s reading list"
   },
   {
@@ -4149,12 +4289,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "before-essar-became-essar",
-   "why": "Also about Engineering"
+   "slug": "walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-industrial-children-of-indias-nuclear-programme",
-   "why": "Also about Engineering"
+   "slug": "when-rin-became-its-own-competitor",
+   "why": "Same reading path"
   }
  ],
  "when-wheel-detergent-became-a-political-problem": [
@@ -4216,15 +4356,15 @@
  "mayapuri-the-press-that-gave-us-motu-patlu": [
   {
    "slug": "the-one-rupee-book",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-sahu-jains-of-najibabad",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "the-making-of-delhi-press",
-   "why": "Also about Publishing & Media"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "john-murrays-red-books-and-the-business-of-sightseeing",
+   "why": "Same reading path"
   }
  ],
  "the-parsi-merchant-who-owned-powai": [
@@ -4243,15 +4383,15 @@
  ],
  "dr-lagoo-dabur-and-the-business-of-medical-endorsements": [
   {
+   "slug": "lata-mangeshkars-only-commercial",
+   "why": "Same reading path"
+  },
+  {
    "slug": "vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta",
    "why": "From this story’s reading list"
   },
   {
    "slug": "bengal-chemical-the-business-of-swadeshi",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "butto-kristo-paul-co-the-counter-before-the-factory",
    "why": "From this story’s reading list"
   }
  ],
@@ -4261,8 +4401,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business",
-   "why": "Also about Food & Beverage"
+   "slug": "dukes-the-soft-drink-named-after-a-cricket-ball",
+   "why": "From this story’s reading list"
   },
   {
    "slug": "kokum-the-souring-agent-of-the-western-ghats",
@@ -4272,11 +4412,11 @@
  "of-banias-agarwals-and-marwaris": [
   {
    "slug": "shekhawati-region-hub-of-army-traders",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "how-a-self-taught-ca-developed-popular-investing-platforms",
-   "why": "From this story’s reading list"
+   "slug": "of-whisky-pumps-and-power-the-merchant-houses-of-madras",
+   "why": "Same reading path"
   },
   {
    "slug": "british-india-corporation-and-mundhra-affair",
@@ -4285,15 +4425,15 @@
  ],
  "dukes-the-soft-drink-named-after-a-cricket-ball": [
   {
-   "slug": "salman-khan-and-campa-cola",
-   "why": "From this story’s reading list"
+   "slug": "the-wartime-origins-of-fanta",
+   "why": "Same reading path"
   },
   {
-   "slug": "parle-the-great-indian-fizz",
-   "why": "From this story’s reading list"
+   "slug": "haagen-dazs-a-name-that-means-nothing",
+   "why": "Same reading path"
   },
   {
-   "slug": "sugar-shakkar-cheeni-and-misri",
+   "slug": "from-military-twill-to-everyday-trousers-how-chinos-got-their-name",
    "why": "Same reading path"
   }
  ],
@@ -4321,7 +4461,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-making-of-sainik-schools",
+   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
    "why": "Also about Culture & History"
   }
  ],
@@ -4345,11 +4485,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-stag-story",
-   "why": "From this story’s reading list"
+   "slug": "metro-shoes-the-shoe-shop-named-after-a-bombay-cinema",
+   "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "metro-shoes-the-shoe-shop-named-after-a-bombay-cinema",
+   "slug": "hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -4391,7 +4531,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
+   "slug": "the-dalda-tin-that-went-to-the-movies",
    "why": "Same reading path"
   }
  ],
@@ -4411,39 +4551,39 @@
  ],
  "the-dark-origins-of-nursery-rhymes": [
   {
-   "slug": "how-the-coconut-got-its-name",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "the-origins-of-the-entrepreneur",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "how-the-coconut-got-its-name",
+   "why": "From this story’s reading list"
+  },
+  {
+   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
    "why": "Also about Culture & History"
   }
  ],
  "the-birth-of-the-typewriter": [
   {
-   "slug": "the-colours-of-technicolor",
-   "why": "From this story’s reading list"
+   "slug": "wheeler-higginbotham-railway-booksellers",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault",
-   "why": "From this story’s reading list"
+   "slug": "john-murrays-red-books-and-the-business-of-sightseeing",
+   "why": "Same reading path"
   },
   {
-   "slug": "before-jiosaavn-there-was-bodvod",
-   "why": "Also about Publishing & Media"
+   "slug": "the-parsis-and-the-making-of-bombays-newspaper-industry",
+   "why": "Same reading path"
   }
  ],
  "britain-india-sterling-balances": [
   {
-   "slug": "tata-war-babies",
+   "slug": "indias-largest-business-houses-1939",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "indias-largest-business-houses-1939",
+   "slug": "tata-war-babies",
    "why": "From this story’s reading list"
   },
   {
@@ -4457,7 +4597,7 @@
    "why": "Also about Food & Beverage"
   },
   {
-   "slug": "the-origins-of-alcohol-proof",
+   "slug": "gin-tonic-and-the-british-empire",
    "why": "Also about Food & Beverage"
   },
   {
@@ -4482,24 +4622,24 @@
  "when-escalator-was-a-brand-name": [
   {
    "slug": "haagen-dazs-a-name-that-means-nothing",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "jaquar-the-making-of-an-indian-bath-fittings-brand",
-   "why": "From this story’s reading list"
+   "slug": "the-bomb-they-called-the-gadget",
+   "why": "Same reading path"
   },
   {
    "slug": "from-military-twill-to-everyday-trousers-how-chinos-got-their-name",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   }
  ],
  "lata-mangeshkars-only-commercial": [
   {
-   "slug": "the-business-of-remembering",
-   "why": "From this story’s reading list"
+   "slug": "dr-lagoo-dabur-and-the-business-of-medical-endorsements",
+   "why": "Same reading path"
   },
   {
-   "slug": "havmor-from-karachi-to-ahmedabad",
+   "slug": "the-business-of-remembering",
    "why": "From this story’s reading list"
   },
   {
@@ -4517,22 +4657,22 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "john-murrays-red-books-and-the-business-of-sightseeing",
+   "slug": "broadcasting-before-the-radio",
    "why": "Also about Publishing & Media"
   }
  ],
  "how-the-coconut-got-its-name": [
   {
    "slug": "from-military-twill-to-everyday-trousers-how-chinos-got-their-name",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament",
-   "why": "From this story’s reading list"
+   "slug": "the-origins-of-the-entrepreneur",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-making-of-sainik-schools",
-   "why": "From this story’s reading list"
+   "slug": "when-escalator-was-a-brand-name",
+   "why": "Same reading path"
   }
  ],
  "mughal-e-azam-and-the-friday-release": [
@@ -4580,15 +4720,15 @@
  "the-indian-bankers-of-the-silk-road": [
   {
    "slug": "how-the-marwaris-came-to-calcutta",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-indian-monsoon-story",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
-   "why": "Also about Commodities"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "why": "Same reading path"
   }
  ],
  "when-indian-weavers-could-walk-away-from-the-east-india-company": [
@@ -4607,12 +4747,12 @@
  ],
  "from-military-twill-to-everyday-trousers-how-chinos-got-their-name": [
   {
-   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
-   "why": "Also about Culture & History"
+   "slug": "how-the-coconut-got-its-name",
+   "why": "Same reading path"
   },
   {
-   "slug": "dungarees-the-bombay-connection",
-   "why": "From this story’s reading list"
+   "slug": "the-origins-of-the-entrepreneur",
+   "why": "Same reading path"
   },
   {
    "slug": "burberry-and-the-trench-coat",
@@ -4621,16 +4761,16 @@
  ],
  "how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly": [
   {
+   "slug": "the-soap-war-of-india",
+   "why": "Same reading path"
+  },
+  {
    "slug": "the-industries-that-built-the-smartphone-before-it-existed",
    "why": "Also about Technology"
   },
   {
    "slug": "the-eight-men-who-left-shockley",
    "why": "Also about Technology"
-  },
-  {
-   "slug": "bretton-woods-the-making-and-unmaking-of-an-economic-order",
-   "why": "From this story’s reading list"
   }
  ],
  "the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament": [
@@ -4649,40 +4789,40 @@
  ],
  "john-murrays-red-books-and-the-business-of-sightseeing": [
   {
-   "slug": "eve-curie-the-writer-in-a-family-of-scientists",
-   "why": "From this story’s reading list"
+   "slug": "why-stationery-and-stationary-sound-alike",
+   "why": "Same reading path"
   },
   {
-   "slug": "how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames",
-   "why": "From this story’s reading list"
+   "slug": "panchang-the-five-limbs-of-a-day",
+   "why": "Same reading path"
   },
   {
-   "slug": "lalit-modi-man-of-many-season",
-   "why": "From this story’s reading list"
+   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
+   "why": "Same reading path"
   }
  ],
  "the-map-underneath": [
   {
+   "slug": "surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "moradabad-the-mughal-town-that-makes-americas-christmas-decorations",
+   "why": "Same reading path"
+  },
+  {
    "slug": "maritime-trade-orissa",
    "why": "From this story’s reading list"
-  },
-  {
-   "slug": "maritime-history-of-andhradesa",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-forgotten-silk-mills-of-bombay",
-   "why": "Also about Commodities"
   }
  ],
  "the-paisa-fund-crowdfunding-indias-industrialisation": [
   {
    "slug": "the-story-of-bombay-stock-exchange",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "the-origins-of-icici",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
    "slug": "the-parsis-of-bombay",
@@ -4769,7 +4909,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
+   "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   }
  ],
@@ -4783,22 +4923,22 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "campa-cola-pure-drinks",
-   "why": "Also about Food & Beverage"
+   "slug": "jaquar-the-making-of-an-indian-bath-fittings-brand",
+   "why": "From this story’s reading list"
   }
  ],
  "sticky-beginnings": [
   {
    "slug": "from-tagore-to-the-cinthol-man",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-making-of-marico",
-   "why": "From this story’s reading list"
+   "slug": "crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-bombay-basement-and-the-ludhiana-oven",
-   "why": "Also about FMCG"
+   "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
+   "why": "Same reading path"
   }
  ],
  "behind-the-phrase-guns-and-butter": [
@@ -4863,7 +5003,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "prahalad-core-competence-and-the-enron-irony",
+   "slug": "federal-bank-how-keralas-remittance-business-financed-its-expansion",
    "why": "Also about Consumer & Retail"
   },
   {
@@ -4902,15 +5042,15 @@
  "great-eastern-shipping-the-sugar-traders-who-bought-a-ship": [
   {
    "slug": "sumati-morarjee-the-lioness-of-indian-shipping",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-shroffs-a-family-that-shaped-indias-chemical-industry",
-   "why": "From this story’s reading list"
+   "slug": "before-essar-became-essar",
+   "why": "Same reading path"
   },
   {
    "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
-   "why": "Also about Logistics"
+   "why": "Same reading path"
   }
  ],
  "rupa-the-agarwalas-and-the-business-of-baniyans": [
@@ -4957,16 +5097,16 @@
  ],
  "of-whisky-pumps-and-power-the-merchant-houses-of-madras": [
   {
-   "slug": "how-a-self-taught-ca-developed-popular-investing-platforms",
-   "why": "From this story’s reading list"
+   "slug": "shekhawati-region-hub-of-army-traders",
+   "why": "Same reading path"
   },
   {
-   "slug": "power-of-information",
-   "why": "From this story’s reading list"
+   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-dadhas-of-madras",
-   "why": "From this story’s reading list"
+   "slug": "when-a-trading-company-had-three-armies",
+   "why": "Same reading path"
   }
  ],
  "the-shroffs-a-family-that-shaped-indias-chemical-industry": [
@@ -4979,22 +5119,22 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-fountain-pen-gandhi-asked-for",
+   "slug": "the-industrial-children-of-indias-nuclear-programme",
    "why": "Also about Engineering"
   }
  ],
  "how-the-marwaris-came-to-calcutta": [
   {
+   "slug": "the-greek-trading-house-that-became-a-tata-company",
+   "why": "Same reading path"
+  },
+  {
    "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
    "why": "Same reading path"
   },
   {
-   "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
+   "slug": "spices-a-chilli-and-pepper-story",
    "why": "Same reading path"
-  },
-  {
-   "slug": "dunlopillo-from-tyres-to-mattresses",
-   "why": "From this story’s reading list"
   }
  ],
  "where-2-technologies-the-sydney-desktop-app-that-became-google-maps": [
@@ -5007,7 +5147,7 @@
    "why": "Also about Communication"
   },
   {
-   "slug": "infosys-and-the-controller-of-capital-issues",
+   "slug": "the-software-bill-that-held-back-mcx",
    "why": "Also about Technology"
   }
  ],
@@ -5021,8 +5161,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
-   "why": "Also about Culture & History"
+   "slug": "chal-meri-luna-the-moped-that-became-a-trophy",
+   "why": "Also about Cinema"
   }
  ],
  "the-origins-of-pep": [
@@ -5035,7 +5175,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet",
+   "slug": "the-rs-1-lakh-audit-that-connected-naukri-and-zomato",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5063,36 +5203,36 @@
    "why": "Same reading path"
   },
   {
-   "slug": "the-sardas-of-darjeeling-the-vahdam-story",
+   "slug": "the-dalda-tin-that-went-to-the-movies",
    "why": "Same reading path"
   }
  ],
  "why-is-it-called-portland-cement": [
   {
    "slug": "the-bomb-they-called-the-gadget",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "before-tata-steel",
-   "why": "From this story’s reading list"
+   "slug": "when-escalator-was-a-brand-name",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-paycheques-behind-indias-test-cricket",
-   "why": "Also about Engineering"
+   "slug": "why-sneakers-are-called-sneakers",
+   "why": "Same reading path"
   }
  ],
  "the-one-rupee-book": [
   {
-   "slug": "how-tips-got-its-name",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "rapidex-the-paperback-that-sold-india-the-english-dream",
-   "why": "Also about Publishing & Media"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-colonel-in-fiction",
-   "why": "From this story’s reading list"
+   "slug": "the-fountain-pen-gandhi-asked-for",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "mayapuri-the-press-that-gave-us-motu-patlu",
+   "why": "Same reading path"
   }
  ],
  "burberry-and-the-trench-coat": [
@@ -5119,7 +5259,7 @@
    "why": "Also about Communication"
   },
   {
-   "slug": "firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist",
+   "slug": "ather-energy-the-scooter-that-took-five-years-to-reach-the-road",
    "why": "Also about Technology"
   }
  ],
@@ -5133,7 +5273,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "of-banias-agarwals-and-marwaris",
+   "slug": "the-parsi-merchant-who-owned-powai",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5203,7 +5343,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "indian-coffee-house-the-caf-run-by-its-waiters",
+   "slug": "federal-bank-how-keralas-remittance-business-financed-its-expansion",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -5223,30 +5363,30 @@
  ],
  "the-origins-of-icici": [
   {
-   "slug": "the-early-days-of-the-indian-stock-market",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "the-story-of-bombay-stock-exchange",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-parsis-of-bombay",
-   "why": "From this story’s reading list"
+   "slug": "the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "muthoot-the-gold-loan-bankers-of-kerala",
+   "why": "Same reading path"
   }
  ],
  "haagen-dazs-a-name-that-means-nothing": [
   {
-   "slug": "two-acts",
-   "why": "From this story’s reading list"
+   "slug": "the-wartime-origins-of-fanta",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-accidental-business-of-breakfast-cereals",
-   "why": "From this story’s reading list"
+   "slug": "dukes-the-soft-drink-named-after-a-cricket-ball",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-making-of-indias-wine-industry",
-   "why": "Also about Food & Beverage"
+   "slug": "the-motel-chain-that-sold-intel-its-name",
+   "why": "Same reading path"
   }
  ],
  "who-financed-indias-early-cinema": [
@@ -5266,15 +5406,15 @@
  "the-stuffed-moose-the-teashop-and-the-first-business-computers": [
   {
    "slug": "before-tally-was-tally",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "story-of-automation",
-   "why": "From this story’s reading list"
+   "slug": "when-computer-was-a-job-title",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-black-box-behind-television-ratings",
-   "why": "Also about Technology"
+   "slug": "faqir-chand-kohli-and-his-role-in-indias-it-revolution",
+   "why": "Same reading path"
   }
  ],
  "dungarees-the-bombay-connection": [
@@ -5283,21 +5423,21 @@
    "why": "Also about Textiles"
   },
   {
-   "slug": "davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry",
+   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
    "why": "Also about Textiles"
   },
   {
-   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
+   "slug": "davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry",
    "why": "Also about Textiles"
   }
  ],
  "the-accidental-business-of-breakfast-cereals": [
   {
-   "slug": "the-horlick-mountains",
+   "slug": "two-acts",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "two-acts",
+   "slug": "the-horlick-mountains",
    "why": "From this story’s reading list"
   },
   {
@@ -5307,15 +5447,15 @@
  ],
  "before-tally-was-tally": [
   {
-   "slug": "the-women-who-knew-too-much",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "story-of-automation",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "when-computer-was-a-job-title",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "zoho-from-adventnet-to-tenkasi-without-venture-capital",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-women-who-knew-too-much",
    "why": "From this story’s reading list"
   }
  ],
@@ -5325,8 +5465,8 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "why-air-conditioners-are-measured-in-tons-of-ice",
-   "why": "Also about Consumer & Retail"
+   "slug": "story-of-automation",
+   "why": "From this story’s reading list"
   },
   {
    "slug": "nivia-the-football-from-jalandhar",
@@ -5335,11 +5475,11 @@
  ],
  "when-computer-was-a-job-title": [
   {
-   "slug": "robosoft-udupi-apple",
+   "slug": "samarendra-kumar-mitra-and-the-making-of-indias-first-computer",
    "why": "Same reading path"
   },
   {
-   "slug": "the-millennium-bug-that-built-an-industry",
+   "slug": "robosoft-udupi-apple",
    "why": "Same reading path"
   },
   {
@@ -5371,7 +5511,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly",
+   "slug": "two-faces-of-indian-aviation-indigos-1000-engine-bet-and-the-ghost-of-modiluft",
    "why": "Also about Airlines"
   }
  ],
@@ -5399,22 +5539,22 @@
    "why": "Same reading path"
   },
   {
-   "slug": "the-great-indian-newspaper-wars",
+   "slug": "the-birth-of-the-typewriter",
    "why": "Same reading path"
   }
  ],
  "the-horlick-mountains": [
   {
    "slug": "the-italian-origins-of-bisleri",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "a-brain-tonic-called-coca-cola",
-   "why": "From this story’s reading list"
+   "slug": "brand-story-of-britannia",
+   "why": "Same reading path"
   },
   {
-   "slug": "sandwich-a-gamblers-meal",
-   "why": "Also about Food & Beverage"
+   "slug": "making-of-tea-capitalism-culture-and-more",
+   "why": "Same reading path"
   }
  ],
  "aspirins-journey": [
@@ -5433,15 +5573,15 @@
  ],
  "two-acts": [
   {
-   "slug": "the-italian-origins-of-bisleri",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "a-brain-tonic-called-coca-cola",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "rajasthans-sweet-shops-that-outlived-their-maharajas",
+   "slug": "the-italian-origins-of-bisleri",
+   "why": "From this story’s reading list"
+  },
+  {
+   "slug": "sandwich-a-gamblers-meal",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -5465,12 +5605,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-rubber-got-its-name",
-   "why": "Also about Commodities"
+   "slug": "the-indian-monsoon-story",
+   "why": "From this story’s reading list"
   },
   {
-   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
-   "why": "From this story’s reading list"
+   "slug": "the-indian-trade-routes-hidden-in-the-english-dictionary",
+   "why": "Also about Commodities"
   }
  ],
  "the-foot-soldiers": [
@@ -5497,17 +5637,17 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
+   "slug": "why-air-conditioners-are-measured-in-tons-of-ice",
    "why": "Also about Consumer & Retail"
   }
  ],
  "agricultural-subsidies-and-the-growth-of-the-drug": [
   {
-   "slug": "spices-a-chilli-and-pepper-story",
+   "slug": "the-indian-monsoon-story",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-indian-monsoon-story",
+   "slug": "spices-a-chilli-and-pepper-story",
    "why": "From this story’s reading list"
   },
   {
@@ -5517,16 +5657,16 @@
  ],
  "the-making-of-marico": [
   {
-   "slug": "from-tagore-to-the-cinthol-man",
-   "why": "From this story’s reading list"
+   "slug": "when-rin-became-its-own-competitor",
+   "why": "Same reading path"
   },
   {
-   "slug": "how-hindustan-lever-survived-the-licence-raj",
-   "why": "Also about FMCG"
+   "slug": "parachute-ki-kasam-marico-vs-hindustan-lever",
+   "why": "Same reading path"
   },
   {
-   "slug": "history-of-face-cream",
-   "why": "From this story’s reading list"
+   "slug": "the-battle-for-lt-the-chhabrias-ambanis-and-birlas",
+   "why": "Same reading path"
   }
  ],
  "the-great-crash-and-coffee": [
@@ -5699,15 +5839,15 @@
  ],
  "how-tips-got-its-name": [
   {
+   "slug": "fair-and-lovely-the-science-behind-a-2000-crore-brand",
+   "why": "Same reading path"
+  },
+  {
    "slug": "the-ramanand-sagars-epic",
    "why": "From this story’s reading list"
   },
   {
    "slug": "the-lyricist-who-hit-the-jackpot",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "when-the-colour-queen-sold-telephones",
    "why": "From this story’s reading list"
   }
  ],
@@ -5721,7 +5861,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "daktar-burman-the-doctor-who-built-an-fmcg-empire",
+   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -5735,7 +5875,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-greek-trading-house-that-became-a-tata-company",
+   "slug": "surajmull-nagarmull-the-marwari-acquisition-empire",
    "why": "Also about Commodities"
   }
  ],
@@ -5798,10 +5938,10 @@
  "the-making-of-nirma": [
   {
    "slug": "the-soap-war-of-india",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "when-rin-became-its-own-competitor",
+   "slug": "the-making-of-marico",
    "why": "Same reading path"
   },
   {
@@ -5833,7 +5973,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-rs-1-lakh-audit-that-connected-naukri-and-zomato",
+   "slug": "how-a-self-taught-ca-developed-popular-investing-platforms",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5847,7 +5987,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-parsi-merchant-who-owned-powai",
+   "slug": "the-london-shopkeeper-who-counted-the-dead",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -5861,7 +6001,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers",
+   "slug": "firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist",
    "why": "Also about Technology"
   }
  ],
@@ -5923,16 +6063,16 @@
  ],
  "the-soap-war-of-india": [
   {
-   "slug": "from-tagore-to-the-cinthol-man",
-   "why": "From this story’s reading list"
+   "slug": "the-making-of-nirma",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-beauty-soap-of-film-stars",
-   "why": "From this story’s reading list"
+   "slug": "the-making-of-marico",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-two-cadilas-from-fighting-imported-medicines-to-buying-complan",
-   "why": "Also about FMCG"
+   "slug": "balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays",
+   "why": "Same reading path"
   }
  ],
  "the-indian-trade-routes-hidden-in-the-english-dictionary": [
@@ -5951,16 +6091,16 @@
  ],
  "the-italian-origins-of-bisleri": [
   {
-   "slug": "the-wartime-origins-of-fanta",
-   "why": "From this story’s reading list"
+   "slug": "brand-story-of-britannia",
+   "why": "Same reading path"
   },
   {
-   "slug": "red-bull-the-thai-origins-of-an-austrian-brand",
-   "why": "From this story’s reading list"
+   "slug": "the-horlick-mountains",
+   "why": "Same reading path"
   },
   {
-   "slug": "gin-tonic-and-the-british-empire",
-   "why": "Also about Food & Beverage"
+   "slug": "woodlands-and-dasaprakash-the-making-of-the-udupi-hotel",
+   "why": "Same reading path"
   }
  ],
  "the-colours-of-technicolor": [
@@ -6015,18 +6155,18 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-london-shopkeeper-who-counted-the-dead",
+   "slug": "indias-largest-business-houses-1939",
    "why": "Also about Finance & Markets"
   }
  ],
  "before-alkem-laboratories": [
   {
-   "slug": "charak-the-shroff-brothers-and-ayurveda",
-   "why": "Also about Pharma & Healthcare"
-  },
-  {
    "slug": "from-tagore-to-the-cinthol-man",
    "why": "From this story’s reading list"
+  },
+  {
+   "slug": "charak-the-shroff-brothers-and-ayurveda",
+   "why": "Also about Pharma & Healthcare"
   },
   {
    "slug": "the-chemist-who-took-on-the-multinationals",
@@ -6035,16 +6175,16 @@
  ],
  "from-tagore-to-the-cinthol-man": [
   {
-   "slug": "the-making-of-mysore-sandal-soap",
-   "why": "From this story’s reading list"
+   "slug": "the-beauty-soap-of-film-stars",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-beauty-soap-of-film-stars",
-   "why": "From this story’s reading list"
+   "slug": "sticky-beginnings",
+   "why": "Same reading path"
   },
   {
    "slug": "the-dalda-tin-that-went-to-the-movies",
-   "why": "Also about FMCG"
+   "why": "Same reading path"
   }
  ],
  "the-lady-with-the-torch": [
@@ -6077,15 +6217,15 @@
  ],
  "a-radio-brand-binaca": [
   {
+   "slug": "from-tagore-to-the-cinthol-man",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-beauty-soap-of-film-stars",
+   "why": "Same reading path"
+  },
+  {
    "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "1982-the-year-indian-advertising-changed-forever",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "gems-bond-and-the-battle-of-the-two-james-bonds",
    "why": "Same reading path"
   }
  ],
@@ -6095,11 +6235,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-motel-chain-that-sold-intel-its-name",
+   "slug": "the-man-who-bet-on-bandwidth",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days",
+   "slug": "quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers",
    "why": "Also about Technology"
   }
  ],
@@ -6161,16 +6301,16 @@
  ],
  "the-beauty-soap-of-film-stars": [
   {
-   "slug": "before-nivea-turned-blue",
-   "why": "From this story’s reading list"
+   "slug": "a-radio-brand-binaca",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-origins-of-garnier",
-   "why": "From this story’s reading list"
+   "slug": "crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller",
+   "why": "Same reading path"
   },
   {
-   "slug": "daktar-burman-the-doctor-who-built-an-fmcg-empire",
-   "why": "Also about FMCG"
+   "slug": "the-dalda-tin-that-went-to-the-movies",
+   "why": "Same reading path"
   }
  ],
  "rapidex-the-paperback-that-sold-india-the-english-dream": [
@@ -6189,15 +6329,15 @@
  ],
  "mapro-the-pharmacist-who-built-a-business-around-strawberries": [
   {
-   "slug": "the-fairytale-success-of-lijjat-papad",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "double-seven-indias-sarkari-cola",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-four-seasons-grill-room-and-the-economics-of-the-power-lunch",
+   "slug": "the-fairytale-success-of-lijjat-papad",
+   "why": "From this story’s reading list"
+  },
+  {
+   "slug": "the-making-of-indias-wine-industry",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -6235,7 +6375,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "indian-life-insurance-sector",
+   "slug": "the-great-gambler-of-borrowed-capital",
    "why": "From this story’s reading list"
   },
   {
@@ -6249,7 +6389,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-great-gambler-of-borrowed-capital",
+   "slug": "indian-life-insurance-sector",
    "why": "From this story’s reading list"
   },
   {
@@ -6263,7 +6403,7 @@
    "why": "Same reading path"
   },
   {
-   "slug": "the-man-who-bet-on-bandwidth",
+   "slug": "alexander-graham-bell-and-the-metal-detector",
    "why": "From this story’s reading list"
   },
   {
@@ -6273,16 +6413,16 @@
  ],
  "indian-life-insurance-sector": [
   {
-   "slug": "the-great-gambler-of-borrowed-capital",
-   "why": "From this story’s reading list"
+   "slug": "the-business-of-managing-other-peoples-businesses",
+   "why": "Same reading path"
   },
   {
-   "slug": "when-a-trading-company-had-three-armies",
-   "why": "From this story’s reading list"
+   "slug": "calcutta-agency-houses",
+   "why": "Same reading path"
   },
   {
-   "slug": "baazee-vanished-its-people-shaped-indias-next-internet",
-   "why": "Also about Finance & Markets"
+   "slug": "bajaj-finance-emi-card",
+   "why": "Same reading path"
   }
  ],
  "mughal-e-azam-the-drama-around-it": [
@@ -6301,16 +6441,16 @@
  ],
  "why-scotch-tape-is-called-scotch": [
   {
-   "slug": "origin-of-asian-paints",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "stag-from-sialkot-to-meerut",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "why-sneakers-are-called-sneakers",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "indian-brands-firangi-names",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "fair-and-lovely-the-science-behind-a-2000-crore-brand",
+   "why": "Same reading path"
   }
  ],
  "how-a-self-taught-ca-developed-popular-investing-platforms": [
@@ -6337,7 +6477,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-cement-company-that-employed-indias-test-cricketers",
+   "slug": "the-sahu-jains-of-najibabad",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -6357,16 +6497,16 @@
  ],
  "calcutta-agency-houses": [
   {
-   "slug": "when-a-trading-company-had-three-armies",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "the-business-of-managing-other-peoples-businesses",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "sovabazar-club-caste-dispute-indian-football",
-   "why": "Also in Bengal"
+   "slug": "indian-life-insurance-sector",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Same reading path"
   }
  ],
  "the-eno-story": [
@@ -6393,7 +6533,7 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry",
+   "slug": "the-railway-contractors-of-kutch",
    "why": "From this story’s reading list"
   }
  ],
@@ -6497,30 +6637,30 @@
  ],
  "the-fairytale-success-of-lijjat-papad": [
   {
-   "slug": "double-seven-indias-sarkari-cola",
-   "why": "From this story’s reading list"
+   "slug": "a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business",
+   "why": "Same reading path"
   },
   {
-   "slug": "salman-khan-and-campa-cola",
-   "why": "Also about Food & Beverage"
+   "slug": "double-horse-from-the-rice-bazaars-of-thrissur",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-ramanand-sagars-epic",
-   "why": "From this story’s reading list"
+   "slug": "haldiram-their-man-and-women",
+   "why": "Same reading path"
   }
  ],
  "how-rubber-got-its-name": [
   {
-   "slug": "the-long-journey-of-ginger",
-   "why": "Also about Commodities"
+   "slug": "sugar-shakkar-cheeni-and-misri",
+   "why": "Same reading path"
   },
   {
-   "slug": "miasma-when-bad-air-was-blamed-for-disease",
-   "why": "From this story’s reading list"
+   "slug": "why-is-it-called-portland-cement",
+   "why": "Same reading path"
   },
   {
-   "slug": "thomas-lipton-the-man-who-invented-himself",
-   "why": "Also about Commodities"
+   "slug": "how-dada-became-dalda",
+   "why": "Same reading path"
   }
  ],
  "gama-and-the-rise-of-yoga": [
@@ -6533,17 +6673,17 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
    "why": "Also about Culture & History"
   }
  ],
  "mr-parry-of-parrys-cornerwale": [
   {
-   "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
+   "slug": "thomas-lipton-the-man-who-invented-himself",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "thomas-lipton-the-man-who-invented-himself",
+   "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
    "why": "From this story’s reading list"
   },
   {
@@ -6557,12 +6697,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "vinod-sarafs-bet-on-the-chemical-behind-ibuprofen",
-   "why": "Also about Pharma & Healthcare"
+   "slug": "walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars",
+   "why": "Same reading path"
   },
   {
-   "slug": "crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller",
-   "why": "Also about Pharma & Healthcare"
+   "slug": "parachute-ki-kasam-marico-vs-hindustan-lever",
+   "why": "Same reading path"
   }
  ],
  "the-making-of-an-agrochemical-giant-from-india": [
@@ -6595,16 +6735,16 @@
  ],
  "tarachand-ghanshyamdas-the-great-marwari-firm": [
   {
-   "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
+   "slug": "the-greek-trading-house-that-became-a-tata-company",
    "why": "Same reading path"
   },
   {
-   "slug": "how-the-marwaris-came-to-calcutta",
+   "slug": "forbes-from-cotton-trading-to-aquaguard",
    "why": "Same reading path"
   },
   {
    "slug": "maritime-trade-orissa",
-   "why": "Also about Commodities"
+   "why": "Same reading path"
   }
  ],
  "how-jindals-mastered-steel": [
@@ -6645,22 +6785,22 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet",
+   "slug": "how-a-self-taught-ca-developed-popular-investing-platforms",
    "why": "Also about Finance & Markets"
   }
  ],
  "faqir-chand-kohli-and-his-role-in-indias-it-revolution": [
   {
-   "slug": "the-sample-bags-that-built-indias-drugmakers",
-   "why": "Also about Technology"
-  },
-  {
-   "slug": "sumati-morarjee-the-lioness-of-indian-shipping",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "computer-point-the-department-store-that-introduced-india-to-personal-computers",
-   "why": "Also about Technology"
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-stationmasters-son-and-asian-paints-rs-30-lakh-computer",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "wipro-the-vanaspati-company-that-wrote-software",
+   "why": "Same reading path"
   }
  ],
  "tata-war-babies": [
@@ -6711,12 +6851,12 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller",
-   "why": "Also about Pharma & Healthcare"
-  },
-  {
    "slug": "the-compounders-of-india",
    "why": "From this story’s reading list"
+  },
+  {
+   "slug": "crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller",
+   "why": "Also about Pharma & Healthcare"
   }
  ],
  "thomas-lipton-the-man-who-invented-himself": [
@@ -6725,11 +6865,11 @@
    "why": "Also about Commodities"
   },
   {
-   "slug": "the-greek-trading-house-that-became-a-tata-company",
-   "why": "Also about Commodities"
+   "slug": "sumati-morarjee-the-lioness-of-indian-shipping",
+   "why": "From this story’s reading list"
   },
   {
-   "slug": "when-aluminium-was-a-metal-fit-for-kings",
+   "slug": "maritime-history-of-andhradesa",
    "why": "Also about Commodities"
   }
  ],
@@ -6749,16 +6889,16 @@
  ],
  "sumati-morarjee-the-lioness-of-indian-shipping": [
   {
-   "slug": "the-steel-company-gandhi-helped-save",
-   "why": "From this story’s reading list"
+   "slug": "great-eastern-shipping-the-sugar-traders-who-bought-a-ship",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-parsis-of-bombay",
-   "why": "From this story’s reading list"
+   "slug": "before-essar-became-essar",
+   "why": "Same reading path"
   },
   {
-   "slug": "jf-madan-the-parsi-theatre-impresario-who-built-indias-first-cinema-chain",
-   "why": "Also in Bombay"
+   "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
+   "why": "Same reading path"
   }
  ],
  "more-from-less-the-chemistry-of-indian-industry": [
@@ -6777,16 +6917,16 @@
  ],
  "the-curious-history-of-the-one-rupee-note": [
   {
-   "slug": "newton-and-the-bubble",
-   "why": "From this story’s reading list"
-  },
-  {
    "slug": "the-story-of-bombay-stock-exchange",
-   "why": "From this story’s reading list"
+   "why": "Same reading path"
   },
   {
-   "slug": "when-europe-distrusted-zero",
-   "why": "Also about Finance & Markets"
+   "slug": "the-original-equity-cult-of-india",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
+   "why": "Same reading path"
   }
  ],
  "alexander-graham-bell-and-the-metal-detector": [
@@ -6799,7 +6939,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "snapdeals-founders-backed-shadowfax-flipkart-sold-rs-1090-crore-of-its-shares",
+   "slug": "dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days",
    "why": "Also about Technology"
   }
  ],
@@ -6841,22 +6981,22 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "infosys-and-the-controller-of-capital-issues",
+   "slug": "the-software-bill-that-held-back-mcx",
    "why": "Also about Technology"
   }
  ],
  "before-essar-became-essar": [
   {
-   "slug": "the-somanys-the-gun-shop-and-oil-mill-behind-hindware-and-cera",
+   "slug": "the-sindhi-trading-routes-from-lagos-to-manila",
    "why": "Same reading path"
   },
   {
-   "slug": "the-battle-for-lt-the-chhabrias-ambanis-and-birlas",
-   "why": "Also about Engineering"
+   "slug": "great-eastern-shipping-the-sugar-traders-who-bought-a-ship",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-industrial-children-of-indias-nuclear-programme",
-   "why": "Also about Engineering"
+   "slug": "how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland",
+   "why": "Same reading path"
   }
  ],
  "the-compounders-of-india": [
@@ -6865,11 +7005,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-pencil-and-penicillin",
+   "slug": "miasma-when-bad-air-was-blamed-for-disease",
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "when-the-moon-was-blamed-for-madness",
+   "slug": "the-pencil-and-penicillin",
    "why": "Also about Pharma & Healthcare"
   }
  ],
@@ -6883,7 +7023,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-escalator-was-a-brand-name",
+   "slug": "when-aluminium-was-a-metal-fit-for-kings",
    "why": "Also about Engineering"
   }
  ],
@@ -6911,49 +7051,49 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
+   "slug": "how-cdsl-caught-up-with-nsdl",
    "why": "Also about Technology"
   }
  ],
  "the-story-of-bombay-stock-exchange": [
   {
-   "slug": "the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital",
+   "slug": "the-original-equity-cult-of-india",
    "why": "Same reading path"
   },
   {
-   "slug": "kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market",
+   "slug": "the-paisa-fund-crowdfunding-indias-industrialisation",
    "why": "Same reading path"
   },
   {
-   "slug": "the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks",
-   "why": "Same reading path"
+   "slug": "the-parsis-of-bombay",
+   "why": "From this story’s reading list"
   }
  ],
  "spices-a-chilli-and-pepper-story": [
   {
-   "slug": "how-cotton-shaped-our-world",
-   "why": "From this story’s reading list"
+   "slug": "maritime-trade-orissa",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-business-of-manufacturing-doubt",
-   "why": "From this story’s reading list"
+   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-ice-king-who-never-bought-an-ice-machine",
-   "why": "Also about Commodities"
+   "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
+   "why": "Same reading path"
   }
  ],
  "haldiram-their-man-and-women": [
+  {
+   "slug": "rajasthans-sweet-shops-that-outlived-their-maharajas",
+   "why": "Same reading path"
+  },
   {
    "slug": "hatsun-agro-the-ice-candy-seller-who-built-indias-largest-private-dairy",
    "why": "Same reading path"
   },
   {
-   "slug": "milky-mist-paneer",
-   "why": "Same reading path"
-  },
-  {
-   "slug": "maggi-the-two-minute-noodle-that-vanished-for-five-months",
+   "slug": "a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business",
    "why": "Same reading path"
   }
  ],
@@ -6973,16 +7113,16 @@
  ],
  "panchang-the-five-limbs-of-a-day": [
   {
-   "slug": "alcohol-from-cosmetics-to-chemistry",
-   "why": "From this story’s reading list"
+   "slug": "why-stationery-and-stationary-sound-alike",
+   "why": "Same reading path"
   },
   {
-   "slug": "vignette-the-little-vine-that-became-a-literary-form",
-   "why": "Also about Culture & History"
+   "slug": "john-murrays-red-books-and-the-business-of-sightseeing",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-invention-of-glass-and-its-hummingbird-effect",
-   "why": "From this story’s reading list"
+   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
+   "why": "Same reading path"
   }
  ],
  "maritime-history-of-andhradesa": [
@@ -6991,7 +7131,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "slug": "the-panic-of-1873-and-indias-silver-rupee",
    "why": "Also about Commodities"
   },
   {
@@ -7015,30 +7155,30 @@
  ],
  "shekhawati-region-hub-of-army-traders": [
   {
-   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
+   "slug": "of-banias-agarwals-and-marwaris",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "of-whisky-pumps-and-power-the-merchant-houses-of-madras",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "virji-vora-and-the-pepper-trade",
+   "why": "Same reading path"
+  }
+ ],
+ "maritime-trade-orissa": [
+  {
+   "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
    "why": "Same reading path"
   },
   {
    "slug": "tarachand-ghanshyamdas-the-great-marwari-firm",
    "why": "Same reading path"
-  },
-  {
-   "slug": "british-india-corporation-and-mundhra-affair",
-   "why": "Also about Finance & Markets"
-  }
- ],
- "maritime-trade-orissa": [
-  {
-   "slug": "the-panic-of-1873-and-indias-silver-rupee",
-   "why": "Also about Commodities"
-  },
-  {
-   "slug": "maritime-history-of-andhradesa",
-   "why": "Also about Commodities"
-  },
-  {
-   "slug": "how-rubber-got-its-name",
-   "why": "Also about Commodities"
   }
  ],
  "how-cotton-shaped-our-world": [
@@ -7047,39 +7187,39 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "spices-a-chilli-and-pepper-story",
+   "slug": "maritime-history-of-andhradesa",
    "why": "Also about Commodities"
   },
   {
-   "slug": "tobacco-as-a-cure",
+   "slug": "the-long-journey-of-ginger",
    "why": "Also about Commodities"
   }
  ],
  "the-original-equity-cult-of-india": [
   {
-   "slug": "newton-and-the-bubble",
-   "why": "From this story’s reading list"
+   "slug": "the-maharajas-merchants-and-poets-who-built-indias-banks",
+   "why": "Same reading path"
   },
+  {
+   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "why": "Same reading path"
+  },
+  {
+   "slug": "muthoot-the-gold-loan-bankers-of-kerala",
+   "why": "Same reading path"
+  }
+ ],
+ "newton-and-the-bubble": [
   {
    "slug": "the-early-days-of-the-indian-stock-market",
    "why": "From this story’s reading list"
   },
-  {
-   "slug": "the-mathematician-who-beat-the-casino",
-   "why": "Also about Finance & Markets"
-  }
- ],
- "newton-and-the-bubble": [
   {
    "slug": "remembering-karl-marx",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-early-days-of-the-indian-stock-market",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "of-banias-agarwals-and-marwaris",
+   "slug": "when-europe-distrusted-zero",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -7089,11 +7229,11 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-origins-of-the-entrepreneur",
+   "slug": "the-origin-of-humour",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
+   "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   }
  ],
@@ -7103,12 +7243,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-longitude-and-british-empire",
-   "why": "Also about Engineering"
+   "slug": "why-is-it-called-portland-cement",
+   "why": "Same reading path"
   },
   {
-   "slug": "why-is-it-called-portland-cement",
-   "why": "Also about Engineering"
+   "slug": "when-escalator-was-a-brand-name",
+   "why": "Same reading path"
   }
  ],
  "the-parsis-of-bombay": [
@@ -7127,25 +7267,25 @@
  ],
  "making-of-tea-capitalism-culture-and-more": [
   {
+   "slug": "brand-story-of-britannia",
+   "why": "Same reading path"
+  },
+  {
    "slug": "alcohol-and-the-business-of-war",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "sandwich-a-gamblers-meal",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "the-great-crash-and-coffee",
-   "why": "Also about Food & Beverage"
+   "slug": "the-horlick-mountains",
+   "why": "Same reading path"
   }
  ],
  "rooh-afza-a-princess-a-newspaper-and-a-sharbat": [
   {
-   "slug": "vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta",
-   "why": "From this story’s reading list"
+   "slug": "dr-lagoo-dabur-and-the-business-of-medical-endorsements",
+   "why": "Same reading path"
   },
   {
-   "slug": "gems-bond-and-the-battle-of-the-two-james-bonds",
+   "slug": "lata-mangeshkars-only-commercial",
    "why": "Same reading path"
   },
   {
@@ -7191,7 +7331,7 @@
    "why": "Also about Engineering"
   },
   {
-   "slug": "when-escalator-was-a-brand-name",
+   "slug": "before-tata-steel",
    "why": "Also about Engineering"
   }
  ],
@@ -7211,15 +7351,15 @@
  ],
  "how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames": [
   {
-   "slug": "the-origin-of-propaganda",
+   "slug": "eve-curie-the-writer-in-a-family-of-scientists",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "why-stationery-and-stationary-sound-alike",
+   "slug": "vignette-the-little-vine-that-became-a-literary-form",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
    "why": "Also about Culture & History"
   }
  ],
@@ -7239,11 +7379,11 @@
  ],
  "vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta": [
   {
-   "slug": "brand-story-of-britannia",
+   "slug": "dunlopillo-from-tyres-to-mattresses",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "dunlopillo-from-tyres-to-mattresses",
+   "slug": "brand-story-of-britannia",
    "why": "From this story’s reading list"
   },
   {
@@ -7281,16 +7421,16 @@
  ],
  "the-origins-of-the-entrepreneur": [
   {
-   "slug": "when-calculation-meant-counting-pebbles",
-   "why": "From this story’s reading list"
+   "slug": "from-military-twill-to-everyday-trousers-how-chinos-got-their-name",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-origin-of-propaganda",
-   "why": "From this story’s reading list"
+   "slug": "how-the-coconut-got-its-name",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
-   "why": "Also about Culture & History"
+   "slug": "how-dada-became-dalda",
+   "why": "Same reading path"
   }
  ],
  "why-air-conditioners-are-measured-in-tons-of-ice": [
@@ -7309,12 +7449,12 @@
  ],
  "campa-cola-pure-drinks": [
   {
-   "slug": "the-tomatoes-that-got-pepsi-into-india",
-   "why": "From this story’s reading list"
+   "slug": "salman-khan-and-campa-cola",
+   "why": "Same reading path"
   },
   {
-   "slug": "nilgiris-the-postman-who-built-a-supermarket-chain",
-   "why": "Also about Consumer & Retail"
+   "slug": "swad-the-indore-candy-that-had-to-prove-it-was-a-medicine",
+   "why": "Same reading path"
   },
   {
    "slug": "the-bombay-basement-and-the-ludhiana-oven",
@@ -7337,15 +7477,15 @@
  ],
  "prahalad-core-competence-and-the-enron-irony": [
   {
-   "slug": "ronnie-screwvala-backed-four-shopping-sites-only-lenskart-remained",
+   "slug": "city-union-bank-kumbakonams-business-of-lending-to-merchants",
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "naspers-the-32-million-tencent-bet-and-indias-internet",
+   "slug": "kotak-mahindra-bank-the-finance-company-inside-a-bank",
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "baazee-vanished-its-people-shaped-indias-next-internet",
+   "slug": "pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -7355,7 +7495,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "alexander-graham-bell-and-the-metal-detector",
+   "slug": "story-of-automation",
    "why": "Also about Technology"
   },
   {
@@ -7379,7 +7519,7 @@
  ],
  "the-origin-of-humour": [
   {
-   "slug": "why-stationery-and-stationary-sound-alike",
+   "slug": "the-origin-of-propaganda",
    "why": "From this story’s reading list"
   },
   {
@@ -7387,17 +7527,17 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "the-businesses-that-crossed-the-radcliffe-line",
    "why": "Also about Culture & History"
   }
  ],
  "when-europe-distrusted-zero": [
   {
-   "slug": "fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary",
-   "why": "Also about Finance & Markets"
+   "slug": "alcohol-from-cosmetics-to-chemistry",
+   "why": "From this story’s reading list"
   },
   {
-   "slug": "behind-the-phrase-guns-and-butter",
+   "slug": "fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary",
    "why": "Also about Finance & Markets"
   },
   {
@@ -7467,7 +7607,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "chal-meri-luna-the-moped-that-became-a-trophy",
+   "slug": "the-vespa-story-bajaj-lml-and-the-italian-connection",
    "why": "Also about Auto & Mobility"
   },
   {
@@ -7527,7 +7667,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-making-of-indias-wine-industry",
+   "slug": "the-four-seasons-grill-room-and-the-economics-of-the-power-lunch",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -7569,7 +7709,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
+   "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   }
  ],
@@ -7593,7 +7733,7 @@
    "why": "Also about Food & Beverage"
   },
   {
-   "slug": "brand-story-of-britannia",
+   "slug": "the-wartime-origins-of-fanta",
    "why": "From this story’s reading list"
   },
   {
@@ -7603,30 +7743,30 @@
  ],
  "lux-yeh-andar-ki-baat-hai": [
   {
-   "slug": "the-mini-story",
-   "why": "From this story’s reading list"
+   "slug": "gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric",
+   "why": "Same reading path"
   },
   {
-   "slug": "rupa-the-agarwalas-and-the-business-of-baniyans",
-   "why": "Also about Textiles"
+   "slug": "boroline-the-elephant-that-became-a-household-brand",
+   "why": "Same reading path"
   },
   {
-   "slug": "swadeshi-movement",
-   "why": "Also about Textiles"
+   "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
+   "why": "Same reading path"
   }
  ],
  "the-making-of-navneet": [
   {
-   "slug": "brand-story-of-tilda",
-   "why": "From this story’s reading list"
+   "slug": "the-one-rupee-book",
+   "why": "Same reading path"
   },
   {
    "slug": "rapidex-the-paperback-that-sold-india-the-english-dream",
-   "why": "Also about Publishing & Media"
+   "why": "Same reading path"
   },
   {
-   "slug": "the-business-of-singing-happy-birthday",
-   "why": "From this story’s reading list"
+   "slug": "ramoji-rao-chits-pickles-and-eenadu",
+   "why": "Same reading path"
   }
  ],
  "when-the-moon-was-blamed-for-madness": [
@@ -7645,16 +7785,16 @@
  ],
  "the-business-of-singing-happy-birthday": [
   {
-   "slug": "broadcasting-before-the-radio",
-   "why": "Also about Publishing & Media"
-  },
-  {
    "slug": "vignette-the-little-vine-that-became-a-literary-form",
    "why": "Also about Publishing & Media"
   },
   {
-   "slug": "the-birth-of-the-typewriter",
+   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
    "why": "Also about Publishing & Media"
+  },
+  {
+   "slug": "before-nivea-turned-blue",
+   "why": "From this story’s reading list"
   }
  ],
  "the-early-days-of-the-indian-stock-market": [
@@ -7687,11 +7827,11 @@
  ],
  "sandwich-a-gamblers-meal": [
   {
-   "slug": "when-punjab-met-mexico-in-the-fields-of-california",
+   "slug": "gin-tonic-and-the-british-empire",
    "why": "Also about Food & Beverage"
   },
   {
-   "slug": "gin-tonic-and-the-british-empire",
+   "slug": "when-punjab-met-mexico-in-the-fields-of-california",
    "why": "Also about Food & Beverage"
   },
   {
@@ -7705,7 +7845,7 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "palwankar-baloo-cricket-caste-and-the-poona-pact",
+   "slug": "sovabazar-club-caste-dispute-indian-football",
    "why": "Also about Culture & History"
   },
   {
@@ -7715,15 +7855,15 @@
  ],
  "why-sneakers-are-called-sneakers": [
   {
-   "slug": "fair-and-lovely-the-science-behind-a-2000-crore-brand",
+   "slug": "why-scotch-tape-is-called-scotch",
    "why": "Same reading path"
   },
   {
-   "slug": "indian-brands-firangi-names",
+   "slug": "how-rubber-got-its-name",
    "why": "Same reading path"
   },
   {
-   "slug": "sugar-shakkar-cheeni-and-misri",
+   "slug": "havells-the-name-that-came-with-the-purchase",
    "why": "Same reading path"
   }
  ],
@@ -7757,16 +7897,16 @@
  ],
  "why-stationery-and-stationary-sound-alike": [
   {
-   "slug": "how-congress-got-its-hand-symbol",
-   "why": "From this story’s reading list"
+   "slug": "panchang-the-five-limbs-of-a-day",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-ina-and-its-legacy-in-independent-india",
-   "why": "Also about Culture & History"
+   "slug": "john-murrays-red-books-and-the-business-of-sightseeing",
+   "why": "Same reading path"
   },
   {
-   "slug": "swadeshi-movement",
-   "why": "From this story’s reading list"
+   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
+   "why": "Same reading path"
   }
  ],
  "shinobu-ishihara-and-the-colour-blindness-test": [
@@ -7785,16 +7925,16 @@
  ],
  "when-a-trading-company-had-three-armies": [
   {
-   "slug": "remembering-karl-marx",
-   "why": "From this story’s reading list"
+   "slug": "virji-vora-and-the-pepper-trade",
+   "why": "Same reading path"
   },
   {
-   "slug": "calcutta-agency-houses",
-   "why": "Also about Finance & Markets"
+   "slug": "angadias-the-men-who-carried-indias-merchant-wealth",
+   "why": "Same reading path"
   },
   {
-   "slug": "indias-largest-business-houses-1939",
-   "why": "Also about Finance & Markets"
+   "slug": "the-chettiars-bankers-across-the-bay-of-bengal",
+   "why": "Same reading path"
   }
  ],
  "the-first-mobile-call-was-to-a-rival": [
@@ -7849,7 +7989,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "slug": "jain-irrigation-from-kerosene-to-mango-pulp",
    "why": "Also about Commodities"
   }
  ],
@@ -7863,7 +8003,7 @@
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "of-whisky-pumps-and-power-the-merchant-houses-of-madras",
+   "slug": "indias-largest-business-houses-1939",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -7877,7 +8017,7 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "raj-comics-and-the-one-rupee-superhero-economy",
+   "slug": "the-making-of-sainik-schools",
    "why": "Also about Culture & History"
   }
  ],
@@ -7891,21 +8031,21 @@
    "why": "Also about FMCG"
   },
   {
-   "slug": "history-of-face-cream",
+   "slug": "daktar-burman-the-doctor-who-built-an-fmcg-empire",
    "why": "Also about FMCG"
   }
  ],
  "the-mini-story": [
   {
-   "slug": "gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric",
-   "why": "Also about Textiles"
-  },
-  {
    "slug": "rupa-the-agarwalas-and-the-business-of-baniyans",
    "why": "Also about Textiles"
   },
   {
-   "slug": "dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl",
+   "slug": "gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric",
+   "why": "Also about Textiles"
+  },
+  {
+   "slug": "bhiwandis-second-act-from-power-looms-to-online-shopping",
    "why": "Also about Textiles"
   }
  ],
@@ -7925,16 +8065,16 @@
  ],
  "brand-story-of-britannia": [
   {
-   "slug": "the-wartime-origins-of-fanta",
-   "why": "From this story’s reading list"
+   "slug": "the-italian-origins-of-bisleri",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-origins-of-garnier",
-   "why": "From this story’s reading list"
+   "slug": "the-horlick-mountains",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-sardas-of-darjeeling-the-vahdam-story",
-   "why": "Also about Food & Beverage"
+   "slug": "indian-coffee-house-the-caf-run-by-its-waiters",
+   "why": "Same reading path"
   }
  ],
  "discovering-x-rays": [
@@ -7947,21 +8087,21 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "the-eno-story",
+   "slug": "when-the-moon-was-blamed-for-madness",
    "why": "Also about Pharma & Healthcare"
   }
  ],
  "the-origins-of-garnier": [
   {
-   "slug": "how-dada-became-dalda",
-   "why": "Also about FMCG"
-  },
-  {
    "slug": "the-making-of-mysore-sandal-soap",
    "why": "Also about FMCG"
   },
   {
-   "slug": "daktar-burman-the-doctor-who-built-an-fmcg-empire",
+   "slug": "the-beauty-soap-of-film-stars",
+   "why": "Also about FMCG"
+  },
+  {
+   "slug": "history-of-face-cream",
    "why": "Also about FMCG"
   }
  ],
@@ -7971,7 +8111,7 @@
    "why": "Also about Publishing & Media"
   },
   {
-   "slug": "mayapuri-the-press-that-gave-us-motu-patlu",
+   "slug": "the-making-of-delhi-press",
    "why": "Also about Publishing & Media"
   },
   {
@@ -7985,7 +8125,7 @@
    "why": "Also about Technology"
   },
   {
-   "slug": "the-industries-that-built-the-smartphone-before-it-existed",
+   "slug": "how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly",
    "why": "Also about Technology"
   },
   {
@@ -8017,7 +8157,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "of-lemons-automobiles-and-consumer-rights",
+   "slug": "ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -8037,16 +8177,16 @@
  ],
  "the-wartime-origins-of-fanta": [
   {
-   "slug": "germanys-biggest-business-family-war",
-   "why": "From this story’s reading list"
+   "slug": "dukes-the-soft-drink-named-after-a-cricket-ball",
+   "why": "Same reading path"
   },
   {
-   "slug": "two-acts",
-   "why": "Also about Food & Beverage"
+   "slug": "haagen-dazs-a-name-that-means-nothing",
+   "why": "Same reading path"
   },
   {
-   "slug": "the-canals-that-made-coastal-andhras-industrialists",
-   "why": "Also about Food & Beverage"
+   "slug": "before-edison-there-was-swan",
+   "why": "Same reading path"
   }
  ]
 }
