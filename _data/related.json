@@ -1069,12 +1069,12 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-maharajas-merchants-and-poets-who-built-indias-banks",
-   "why": "From this story’s reading list"
+   "slug": "indias-first-printing-press-was-going-somewhere-else",
+   "why": "Also about Culture & History"
   },
   {
-   "slug": "the-comic-books-that-raised-a-generation",
-   "why": "Also about Publishing & Media"
+   "slug": "the-maharajas-merchants-and-poets-who-built-indias-banks",
+   "why": "From this story’s reading list"
   }
  ],
  "bhiwandis-second-act-from-power-looms-to-online-shopping": [
@@ -1871,8 +1871,8 @@
    "why": "Also about Pharma & Healthcare"
   },
   {
-   "slug": "gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh",
-   "why": "Also about Technology"
+   "slug": "how-indias-antibiotic-makers-became-chinas-customers",
+   "why": "Also about Pharma & Healthcare"
   }
  ],
  "axis-bank-from-uti-to-indias-affluent-banking-market": [
@@ -1941,7 +1941,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iconic-indian-dark-rum",
+   "slug": "the-tariff-that-sent-sugar-mills-to-the-gangetic-plain",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -3047,8 +3047,8 @@
    "why": "Same reading path"
   },
   {
-   "slug": "a-radio-brand-binaca",
-   "why": "Same reading path"
+   "slug": "gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh",
+   "why": "Also about Finance & Markets"
   }
  ],
  "sovabazar-club-caste-dispute-indian-football": [
@@ -3537,7 +3537,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-second-hand-aeroplanes-that-built-indias-airlines",
+   "slug": "bhopal-and-the-name-on-the-factory-licence",
    "why": "Also about Technology"
   }
  ],
@@ -3803,7 +3803,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-the-first-world-war-changed-bengals-jute-trade",
+   "slug": "the-indian-cloth-that-bought-indonesias-spices",
    "why": "Also about Textiles"
   }
  ],
@@ -3887,7 +3887,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "how-american-silver-became-the-mughal-rupee",
    "why": "Also about Culture & History"
   }
  ],
@@ -3901,7 +3901,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-plague-that-redrew-bombay",
+   "slug": "the-iit-that-began-in-a-prison",
    "why": "Also about Culture & History"
   }
  ],
@@ -4013,7 +4013,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-decade-indias-population-fell",
+   "slug": "the-plague-that-redrew-bombay",
    "why": "Also about Culture & History"
   }
  ],
@@ -4293,7 +4293,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-bombay-refused-indias-time",
+   "slug": "the-decade-indias-population-fell",
    "why": "Also about Culture & History"
   }
  ],
@@ -4475,7 +4475,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-gold-control-act-and-the-goldsmiths",
+   "slug": "the-five-paise-stamp-for-bangladesh",
    "why": "Also about Culture & History"
   }
  ],
@@ -4573,7 +4573,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-iit-that-began-in-a-prison",
+   "slug": "when-bombay-refused-indias-time",
    "why": "Also about Culture & History"
   }
  ],
@@ -4601,7 +4601,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-gambler-who-became-frances-banker",
+   "slug": "the-rupee-that-was-supposed-to-be-worth-two-shillings",
    "why": "Also about Finance & Markets"
   }
  ],
@@ -4871,6 +4871,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "the-indian-cloth-that-bought-indonesias-spices": [
+  {
+   "slug": "cotton-railways-and-the-making-of-bombay",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "how-cotton-shaped-our-world",
+   "why": "Hand-picked"
+  }
+ ],
  "the-pursuit-of-gold": [
   {
    "slug": "operation-fish",
@@ -4885,6 +4899,20 @@
    "why": "From this story’s reading list"
   }
  ],
+ "indias-first-printing-press-was-going-somewhere-else": [
+  {
+   "slug": "s-chand-and-the-textbook-publishers-of-delhi",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "ram-advani-the-bookseller-of-hazratganj",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "mayapuri-the-press-that-gave-us-motu-patlu",
+   "why": "Hand-picked"
+  }
+ ],
  "four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball": [
   {
    "slug": "fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary",
@@ -4895,8 +4923,36 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-plague-that-redrew-bombay",
+   "slug": "how-american-silver-became-the-mughal-rupee",
    "why": "Also about Culture & History"
+  }
+ ],
+ "how-american-silver-became-the-mughal-rupee": [
+  {
+   "slug": "virji-vora-and-the-pepper-trade",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-loan-behind-a-shipload-of-malabar-ivory",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-bond-state-bank-sold-to-indians-abroad": [
+  {
+   "slug": "when-india-printed-a-rupee-that-indians-could-not-spend",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "kotak-mahindra-bank-the-finance-company-inside-a-bank",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "manappurams-return-to-gold",
+   "why": "Hand-picked"
   }
  ],
  "the-long-journey-of-ginger": [
@@ -4923,7 +4979,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
+   "slug": "the-plague-that-redrew-bombay",
    "why": "Also about Culture & History"
   }
  ],
@@ -4953,6 +5009,20 @@
   {
    "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
    "why": "Same reading path"
+  }
+ ],
+ "how-indias-antibiotic-makers-became-chinas-customers": [
+  {
+   "slug": "ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "lupin-the-flower-that-grew-in-barren-soil",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-two-cadilas-from-fighting-imported-medicines-to-buying-complan",
+   "why": "Hand-picked"
   }
  ],
  "behind-the-phrase-guns-and-butter": [
@@ -4997,6 +5067,20 @@
    "why": "Also about Consumer & Retail"
   }
  ],
+ "bhopal-and-the-name-on-the-factory-licence": [
+  {
+   "slug": "apollo-the-hospital-that-needed-an-import-licence",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-industrial-children-of-indias-nuclear-programme",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "singur-to-sanand-the-car-factory-that-changed-states",
+   "why": "Hand-picked"
+  }
+ ],
  "the-green-packet-that-took-tata-tea-past-hindustan-lever": [
   {
    "slug": "the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand",
@@ -5008,6 +5092,20 @@
   },
   {
    "slug": "making-of-tea-capitalism-culture-and-more",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-five-paise-stamp-for-bangladesh": [
+  {
+   "slug": "two-faces-of-indian-aviation-indigos-1000-engine-bet-and-the-ghost-of-modiluft",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "wheeler-higginbotham-railway-booksellers",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
    "why": "Hand-picked"
   }
  ],
@@ -5175,8 +5273,36 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "chal-meri-luna-the-moped-that-became-a-trophy",
-   "why": "Also about Cinema"
+   "slug": "the-five-paise-stamp-for-bangladesh",
+   "why": "Also about Culture & History"
+  }
+ ],
+ "sindri-the-fertiliser-factory-conceived-during-a-famine": [
+  {
+   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "more-from-less-the-chemistry-of-indian-industry",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-agricultural-origins-of-culture",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-tariff-that-sent-sugar-mills-to-the-gangetic-plain": [
+  {
+   "slug": "the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "calico-mills-the-making-of-the-sarabhai-empire",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "singur-to-sanand-the-car-factory-that-changed-states",
+   "why": "Hand-picked"
   }
  ],
  "the-origins-of-pep": [
@@ -5219,6 +5345,20 @@
   {
    "slug": "the-dalda-tin-that-went-to-the-movies",
    "why": "Same reading path"
+  }
+ ],
+ "the-rupee-that-was-supposed-to-be-worth-two-shillings": [
+  {
+   "slug": "the-pursuit-of-gold",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "when-india-pledged-its-gold",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-one-rupee-book",
+   "why": "Hand-picked"
   }
  ],
  "why-is-it-called-portland-cement": [
@@ -5371,7 +5511,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-businesses-that-crossed-the-radcliffe-line",
+   "slug": "how-american-silver-became-the-mughal-rupee",
    "why": "Also about Culture & History"
   }
  ],
@@ -5909,11 +6049,11 @@
  ],
  "the-iit-that-began-in-a-prison": [
   {
-   "slug": "the-immigration-law-that-made-indian-america",
+   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
+   "slug": "the-immigration-law-that-made-indian-america",
    "why": "Also about Culture & History"
   },
   {
@@ -5965,15 +6105,15 @@
  ],
  "history-of-face-cream": [
   {
+   "slug": "a-radio-brand-binaca",
+   "why": "From this story’s reading list"
+  },
+  {
    "slug": "the-making-of-nirma",
    "why": "From this story’s reading list"
   },
   {
    "slug": "the-soap-war-of-india",
-   "why": "From this story’s reading list"
-  },
-  {
-   "slug": "a-radio-brand-binaca",
    "why": "From this story’s reading list"
   }
  ],
@@ -7667,7 +7807,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-plague-that-redrew-bombay",
+   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
    "why": "Also about Culture & History"
   }
  ],
@@ -7793,7 +7933,7 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "the-landlords-and-merchant-houses-of-hazratganj",
+   "slug": "the-plague-that-redrew-bombay",
    "why": "Also about Culture & History"
   }
  ],
@@ -7961,7 +8101,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
+   "slug": "the-landlords-and-merchant-houses-of-hazratganj",
    "why": "Also about Culture & History"
   }
  ],
@@ -8041,7 +8181,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-vespa-story-bajaj-lml-and-the-italian-connection",
+   "slug": "chal-meri-luna-the-moped-that-became-a-trophy",
    "why": "Also about Auto & Mobility"
   },
   {
@@ -8143,7 +8283,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-bombay-refused-indias-time",
+   "slug": "the-hotels-that-housed-the-making-of-new-delhi",
    "why": "Also about Culture & History"
   }
  ],
@@ -8157,7 +8297,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-decade-indias-population-fell",
+   "slug": "when-bombay-refused-indias-time",
    "why": "Also about Culture & History"
   }
  ],
@@ -8317,11 +8457,11 @@
  ],
  "the-business-of-manufacturing-doubt": [
   {
-   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
+   "slug": "the-gold-control-act-and-the-goldsmiths",
    "why": "Also about Commodities"
   },
   {
-   "slug": "americas-wheat-and-indias-congress-grass",
+   "slug": "agricultural-subsidies-and-the-growth-of-the-drug",
    "why": "Also about Commodities"
   },
   {
@@ -8381,7 +8521,7 @@
    "why": "Also about Communication"
   },
   {
-   "slug": "from-engine-oil-to-bt-cotton-the-jalna-trader-who-built-indias-private-seed-industry",
+   "slug": "the-second-hand-aeroplanes-that-built-indias-airlines",
    "why": "Also about Technology"
   }
  ],

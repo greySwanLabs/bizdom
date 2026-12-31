@@ -12758,5 +12758,215 @@
         "bytes": 142608
       }
     ]
+  },
+  "/assets/img/uploads/the-rupee-that-was-supposed-to-be-worth-two-shillings.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-rupee-that-was-supposed-to-be-worth-two-shillings-a848149f8b-480.webp",
+        "width": 480,
+        "bytes": 36022
+      },
+      {
+        "src": "/assets/img/responsive/the-rupee-that-was-supposed-to-be-worth-two-shillings-a848149f8b-960.webp",
+        "width": 960,
+        "bytes": 96702
+      },
+      {
+        "src": "/assets/img/responsive/the-rupee-that-was-supposed-to-be-worth-two-shillings-a848149f8b-1600.webp",
+        "width": 1600,
+        "bytes": 132870
+      }
+    ]
+  },
+  "/assets/img/uploads/the-tariff-that-sent-sugar-mills-to-the-gangetic-plain.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-tariff-that-sent-sugar-mills-to-the-gangetic-plain-9f1ac89514-480.webp",
+        "width": 480,
+        "bytes": 33794
+      },
+      {
+        "src": "/assets/img/responsive/the-tariff-that-sent-sugar-mills-to-the-gangetic-plain-9f1ac89514-960.webp",
+        "width": 960,
+        "bytes": 89314
+      },
+      {
+        "src": "/assets/img/responsive/the-tariff-that-sent-sugar-mills-to-the-gangetic-plain-9f1ac89514-1600.webp",
+        "width": 1600,
+        "bytes": 117096
+      }
+    ]
+  },
+  "/assets/img/uploads/sindri-the-fertiliser-factory-conceived-during-a-famine.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/sindri-the-fertiliser-factory-conceived-during-a-famine-5d20583aa4-480.webp",
+        "width": 480,
+        "bytes": 32954
+      },
+      {
+        "src": "/assets/img/responsive/sindri-the-fertiliser-factory-conceived-during-a-famine-5d20583aa4-960.webp",
+        "width": 960,
+        "bytes": 92538
+      },
+      {
+        "src": "/assets/img/responsive/sindri-the-fertiliser-factory-conceived-during-a-famine-5d20583aa4-1600.webp",
+        "width": 1600,
+        "bytes": 119984
+      }
+    ]
+  },
+  "/assets/img/uploads/the-five-paise-stamp-for-bangladesh.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-five-paise-stamp-for-bangladesh-006d0029f2-480.webp",
+        "width": 480,
+        "bytes": 35824
+      },
+      {
+        "src": "/assets/img/responsive/the-five-paise-stamp-for-bangladesh-006d0029f2-960.webp",
+        "width": 960,
+        "bytes": 100382
+      },
+      {
+        "src": "/assets/img/responsive/the-five-paise-stamp-for-bangladesh-006d0029f2-1600.webp",
+        "width": 1600,
+        "bytes": 129666
+      }
+    ]
+  },
+  "/assets/img/uploads/bhopal-and-the-name-on-the-factory-licence.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/bhopal-and-the-name-on-the-factory-licence-33913ae70c-480.webp",
+        "width": 480,
+        "bytes": 29978
+      },
+      {
+        "src": "/assets/img/responsive/bhopal-and-the-name-on-the-factory-licence-33913ae70c-960.webp",
+        "width": 960,
+        "bytes": 83224
+      },
+      {
+        "src": "/assets/img/responsive/bhopal-and-the-name-on-the-factory-licence-33913ae70c-1600.webp",
+        "width": 1600,
+        "bytes": 144158
+      }
+    ]
+  },
+  "/assets/img/uploads/how-indias-antibiotic-makers-became-chinas-customers.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-indias-antibiotic-makers-became-chinas-customers-3ecc4ba260-480.webp",
+        "width": 480,
+        "bytes": 26702
+      },
+      {
+        "src": "/assets/img/responsive/how-indias-antibiotic-makers-became-chinas-customers-3ecc4ba260-960.webp",
+        "width": 960,
+        "bytes": 72778
+      },
+      {
+        "src": "/assets/img/responsive/how-indias-antibiotic-makers-became-chinas-customers-3ecc4ba260-1600.webp",
+        "width": 1600,
+        "bytes": 130218
+      }
+    ]
+  },
+  "/assets/img/uploads/the-bond-state-bank-sold-to-indians-abroad.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-bond-state-bank-sold-to-indians-abroad-6da50de42b-480.webp",
+        "width": 480,
+        "bytes": 33776
+      },
+      {
+        "src": "/assets/img/responsive/the-bond-state-bank-sold-to-indians-abroad-6da50de42b-960.webp",
+        "width": 960,
+        "bytes": 91104
+      },
+      {
+        "src": "/assets/img/responsive/the-bond-state-bank-sold-to-indians-abroad-6da50de42b-1600.webp",
+        "width": 1600,
+        "bytes": 120528
+      }
+    ]
+  },
+  "/assets/img/uploads/how-american-silver-became-the-mughal-rupee.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-american-silver-became-the-mughal-rupee-3759c0e185-480.webp",
+        "width": 480,
+        "bytes": 36288
+      },
+      {
+        "src": "/assets/img/responsive/how-american-silver-became-the-mughal-rupee-3759c0e185-960.webp",
+        "width": 960,
+        "bytes": 96384
+      },
+      {
+        "src": "/assets/img/responsive/how-american-silver-became-the-mughal-rupee-3759c0e185-1600.webp",
+        "width": 1600,
+        "bytes": 131022
+      }
+    ]
+  },
+  "/assets/img/uploads/indias-first-printing-press-was-going-somewhere-else.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/indias-first-printing-press-was-going-somewhere-else-db00cf0497-480.webp",
+        "width": 480,
+        "bytes": 32202
+      },
+      {
+        "src": "/assets/img/responsive/indias-first-printing-press-was-going-somewhere-else-db00cf0497-960.webp",
+        "width": 960,
+        "bytes": 82532
+      },
+      {
+        "src": "/assets/img/responsive/indias-first-printing-press-was-going-somewhere-else-db00cf0497-1600.webp",
+        "width": 1600,
+        "bytes": 142630
+      }
+    ]
+  },
+  "/assets/img/uploads/the-indian-cloth-that-bought-indonesias-spices.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-indian-cloth-that-bought-indonesias-spices-3bc9e6b441-480.webp",
+        "width": 480,
+        "bytes": 43654
+      },
+      {
+        "src": "/assets/img/responsive/the-indian-cloth-that-bought-indonesias-spices-3bc9e6b441-960.webp",
+        "width": 960,
+        "bytes": 112924
+      },
+      {
+        "src": "/assets/img/responsive/the-indian-cloth-that-bought-indonesias-spices-3bc9e6b441-1600.webp",
+        "width": 1600,
+        "bytes": 146180
+      }
+    ]
   }
 }
