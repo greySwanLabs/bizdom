@@ -12128,5 +12128,215 @@
         "bytes": 148226
       }
     ]
+  },
+  "/assets/img/uploads/the-ship-called-atlas.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-ship-called-atlas-6e0068ea6b-480.webp",
+        "width": 480,
+        "bytes": 38612
+      },
+      {
+        "src": "/assets/img/responsive/the-ship-called-atlas-6e0068ea6b-960.webp",
+        "width": 960,
+        "bytes": 107124
+      },
+      {
+        "src": "/assets/img/responsive/the-ship-called-atlas-6e0068ea6b-1600.webp",
+        "width": 1600,
+        "bytes": 143998
+      }
+    ]
+  },
+  "/assets/img/uploads/the-fungus-that-made-ceylon-a-tea-island.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-fungus-that-made-ceylon-a-tea-island-12844d7134-480.webp",
+        "width": 480,
+        "bytes": 40456
+      },
+      {
+        "src": "/assets/img/responsive/the-fungus-that-made-ceylon-a-tea-island-12844d7134-960.webp",
+        "width": 960,
+        "bytes": 116250
+      },
+      {
+        "src": "/assets/img/responsive/the-fungus-that-made-ceylon-a-tea-island-12844d7134-1600.webp",
+        "width": 1600,
+        "bytes": 127770
+      }
+    ]
+  },
+  "/assets/img/uploads/the-tata-shipping-line-that-lasted-a-year.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-tata-shipping-line-that-lasted-a-year-2885b0116f-480.webp",
+        "width": 480,
+        "bytes": 32874
+      },
+      {
+        "src": "/assets/img/responsive/the-tata-shipping-line-that-lasted-a-year-2885b0116f-960.webp",
+        "width": 960,
+        "bytes": 92698
+      },
+      {
+        "src": "/assets/img/responsive/the-tata-shipping-line-that-lasted-a-year-2885b0116f-1600.webp",
+        "width": 1600,
+        "bytes": 119914
+      }
+    ]
+  },
+  "/assets/img/uploads/the-rulebook-written-after-a-famine.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-rulebook-written-after-a-famine-d47fefa817-480.webp",
+        "width": 480,
+        "bytes": 40016
+      },
+      {
+        "src": "/assets/img/responsive/the-rulebook-written-after-a-famine-d47fefa817-960.webp",
+        "width": 960,
+        "bytes": 117540
+      },
+      {
+        "src": "/assets/img/responsive/the-rulebook-written-after-a-famine-d47fefa817-1600.webp",
+        "width": 1600,
+        "bytes": 132126
+      }
+    ]
+  },
+  "/assets/img/uploads/when-bombay-refused-indias-time.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-bombay-refused-indias-time-0da2caf664-480.webp",
+        "width": 480,
+        "bytes": 37030
+      },
+      {
+        "src": "/assets/img/responsive/when-bombay-refused-indias-time-0da2caf664-960.webp",
+        "width": 960,
+        "bytes": 100600
+      },
+      {
+        "src": "/assets/img/responsive/when-bombay-refused-indias-time-0da2caf664-1600.webp",
+        "width": 1600,
+        "bytes": 130878
+      }
+    ]
+  },
+  "/assets/img/uploads/the-decade-indias-population-fell.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-decade-indias-population-fell-f330f8e922-480.webp",
+        "width": 480,
+        "bytes": 23754
+      },
+      {
+        "src": "/assets/img/responsive/the-decade-indias-population-fell-f330f8e922-960.webp",
+        "width": 960,
+        "bytes": 60702
+      },
+      {
+        "src": "/assets/img/responsive/the-decade-indias-population-fell-f330f8e922-1600.webp",
+        "width": 1600,
+        "bytes": 102910
+      }
+    ]
+  },
+  "/assets/img/uploads/when-indias-households-sold-their-gold.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-indias-households-sold-their-gold-d41f0a8c42-480.webp",
+        "width": 480,
+        "bytes": 30848
+      },
+      {
+        "src": "/assets/img/responsive/when-indias-households-sold-their-gold-d41f0a8c42-960.webp",
+        "width": 960,
+        "bytes": 77858
+      },
+      {
+        "src": "/assets/img/responsive/when-indias-households-sold-their-gold-d41f0a8c42-1600.webp",
+        "width": 1600,
+        "bytes": 136032
+      }
+    ]
+  },
+  "/assets/img/uploads/the-gold-control-act-and-the-goldsmiths.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-gold-control-act-and-the-goldsmiths-261ad2d0d5-480.webp",
+        "width": 480,
+        "bytes": 27028
+      },
+      {
+        "src": "/assets/img/responsive/the-gold-control-act-and-the-goldsmiths-261ad2d0d5-960.webp",
+        "width": 960,
+        "bytes": 78282
+      },
+      {
+        "src": "/assets/img/responsive/the-gold-control-act-and-the-goldsmiths-261ad2d0d5-1600.webp",
+        "width": 1600,
+        "bytes": 138158
+      }
+    ]
+  },
+  "/assets/img/uploads/the-rocket-engine-india-could-buy-but-not-build.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-rocket-engine-india-could-buy-but-not-build-4038cec397-480.webp",
+        "width": 480,
+        "bytes": 30714
+      },
+      {
+        "src": "/assets/img/responsive/the-rocket-engine-india-could-buy-but-not-build-4038cec397-960.webp",
+        "width": 960,
+        "bytes": 79278
+      },
+      {
+        "src": "/assets/img/responsive/the-rocket-engine-india-could-buy-but-not-build-4038cec397-1600.webp",
+        "width": 1600,
+        "bytes": 133722
+      }
+    ]
+  },
+  "/assets/img/uploads/the-loan-behind-a-shipload-of-malabar-ivory.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-loan-behind-a-shipload-of-malabar-ivory-89e4ad2dcf-480.webp",
+        "width": 480,
+        "bytes": 35772
+      },
+      {
+        "src": "/assets/img/responsive/the-loan-behind-a-shipload-of-malabar-ivory-89e4ad2dcf-960.webp",
+        "width": 960,
+        "bytes": 96188
+      },
+      {
+        "src": "/assets/img/responsive/the-loan-behind-a-shipload-of-malabar-ivory-89e4ad2dcf-1600.webp",
+        "width": 1600,
+        "bytes": 124902
+      }
+    ]
   }
 }
