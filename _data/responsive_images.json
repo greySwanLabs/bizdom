@@ -11771,5 +11771,26 @@
         "bytes": 143908
       }
     ]
+  },
+  "/assets/img/uploads/gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh-f67058fd03-480.webp",
+        "width": 480,
+        "bytes": 10740
+      },
+      {
+        "src": "/assets/img/responsive/gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh-f67058fd03-960.webp",
+        "width": 960,
+        "bytes": 34946
+      },
+      {
+        "src": "/assets/img/responsive/gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh-f67058fd03-1600.webp",
+        "width": 1600,
+        "bytes": 85484
+      }
+    ]
   }
 }
