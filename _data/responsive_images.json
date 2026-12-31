@@ -12338,5 +12338,215 @@
         "bytes": 124902
       }
     ]
+  },
+  "/assets/img/uploads/when-brazil-broke-indias-diamond-monopoly.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-brazil-broke-indias-diamond-monopoly-3da7b1bd80-480.webp",
+        "width": 480,
+        "bytes": 30960
+      },
+      {
+        "src": "/assets/img/responsive/when-brazil-broke-indias-diamond-monopoly-3da7b1bd80-960.webp",
+        "width": 960,
+        "bytes": 80602
+      },
+      {
+        "src": "/assets/img/responsive/when-brazil-broke-indias-diamond-monopoly-3da7b1bd80-1600.webp",
+        "width": 1600,
+        "bytes": 137056
+      }
+    ]
+  },
+  "/assets/img/uploads/the-east-india-company-and-the-two-revolutions-of-1773.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-east-india-company-and-the-two-revolutions-of-1773-b50c4e4e18-480.webp",
+        "width": 480,
+        "bytes": 35464
+      },
+      {
+        "src": "/assets/img/responsive/the-east-india-company-and-the-two-revolutions-of-1773-b50c4e4e18-960.webp",
+        "width": 960,
+        "bytes": 94424
+      },
+      {
+        "src": "/assets/img/responsive/the-east-india-company-and-the-two-revolutions-of-1773-b50c4e4e18-1600.webp",
+        "width": 1600,
+        "bytes": 126958
+      }
+    ]
+  },
+  "/assets/img/uploads/how-a-south-american-tree-reached-the-nilgiris.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-a-south-american-tree-reached-the-nilgiris-6a043fa339-480.webp",
+        "width": 480,
+        "bytes": 35456
+      },
+      {
+        "src": "/assets/img/responsive/how-a-south-american-tree-reached-the-nilgiris-6a043fa339-960.webp",
+        "width": 960,
+        "bytes": 95130
+      },
+      {
+        "src": "/assets/img/responsive/how-a-south-american-tree-reached-the-nilgiris-6a043fa339-1600.webp",
+        "width": 1600,
+        "bytes": 124008
+      }
+    ]
+  },
+  "/assets/img/uploads/the-bank-of-bombay-and-the-cotton-bubble.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-bank-of-bombay-and-the-cotton-bubble-de5cb4586b-480.webp",
+        "width": 480,
+        "bytes": 32400
+      },
+      {
+        "src": "/assets/img/responsive/the-bank-of-bombay-and-the-cotton-bubble-de5cb4586b-960.webp",
+        "width": 960,
+        "bytes": 86184
+      },
+      {
+        "src": "/assets/img/responsive/the-bank-of-bombay-and-the-cotton-bubble-de5cb4586b-1600.webp",
+        "width": 1600,
+        "bytes": 148626
+      }
+    ]
+  },
+  "/assets/img/uploads/the-year-bombay-bought-its-harbour.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-year-bombay-bought-its-harbour-baa224543c-480.webp",
+        "width": 480,
+        "bytes": 30650
+      },
+      {
+        "src": "/assets/img/responsive/the-year-bombay-bought-its-harbour-baa224543c-960.webp",
+        "width": 960,
+        "bytes": 87594
+      },
+      {
+        "src": "/assets/img/responsive/the-year-bombay-bought-its-harbour-baa224543c-1600.webp",
+        "width": 1600,
+        "bytes": 117100
+      }
+    ]
+  },
+  "/assets/img/uploads/when-bombay-could-trade-at-the-speed-of-a-telegram.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-bombay-could-trade-at-the-speed-of-a-telegram-ef15b256b5-480.webp",
+        "width": 480,
+        "bytes": 29714
+      },
+      {
+        "src": "/assets/img/responsive/when-bombay-could-trade-at-the-speed-of-a-telegram-ef15b256b5-960.webp",
+        "width": 960,
+        "bytes": 79106
+      },
+      {
+        "src": "/assets/img/responsive/when-bombay-could-trade-at-the-speed-of-a-telegram-ef15b256b5-1600.webp",
+        "width": 1600,
+        "bytes": 137320
+      }
+    ]
+  },
+  "/assets/img/uploads/from-the-amazon-to-kottayam.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-the-amazon-to-kottayam-92fb56c96d-480.webp",
+        "width": 480,
+        "bytes": 31680
+      },
+      {
+        "src": "/assets/img/responsive/from-the-amazon-to-kottayam-92fb56c96d-960.webp",
+        "width": 960,
+        "bytes": 83750
+      },
+      {
+        "src": "/assets/img/responsive/from-the-amazon-to-kottayam-92fb56c96d-1600.webp",
+        "width": 1600,
+        "bytes": 143932
+      }
+    ]
+  },
+  "/assets/img/uploads/the-plague-that-redrew-bombay.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-plague-that-redrew-bombay-063e217577-480.webp",
+        "width": 480,
+        "bytes": 33518
+      },
+      {
+        "src": "/assets/img/responsive/the-plague-that-redrew-bombay-063e217577-960.webp",
+        "width": 960,
+        "bytes": 89850
+      },
+      {
+        "src": "/assets/img/responsive/the-plague-that-redrew-bombay-063e217577-1600.webp",
+        "width": 1600,
+        "bytes": 115392
+      }
+    ]
+  },
+  "/assets/img/uploads/how-the-first-world-war-changed-bengals-jute-trade.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-the-first-world-war-changed-bengals-jute-trade-ece3b7de94-480.webp",
+        "width": 480,
+        "bytes": 32048
+      },
+      {
+        "src": "/assets/img/responsive/how-the-first-world-war-changed-bengals-jute-trade-ece3b7de94-960.webp",
+        "width": 960,
+        "bytes": 86824
+      },
+      {
+        "src": "/assets/img/responsive/how-the-first-world-war-changed-bengals-jute-trade-ece3b7de94-1600.webp",
+        "width": 1600,
+        "bytes": 147672
+      }
+    ]
+  },
+  "/assets/img/uploads/the-second-hand-aeroplanes-that-built-indias-airlines.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-second-hand-aeroplanes-that-built-indias-airlines-8049ab5483-480.webp",
+        "width": 480,
+        "bytes": 19668
+      },
+      {
+        "src": "/assets/img/responsive/the-second-hand-aeroplanes-that-built-indias-airlines-8049ab5483-960.webp",
+        "width": 960,
+        "bytes": 48700
+      },
+      {
+        "src": "/assets/img/responsive/the-second-hand-aeroplanes-that-built-indias-airlines-8049ab5483-1600.webp",
+        "width": 1600,
+        "bytes": 86766
+      }
+    ]
   }
 }
