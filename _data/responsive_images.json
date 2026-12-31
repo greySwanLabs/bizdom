@@ -11876,5 +11876,26 @@
         "bytes": 133592
       }
     ]
+  },
+  "/assets/img/uploads/innovist-the-shampoo-maker-rejected-300-times.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/innovist-the-shampoo-maker-rejected-300-times-6eef61e329-480.webp",
+        "width": 480,
+        "bytes": 24626
+      },
+      {
+        "src": "/assets/img/responsive/innovist-the-shampoo-maker-rejected-300-times-6eef61e329-960.webp",
+        "width": 960,
+        "bytes": 72314
+      },
+      {
+        "src": "/assets/img/responsive/innovist-the-shampoo-maker-rejected-300-times-6eef61e329-1600.webp",
+        "width": 1600,
+        "bytes": 119600
+      }
+    ]
   }
 }
