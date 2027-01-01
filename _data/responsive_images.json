@@ -13892,5 +13892,131 @@
         "bytes": 128928
       }
     ]
+  },
+  "/assets/img/uploads/from-ge-to-g.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-ge-to-g-2027869336-480.webp",
+        "width": 480,
+        "bytes": 27644
+      },
+      {
+        "src": "/assets/img/responsive/from-ge-to-g-2027869336-960.webp",
+        "width": 960,
+        "bytes": 86486
+      },
+      {
+        "src": "/assets/img/responsive/from-ge-to-g-2027869336-1600.webp",
+        "width": 1600,
+        "bytes": 147588
+      }
+    ]
+  },
+  "/assets/img/uploads/itna-laalchi-mat-baniye.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/itna-laalchi-mat-baniye-b8fb6362e9-480.webp",
+        "width": 480,
+        "bytes": 22898
+      },
+      {
+        "src": "/assets/img/responsive/itna-laalchi-mat-baniye-b8fb6362e9-960.webp",
+        "width": 960,
+        "bytes": 73176
+      },
+      {
+        "src": "/assets/img/responsive/itna-laalchi-mat-baniye-b8fb6362e9-1600.webp",
+        "width": 1600,
+        "bytes": 125588
+      }
+    ]
+  },
+  "/assets/img/uploads/non-stick-before-teflon.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/non-stick-before-teflon-d7e37fd675-480.webp",
+        "width": 480,
+        "bytes": 20756
+      },
+      {
+        "src": "/assets/img/responsive/non-stick-before-teflon-d7e37fd675-960.webp",
+        "width": 960,
+        "bytes": 64844
+      },
+      {
+        "src": "/assets/img/responsive/non-stick-before-teflon-d7e37fd675-1600.webp",
+        "width": 1600,
+        "bytes": 148404
+      }
+    ]
+  },
+  "/assets/img/uploads/sbi-and-the-worst-that-was-always-over.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/sbi-and-the-worst-that-was-always-over-d80c91edbe-480.webp",
+        "width": 480,
+        "bytes": 26758
+      },
+      {
+        "src": "/assets/img/responsive/sbi-and-the-worst-that-was-always-over-d80c91edbe-960.webp",
+        "width": 960,
+        "bytes": 86902
+      },
+      {
+        "src": "/assets/img/responsive/sbi-and-the-worst-that-was-always-over-d80c91edbe-1600.webp",
+        "width": 1600,
+        "bytes": 130072
+      }
+    ]
+  },
+  "/assets/img/uploads/the-price-of-uniting-india.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-price-of-uniting-india-f47a9400be-480.webp",
+        "width": 480,
+        "bytes": 23502
+      },
+      {
+        "src": "/assets/img/responsive/the-price-of-uniting-india-f47a9400be-960.webp",
+        "width": 960,
+        "bytes": 86442
+      },
+      {
+        "src": "/assets/img/responsive/the-price-of-uniting-india-f47a9400be-1600.webp",
+        "width": 1600,
+        "bytes": 149346
+      }
+    ]
+  },
+  "/assets/img/uploads/why-puck-man-became-pac-man.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/why-puck-man-became-pac-man-5a0997d548-480.webp",
+        "width": 480,
+        "bytes": 20062
+      },
+      {
+        "src": "/assets/img/responsive/why-puck-man-became-pac-man-5a0997d548-960.webp",
+        "width": 960,
+        "bytes": 53884
+      },
+      {
+        "src": "/assets/img/responsive/why-puck-man-became-pac-man-5a0997d548-1600.webp",
+        "width": 1600,
+        "bytes": 114530
+      }
+    ]
   }
 }

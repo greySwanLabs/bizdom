@@ -5021,8 +5021,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "netaji-and-the-roman-alphabet",
-   "why": "Also about Communication"
+   "slug": "non-stick-before-teflon",
+   "why": "Also about Technology"
   }
  ],
  "the-judge-who-rewrote-indias-patent-law": [
@@ -5679,7 +5679,7 @@
    "why": "Also about Communication"
   },
   {
-   "slug": "the-film-factory-that-fell-before-digital-photography-took-off",
+   "slug": "from-ge-to-g",
    "why": "Also about Technology"
   }
  ],
@@ -5693,7 +5693,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-five-paise-stamp-for-bangladesh",
+   "slug": "itna-laalchi-mat-baniye",
    "why": "Also about Culture & History"
   }
  ],
@@ -5983,7 +5983,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "nilgiris-the-postman-who-built-a-supermarket-chain",
+   "slug": "why-puck-man-became-pac-man",
    "why": "Also about Consumer & Retail"
   },
   {
@@ -6155,7 +6155,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "nivia-the-football-from-jalandhar",
+   "slug": "nilgiris-the-postman-who-built-a-supermarket-chain",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -6799,7 +6799,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-black-box-behind-television-ratings",
+   "slug": "non-stick-before-teflon",
    "why": "Also about Technology"
   }
  ],
@@ -7821,7 +7821,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-software-bill-that-held-back-mcx",
+   "slug": "the-film-factory-that-fell-before-digital-photography-took-off",
    "why": "Also about Technology"
   }
  ],
@@ -7933,7 +7933,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl",
+   "slug": "non-stick-before-teflon",
    "why": "Also about Technology"
   }
  ],
@@ -7975,7 +7975,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-film-factory-that-fell-before-digital-photography-took-off",
+   "slug": "the-software-bill-that-held-back-mcx",
    "why": "Also about Technology"
   }
  ],
@@ -8045,7 +8045,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
+   "slug": "from-ge-to-g",
    "why": "Also about Technology"
   }
  ],
@@ -8357,6 +8357,20 @@
    "why": "Also about Culture & History"
   }
  ],
+ "why-puck-man-became-pac-man": [
+  {
+   "slug": "the-black-box-behind-television-ratings",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-post-it-notes-story",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "rapidex-the-paperback-that-sold-india-the-english-dream",
+   "why": "Hand-picked"
+  }
+ ],
  "the-japanese-origins-of-the-rickshaw": [
   {
    "slug": "alcohol-from-cosmetics-to-chemistry",
@@ -8369,6 +8383,20 @@
   {
    "slug": "hindustan-motors-the-iconic-and-historic-car-makers",
    "why": "Also about Auto & Mobility"
+  }
+ ],
+ "itna-laalchi-mat-baniye": [
+  {
+   "slug": "how-congress-got-its-hand-symbol",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "netaji-and-the-roman-alphabet",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "carona-and-industrial-licensing",
+   "why": "Hand-picked"
   }
  ],
  "vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta": [
@@ -8413,6 +8441,34 @@
    "why": "Hand-picked"
   }
  ],
+ "sbi-and-the-worst-that-was-always-over": [
+  {
+   "slug": "the-narrative-of-zomatos-ipo",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-rupee-that-was-supposed-to-be-worth-two-shillings",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn",
+   "why": "Hand-picked"
+  }
+ ],
+ "non-stick-before-teflon": [
+  {
+   "slug": "indias-first-gramophone-record-factory",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "why-stationery-and-stationary-sound-alike",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "alcohol-from-cosmetics-to-chemistry",
+   "why": "Hand-picked"
+  }
+ ],
  "the-origins-of-the-entrepreneur": [
   {
    "slug": "from-military-twill-to-everyday-trousers-how-chinos-got-their-name",
@@ -8425,6 +8481,34 @@
   {
    "slug": "how-dada-became-dalda",
    "why": "Same reading path"
+  }
+ ],
+ "from-ge-to-g": [
+  {
+   "slug": "niit-and-aptech-when-india-went-to-computer-class",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-film-factory-that-fell-before-digital-photography-took-off",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "infosys-seven-engineers-and-rs-10000",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-price-of-uniting-india": [
+  {
+   "slug": "the-five-paise-stamp-for-bangladesh",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-paycheques-behind-indias-test-cricket",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "akbars-tax-calendar",
+   "why": "Hand-picked"
   }
  ],
  "why-air-conditioners-are-measured-in-tons-of-ice": [
@@ -9137,7 +9221,7 @@
    "why": "Also about Communication"
   },
   {
-   "slug": "the-second-hand-aeroplanes-that-built-indias-airlines",
+   "slug": "dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl",
    "why": "Also about Technology"
   }
  ],
@@ -9207,7 +9291,7 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "the-making-of-sainik-schools",
+   "slug": "the-price-of-uniting-india",
    "why": "Also about Culture & History"
   }
  ],
@@ -9343,7 +9427,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-onitsuka-tiger-story",
+   "slug": "nivia-the-football-from-jalandhar",
    "why": "Also about Consumer & Retail"
   },
   {
