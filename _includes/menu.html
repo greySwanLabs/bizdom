@@ -8,6 +8,7 @@
             <span>Browse</span>
             <ul>
                 <li><a href="{{ site.baseurl }}/"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}>Home</a></li>
+                <li><a href="https://ask.thebizdom.in/">Ask the Archive</a></li>
                 {% for p in site.data.pillars %}
                     <li><a href="{{ site.baseurl }}/category/{{ p.slug }}/"{% if page.url contains '/category/' and page.slug == p.slug %} aria-current="page"{% endif %}>{{ p.short }}</a></li>
                 {% endfor %}
