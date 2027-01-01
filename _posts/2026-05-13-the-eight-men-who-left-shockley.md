@@ -115,3 +115,5 @@ In 1971, trade journalist Don Hoefler published a series in *Electronic News* un
 - [The company that IBM left behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/)
 - [The Millennium Bug That Built an Industry](https://www.thebizdom.in/the-millennium-bug-that-built-an-industry/)
 - [The Rise of India's Business Directories](https://www.thebizdom.in/the-rise-of-indias-business-directories/)
+
+[The world event behind this story: The integrated circuit is invented](https://timelines.thebizdom.in/1959-integrated-circuit-invented/)

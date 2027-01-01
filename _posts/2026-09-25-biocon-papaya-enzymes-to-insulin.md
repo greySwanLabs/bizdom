@@ -67,3 +67,5 @@ Biocon's enzyme business changed ownership in 2007, when it was sold for $115 mi
 - [Serum Institute: The Horse Breeders Who Made Vaccines](https://www.thebizdom.in/serum-institute-the-horse-breeders-who-made-vaccines/)
 - [Wipro: The Vanaspati Company That Wrote Software](https://www.thebizdom.in/wipro-the-vanaspati-company-that-wrote-software/)
 - [Infosys: Seven Engineers and Rs 10,000](https://www.thebizdom.in/infosys-seven-engineers-and-rs-10000/)
+
+[The world event behind this story: Insulin is isolated in Toronto](https://timelines.thebizdom.in/1921-insulin-isolated-toronto/)

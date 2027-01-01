@@ -157,3 +157,5 @@ India Post introduced electronic money orders in October 2008, followed by its e
 Yet developments in banking could solve only one part of the merchant's problem. Money could be transmitted electronically, but a diamond still had to travel physically between its owner, its cutter, its broker and its eventual buyer.
 
 An occupation named after the responsibility of personally carrying another man's valuables found its modern-day customer in a commodity whose value could run into lakhs of rupees for a stone small enough to rest on a fingertip.
+
+[The world event behind this story: Britain issues the first postage stamp](https://timelines.thebizdom.in/1840-britain-issues-postage-stamp/)

@@ -65,3 +65,5 @@ By then, a calculation could be worth keeping in a briefcase. At a dinner in the
 - [When Europe Distrusted Zero](https://www.thebizdom.in/when-europe-distrusted-zero/)
 - [Attention Is All You Need](https://www.thebizdom.in/attention-is-all-you-need/)
 - [Samarendra Kumar Mitra and the Making of India's First Computer](https://www.thebizdom.in/samarendra-kumar-mitra-and-the-making-of-indias-first-computer/)
+
+[The world event behind this story: Black and Scholes publish a formula for the price of an option](https://timelines.thebizdom.in/1973-black-scholes-prices-options/)

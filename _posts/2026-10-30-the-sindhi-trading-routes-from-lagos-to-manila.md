@@ -73,3 +73,5 @@ The companies did not all follow the same commercial model. Olam traded and proc
 - [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
 - [H.D. Vasudeva & Hawkins: Starting a Pressure Cooker Empire at Age 54 After Partition](https://www.thebizdom.in/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition/)
 - [The Hotels That Housed the Making of New Delhi](https://www.thebizdom.in/the-hotels-that-housed-the-making-of-new-delhi/)
+
+[The world event behind this story: Spain starts the Manila galleon trade between Mexico and Asia](https://timelines.thebizdom.in/1565-spain-starts-manila-galleon-trade/)

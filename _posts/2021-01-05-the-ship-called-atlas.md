@@ -96,3 +96,5 @@ There was a second migration that accompanied the labour trade. Some [Indian mer
 The migration system left behind unusual commercial records. Passenger lists, depot registers and estate records identified workers by ship, date, place of origin and the employer to whom they were assigned. They also recorded such events as transfers and returns. For many Mauritian families, these are among the earliest surviving documents relating to their Indian ancestors.
 
 Nearly half a million indentured workers arrived in Mauritius from India between 1834 and the early twentieth century, according to UNESCO. The surviving immigration depot at Port Louis, Aapravasi Ghat, was built in 1849, fifteen years after the Atlas voyage. Much of it has disappeared, but a small flight of stone steps remains. For generations of people from Indian villages, those steps were the entrance to a new labour market and, for their descendants, a new country.
+
+[The world event behind this story: Britain abolishes slavery in its colonies](https://timelines.thebizdom.in/1834-britain-abolishes-slavery-colonies/)

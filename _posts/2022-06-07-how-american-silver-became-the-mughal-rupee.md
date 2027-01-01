@@ -98,3 +98,5 @@ The arrival of bullion supported the monetary transactions of a large agricultur
 Even the name of the currency predates those conquests. Rupee derives from the Sanskrit word rūpya, associated with worked or stamped silver. [Sher Shah Suri](https://www.thebizdom.in/the-pursuit-of-gold/) helped establish the form of silver coin which the Mughal rulers subsequently developed into an exceptionally extensive monetary system.
 
 The image stamped upon a Mughal rupee identifies the ruler whose currency it is. Its weight and composition might owe something to a country ruled by Spain, whose inhabitants were producing a commodity in enormous demand on the other side of the world. The political authority on the coin was Indian. The commercial institutions needed to bring the metal to its mint were considerably more widely dispersed.
+
+[The world event behind this story: Silver is found at Potosi](https://timelines.thebizdom.in/1545-silver-found-at-potosi/)

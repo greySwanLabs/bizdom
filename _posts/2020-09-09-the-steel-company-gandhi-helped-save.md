@@ -122,3 +122,5 @@ Today, the Mukand name has two distinct associations. For the automobile and eng
 - [Before Essar became Essar](https://www.thebizdom.in/before-essar-became-essar/)
 - [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
 - [The Sahu Jains of Najibabad](https://www.thebizdom.in/the-sahu-jains-of-najibabad/)
+
+[The world event behind this story: Austria develops oxygen steelmaking](https://timelines.thebizdom.in/1948-austria-develops-oxygen-steelmaking/)

@@ -114,3 +114,5 @@ For Deshpande, whose businesses were once dependent on the expenditure of Americ
 - [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)
 - [The company that IBM left behind](https://www.thebizdom.in/the-company-that-ibm-left-behind/)
 - [Days of Missed call](https://www.thebizdom.in/days-of-missed-call/)
+
+[The world event behind this story: Corning makes glass fibre clear enough to carry messages](https://timelines.thebizdom.in/1970-corning-makes-clear-glass-fibre/)

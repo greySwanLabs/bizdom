@@ -132,3 +132,5 @@ CMC, the company created to maintain computers abandoned by an American multinat
 - [Days of Missed call](https://www.thebizdom.in/days-of-missed-call/)
 - [Einstein's Nobel Prize and the Physics of a Leaf](https://www.thebizdom.in/einsteins-nobel-prize-and-the-physics-of-a-leaf/)
 - [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)
+
+[The world event behind this story: Mainframe computers go on sale and IBM comes to lead the trade](https://timelines.thebizdom.in/1951-mainframe-computers-go-sale-ibm/)

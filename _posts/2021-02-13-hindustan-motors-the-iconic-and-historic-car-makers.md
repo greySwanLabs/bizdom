@@ -90,3 +90,5 @@ The brand also feature on the cover of the book by the famous photographer - Rag
 - [The Japanese Origins of the Rickshaw](https://www.thebizdom.in/the-japanese-origins-of-the-rickshaw/)
 - [Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta](https://www.thebizdom.in/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/)
 - [Dunlopillo: From Tyres to Mattresses](https://www.thebizdom.in/dunlopillo-from-tyres-to-mattresses/)
+
+[The world event behind this story: Ford starts the moving assembly line](https://timelines.thebizdom.in/1913-ford-starts-moving-assembly-line/)

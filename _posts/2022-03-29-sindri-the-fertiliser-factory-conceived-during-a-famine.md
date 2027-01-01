@@ -101,3 +101,5 @@ Industrial technology moved on. Newer nitrogenous fertiliser plants increasingly
 Yet the old industrial site was not devoid of commercial value. Its land, local experience, railway access and connections to an established fertiliser distribution system remained useful. By the beginning of the 2020s plans for a modern gas-based urea facility were being implemented there.
 
 The direct connection between the Bengal famine and a bag of fertiliser is incomplete. A factory could not by itself prevent people who lacked income from going hungry. Still, the history of Sindri shows one particular way officials responded to the agricultural problems of the wartime years. A concern which began on the farms of eastern India came to require engineers, a chemical works, a new town and a national distribution business.
+
+[The world event behind this story: Fritz Haber makes ammonia from air](https://timelines.thebizdom.in/1909-fritz-haber-makes-ammonia-air/)

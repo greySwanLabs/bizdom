@@ -65,3 +65,5 @@ The most striking detail about the company's history is not hidden in a corporat
 - [Infosys: Seven Engineers and Rs 10,000](https://www.thebizdom.in/infosys-seven-engineers-and-rs-10000/)
 - [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
 - [Wipro: The Vanaspati Company That Wrote Software](https://www.thebizdom.in/wipro-the-vanaspati-company-that-wrote-software/)
+
+[The world event behind this story: A cholera vaccine is made in Paris](https://timelines.thebizdom.in/1892-cholera-vaccine-made-paris/)

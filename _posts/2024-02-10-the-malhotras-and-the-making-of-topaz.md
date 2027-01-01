@@ -83,3 +83,5 @@ By the late 1990s, the brand name suggested by Suman Malhotra after reading a sp
 - [Apeejay: From Jalandhar to Park Street](https://www.thebizdom.in/apeejay-from-jalandhar-to-park-street/)
 - [The Geologist Who Helped Build Jamshedpur](https://www.thebizdom.in/the-geologist-who-helped-build-jamshedpur/)
 - [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
+
+[The world event behind this story: Gillette sells a razor with throwaway blades](https://timelines.thebizdom.in/1901-gillette-sells-throwaway-razor-blade/)

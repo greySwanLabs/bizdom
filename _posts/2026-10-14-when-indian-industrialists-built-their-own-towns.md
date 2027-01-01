@@ -147,3 +147,5 @@ The association between industry and geography also produced some unusual names.
 - [Dhule: The Town Built Around a Road and a River](https://www.thebizdom.in/dhule-the-town-built-around-a-road-and-a-river/)
 - [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
 - [The Banking Coast: How Udupi and Mangalore Gave India Five Banks](https://www.thebizdom.in/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks/)
+
+[The world event behind this story: The Russian Revolution](https://timelines.thebizdom.in/1917-russian-revolution/)

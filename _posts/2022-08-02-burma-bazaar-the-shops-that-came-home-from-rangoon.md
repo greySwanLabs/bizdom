@@ -98,3 +98,5 @@ Not all the merchandise came from Burma. With time the names and origins of the 
 There was another inheritance from the Burmese connection which could be sold without importing anything. The food stalls around the market included sellers of atho and related dishes associated with the Burmese Tamil community. The ingredients could be acquired in Madras, but the preparation represented a culinary practice brought home by repatriates.
 
 The larger Indian trading and industrial families that had returned from Burma also left their mark on the economy of southern India. Burma Bazaar represents a different level of that migration. Its founders did not need to construct a factory or acquire a great industrial concern. They used the merchandise, knowledge of customers and relationships available to them to recreate a small commercial district. The name of a country whose government had taken possession of much of their old trade became the name of the market they built in another country.
+
+[The world event behind this story: Burma nationalises private business](https://timelines.thebizdom.in/1964-burma-nationalises-private-business/)

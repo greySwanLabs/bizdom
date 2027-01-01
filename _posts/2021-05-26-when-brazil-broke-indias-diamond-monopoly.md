@@ -100,3 +100,5 @@ There is a curious geographical reversal in the history of India's diamonds. The
 ## Surat and the polishing turn
 
 The diamonds arriving in Surat now come overwhelmingly from other countries. The distinction between an Indian diamond and a diamond made ready for sale in India is no longer the one Tavernier would have recognised.
+
+[The world event behind this story: Diamonds are found in Brazil](https://timelines.thebizdom.in/1725-diamonds-found-brazil/)

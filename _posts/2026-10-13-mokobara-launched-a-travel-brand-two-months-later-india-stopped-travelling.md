@@ -139,3 +139,5 @@ By September 2026, according to Sauce VC, Mokobara had reached an annualised rev
 Sauce led that round, contributing Rs 109 crore itself.
 
 The investment firm that had written a Rs 2 crore cheque for a travel startup just as airports were shutting down was still its largest investor six years later.
+
+[The world event behind this story: COVID-19 becomes a pandemic](https://timelines.thebizdom.in/2020-covid-19-becomes-pandemic/)

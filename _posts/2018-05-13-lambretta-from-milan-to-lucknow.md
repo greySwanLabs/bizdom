@@ -63,3 +63,5 @@ The Italian name was auctioned separately. According to submissions recorded in 
 ## Further reading
 
 - [The Spirit of Ecstasy](https://www.thebizdom.in/the-spirit-of-ecstasy/)
+
+[The world event behind this story: Piaggio turns an aircraft factory to scooters and launches the Vespa](https://timelines.thebizdom.in/1946-piaggio-launches-vespa-scooter/)

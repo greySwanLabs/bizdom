@@ -105,3 +105,5 @@ On 29 August 2025, Zydus Wellness announced its first overseas acquisition, the 
 - [Polson: The Butter Brand That Led to the Birth of Amul](https://www.thebizdom.in/polson-the-butter-brand-that-led-to-the-birth-of-amul/)
 - [A Radio Brand: Binaca](https://www.thebizdom.in/a-radio-brand-binaca/)
 - [1982: The Year Indian Advertising Changed Forever](https://www.thebizdom.in/1982-the-year-indian-advertising-changed-forever/)
+
+[The world event behind this story: Tetra Pak starts packing liquids in paper cartons](https://timelines.thebizdom.in/1951-tetra-pak-packs-milk-paper/)

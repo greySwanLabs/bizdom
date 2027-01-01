@@ -108,3 +108,4 @@ Most of the products bearing the Allwyn name have disappeared from shops. Its in
 - [How the Indus Valley Script Led to Titan](https://www.thebizdom.in/how-the-indus-valley-script-led-to-titan/)
 - [Karkhana Zinda Tilismath - Since 1920](https://www.thebizdom.in/karkhana-zinda-tilismath-since-1920/)
 
+[The world event behind this story: New Zealand gives women the vote in national elections](https://timelines.thebizdom.in/1893-new-zealand-gives-women-vote/)

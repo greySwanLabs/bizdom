@@ -72,3 +72,5 @@ For Bombay's merchants, the value of a telegram containing a commodity quotation
 - [Money, Metals and Gresham's Law](https://www.thebizdom.in/money-metals-and-greshams-law/)
 - [Penny Universities: The Coffeehouses of London](https://www.thebizdom.in/penny-universities-the-coffeehouses-of-london/)
 - [Indian Life Insurance Sector](https://www.thebizdom.in/indian-life-insurance-sector/)
+
+[The world event behind this story: The electric telegraph is patented in Britain and America](https://timelines.thebizdom.in/1837-electric-telegraph-patented-britain-america/)

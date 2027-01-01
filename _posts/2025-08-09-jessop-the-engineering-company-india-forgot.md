@@ -154,3 +154,5 @@ In 2016, the West Bengal Legislative Assembly passed legislation seeking to acqu
 BBJ, the joint venture established to build Howrah Bridge, survived as a separate, government-owned engineering enterprise.
 
 The bridge that gave BBJ its first major assignment continues to carry Kolkata's traffic. The company whose industrial history stretches back to the days of the Nawabs of Oudh could not outlive it.
+
+[The world event behind this story: Watt and Boulton sell a practical steam engine](https://timelines.thebizdom.in/1776-watt-boulton-sell-practical-steam/)

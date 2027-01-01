@@ -67,3 +67,5 @@ In 2004, Texas Instruments opened a new seven-acre design facility in Bangalore.
 - [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
 - [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)
 - [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)
+
+[The world event behind this story: Texas Instruments sets up in Bangalore](https://timelines.thebizdom.in/1985-texas-instruments-sets-up-bangalore/)

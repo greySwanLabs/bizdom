@@ -96,3 +96,5 @@ Within the Portuguese territories much early printing remained closely associate
 More than a century later a new printing enterprise developed in Tranquebar, the Danish settlement on the Coromandel coast. The Protestant mission of Bartholomäus Ziegenbalg and his colleagues was producing [Tamil books](https://www.thebizdom.in/rapidex-the-paperback-that-sold-india-the-english-dream/) there in the early eighteenth century. It too depended upon a combination of European equipment, linguistic scholarship, local collaborators and institutional support.
 
 The press that reached Goa in 1556 is usually described as the arrival of a technology. The history of the early books suggests a slightly more complicated account. India had obtained the technology, but it had yet to develop the commercial relationships required to sustain a publishing industry. Those were not objects which could have been loaded into the hold of the ship from Portugal.
+
+[The world event behind this story: Gutenberg prints with movable type in Mainz](https://timelines.thebizdom.in/1455-gutenberg-prints-movable-type-mainz/)

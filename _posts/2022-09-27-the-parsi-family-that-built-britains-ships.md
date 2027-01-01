@@ -100,3 +100,5 @@ That career is a reminder that the family was not confined to repeating a tradit
 In 1879 Nowrosjee Wadia established the cotton enterprise eventually known as [Bombay Dyeing](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/). It was quite a different commercial activity from manufacturing ships for the Company and the Royal Navy, though it belonged to the same city whose industrial and maritime capabilities the family had helped develop.
 
 There is an unusual reversal embedded in the Wadia story. A family remembered today chiefly through a textile business was for much of its earlier history involved in manufacturing what were among the most complicated industrial products of its age. A ship in Hartlepool is a surviving example of the other business from which the name acquired its reputation.
+
+[The world event behind this story: Britain fights Revolutionary and Napoleonic France](https://timelines.thebizdom.in/1793-britain-fights-revolutionary-napoleonic-france/)

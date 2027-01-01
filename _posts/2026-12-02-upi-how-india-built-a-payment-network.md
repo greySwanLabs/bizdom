@@ -61,3 +61,5 @@ The familiar laminated QR code at a tea stall requires neither a card reader nor
 - [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
 - [How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly](https://www.thebizdom.in/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/)
 - [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
+
+[The world event behind this story: Denso Wave invents the QR code to track car parts](https://timelines.thebizdom.in/1994-denso-wave-invents-qr-code/)

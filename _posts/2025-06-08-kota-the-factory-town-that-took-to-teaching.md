@@ -103,3 +103,5 @@ The coaching institutes could open branches elsewhere or take their classes onli
 - [Dhule: The Town Built Around a Road and a River](https://www.thebizdom.in/dhule-the-town-built-around-a-road-and-a-river/)
 - [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)
 - [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)
+
+[The world event behind this story: Britain fills civil service posts by open examination](https://timelines.thebizdom.in/1855-britain-fills-civil-service-posts/)

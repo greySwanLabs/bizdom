@@ -65,3 +65,5 @@ Across the water, Number One Warehouse opened as a museum in 2003. It is one of 
 - [The Mineral Sands of Travancore](https://www.thebizdom.in/the-mineral-sands-of-travancore/)
 - [The Forgotten Silk Mills of Bombay](https://www.thebizdom.in/the-forgotten-silk-mills-of-bombay/)
 - [The Map Underneath](https://www.thebizdom.in/the-map-underneath/)
+
+[The world event behind this story: The container ship Ideal X sails](https://timelines.thebizdom.in/1956-container-ship-ideal-x-sails/)

@@ -56,3 +56,5 @@ The combination of the GRS safety slot, household advertising, and expansion int
 - [TVS: The Bus Company of Madurai](https://www.thebizdom.in/tvs-the-bus-company-of-madurai/)
 - [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
 - [H.D. Vasudeva & Hawkins: Starting a Pressure Cooker Empire at Age 54 After Partition](https://www.thebizdom.in/hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition/)
+
+[The world event behind this story: Hall and Heroult make aluminium cheap](https://timelines.thebizdom.in/1886-hall-heroult-make-aluminium-cheap/)

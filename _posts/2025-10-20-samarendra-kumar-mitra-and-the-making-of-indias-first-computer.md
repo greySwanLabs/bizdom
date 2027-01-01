@@ -100,3 +100,5 @@ Decades before Bangalore became synonymous with software, India's computing capa
 - [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)
 - [When “Computer” Was a Job Title](https://www.thebizdom.in/when-computer-was-a-job-title/)
 - [When a Mobile Call Cost Rs 16.80 a Minute: The Modi Telstra Story](https://www.thebizdom.in/when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story/)
+
+[The world event behind this story: Mainframe computers go on sale and IBM comes to lead the trade](https://timelines.thebizdom.in/1951-mainframe-computers-go-sale-ibm/)

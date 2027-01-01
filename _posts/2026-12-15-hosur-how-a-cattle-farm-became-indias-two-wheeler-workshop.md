@@ -62,3 +62,5 @@ The shift accelerated in 2025. JSW Group committed to Bidkin in January 2025, To
 - [TVS: The Bus Company of Madurai](https://www.thebizdom.in/tvs-the-bus-company-of-madurai/)
 - [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
 - [MRF: From Toy Balloons to India's Tyre Giant](https://www.thebizdom.in/mrf-from-toy-balloons-to-indias-tyre-giant/)
+
+[The world event behind this story: Nikolaus Otto builds a four-stroke engine that works well](https://timelines.thebizdom.in/1876-nikolaus-otto-builds-four-stroke-engine/)

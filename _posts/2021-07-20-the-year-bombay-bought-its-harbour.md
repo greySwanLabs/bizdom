@@ -95,3 +95,5 @@ The undertaking was expensive. The Port Trust had to finance engineering works a
 Over the subsequent decades, however, the port acquired and reclaimed large stretches of Bombay's eastern shore. Its original remit was a commercial one, but it increasingly found itself administering something which became one of the city's scarce commodities: urban land. Warehouses, workshops, rail sidings and other port activities occupied ground that a later generation might have preferred to use for offices or housing.
 
 The Suez Canal is usually remembered as a feat of civil engineering in Egypt. Its significance for Bombay can also be seen through the assets of a ruined property company. The canal created an opportunity for faster ocean transport just as the colonial government had obtained the land needed to improve the port. Joining those two circumstances required another twenty years of investment. The entity which undertook it became one of Bombay's most consequential landlords.
+
+[The world event behind this story: The Suez Canal opens](https://timelines.thebizdom.in/1869-suez-canal-opens/)

@@ -99,3 +99,5 @@ Millicom, which had acquired Cable & Wireless's interest in Paktel in 2000, even
 In February 2007, China Mobile acquired Millicom's 88.86% stake in Paktel in a transaction that valued the enterprise at $460 million. It was the Chinese telecommunications giant's first overseas acquisition.
 
 In April 2008, Paktel was renamed Zong. One of South Asia's earliest cellular telephone companies, originally built with American technology and British capital, had become the vehicle through which China's largest mobile operator began its international expansion.
+
+[The world event behind this story: European countries agree on the GSM mobile standard](https://timelines.thebizdom.in/1987-european-countries-agree-gsm-mobile/)

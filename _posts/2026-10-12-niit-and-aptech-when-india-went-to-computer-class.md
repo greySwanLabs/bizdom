@@ -70,3 +70,5 @@ The NIIT and Aptech names survive on training centres. Some of their graduates n
 - [HCL: Six Men Who Left DCM](https://www.thebizdom.in/hcl-six-men-who-left-dcm/)
 - [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
 - [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+
+[The world event behind this story: IBM launches the personal computer](https://timelines.thebizdom.in/1981-ibm-launches-personal-computer/)

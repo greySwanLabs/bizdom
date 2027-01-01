@@ -97,3 +97,5 @@ The expansion of local banks and other commercial institutions helped households
 The other end of the supply chain was moving in a different direction. In Madras, K. M. [Mammen Mappillai](https://www.thebizdom.in/mrf-from-toy-balloons-to-indias-tyre-giant/) began a business making toy balloons in 1946 which later became MRF, one of India's largest tyre companies. The balloon and the tyre both required a material whose cultivation had by then reached southern India. As road transport expanded, an agricultural product of the Western Ghats found a large market in factories far beyond the rubber-growing districts.
 
 The important journey was not merely the one from Brazil to Kew. It was the subsequent journey from a government botanical experiment to the property of an ordinary cultivator. That involved a set of institutions, from dealers and agricultural researchers to banks and manufacturers, which would have been of little use to Wickham in the Amazon but became essential in Kottayam.
+
+[The world event behind this story: Henry Wickham ships rubber seeds from Brazil to Kew](https://timelines.thebizdom.in/1876-henry-wickham-ships-rubber-seeds/)

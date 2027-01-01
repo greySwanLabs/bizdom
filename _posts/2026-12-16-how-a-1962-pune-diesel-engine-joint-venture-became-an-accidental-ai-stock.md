@@ -214,3 +214,5 @@ Except that some of its biggest customers now pay it to ensure that their comput
 - [HCL: Six Men Who Left DCM](https://www.thebizdom.in/hcl-six-men-who-left-dcm/)
 - [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
 - [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
+
+[The world event behind this story: Rudolf Diesel patents his engine](https://timelines.thebizdom.in/1892-rudolf-diesel-patents-his-engine/)

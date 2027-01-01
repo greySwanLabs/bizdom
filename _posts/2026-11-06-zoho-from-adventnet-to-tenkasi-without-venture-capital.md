@@ -53,3 +53,5 @@ By 2025, Zoho served more than 120 million users across over a million organisat
 - [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
 - [Tiruppur: The Making of India's Banian Town](https://www.thebizdom.in/tiruppur-the-making-of-indias-banian-town/)
 - [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
+
+[The world event behind this story: Salesforce rents software over the web instead of selling it](https://timelines.thebizdom.in/1999-salesforce-rents-software-online/)

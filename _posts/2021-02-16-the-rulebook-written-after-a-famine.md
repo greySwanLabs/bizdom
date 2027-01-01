@@ -99,3 +99,5 @@ The codes made the grain merchant an important source of administrative informat
 Nor did the existence of the codes guarantee that they would be administered generously. Subsequent famines, particularly in the 1890s and during the Second World War, demonstrated the difference between an administrative provision and the willingness or ability of officials to act upon it.
 
 The term 'scarcity' remains part of the vocabulary of Indian district administration. The book on the officer's shelf was an attempt to make a disaster that had previously been dealt with through improvisation susceptible to a series of recorded observations and specified responses.
+
+[The world event behind this story: A strong El Nino brings drought across the tropics](https://timelines.thebizdom.in/1876-strong-el-nino-brings-drought/)

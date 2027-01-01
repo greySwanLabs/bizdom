@@ -102,3 +102,5 @@ Maintaining, upgrading and eventually replacing those applications became a much
 - [The Rise of India's Business Directories](https://www.thebizdom.in/the-rise-of-indias-business-directories/)
 - [The First Chatbot and Its Reluctant Creator](https://www.thebizdom.in/the-first-chatbot-and-its-reluctant-creator/)
 - [Attention Is All You Need](https://www.thebizdom.in/attention-is-all-you-need/)
+
+[The world event behind this story: The world repairs its computers for the year 2000](https://timelines.thebizdom.in/1996-world-repairs-computers-year-2000/)

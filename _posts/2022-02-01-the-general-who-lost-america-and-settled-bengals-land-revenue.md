@@ -98,3 +98,5 @@ For those who actually cultivated the land, the arrangement was rather different
 The system endured for a remarkably long time. Its political consequences were debated by reformers who wanted to alter the relationship between landlords and tenants, even as the government remained committed to the legal arrangements underlying much of the landed wealth in Bengal. After Independence, legislation in the 1950s abolished the zamindari system and transferred many of its intermediary rights to the state.
 
 There is no reason to suppose that Cornwallis learned how to settle the land revenue of Bengal from his defeat in Virginia. What connects those two careers is the much wider institutional problem facing Britain in the late eighteenth century. It was losing control of territory in one part of the world while a trading corporation was acquiring it in another. In Bengal, Cornwallis helped turn a corporation's claim on agricultural taxes into a social order which lasted about 160 years.
+
+[The world event behind this story: America wins independence](https://timelines.thebizdom.in/1776-america-wins-independence/)

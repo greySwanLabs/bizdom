@@ -41,3 +41,5 @@ The precise origins of the Indian system remain uncertain. However, the traditio
 - [The curious history of the one-rupee note](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/)
 - [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
 - [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)
+
+[The world event behind this story: Luca Pacioli prints the rules of double-entry bookkeeping in Venice](https://timelines.thebizdom.in/1494-luca-pacioli-prints-double-entry-bookkeeping/)

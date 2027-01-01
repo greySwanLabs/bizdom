@@ -165,3 +165,5 @@ Earlier that year, CONCOR, the Shipping Corporation of India, three major Indian
 The proposed shipping company would take CONCOR into a business that its original promoters had largely left to foreign operators.
 
 In 1989, its job was to carry an Indian export container from Delhi to Nhava Sheva. Nearly four decades later, the same railway subsidiary is exploring how to earn the freight on the container's journey beyond Nhava Sheva.
+
+[The world event behind this story: The container ship Ideal X sails](https://timelines.thebizdom.in/1956-container-ship-ideal-x-sails/)

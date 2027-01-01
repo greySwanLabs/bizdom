@@ -48,3 +48,5 @@ As for Modern Food Industries, the government sold a controlling stake in the co
 - [Red Bull: The Thai Origins of an Austrian Brand](https://www.thebizdom.in/red-bull-the-thai-origins-of-an-austrian-brand/)
 - [Ratna Cafe: From Mathura to Madras](https://www.thebizdom.in/ratna-cafe-from-mathura-to-madras/)
 - [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
+
+[The world event behind this story: Coca-Cola goes on sale and later spreads through local bottlers](https://timelines.thebizdom.in/1886-coca-cola-spreads-by-franchise/)

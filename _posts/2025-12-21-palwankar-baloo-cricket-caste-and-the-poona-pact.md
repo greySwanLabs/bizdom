@@ -197,3 +197,5 @@ The same amount that, according to cricketing folklore, Captain Greig once paid 
 - [The caste dispute that built India's first British-beating football club](https://www.thebizdom.in/sovabazar-club-caste-dispute-indian-football/)
 - [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
 - [The mystery of MCC colours](https://www.thebizdom.in/the-mystery-of-mcc-colours/)
+
+[The world event behind this story: Plague breaks out in Hong Kong](https://timelines.thebizdom.in/1894-plague-breaks-out-hong-kong/)

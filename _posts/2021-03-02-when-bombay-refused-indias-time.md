@@ -99,3 +99,5 @@ Debates about public clocks were not new in Bombay. The Rajabai Tower, built in 
 Railways and government services proceeded with the new standard. The Corporation resisted, and Bombay Time continued to have local uses for decades. Calcutta likewise retained its local time in some settings into the twentieth century, although the duration and nature of the two cities' resistance differed.
 
 Bombay's municipal clocks finally adopted Indian Standard Time in 1955, eight years after Independence. By then, radio broadcasts, the railways and nationally coordinated government offices had made the city's separate time much less useful. The clock on a public building, once regulated according to the position of the sun above Bombay, had become part of a communications and transport system extending well beyond the city.
+
+[The world event behind this story: Nations agree on Greenwich as the prime meridian](https://timelines.thebizdom.in/1884-nations-agree-greenwich-as-prime/)

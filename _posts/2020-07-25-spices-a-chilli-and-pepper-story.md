@@ -77,3 +77,5 @@ While Chilli and its principal component, capsaicin does the role of preservativ
 - [How Cotton Shaped our World?](https://www.thebizdom.in/how-cotton-shaped-our-world/)
 - [The Business of Manufacturing Doubt](https://www.thebizdom.in/the-business-of-manufacturing-doubt/)
 - [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)
+
+[The world event behind this story: Columbus crosses the Atlantic](https://timelines.thebizdom.in/1492-columbus-crosses-atlantic/)

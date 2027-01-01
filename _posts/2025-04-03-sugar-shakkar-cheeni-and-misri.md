@@ -67,3 +67,5 @@ Incidentally, John T. Platts's Hindustani dictionary of 1884 records three meani
 - [Surajmull Nagarmull: The Marwari Acquisition Empire](https://www.thebizdom.in/surajmull-nagarmull-the-marwari-acquisition-empire/)
 - [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
 - [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)
+
+[The world event behind this story: Sugar juice is first turned into solid crystals](https://timelines.thebizdom.in/350-sugar-juice-turned-solid-crystals/)

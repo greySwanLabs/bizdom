@@ -127,3 +127,5 @@ When an Indian Coffee House customer calls for the bill, the waiter bringing it 
 - [The IIT That Began in a Prison](https://www.thebizdom.in/the-iit-that-began-in-a-prison/)
 - [Medimix and Chandrika: Two Soap Empires with Kerala Roots](https://www.thebizdom.in/medimix-and-chandrika-two-soap-empires-with-kerala-roots/)
 - [Double Horse: From the Rice Bazaars of Thrissur](https://www.thebizdom.in/double-horse-from-the-rice-bazaars-of-thrissur/)
+
+[The world event behind this story: Germany's first cooperative bank opens](https://timelines.thebizdom.in/1852-germanys-cooperative-bank-opens/)

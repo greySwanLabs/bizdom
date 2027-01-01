@@ -109,3 +109,5 @@ When she returned to the concert stage around 1950, audiences came to know her b
 - [A Tale of Two Mayfairs](https://www.thebizdom.in/a-tale-of-two-mayfairs/)
 - [Nawal Kishore: The Man Who Built an Empire of Books](https://www.thebizdom.in/nawal-kishore-empire-of-books/)
 - [Ram Advani: The Bookseller of Hazratganj](https://www.thebizdom.in/ram-advani-the-bookseller-of-hazratganj/)
+
+[The world event behind this story: The Lumiere brothers show moving pictures in Paris](https://timelines.thebizdom.in/1895-lumiere-brothers-show-moving-pictures/)

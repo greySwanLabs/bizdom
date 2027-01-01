@@ -97,3 +97,5 @@ A particularly interesting experiment in making such knowledge commercially usef
 The textile manufacturer no longer needed to depend entirely on a description written by a merchant, or travel to a distant place to see an example of its cloth. A specimen could be examined, compared with another and used as a benchmark for a new product. The collection was, in effect, a material reference book.
 
 The most famous Indian exhibit of 1851 was a single diamond whose value derived partly from its rarity. The other kind of value in the Indian Court came from products which could be observed, understood and potentially reproduced. A square of cloth pasted into one of Watson's volumes is consequently an important surviving object in the history of the encounter between two textile economies. It contains a piece of a product, but also some of the commercial knowledge that had previously travelled with Indian merchants and artisans.
+
+[The world event behind this story: The Great Exhibition opens in London](https://timelines.thebizdom.in/1851-great-exhibition-opens-london/)

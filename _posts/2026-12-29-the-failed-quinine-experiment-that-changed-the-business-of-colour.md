@@ -229,3 +229,5 @@ Perkin's accidental purple dye, however, had already found its place in the hist
 Between his Easter holiday experiment and the successful formal synthesis of quinine, Swiss dye merchants had become pharmaceutical giants, German chemical factories had undermined Indian indigo cultivation, and American laboratories had introduced synthetic plastics and fibres.
 
 The medicine that the eighteen-year-old had originally set out to manufacture proved considerably more elusive than the industries his failure helped bring into existence.
+
+[The world event behind this story: William Perkin makes mauve, the first commercial synthetic dye](https://timelines.thebizdom.in/1856-william-perkin-makes-mauve-first/)

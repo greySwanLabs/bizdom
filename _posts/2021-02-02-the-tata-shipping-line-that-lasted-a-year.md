@@ -98,3 +98,5 @@ The consequences are rather different depending upon which business one follows.
 Another generation of Indian industrialists returned to the shipping question after the First World War. In 1919, a company backed by [Walchand Hirachand](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/), Narottam Morarjee and other Indian merchants sent the SS Loyalty from Bombay to Britain. The [Scindia Steam Navigation Company](https://www.thebizdom.in/sumati-morarjee-the-lioness-of-indian-shipping/) challenged the dependence of Indian coastal and overseas trade on foreign-owned vessels.
 
 The Tata Line had disappeared by then. The experience nonetheless illustrates why the building of a textile industry in Japan could produce a business opportunity in Bombay, and why ownership of the transport between the two mattered as much to the merchant as the price of cotton itself.
+
+[The world event behind this story: Japan's Meiji government begins to industrialise](https://timelines.thebizdom.in/1868-japan-meiji-government-industrialise/)

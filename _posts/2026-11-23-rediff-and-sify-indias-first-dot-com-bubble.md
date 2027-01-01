@@ -69,3 +69,5 @@ On 17 November 2026, Rediff disclosed updated papers for a proposed Rs 600 crore
 - [Jio 2016: The Price War That Ended Indian Telecom's Crowd](https://www.thebizdom.in/jio-2016-the-price-war-that-ended-indian-telecoms-crowd/)
 - [NIIT and Aptech: When India Went to Computer Class](https://www.thebizdom.in/niit-and-aptech-when-india-went-to-computer-class/)
 - [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
+
+[The world event behind this story: The networks that became the internet switch to one common language, TCP/IP](https://timelines.thebizdom.in/1983-internet-gets-common-language/)

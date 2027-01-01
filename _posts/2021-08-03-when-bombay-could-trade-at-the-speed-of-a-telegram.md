@@ -96,3 +96,5 @@ The Bombay merchant's desk had acquired something resembling an information term
 The transformation did not bring everyone into the new market at the same time. A cotton grower without a telegraph office or access to a merchant's network could not automatically demand the price quoted in Liverpool. Intermediaries continued to perform the work of gathering goods, sorting them, arranging credit and finding ships. The cable chiefly changed the information available to those already connected to the international trade.
 
 In the same decade as the [Suez Canal](https://www.thebizdom.in/when-bombay-refused-indias-time/) shortened the voyage between Bombay and Europe, the submarine cable shortened the wait for a reply. The steamship company could promise a more predictable journey for merchandise, and the merchant could decide what to send during that journey. It took the two technologies together to change the ordinary conduct of a cotton house.
+
+[The world event behind this story: The Falmouth to Bombay cable opens](https://timelines.thebizdom.in/1870-falmouth-bombay-cable-opens/)

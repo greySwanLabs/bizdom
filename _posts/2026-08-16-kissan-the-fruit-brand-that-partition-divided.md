@@ -91,3 +91,5 @@ While Kissan became synonymous with jams and ketchup in India, Mitchell's contin
 - [Nivia: The Football from Jalandhar](https://www.thebizdom.in/nivia-the-football-from-jalandhar/)
 - [BAS: The Bat Makers of Jalandhar](https://www.thebizdom.in/bas-the-bat-makers-of-jalandhar/)
 - [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+
+[The world event behind this story: Britain leaves India and Partition divides it](https://timelines.thebizdom.in/1947-britain-leaves-india-partition-divides/)

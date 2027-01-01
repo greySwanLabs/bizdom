@@ -108,3 +108,5 @@ Among the less-remembered contributions of India's industrialisation programme o
 - [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)
 - [Tata War Babies](https://www.thebizdom.in/tata-war-babies/)
 - [Thomas Lipton: The Man Who Invented Himself](https://www.thebizdom.in/thomas-lipton-the-man-who-invented-himself/)
+
+[The world event behind this story: The Russian Revolution](https://timelines.thebizdom.in/1917-russian-revolution/)

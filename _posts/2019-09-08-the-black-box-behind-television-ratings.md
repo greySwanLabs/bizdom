@@ -99,3 +99,5 @@ There was still a limitation. Knowing that a television was switched on did not 
 In 1987, Nielsen introduced its People Meter, which collected information about individual viewers within participating households.
 
 A company that had begun by studying the performance of industrial machinery had acquired an altogether different influence: determining the commercial value of what appeared on television screens.
+
+[The world event behind this story: Regular electronic television begins in London](https://timelines.thebizdom.in/1936-regular-electronic-television-begins-london/)

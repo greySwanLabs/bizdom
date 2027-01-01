@@ -47,3 +47,5 @@ Huff's second manuscript survives in the tobacco industry documents made public 
 - [Why Stationery and Stationary Sound Alike](https://www.thebizdom.in/why-stationery-and-stationary-sound-alike/)
 - [Swadeshi Movement](https://www.thebizdom.in/swadeshi-movement/)
 - [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
+
+[The world event behind this story: A machine makes thousands of cigarettes a day](https://timelines.thebizdom.in/1881-machine-makes-thousands-cigarettes-day/)

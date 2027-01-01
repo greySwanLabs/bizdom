@@ -159,3 +159,5 @@ By November, the situation had changed. Dr. Reddy's secured Brazilian marketing 
 Its first major commercial opportunity in methyldopa had arisen because an international competitor suffered a manufacturing disruption.
 
 Forty years later, in semaglutide, Dr. Reddy's found itself on the other side of a remarkably similar commercial predicament.
+
+[The world event behind this story: America's Hatch-Waxman Act opens the door to generic medicines](https://timelines.thebizdom.in/1984-americas-hatch-waxman-act-opens/)

@@ -125,3 +125,5 @@ Tea was boosting British industrialism, as an invaluable relaxant and stimulant 
 - [Alcohol and the Business of War](https://www.thebizdom.in/alcohol-and-the-business-of-war/)
 - [Sandwich: A Gambler's Meal](https://www.thebizdom.in/sandwich-a-gamblers-meal/)
 - [The Origins of the Entrepreneur](https://www.thebizdom.in/the-origins-of-the-entrepreneur/)
+
+[The world event behind this story: The East India Company loses its monopoly of the China tea trade](https://timelines.thebizdom.in/1833-east-india-company-loses-monopoly/)

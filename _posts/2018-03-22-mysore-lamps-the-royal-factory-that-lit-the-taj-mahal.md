@@ -128,3 +128,5 @@ Ninety years after the Maharaja of Mysore established a factory to manufacture e
 - [Red Bull: The Thai Origins of an Austrian Brand](https://www.thebizdom.in/red-bull-the-thai-origins-of-an-austrian-brand/)
 - [Ratna Cafe: From Mathura to Madras](https://www.thebizdom.in/ratna-cafe-from-mathura-to-madras/)
 - [Lux: Yeh Andar Ki Baat Hai](https://www.thebizdom.in/lux-yeh-andar-ki-baat-hai/)
+
+[The world event behind this story: Swan and Edison bring electric light and the power station](https://timelines.thebizdom.in/1879-swan-edison-bring-electric-light/)

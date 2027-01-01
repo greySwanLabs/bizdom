@@ -45,3 +45,5 @@ In 2001, Cipla attracted international attention when it offered to supply a com
 - [Before Alkem Laboratories](https://www.thebizdom.in/before-alkem-laboratories/)
 - [Karkhana Zinda Tilismath - Since 1920](https://www.thebizdom.in/karkhana-zinda-tilismath-since-1920/)
 - [Baidyanath: The Legacy of Ayurveda](https://www.thebizdom.in/baidyanath-the-legacy-of-ayurveda/)
+
+[The world event behind this story: The AIDS epidemic meets high drug prices](https://timelines.thebizdom.in/2001-aids-epidemic-meets-high-drug/)

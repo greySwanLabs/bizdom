@@ -130,3 +130,5 @@ That crossover did not belong to one invention or one chairman. Estate packing, 
 Two decades later, another connection closed. In 2020, Tata Chemicals' consumer business, including Tata Salt, joined Tata Global Beverages to form Tata Consumer Products. Salt and tea now sat inside the same company whose shops and routes had once carried both.
 
 The green packet had begun by borrowing a salt route. Decades later, it helped bring salt and tea home under one corporate roof.
+
+[The world event behind this story: The East India Company loses its monopoly of the China tea trade](https://timelines.thebizdom.in/1833-east-india-company-loses-monopoly/)

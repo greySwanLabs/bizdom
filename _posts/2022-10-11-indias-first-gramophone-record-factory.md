@@ -97,3 +97,5 @@ There was plenty of scope for expanding the assortment. India contained audience
 The subsequent trade included competing labels as well as the familiar Gramophone Company records associated with the dog-and-gramophone trademark. Dealers, recording engineers, artists and manufacturers accumulated a considerable knowledge of the physical and commercial business of recorded sound.
 
 Most histories of Indian recorded music naturally devote their attention to the artists and songs. The history of the shellac disc points in another direction, towards the growers, collectors and processors who supplied the material and the industrial works which turned it into an article that could be sold. When a record was taken out of its paper sleeve in a music shop, a small part of the economic return for that performance belonged to people who had never attended a concert or met the singer. They had been collecting resin from trees.
+
+[The world event behind this story: Edison records sound](https://timelines.thebizdom.in/1877-edison-records-sound/)

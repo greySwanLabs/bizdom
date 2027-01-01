@@ -56,3 +56,5 @@ Yet the very financing structure that built Malabar now complicates its next cha
 - [The Leela: The Lace Exporter Who Built Palaces](https://www.thebizdom.in/the-leela-the-lace-exporter-who-built-palaces/)
 - [The Mineral Sands of Travancore](https://www.thebizdom.in/the-mineral-sands-of-travancore/)
 - [Indian Coffee House: The Caf\u00e9 Run by Its Waiters](https://www.thebizdom.in/indian-coffee-house-the-caf-run-by-its-waiters/)
+
+[The world event behind this story: War breaks out between India and China](https://timelines.thebizdom.in/1962-war-breaks-out-between-india/)

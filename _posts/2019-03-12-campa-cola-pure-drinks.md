@@ -75,3 +75,5 @@ The accountant at the Delhi works had been winding up the affairs of one particu
 - [Double Seven: India's Sarkari Cola](https://www.thebizdom.in/double-seven-indias-sarkari-cola/)
 - [Salman Khan And Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)
 - [The Tomatoes That Got Pepsi Into India](https://www.thebizdom.in/the-tomatoes-that-got-pepsi-into-india/)
+
+[The world event behind this story: Coca-Cola goes on sale and later spreads through local bottlers](https://timelines.thebizdom.in/1886-coca-cola-spreads-by-franchise/)

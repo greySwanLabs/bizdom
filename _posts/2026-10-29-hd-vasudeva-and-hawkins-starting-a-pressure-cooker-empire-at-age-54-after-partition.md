@@ -136,3 +136,5 @@ The Thane factory inaugurated in 1967 still manufactures pressure cookers, carry
 - [Metro Shoes: The Shoe Shop Named After a Bombay Cinema](https://www.thebizdom.in/metro-shoes-the-shoe-shop-named-after-a-bombay-cinema/)
 - [The Leela: The Lace Exporter Who Built Palaces](https://www.thebizdom.in/the-leela-the-lace-exporter-who-built-palaces/)
 - [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
+
+[The world event behind this story: Britain leaves India and Partition divides it](https://timelines.thebizdom.in/1947-britain-leaves-india-partition-divides/)

@@ -156,3 +156,5 @@ More than 70 per cent of its transactions during the quarter were processed thro
 Twenty-eight years after Pine Labs developed a payment card for Bharat Petroleum, the company was processing billions of transactions for merchants across 22 countries.
 
 And for the shareholders who had inherited a piece of an overlooked petrol-pump automation business from GlobalLogic, that small holding had turned out to be an exceptionally valuable corporate inheritance.
+
+[The world event behind this story: Denso Wave invents the QR code to track car parts](https://timelines.thebizdom.in/1994-denso-wave-invents-qr-code/)

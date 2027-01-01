@@ -47,3 +47,5 @@ Much like the [Chettiars of southern India](https://www.thebizdom.in/how-well-do
 - [The Indian Monsoon Story](https://www.thebizdom.in/the-indian-monsoon-story/)
 - [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
 - [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)
+
+[The world event behind this story: The Russian Revolution](https://timelines.thebizdom.in/1917-russian-revolution/)

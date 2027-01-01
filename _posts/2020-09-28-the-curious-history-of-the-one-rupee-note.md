@@ -42,3 +42,5 @@ The reverse features grains representing India's agricultural economy and an ill
 - [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
 - [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)
 - [Newton and the bubble](https://www.thebizdom.in/newton-and-the-bubble/)
+
+[The world event behind this story: Revolutionary France creates the metric system](https://timelines.thebizdom.in/1795-revolutionary-france-creates-metric-system/)

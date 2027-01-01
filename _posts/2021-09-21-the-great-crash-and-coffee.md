@@ -42,3 +42,5 @@ Meanwhile, Brazil's coffee surplus found its way into American popular music. In
 - [The first brandy](https://www.thebizdom.in/the-first-brandy/)
 - [The origins of alcohol proof](https://www.thebizdom.in/the-origins-of-alcohol-proof/)
 - [Making of  Tea: Capitalism, Culture, and More](https://www.thebizdom.in/making-of-tea-capitalism-culture-and-more/)
+
+[The world event behind this story: The Wall Street crash and the Great Depression](https://timelines.thebizdom.in/1929-wall-street-crash-great-depression/)

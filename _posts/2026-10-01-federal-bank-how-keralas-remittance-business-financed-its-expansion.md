@@ -112,3 +112,5 @@ The March 2026 quarter also included Rs 456 crore in interest on an income-tax r
 Federal's financial interests extend beyond the parent bank. Its subsidiary FedBank Financial Services lends against gold and property, while Ageas Federal Life Insurance operates in the life insurance business. The lending assets and insurance premiums of those entities represent different economic measures and should not be added indiscriminately to the parent bank's advances.
 
 The original Travancore institution had to raise its capital from local families to rescue itself in 1944. Eight decades later, many of its customer relationships are still rooted in the savings of Kerala households, even though the money is deployed in businesses across India. Its ability to maintain those deposits as other banks and digital remittance providers compete for the same customers remains central to the economics of its expansion.
+
+[The world event behind this story: Arab producers cut oil supplies and prices rise fourfold](https://timelines.thebizdom.in/1973-arab-producers-cut-oil-supplies/)

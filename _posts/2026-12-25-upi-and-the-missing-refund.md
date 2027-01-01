@@ -78,3 +78,5 @@ The 2017 circular recorded how many banks were then live on UPI. There were 44. 
 - [UPI: How India Built a Payment Network](https://www.thebizdom.in/upi-how-india-built-a-payment-network/)
 - [Jio 2016: The Price War That Ended Indian Telecom's Crowd](https://www.thebizdom.in/jio-2016-the-price-war-that-ended-indian-telecoms-crowd/)
 - [Bhiwandi's Second Act: From Power Looms to Online Shopping](https://www.thebizdom.in/bhiwandis-second-act-from-power-looms-to-online-shopping/)
+
+[The world event behind this story: Denso Wave invents the QR code to track car parts](https://timelines.thebizdom.in/1994-denso-wave-invents-qr-code/)

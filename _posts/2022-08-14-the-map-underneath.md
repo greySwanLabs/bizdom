@@ -189,3 +189,5 @@ The nineteenth-century gazetteer of Nagpur had described the weaving of silk-bor
 - [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)
 - [Maritime Trade History of Kalinga](https://www.thebizdom.in/maritime-trade-orissa/)
 - [The Vespa Story: Bajaj, LML and the Italian Connection](https://www.thebizdom.in/the-vespa-story-bajaj-lml-and-the-italian-connection/)
+
+[The world event behind this story: Britain mechanises cotton spinning and weaving](https://timelines.thebizdom.in/1764-britain-mechanises-cotton-spinning-weaving/)

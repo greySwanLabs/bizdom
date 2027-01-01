@@ -183,3 +183,5 @@ Its direct-seeded rice technology aims to reduce water consumption by roughly 30
 The company has also opened the technology to licensing by other seed manufacturers.
 
 Six decades after government scientists supplied Barwale with seeds to multiply on Maharashtra's farms, Mahyco has become the owner and supplier of agricultural technology that other seed companies can incorporate into theirs.
+
+[The world event behind this story: The first genetically engineered plant is made](https://timelines.thebizdom.in/1983-genetically-engineered-plant-made/)

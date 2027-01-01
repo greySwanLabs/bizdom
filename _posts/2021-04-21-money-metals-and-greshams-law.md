@@ -71,3 +71,5 @@ Another interesting legacy: even today, India's one-rupee note carries the signa
 - [Indian Life Insurance Sector](https://www.thebizdom.in/indian-life-insurance-sector/)
 - [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/)
 - [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)
+
+[The world event behind this story: Lydia issues the first struck coins](https://timelines.thebizdom.in/bce600-lydia-issues-first-struck-coins/)

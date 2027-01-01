@@ -175,3 +175,5 @@ Apple's accomplishment was to recognise that these once-separate technologies ha
 The companies making [modern smartphones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/) continue to benefit from industrial research undertaken for customers who had no conception of such a device.
 
 Perhaps the most telling detail remains the scratched iPhone of 2007. When Jobs demanded a suitable glass screen in six weeks, the scientific work needed to meet his deadline had begun forty-seven years earlier.
+
+[The world event behind this story: The integrated circuit is invented](https://timelines.thebizdom.in/1959-integrated-circuit-invented/)

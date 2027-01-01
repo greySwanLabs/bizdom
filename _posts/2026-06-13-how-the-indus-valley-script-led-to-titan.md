@@ -99,3 +99,5 @@ The printing assignment, however, had found the Tatas an entirely new business.
 - [Flipkart: The Making of an Indian Retailer](https://www.thebizdom.in/flipkart-the-making-of-an-indian-retailer/)
 - [Chitale Bandhu: The Dairy Farmer Who Put Bakarwadi on India's Retail Shelves](https://www.thebizdom.in/chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves/)
 - [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)
+
+[The world event behind this story: Seiko sells the first quartz wristwatch](https://timelines.thebizdom.in/1969-seiko-sells-quartz-wristwatch/)

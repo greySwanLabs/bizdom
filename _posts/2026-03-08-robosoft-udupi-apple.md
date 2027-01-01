@@ -80,3 +80,5 @@ Bhat’s first Japanese employer had wanted to sell a word processor to Macintos
 - [The Millennium Bug That Built an Industry](https://www.thebizdom.in/the-millennium-bug-that-built-an-industry/)
 - [Woodlands and Dasaprakash: The Making of the Udupi Hotel](https://www.thebizdom.in/woodlands-and-dasaprakash-the-making-of-the-udupi-hotel/)
 - [The Banking Coast: How Udupi and Mangalore Gave India Five Banks](https://www.thebizdom.in/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks/)
+
+[The world event behind this story: The iPhone and Android put a computer in the hand](https://timelines.thebizdom.in/2007-iphone-android-put-computer-hand/)

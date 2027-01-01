@@ -153,3 +153,5 @@ Bezwada Wilson, who won a Magsaysay Award in 2016 for his work to eliminate manu
 - [Operation Fish: When Britain's gold went to Canada](https://www.thebizdom.in/operation-fish/)
 - [Behind the Phrase: Guns and Butter](https://www.thebizdom.in/behind-the-phrase-guns-and-butter/)
 - [The Origins of PEP](https://www.thebizdom.in/the-origins-of-pep/)
+
+[The world event behind this story: Britain leaves the gold standard](https://timelines.thebizdom.in/1931-britain-leaves-gold-standard/)

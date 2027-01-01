@@ -41,3 +41,5 @@ Incidentally, in June 2018, Penguin Random House India acquired Hind Pocket Book
 - [Kent: From Oil Meters to Water Purifiers](https://www.thebizdom.in/kent-from-oil-meters-to-water-purifiers/)
 - [The Colonel in fiction](https://www.thebizdom.in/the-colonel-in-fiction/)
 - [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)
+
+[The world event behind this story: Britain issues the first postage stamp](https://timelines.thebizdom.in/1840-britain-issues-postage-stamp/)

@@ -131,3 +131,5 @@ More than a quarter-century after his death, one of India's most-watched digital
 - [J.F. Madan: The Parsi Theatre Impresario Who Built India's First Cinema Chain](https://www.thebizdom.in/jf-madan-the-parsi-theatre-impresario-who-built-indias-first-cinema-chain/)
 - [Tom Alter: The Cricket Coach Who Came to Bombay to Become Rajesh Khanna](https://www.thebizdom.in/tom-alter-the-cricket-coach-who-came-to-bombay-to-become-rajesh-khanna/)
 - [How Two Trapeze Artistes Bought a Circus on Instalments](https://www.thebizdom.in/how-two-trapeze-artistes-bought-a-circus-on-instalments/)
+
+[The world event behind this story: Philips introduces the compact cassette](https://timelines.thebizdom.in/1962-philips-introduces-compact-cassette/)

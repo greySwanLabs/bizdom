@@ -110,3 +110,5 @@ Nearly half a century after obtaining American rope-making technology, the Mahar
 - [HCL: Six Men Who Left DCM](https://www.thebizdom.in/hcl-six-men-who-left-dcm/)
 - [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
 - [Metro Shoes: The Shoe Shop Named After a Bombay Cinema](https://www.thebizdom.in/metro-shoes-the-shoe-shop-named-after-a-bombay-cinema/)
+
+[The world event behind this story: DuPont's laboratory makes nylon](https://timelines.thebizdom.in/1935-dupont-laboratory-makes-nylon/)

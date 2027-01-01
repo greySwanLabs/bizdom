@@ -160,3 +160,5 @@ In 2026, the company produced nearly 1.48 billion condoms during the financial y
 It has also been involved in developing BHISHM portable emergency hospitals, with a government proposal in 2025 envisaging the procurement of 50 such units for approximately Rs 133 crore.
 
 Six decades after a government factory was established in Kerala to manufacture inexpensive contraceptives, HLL Lifecare's business now extends from the pharmacy counter to portable operating theatres.
+
+[The world event behind this story: A machine makes thousands of cigarettes a day](https://timelines.thebizdom.in/1881-machine-makes-thousands-cigarettes-day/)

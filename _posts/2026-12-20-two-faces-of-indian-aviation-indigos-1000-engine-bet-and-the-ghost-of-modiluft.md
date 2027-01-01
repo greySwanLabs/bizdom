@@ -78,3 +78,5 @@ In the corporate records the entity still operating under the name SpiceJet date
 - [How Four Rival Airlines Built Amadeus to Fight an American Booking Monopoly](https://www.thebizdom.in/how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly/)
 - [US-64: The Fund Every Indian Family Owned](https://www.thebizdom.in/us-64-the-fund-every-indian-family-owned/)
 - [From Reverse-Engineering to Novel Molecules: The Making of Wockhardt's Zaynich](https://www.thebizdom.in/from-reverse-engineering-to-novel-molecules-the-making-of-wockhardts-zaynich/)
+
+[The world event behind this story: Fifty-two countries agree on rules for flying between nations](https://timelines.thebizdom.in/1944-chicago-convention-sets-air-rules/)

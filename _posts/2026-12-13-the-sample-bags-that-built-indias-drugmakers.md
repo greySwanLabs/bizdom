@@ -68,3 +68,5 @@ The next phase demanded a different set of skills. Developing a generic formulat
 - [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
 - [Biocon: Papaya Enzymes to Insulin](https://www.thebizdom.in/biocon-papaya-enzymes-to-insulin/)
 - [Serum Institute: The Horse Breeders Who Made Vaccines](https://www.thebizdom.in/serum-institute-the-horse-breeders-who-made-vaccines/)
+
+[The world event behind this story: The World Trade Organization begins](https://timelines.thebizdom.in/1995-world-trade-organization/)

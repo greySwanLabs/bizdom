@@ -115,3 +115,5 @@ Operation Golden Flow's ambition of lasting self-sufficiency remained unfulfille
 - [Cello: The Rathods of Sadri](https://www.thebizdom.in/cello-the-rathods-of-sadri/)
 - [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)
 - [A Frankie, a Fudge and a Military Mess: India Before McDonald's](https://www.thebizdom.in/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds/)
+
+[The world event behind this story: Germany's first cooperative bank opens](https://timelines.thebizdom.in/1852-germanys-cooperative-bank-opens/)

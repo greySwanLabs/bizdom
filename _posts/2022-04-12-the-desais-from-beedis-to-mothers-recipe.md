@@ -81,3 +81,5 @@ The two businesses that once shared the Mother's Recipe brand now operate indepe
 - [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)
 - [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)
 - [The fairytale success of Lijjat Papad](https://www.thebizdom.in/the-fairytale-success-of-lijjat-papad/)
+
+[The world event behind this story: A machine makes thousands of cigarettes a day](https://timelines.thebizdom.in/1881-machine-makes-thousands-cigarettes-day/)

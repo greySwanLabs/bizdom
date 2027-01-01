@@ -152,3 +152,5 @@ The transaction implied a valuation of roughly Rs 9,720 crore for the mapmaker, 
 Thirty years after Coca-Cola commissioned the Vermas to map its bottling territories, India's commercial geography had itself become a valuable financial asset.
 
 The Indian address that proved so troublesome for businesses had turned out to be a rather good business in its own right.
+
+[The world event behind this story: Jeff Bezos starts Amazon as an online bookshop](https://timelines.thebizdom.in/1994-jeff-bezos-starts-amazon/)

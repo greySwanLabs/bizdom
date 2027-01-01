@@ -83,3 +83,5 @@ Wilson’s income tax expired after five years. The levy returned in various for
 - [Cotton Railways And The Making Of Bombay](https://www.thebizdom.in/cotton-railways-and-the-making-of-bombay/)
 - [The Railway Contractors of Kutch](https://www.thebizdom.in/the-railway-contractors-of-kutch/)
 - [Davar and Chhotalal: The Men Who Built India's Cotton Mill Industry](https://www.thebizdom.in/davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry/)
+
+[The world event behind this story: Britain brings in a general income tax](https://timelines.thebizdom.in/1798-britain-general-income-tax/)

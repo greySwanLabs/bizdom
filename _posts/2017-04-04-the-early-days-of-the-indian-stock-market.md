@@ -38,3 +38,5 @@ The introduction of screen-based trading by the National Stock Exchange in 1994,
 - [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
 - [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)
 - [Sandwich: A Gambler's Meal](https://www.thebizdom.in/sandwich-a-gamblers-meal/)
+
+[The world event behind this story: The American Civil War cuts off Lancashire's cotton](https://timelines.thebizdom.in/1861-american-civil-war-cuts-off/)

@@ -42,3 +42,5 @@ Thorp subsequently applied his mathematical abilities to the stock market and be
 - [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)
 - [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)
 - [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)
+
+[The world event behind this story: Intel sells a computer processor on one chip](https://timelines.thebizdom.in/1971-intel-sells-first-microprocessor/)

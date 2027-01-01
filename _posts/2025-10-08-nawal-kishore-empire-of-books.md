@@ -54,3 +54,5 @@ Back in Lucknow, part of the historic printing establishment was redeveloped in 
 - [Ram Advani: The Bookseller of Hazratganj](https://www.thebizdom.in/ram-advani-the-bookseller-of-hazratganj/)
 - [John Murray's Red Books and the Business of Sightseeing](https://www.thebizdom.in/john-murrays-red-books-and-the-business-of-sightseeing/)
 - [Bombay Talkies: The Business Behind Early Indian Cinema](https://www.thebizdom.in/bombay-talkies-the-business-behind-early-indian-cinema/)
+
+[The world event behind this story: Gutenberg prints with movable type in Mainz](https://timelines.thebizdom.in/1455-gutenberg-prints-movable-type-mainz/)

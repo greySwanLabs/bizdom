@@ -133,3 +133,5 @@ Want to read more? Read this [book](https://www.amazon.in/Longitude-Dava-Sobel/d
 - [The Bomb They Called the Gadget](https://www.thebizdom.in/the-bomb-they-called-the-gadget/)
 - [The Invention of Glass and its Hummingbird Effect.](https://www.thebizdom.in/the-invention-of-glass-and-its-hummingbird-effect/)
 - [Days of Missed call](https://www.thebizdom.in/days-of-missed-call/)
+
+[The world event behind this story: Spain and Portugal divide the sea routes of the world by the Treaty of Tordesillas](https://timelines.thebizdom.in/1494-spain-portugal-sign-treaty-tordesillas/)

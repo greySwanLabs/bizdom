@@ -122,3 +122,5 @@ Almost eight decades before the launch of the Swadeshi-era Arvind Mills, Davar a
 - [Dungarees: The Bombay Connection](https://www.thebizdom.in/dungarees-the-bombay-connection/)
 - [Walchand Hirachand: The Contractor Who Built Ships, Aircraft and Motor Cars](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/)
 - [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)
+
+[The world event behind this story: Watt and Boulton sell a practical steam engine](https://timelines.thebizdom.in/1776-watt-boulton-sell-practical-steam/)

@@ -98,3 +98,5 @@ The test facilities themselves were an important investment. An engine designed 
 In April 2010, the first GSLV flight carrying an indigenous cryogenic stage was unsuccessful. Another mission in 2013 was called off before launch after a problem elsewhere in the vehicle. ISRO returned to Sriharikota with a modified vehicle and stage in January 2014.
 
 When GSAT-14 was placed in orbit, the significance was therefore greater than the successful operation of a single imported machine. The stage had emerged from the accumulated work of Indian research laboratories, testing establishments and manufacturers. The Russian stages delivered under the revised agreement had given the earlier GSLV programme useful operating experience. The stage flown in 2014 represented the industrial capability that the original 1991 contract had been intended to transfer.
+
+[The world event behind this story: The United States sanctions ISRO and Russia's Glavkosmos over rocket engines](https://timelines.thebizdom.in/1992-united-states-sanctions-isro-russia/)

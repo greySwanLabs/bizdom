@@ -133,3 +133,5 @@ The significant change is elsewhere in the business: the company holding the pre
 - [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)
 - [Cadbury Dairy Milk: The Chocolate That Grew Up](https://www.thebizdom.in/cadbury-dairy-milk-the-chocolate-that-grew-up/)
 - [The Fountain Pen Gandhi Asked For](https://www.thebizdom.in/the-fountain-pen-gandhi-asked-for/)
+
+[The world event behind this story: Piggly Wiggly lets shoppers pick goods from the shelf](https://timelines.thebizdom.in/1916-piggly-wiggly-opens-self-service-store/)

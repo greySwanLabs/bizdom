@@ -98,3 +98,5 @@ The correspondence and parliamentary exchanges that followed record complaints a
 One of the Indians studying these events was Bhimrao Ramji Ambedkar. In 1923 he published *The Problem of the Rupee*, a work examining the history of India's currency arrangements and the defects of the contemporary system. He was concerned in particular with the effects of money and currency policy on the purchasing power available to people in India, rather than merely the convenience of fixing the rate at which government obligations abroad were paid.
 
 Ambedkar would subsequently acquire a much greater public reputation for his political and constitutional work. The dispute over the importer's invoices belongs to an earlier part of his intellectual career. He was examining a problem Indian businessmen had experienced at considerable expense in 1920: the government could announce a price for the rupee, but it could not make all the transactions of an economy conform to that announcement.
+
+[The world event behind this story: Bank-note standards and post-war exchange rates break down](https://timelines.thebizdom.in/1920-bank-note-standards-post-war/)

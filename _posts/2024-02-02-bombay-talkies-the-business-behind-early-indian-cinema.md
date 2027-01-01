@@ -48,3 +48,5 @@ Decades later, on 10 October 2010, Rajnarayan Dube's grandson, Girish Ghanshyam 
 - [Who Financed India's Early Cinema?](https://www.thebizdom.in/who-financed-indias-early-cinema/)
 - [Mughal-e-Azam and the Friday Release](https://www.thebizdom.in/mughal-e-azam-and-the-friday-release/)
 - [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)
+
+[The world event behind this story: The Jazz Singer makes talking films a success](https://timelines.thebizdom.in/1927-jazz-singer-brings-talking-films/)

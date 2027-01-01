@@ -45,3 +45,5 @@ Often described as southern India's Tata Group, Murugappa's businesses today inc
 - [Mr. Parry of Parry's Cornerwale](https://www.thebizdom.in/mr-parry-of-parrys-cornerwale/)
 - [Of Whisky, Pumps and Power: The Merchant Houses of Madras](https://www.thebizdom.in/of-whisky-pumps-and-power-the-merchant-houses-of-madras/)
 - [The Dadhas of Madras](https://www.thebizdom.in/the-dadhas-of-madras/)
+
+[The world event behind this story: Japan takes Rangoon](https://timelines.thebizdom.in/1942-japan-takes-rangoon/)

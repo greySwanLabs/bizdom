@@ -139,3 +139,5 @@ One key reason for their success was due to their role as the interlopers. Post 
 - [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
 - [How well do you know about the origins of some Indian Occupational Surnames?](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/)
 - [Lalit Modi: Man of Many Season](https://www.thebizdom.in/lalit-modi-man-of-many-season/)
+
+[The world event behind this story: Portugal gives Bombay to Charles II in a marriage treaty](https://timelines.thebizdom.in/1661-portugal-gives-bombay-charles-ii/)

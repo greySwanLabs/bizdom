@@ -79,3 +79,5 @@ The coal mine had a different fate. In 1855 the East Indian Railway reached Rani
 - [The Business of Managing Other People's Businesses](https://www.thebizdom.in/the-business-of-managing-other-peoples-businesses/)
 - [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
 - [The Ice King Who Never Bought an Ice Machine](https://www.thebizdom.in/the-ice-king-who-never-bought-an-ice-machine/)
+
+[The world event behind this story: Parliament ends the East India Company's monopoly of trade with India](https://timelines.thebizdom.in/1813-parliament-ends-east-india-company/)

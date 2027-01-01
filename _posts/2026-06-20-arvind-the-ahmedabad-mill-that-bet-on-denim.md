@@ -131,3 +131,5 @@ The old mill chimney at Naroda remains associated with Arvind. Much of the cloth
 - [Dhara and Operation Golden Flow: How NDDB Took On India's Edible Oil Cartel](https://www.thebizdom.in/dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel/)
 - [Fabindia: The American Who Built a Market for Indian Handloom](https://www.thebizdom.in/fabindia-the-american-who-built-a-market-for-indian-handloom/)
 - [Calico Mills: The Making of the Sarabhai Empire](https://www.thebizdom.in/calico-mills-the-making-of-the-sarabhai-empire/)
+
+[The world event behind this story: William Perkin makes mauve, the first commercial synthetic dye](https://timelines.thebizdom.in/1856-william-perkin-makes-mauve-first/)

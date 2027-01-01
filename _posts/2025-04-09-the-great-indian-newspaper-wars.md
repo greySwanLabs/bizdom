@@ -120,3 +120,5 @@ It commenced operations on 21 March 1961. The newspapers continued competing for
 - [Ramoji Rao: Chits, Pickles and Eenadu](https://www.thebizdom.in/ramoji-rao-chits-pickles-and-eenadu/)
 - [The Making of Delhi Press](https://www.thebizdom.in/the-making-of-delhi-press/)
 - [The Parsi Merchant Who Owned Powai](https://www.thebizdom.in/the-parsi-merchant-who-owned-powai/)
+
+[The world event behind this story: Gutenberg prints with movable type in Mainz](https://timelines.thebizdom.in/1455-gutenberg-prints-movable-type-mainz/)

@@ -193,3 +193,5 @@ Seventy years after the establishment of the Bhaktinagar industrial estate, the 
 - [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)
 - [The Railway Contractors of Kutch](https://www.thebizdom.in/the-railway-contractors-of-kutch/)
 - [The Man who talked to machines.](https://www.thebizdom.in/how-jindals-mastered-steel/)
+
+[The world event behind this story: Rudolf Diesel patents his engine](https://timelines.thebizdom.in/1892-rudolf-diesel-patents-his-engine/)

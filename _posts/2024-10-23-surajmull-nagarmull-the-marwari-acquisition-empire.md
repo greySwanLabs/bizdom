@@ -173,3 +173,5 @@ One of the physical reminders of that arrangement can still be found on the west
 - [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
 - [Williamson Magor: Victim of a massive debt trap](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/)
 - [Dunlopillo: From Tyres to Mattresses](https://www.thebizdom.in/dunlopillo-from-tyres-to-mattresses/)
+
+[The world event behind this story: The First World War](https://timelines.thebizdom.in/1914-first-world-war/)

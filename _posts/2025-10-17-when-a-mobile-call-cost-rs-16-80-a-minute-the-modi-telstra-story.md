@@ -130,3 +130,5 @@ Twenty-one years earlier, a Nokia handset had connected two Indian politicians t
 - [C-DOT and the Yellow PCO Booth: How India Connected Before Mobile Phones](https://www.thebizdom.in/c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones/)
 - [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
 - [Where 2 Technologies: The Sydney Desktop App That Became Google Maps](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/)
+
+[The world event behind this story: European countries agree on the GSM mobile standard](https://timelines.thebizdom.in/1987-european-countries-agree-gsm-mobile/)

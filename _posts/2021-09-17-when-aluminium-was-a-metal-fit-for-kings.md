@@ -141,3 +141,5 @@ An industrial enterprise that had begun with imported aluminium-making technolog
 Incidentally, the economics of aluminium manufacturing have also created an exceptionally valuable recycling industry. Producing aluminium from scrap requires only around 5 per cent of the energy needed to manufacture primary aluminium from bauxite.
 
 The discarded [beverage can](https://www.thebizdom.in/red-bull-the-thai-origins-of-an-austrian-brand/), made from a metal that once adorned royal dining tables, has thereby become a valuable raw material in its own right.
+
+[The world event behind this story: Hall and Heroult make aluminium cheap](https://timelines.thebizdom.in/1886-hall-heroult-make-aluminium-cheap/)

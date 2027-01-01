@@ -121,3 +121,5 @@ The two principal manufacturing businesses established by Ardeshir, soaps and lo
 - [Godrej: From Anchor Locks to Ballot Boxes](https://www.thebizdom.in/godrej-from-anchor-locks-to-ballot-boxes/)
 - [Dharamsi Morarji: From Cotton Mills to Sulphur Chemistry](https://www.thebizdom.in/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry/)
 - [The Battle for L&T: The Chhabrias, Ambanis and Birlas](https://www.thebizdom.in/the-battle-for-lt-the-chhabrias-ambanis-and-birlas/)
+
+[The world event behind this story: New Zealand gives women the vote in national elections](https://timelines.thebizdom.in/1893-new-zealand-gives-women-vote/)

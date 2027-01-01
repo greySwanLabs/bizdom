@@ -97,3 +97,5 @@ Indian growers increasingly relied on coffee grown under tree cover, where appro
 Not all of Ceylon abandoned coffee, just as not all of southern India's estates remained in it. There were tea plantations in the Nilgiris and coffee bushes in Ceylon. The striking difference was in the dominant export industry that emerged from the crisis.
 
 In India, coffee cultivation became particularly associated with estates in Karnataka that combined the principal crop with shade trees and, sometimes, pepper vines. Tea, meanwhile, developed independently on a much larger scale in [Assam and Darjeeling](https://www.thebizdom.in/making-of-tea-capitalism-culture-and-more/). A buyer looking at two packets in a grocery shop would scarcely suspect that the supply chains behind them had diverged partly because of a disease first described on coffee leaves halfway around the world.
+
+[The world event behind this story: Coffee rust is reported in Ceylon](https://timelines.thebizdom.in/1867-coffee-rust-reported-ceylon/)

@@ -97,3 +97,5 @@ The success of the issue gave India a significant addition to its foreign exchan
 When the Resurgent India Bonds matured in October 2003, SBI had to repay the principal and interest in accordance with their terms. The bank hoped that a meaningful portion of the returning money would remain within its deposit business. Raising finance and retaining it as a continuing commercial relationship were two different undertakings.
 
 The Indian diaspora had developed over many years through migration to America, Britain, the Gulf and elsewhere. Together, the savings of its members constituted a financial resource far beyond the size of an ordinary export shipment. SBI's innovation in 1998 was to find a means of borrowing a significant portion of it at once, through a product that combined the appeal of India with a very specific price for five years of access to its savers' money.
+
+[The world event behind this story: India's nuclear tests bring sanctions](https://timelines.thebizdom.in/1998-india-nuclear-tests-bring-sanctions/)

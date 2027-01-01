@@ -96,3 +96,5 @@ The stories of the refugees who started new [British businesses](https://www.the
 ## Rebuilding grower relationships
 
 At Kakira, the restored sugar enterprise now purchases and processes cane from a substantial network of Ugandan growers. The most difficult asset to replace in the years after the expulsions had not been the land beneath the factory. It had been the set of relationships that made the land and the factory economically useful to one another. Much of that had to be created again, even when the old proprietor returned.
+
+[The world event behind this story: Idi Amin expels Asians from Uganda](https://timelines.thebizdom.in/1972-idi-amin-expels-asians-uganda/)

@@ -193,3 +193,5 @@ Eleven years later, more than 60% of the fresh capital it proposes to raise from
 - [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
 - [The Brands Behind India's Walls](https://www.thebizdom.in/the-brands-behind-indias-walls/)
 - [The 57-Year Pendulum: Bank Nationalisation and the Return of Foreign Capital](https://www.thebizdom.in/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/)
+
+[The world event behind this story: Britain fights Revolutionary and Napoleonic France](https://timelines.thebizdom.in/1793-britain-fights-revolutionary-napoleonic-france/)

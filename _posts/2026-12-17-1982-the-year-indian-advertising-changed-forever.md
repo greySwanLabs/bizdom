@@ -88,3 +88,5 @@ But by then, Doordarshan had already created an entire generation of national co
 - [The Fountain Pen Gandhi Asked For](https://www.thebizdom.in/the-fountain-pen-gandhi-asked-for/)
 - [Woodland: How the Collapse of the Soviet Union Created an Indian Footwear Brand](https://www.thebizdom.in/woodland-how-the-collapse-of-the-soviet-union-created-an-indian-footwear-brand/)
 - [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)
+
+[The world event behind this story: Regular electronic television begins in London](https://timelines.thebizdom.in/1936-regular-electronic-television-begins-london/)

@@ -70,3 +70,5 @@ Wipro Limited and Wipro Enterprises now operate as separate businesses. The form
 - [Infosys: Seven Engineers and Rs 10,000](https://www.thebizdom.in/infosys-seven-engineers-and-rs-10000/)
 - [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
 - [The Leela: The Lace Exporter Who Built Palaces](https://www.thebizdom.in/the-leela-the-lace-exporter-who-built-palaces/)
+
+[The world event behind this story: Mainframe computers go on sale and IBM comes to lead the trade](https://timelines.thebizdom.in/1951-mainframe-computers-go-sale-ibm/)

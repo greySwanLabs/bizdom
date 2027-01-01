@@ -69,3 +69,5 @@ In 1994, eight licences had been awarded for private cellular services in four m
 - [NIIT and Aptech: When India Went to Computer Class](https://www.thebizdom.in/niit-and-aptech-when-india-went-to-computer-class/)
 - [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
 - [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
+
+[The world event behind this story: Facebook launches](https://timelines.thebizdom.in/2004-facebook-launches/)

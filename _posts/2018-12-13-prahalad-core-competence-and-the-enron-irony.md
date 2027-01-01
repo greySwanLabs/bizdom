@@ -101,3 +101,4 @@ On 30 June 2014, Timken completed the separation of its steel business into an i
 - [Nerolac: The British, Tata and Japanese Connection](https://www.thebizdom.in/nerolac-the-british-tata-and-japanese-connection/)
 - [How the Indus Valley Script Led to Titan](https://www.thebizdom.in/how-the-indus-valley-script-led-to-titan/)
 
+[The world event behind this story: Enron collapses in the United States](https://timelines.thebizdom.in/2001-enron-collapses/)

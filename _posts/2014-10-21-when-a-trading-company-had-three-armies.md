@@ -52,3 +52,5 @@ Further reforms under Lord Kitchener in the early twentieth century reorganised 
 
 - [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)
 - [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)
+
+[The world event behind this story: The English East India Company receives its charter](https://timelines.thebizdom.in/1600-english-east-india-company-receives/)

@@ -79,3 +79,5 @@ The English eventually found another way of paying for Indian goods. In 1765, ei
 - [From Cambay to Zanzibar: The Gujarati Merchants of the Indian Ocean](https://www.thebizdom.in/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean/)
 - [The Chettiars: Bankers Across the Bay of Bengal](https://www.thebizdom.in/the-chettiars-bankers-across-the-bay-of-bengal/)
 - [Of Banias, Agarwals and Marwaris](https://www.thebizdom.in/of-banias-agarwals-and-marwaris/)
+
+[The world event behind this story: Silver is found at Potosi](https://timelines.thebizdom.in/1545-silver-found-at-potosi/)

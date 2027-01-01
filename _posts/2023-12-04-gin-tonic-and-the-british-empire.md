@@ -51,3 +51,5 @@ For a period in British India, one could purchase an antimalarial medicine at th
 - [A brain tonic called Coca-Cola](https://www.thebizdom.in/a-brain-tonic-called-coca-cola/)
 - [McDowell's: Of Whisky, Cola and Pizzas](https://www.thebizdom.in/mcdowells-of-whisky-cola-and-pizzas/)
 - [Amrut: From the Army Canteen to Scotland](https://www.thebizdom.in/amrut-from-the-army-canteen-to-scotland/)
+
+[The world event behind this story: Britain takes cinchona from South America](https://timelines.thebizdom.in/1860-britain-takes-cinchona-south-america/)

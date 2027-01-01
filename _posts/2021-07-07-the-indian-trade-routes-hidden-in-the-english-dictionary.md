@@ -178,3 +178,5 @@ His clientele eventually included King George IV and King William IV, both of wh
 Only around 1860 did shampooing acquire its present-day association with washing hair.
 
 Today, a blue plaque on the Queen's Hotel in Brighton commemorates the site of Mahomed's baths. A little over two centuries after an unsuccessful Indian restaurateur reinvented himself on the English seaside, one of his country's words can be found in practically every British bathroom.
+
+[The world event behind this story: Britain bans most printed Indian cottons](https://timelines.thebizdom.in/1700-britain-bans-most-printed-indian/)
