@@ -14,7 +14,7 @@ tags:
   - "Engineering"
 author: sidart
 paginate: false
-main_era: Crown & Swadeshi (1858-1918)
+main_era: Current (2010-)
 eras_covered:
   - "Before 1757"
   - "Company Raj (1757-1857)"

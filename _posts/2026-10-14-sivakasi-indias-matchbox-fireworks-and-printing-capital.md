@@ -13,8 +13,9 @@ author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "LPG (1991-2010)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 communities:
   - "Nadar"
 business_types:

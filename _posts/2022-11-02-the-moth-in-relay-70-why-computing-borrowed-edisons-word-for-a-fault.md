@@ -6,12 +6,13 @@ description: "What really happened to the Harvard Mark II in 1947, and why Thoma
 image: /assets/img/uploads/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault.jpg
 category: tech
 tags:
-  - "Pre-1947"
-  - "Technology"
-  - "Communication"
+- Pre-1947
+- Technology
+- Communication
+- Global
 author: sidart
 paginate: false
-main_era: "War & Freedom (1919-1947)"
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "Licence Raj (1947-1991)"

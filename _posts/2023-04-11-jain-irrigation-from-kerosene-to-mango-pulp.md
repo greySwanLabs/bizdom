@@ -8,9 +8,9 @@ image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
 optimized_image: /assets/img/uploads/jain-irrigation-from-kerosene-to-mango-pulp.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Commodities"
-  - "Maharashtra"
+- Licence Raj
+- Maharashtra
+- Agriculture
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:

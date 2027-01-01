@@ -24,7 +24,8 @@ business_types:
 - Transport & Logistics
 regions:
 - Kerala
-- Global
+- 'Global: UK & Europe'
+- 'Global: Gulf & Africa'
 cover_alt: Vintage collage of a Greek inscribed papyrus fragment, terracotta amphorae, bronze weights, carved ivory and a map of the Red Sea and Indian Ocean
 key_facts:
 - label: P. Vindob. G 40822

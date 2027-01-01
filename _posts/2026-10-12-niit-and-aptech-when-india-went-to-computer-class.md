@@ -6,12 +6,11 @@ description: "Before computer science seats became commonplace, two franchised t
 image: /assets/img/uploads/niit-and-aptech-when-india-went-to-computer-class.jpg
 category: tech
 tags:
-  - "LPG era"
-  - "Technology"
-  - "India"
-  - "Delhi"
-  - "Bombay"
-  - "Education"
+- LPG era
+- Technology
+- Delhi
+- Bombay
+- Education
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

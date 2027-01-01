@@ -24,7 +24,7 @@ business_types:
 - Telecom & IT
 regions:
 - Punjab & Haryana
-- Global
+- 'Global: Americas'
 cover_alt: Semiconductor cleanroom factory in Mohali with silicon wafers and chip fabrication equipment
 key_facts:
 - label: February 1989

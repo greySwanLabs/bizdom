@@ -6,13 +6,12 @@ subtitle: How 24 parganas granted to the East India Company after Plassey surviv
 description: Bengal's North and South 24 Parganas districts take their name from the 24 revenue parganas granted to the East India Company after Plassey in 1757.
 image: /assets/img/uploads/why-bengal-has-24-parganas.jpg
 optimized_image: /assets/img/uploads/why-bengal-has-24-parganas.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Bengal
 - Calcutta
-- Finance & Markets
-- India
+- Culture & History
 author: sidart
 paginate: false
 main_era: Company Raj (1757-1857)
@@ -23,8 +22,6 @@ business_types:
 - Policy & Regulation
 regions:
 - Kolkata & Bengal
-- Bihar & Jharkhand
-- All India
 cover_alt: Antique eighteenth century map of Bengal and Hooghly river parganas beside Mughal revenue seal
 questions:
 - What was a pargana as an administrative unit?
@@ -34,6 +31,8 @@ read_next:
 - the-indian-cloth-that-bought-indonesias-spices
 - when-indian-weavers-could-walk-away-from-the-east-india-company
 - calcutta-agency-houses
+business_houses:
+- East India Company
 ---
 
 In 1757, the East India Company acquired an asset that would have been unfamiliar to most of its shareholders in London.

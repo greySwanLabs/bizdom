@@ -8,9 +8,8 @@ image: "/assets/img/uploads/the-rise-of-indias-business-directories.jpg"
 optimized_image: "/assets/img/uploads/the-rise-of-indias-business-directories.jpg"
 category: tech
 tags:
-  - "LPG era"
-  - "Technology"
-  - "India"
+- LPG era
+- Technology
 author: sidart
 paginate: false
 business_houses:
@@ -18,9 +17,10 @@ business_houses:
   - "IndiaMART"
 main_era: "LPG (1991-2010)"
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Crown & Swadeshi (1858-1918)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
   - "Telecom & IT"
   - "Media & Publishing"

@@ -8,9 +8,10 @@ image: /assets/img/uploads/garware-wall-ropes-the-pune-company-that-cast-its-net
 optimized_image: /assets/img/uploads/garware-wall-ropes-the-pune-company-that-cast-its-nets-across-the-world.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Engineering"
-  - "Pune"
+- Licence Raj
+- Engineering
+- Pune
+- Textiles
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

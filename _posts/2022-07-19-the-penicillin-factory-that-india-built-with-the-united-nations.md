@@ -6,13 +6,12 @@ subtitle: The factory at Pimpri was intended to supply India with an expensive n
 description: How WHO and UNICEF assistance helped India build the penicillin plant at Hindustan Antibiotics in Pimpri instead of buying from a Western supplier.
 image: /assets/img/uploads/the-penicillin-factory-that-india-built-with-the-united-nations.jpg
 optimized_image: /assets/img/uploads/the-penicillin-factory-that-india-built-with-the-united-nations.jpg
-category: clusters
+category: tech
 tags:
 - Licence Raj
 - Pharma & Healthcare
 - Manufacturing
 - Maharashtra
-- India
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)
@@ -26,7 +25,6 @@ business_types:
 regions:
 - Maharashtra
 - All India
-- Global
 cover_alt: Historic factory building in Pimpri beside glass penicillin vials and a laboratory flask
 key_facts:
 - label: 12 February 1951

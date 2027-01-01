@@ -8,9 +8,10 @@ image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
 optimized_image: /assets/img/uploads/the-ice-king-who-never-bought-an-ice-machine.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Global"
+- Pre-1947
+- Commodities
+- Global
+- Calcutta
 author: sidart
 paginate: false
 main_era: "Company Raj (1757-1857)"

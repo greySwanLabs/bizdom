@@ -24,7 +24,6 @@ business_types:
 regions:
 - Tamil Nadu
 - 'Global: Burma & SE Asia'
-- Global
 cover_alt: Painted and patterned Indian cotton textiles beside bundles of cloves and nutmeg
 key_facts:
 - label: '1602'

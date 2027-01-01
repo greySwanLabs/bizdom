@@ -9,9 +9,8 @@ description: How the Great Gama is related to the rise of Yoga in India (acciden
 image: "/assets/img/uploads/gama-and-the-rise-of-yoga-26cd30d5.png"
 category: "culture"
 tags:
-  - "Pre-1947"
-  - "Culture & History"
-  - "India"
+- Pre-1947
+- Culture & History
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"

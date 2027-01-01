@@ -9,7 +9,6 @@ optimized_image: /assets/img/uploads/netaji-and-the-roman-alphabet.jpg
 category: culture
 tags:
 - Pre-1947
-- India
 - Culture & History
 - Global
 - Communication

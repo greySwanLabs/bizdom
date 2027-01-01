@@ -21,7 +21,7 @@ business_types:
   - "Crafts & Small Industry"
   - "Automobiles"
 regions:
-  - "Global"
+- 'Global: Americas'
 ---
 ---
 

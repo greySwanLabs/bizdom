@@ -6,7 +6,7 @@ subtitle: The 1921 Census recorded a decline in the population of the territory 
 description: How the 1918 influenza pandemic killed an estimated 1.2 to 1.7 crore Indians and caused the census population decline of the 1911-1921 decade.
 image: /assets/img/uploads/the-decade-indias-population-fell.jpg
 optimized_image: /assets/img/uploads/the-decade-indias-population-fell.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Bombay

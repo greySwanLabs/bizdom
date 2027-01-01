@@ -20,7 +20,7 @@ eras_covered:
 business_types:
   - "Words & Ideas"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
 ---
 ---
 

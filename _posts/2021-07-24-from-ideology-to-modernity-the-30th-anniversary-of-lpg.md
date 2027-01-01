@@ -11,7 +11,6 @@ category: markets
 tags:
 - LPG era
 - Finance & Markets
-- India
 main_era: LPG (1991-2010)
 eras_covered:
 - Licence Raj (1947-1991)

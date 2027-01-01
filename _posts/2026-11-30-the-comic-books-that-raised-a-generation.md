@@ -7,14 +7,13 @@ description: "How film producers, Uncle Pai and Hindi pocket-book publishers tur
 image: /assets/img/uploads/the-comic-books-that-raised-a-generation.jpg
 category: culture
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Publishing & Media"
-  - "Consumer & Retail"
-  - "Cinema"
-  - "Bombay"
-  - "Delhi"
-  - "Tamil Nadu"
+- Licence Raj
+- Publishing & Media
+- Consumer & Retail
+- Cinema
+- Bombay
+- Delhi
+- Tamil Nadu
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

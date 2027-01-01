@@ -8,9 +8,10 @@ image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
 optimized_image: "/assets/img/uploads/when-london-lost-its-docks.jpg"
 category: "markets"
 tags:
-  - "Licence Raj"
-  - "Commodities"
-  - "Global"
+- Licence Raj
+- Commodities
+- Global
+- Logistics
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

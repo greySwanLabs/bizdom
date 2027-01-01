@@ -8,9 +8,10 @@ image: /assets/img/uploads/dr-lagoo-dabur-and-the-business-of-medical-endorsemen
 optimized_image: /assets/img/uploads/dr-lagoo-dabur-and-the-business-of-medical-endorsements.jpg
 category: brands
 tags:
-  - "Licence Raj"
-  - "Pharma & Healthcare"
-  - "Bengal"
+- Licence Raj
+- Pharma & Healthcare
+- Bengal
+- Advertising
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:

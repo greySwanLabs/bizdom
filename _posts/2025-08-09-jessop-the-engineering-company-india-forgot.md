@@ -15,7 +15,7 @@ tags:
   - "Bengal"
 author: sidart
 paginate: false
-main_era: Licence Raj (1947-1991)
+main_era: Company Raj (1757-1857)
 eras_covered:
 - Company Raj (1757-1857)
 - War & Freedom (1919-1947)

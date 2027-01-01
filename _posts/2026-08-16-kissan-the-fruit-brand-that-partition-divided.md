@@ -8,15 +8,17 @@ image: /assets/img/uploads/kissan-the-fruit-brand-that-partition-divided.jpg
 optimized_image: /assets/img/uploads/kissan-the-fruit-brand-that-partition-divided.jpg
 category: brands
 tags:
-  - "Pre-1947"
-  - "Consumer & Retail"
-  - "Punjab"
+- Pre-1947
+- Consumer & Retail
+- Punjab
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_houses:
   - "UB (Mallya)"
   - "Hindustan Lever (Unilever)"

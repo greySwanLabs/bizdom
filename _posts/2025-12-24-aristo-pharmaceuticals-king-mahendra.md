@@ -21,8 +21,6 @@ eras_covered:
 - Current (2010-)
 business_houses:
 - Aristo Pharmaceuticals
-- Alkem
-- Glenmark
 business_types:
 - Pharma & Healthcare
 - Policy & Regulation

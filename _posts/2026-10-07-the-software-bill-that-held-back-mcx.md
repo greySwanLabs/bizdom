@@ -8,14 +8,14 @@ image: /assets/img/uploads/the-software-bill-that-held-back-mcx.jpg
 optimized_image: /assets/img/uploads/the-software-bill-that-held-back-mcx.jpg
 category: markets
 tags:
-- LPG era
 - Finance & Markets
 - Commodities
 - Bombay
 - Technology
+- Current era
 author: sidart
 paginate: false
-main_era: LPG (1991-2010)
+main_era: Current (2010-)
 eras_covered:
 - LPG (1991-2010)
 - Current (2010-)

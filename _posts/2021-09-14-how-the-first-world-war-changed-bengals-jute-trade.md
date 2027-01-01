@@ -24,7 +24,7 @@ business_types:
 - Commodities
 regions:
 - Kolkata & Bengal
-- Global
+- 'Global: UK & Europe'
 cover_alt: Vintage collage of bales of jute sacks beside a jute loom inside a factory with a Hooghly-style river port behind it
 key_facts:
 - label: March 1915

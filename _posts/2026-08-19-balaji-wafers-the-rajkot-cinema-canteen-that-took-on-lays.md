@@ -6,15 +6,17 @@ description: "From a Rs 90-a-month cinema job in Rajkot to a Rs 7,500 crore snac
 image: /assets/img/uploads/balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays.jpg
 category: founders
 tags:
-  - "Current era"
-  - "Consumer & Retail"
-  - "Gujarat"
+- Current era
+- Consumer & Retail
+- Gujarat
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "Current (2010-)"
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 communities:
   - "Gujarati"
 business_types:

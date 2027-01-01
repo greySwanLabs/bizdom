@@ -8,9 +8,10 @@ image: /assets/img/uploads/dharamsi-morarji-from-cotton-mills-to-sulphur-chemist
 optimized_image: /assets/img/uploads/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Engineering"
-  - "Bombay"
+- Pre-1947
+- Bombay
+- Textiles
+- Manufacturing
 author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:

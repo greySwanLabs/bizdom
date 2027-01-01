@@ -6,11 +6,12 @@ subtitle: An expression that originated in commercial deception had found its wa
 description: An expression that originated in commercial deception had found its way into advertising, economic theory and consumer protection legislation.
 image: /assets/img/uploads/of-lemons-automobiles-and-consumer-rights.jpg
 optimized_image: /assets/img/uploads/of-lemons-automobiles-and-consumer-rights.jpg
-category: markets
+category: culture
 tags:
-  - "Licence Raj"
-  - "Consumer & Retail"
-  - "Global"
+- Licence Raj
+- Consumer & Retail
+- Global
+- Culture & History
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
@@ -19,8 +20,9 @@ eras_covered:
   - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"
 business_types:
-  - "Automobiles"
-  - "Advertising & Brands"
+- Automobiles
+- Advertising & Brands
+- Words & Ideas
 regions:
   - "Global: Americas"
 ---

@@ -6,11 +6,10 @@ description: "The Pune start-up that borrowed household savings, waited years fo
 image: /assets/img/uploads/infosys-seven-engineers-and-rs-10000.jpg
 category: founders
 tags:
-  - "LPG era"
-  - "Technology"
-  - "India"
-  - "Karnataka"
-  - "Pune"
+- LPG era
+- Technology
+- Karnataka
+- Pune
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

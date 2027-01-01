@@ -25,7 +25,6 @@ business_types:
 regions:
 - Karnataka
 - 'Global: UK & Europe'
-- Global
 cover_alt: Excavated iron rockets and rings displayed beside a Mysore fort and Karnataka map
 key_facts:
 - label: July 2018

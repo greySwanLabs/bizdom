@@ -8,9 +8,8 @@ image: /assets/img/uploads/one-rupee-note-history.jpg
 optimized_image: /assets/img/uploads/one-rupee-note-history.jpg
 description: From a 1917 King George V note born of a silver shortage to the 2020 pink-and-green design bearing grains and the Sagar Samrat rig — why India's one-rupee note carries the Finance Secretary's signature, not the RBI Governor's.
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "India"
+- Pre-1947
+- Finance & Markets
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"

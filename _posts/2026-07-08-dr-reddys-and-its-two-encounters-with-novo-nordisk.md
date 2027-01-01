@@ -27,7 +27,7 @@ business_types:
 regions:
 - Andhra & Telangana
 - Maharashtra
-- Global
+- 'Global: UK & Europe'
 cover_alt: Kallam Anji Reddy portrait with the IDPL Hyderabad factory gate and Dr. Reddy's Obeda semaglutide injection pen
 key_facts:
 - label: IDPL roots

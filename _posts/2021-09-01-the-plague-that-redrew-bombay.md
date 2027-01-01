@@ -6,7 +6,7 @@ subtitle: When an epidemic arrived in the city's dock neighbourhoods, Bombay's a
 description: How bubonic plague in 1896 emptied Bombay's mill districts and created the City Improvement Trust, wider streets and the suburb of Dadar.
 image: /assets/img/uploads/the-plague-that-redrew-bombay.jpg
 optimized_image: /assets/img/uploads/the-plague-that-redrew-bombay.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Bombay

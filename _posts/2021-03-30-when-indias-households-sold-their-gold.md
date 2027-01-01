@@ -25,7 +25,7 @@ business_types:
 regions:
 - All India
 - Maharashtra
-- Global
+- 'Global: UK & Europe'
 cover_alt: Vintage collage of gold bangles and coins in a brass balance scale, Bombay Export packing crates and a shipping ledger at a dock
 key_facts:
 - label: Rs 107+ crore

@@ -32,7 +32,7 @@ regions:
 - Kolkata & Bengal
 - Maharashtra
 - Karnataka
-- Global
+- 'Global: UK & Europe'
 cover_alt: The Calcutta Shop That Put a French Organ on the Floor, illustrated for theBizdom
 key_facts:
 - label: French patent

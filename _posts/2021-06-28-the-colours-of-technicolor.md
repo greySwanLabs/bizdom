@@ -21,7 +21,7 @@ business_types:
   - "Media & Publishing"
   - "Entertainment & Cinema"
 regions:
-  - "Global"
+- 'Global: Americas'
 ---
 ---
 

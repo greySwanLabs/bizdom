@@ -6,7 +6,7 @@ subtitle: Railway timetables and telegraph offices needed a common clock. Bombay
 description: Why Bombay clung to its local time for half a century after Indian Standard Time arrived in 1906, with mills and municipal clocks resisting.
 image: /assets/img/uploads/when-bombay-refused-indias-time.jpg
 optimized_image: /assets/img/uploads/when-bombay-refused-indias-time.jpg
-category: tech
+category: culture
 tags:
 - Pre-1947
 - Bombay

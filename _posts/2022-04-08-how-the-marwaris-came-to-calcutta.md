@@ -8,9 +8,10 @@ image: /assets/img/uploads/how-the-marwaris-came-to-calcutta.jpg
 optimized_image: /assets/img/uploads/how-the-marwaris-came-to-calcutta.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Bengal"
+- Pre-1947
+- Bengal
+- Finance & Markets
+- Calcutta
 author: sidart
 paginate: false
 main_era: "Before 1757"

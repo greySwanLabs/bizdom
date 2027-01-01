@@ -8,10 +8,11 @@ image: /assets/img/uploads/who-funded-indian-cinema.jpg
 optimized_image: /assets/img/uploads/who-funded-indian-cinema.jpg
 category: markets
 tags:
-  - "LPG era"
-  - "Publishing & Media"
-  - "Bombay"
-  - "Cinema"
+- LPG era
+- Publishing & Media
+- Bombay
+- Cinema
+- Finance & Markets
 author: sidart
 main_era: "LPG (1991-2010)"
 eras_covered:

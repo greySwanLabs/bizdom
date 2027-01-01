@@ -11,7 +11,7 @@ tags:
   - "Pre-1947"
   - "Food & Beverage"
   - "Global"
-main_era: "War & Freedom (1919-1947)"
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
 business_types:

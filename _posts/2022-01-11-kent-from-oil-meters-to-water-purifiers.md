@@ -12,7 +12,7 @@ tags:
   - "Consumer & Retail"
   - "Delhi"
 author: sidart
-main_era: "Licence Raj (1947-1991)"
+main_era: LPG (1991-2010)
 eras_covered:
   - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"

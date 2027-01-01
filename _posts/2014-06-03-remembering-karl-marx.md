@@ -9,11 +9,11 @@ description: His theories on dialectical materialism and historical materialism 
   and revolutions and social changes.
 image: "/assets/img/uploads/remembering-karl-marx-e87b3b55.jpg"
 optimized_image: "/assets/img/uploads/remembering-karl-marx-e87b3b55.jpg"
-category: markets
+category: culture
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "Global"
+- Pre-1947
+- Global
+- Culture & History
 author: sidart
 main_era: "Company Raj (1757-1857)"
 eras_covered:

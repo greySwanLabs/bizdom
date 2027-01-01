@@ -32,7 +32,6 @@ regions:
 - Kerala
 - Andhra & Telangana
 - North East
-- Global
 cover_alt: How a steel box brought India's seaports hundreds of kilometres inland, illustrated for theBizdom
 key_facts:
 - label: Ideal X experiment

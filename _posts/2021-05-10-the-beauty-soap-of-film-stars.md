@@ -7,9 +7,8 @@ subtitle: The first pictures of stylish, glamorous film stars appeared in the ci
 image: "/assets/img/uploads/the-beauty-soap-of-film-stars-ac064ebf.png"
 category: brands
 tags:
-  - "Pre-1947"
-  - "FMCG"
-  - "Global"
+- Pre-1947
+- FMCG
 author: sidart
 description: In the 1920's, the makers of Lux started a campaign for their soap in
   India. They sought to position it as 'The Beauty Soap of Filmstars' .
@@ -19,7 +18,7 @@ eras_covered:
 business_types:
   - "FMCG & Personal Care"
 regions:
-  - "Global"
+- All India
 ---
 
 A galaxy of stars, from Leela Chitnis to Katrina Kaif, have promoted Unilever’s brand Lux. The beginnings were more modest. 

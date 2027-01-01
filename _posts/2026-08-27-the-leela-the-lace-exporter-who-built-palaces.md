@@ -6,10 +6,11 @@ description: "How a former army captain who sold Bleeding Madras checks to Brook
 image: /assets/img/uploads/the-leela-the-lace-exporter-who-built-palaces.jpg
 category: founders
 tags:
-  - "Current era"
-  - "Consumer & Retail"
-  - "Kerala"
-  - "Bombay"
+- Current era
+- Consumer & Retail
+- Kerala
+- Bombay
+- Madras
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

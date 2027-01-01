@@ -7,9 +7,10 @@ image: "/assets/img/uploads/spices-a-chilli-and-pepper-story-954c3333.png"
 optimized_image: "/assets/img/uploads/spices-a-chilli-and-pepper-story-954c3333.png"
 category: markets
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Global"
+- Pre-1947
+- Commodities
+- Global
+- Food & Beverage
 author: sidart
 description: Tea and Coffee laid the foundation of today’s consumerism, Cotton made
   Capitalism and changed many things, as we live in. But, what predated all these

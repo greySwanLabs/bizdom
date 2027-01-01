@@ -25,7 +25,6 @@ business_types:
 regions:
 - Karnataka
 - North East
-- Global
 cover_alt: Vintage collage of coffee beans in a brass bowl, dried tea leaves in a pewter bowl, an outline map of Ceylon and a tea chest on red cloth
 key_facts:
 - label: Late 1860s

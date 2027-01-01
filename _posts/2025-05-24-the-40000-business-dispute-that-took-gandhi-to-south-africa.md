@@ -6,13 +6,12 @@ subtitle: The young barrister was hired to decipher the accounts of two Gujarati
 description: Gandhi reached Durban in 1893 for a £40,000 dispute between Gujarati traders. He won an arbitration award and negotiated repayment over time.
 image: /assets/img/uploads/the-40000-business-dispute-that-took-gandhi-to-south-africa.jpg
 optimized_image: /assets/img/uploads/the-40000-business-dispute-that-took-gandhi-to-south-africa.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Gujarat
-- Finance & Markets
 - Global
-- India
+- Culture & History
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

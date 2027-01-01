@@ -6,13 +6,14 @@ subtitle: Competition between British and Indian cotton mills helped bring facto
 description: An Oldham MP asked Parliament about Bombay mill hours in 1888, while workers petitions and N. M. Lokhande pushed factory reform in India.
 image: /assets/img/uploads/why-a-lancashire-mp-was-asking-about-bombays-working-hours.jpg
 optimized_image: /assets/img/uploads/why-a-lancashire-mp-was-asking-about-bombays-working-hours.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Textiles
 - Bombay
 - Maharashtra
 - Manufacturing
+- Culture & History
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

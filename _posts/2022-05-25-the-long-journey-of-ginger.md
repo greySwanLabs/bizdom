@@ -3,9 +3,10 @@ title: The long journey of ‘ginger’
 author: sidart
 category: "culture"
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Global"
+- Pre-1947
+- Commodities
+- Global
+- Food & Beverage
 date: '2022-05-25 09:00:00'
 layout: post
 image: /assets/img/uploads/ginger-journey.jpg
@@ -14,7 +15,7 @@ subtitle: How a word for an Indian root spice sailed from the Malabar coast to E
 description: "The English word for ginger carries an Indian passport. From Prakrit
   singabera to Greek zingiberis to Old English gingiber, the story of a word that
   travelled with the spice trade."
-main_era: "War & Freedom (1919-1947)"
+main_era: Before 1757
 eras_covered:
   - "Before 1757"
 business_types:

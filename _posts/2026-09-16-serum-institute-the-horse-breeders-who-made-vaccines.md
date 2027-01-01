@@ -6,11 +6,10 @@ description: "How the Poonawallas' Pune stud farm supplied the beginnings of an 
 image: /assets/img/uploads/serum-institute-the-horse-breeders-who-made-vaccines.jpg
 category: founders
 tags:
-  - "Current era"
-  - "Pharma & Healthcare"
-  - "Technology"
-  - "Pune"
-  - "India"
+- Current era
+- Pharma & Healthcare
+- Technology
+- Pune
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

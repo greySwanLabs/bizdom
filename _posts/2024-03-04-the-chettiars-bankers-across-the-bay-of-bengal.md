@@ -14,9 +14,9 @@ tags:
 author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Company Raj (1757-1857)"
-  - "Crown & Swadeshi (1858-1918)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
 communities:
   - "Chettiar"
 business_types:

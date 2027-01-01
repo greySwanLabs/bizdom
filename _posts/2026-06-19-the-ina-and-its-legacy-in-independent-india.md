@@ -8,9 +8,9 @@ image: /assets/img/uploads/the-ina-and-its-legacy-in-independent-india.jpg
 optimized_image: /assets/img/uploads/the-ina-and-its-legacy-in-independent-india.jpg
 category: "culture"
 tags:
-  - "Pre-1947"
-  - "Culture & History"
-  - "India"
+- Pre-1947
+- Culture & History
+- Defence
 author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:

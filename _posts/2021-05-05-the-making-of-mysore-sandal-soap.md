@@ -9,10 +9,11 @@ image: /assets/img/uploads/mysore-sandal-soap.jpg
 optimized_image: /assets/img/uploads/mysore-sandal-soap.jpg
 description: The story of how Mysore's stranded sandalwood stocks became Mysore Sandal Soap — the oval bar, the Sharabha emblem, and KSDL's later bid to woo younger buyers with MS Dhoni.
 tags:
-  - "Pre-1947"
-  - "FMCG"
-  - "South India"
-main_era: "War & Freedom (1919-1947)"
+- Pre-1947
+- FMCG
+- South India
+- Karnataka
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "LPG (1991-2010)"

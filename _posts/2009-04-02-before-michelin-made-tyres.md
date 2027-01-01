@@ -16,8 +16,7 @@ eras_covered:
   - "Company Raj (1757-1857)"
   - "Crown & Swadeshi (1858-1918)"
 business_types:
-  - "Automobiles"
-  - "Agriculture & Plantations"
+- Automobiles
 regions:
   - "Global: UK & Europe"
 ---

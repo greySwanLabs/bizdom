@@ -9,15 +9,15 @@ image: "/assets/img/uploads/days-of-missed-call-d01bb6bd.png"
 optimized_image: "/assets/img/uploads/days-of-missed-call-d01bb6bd.png"
 category: tech
 tags:
-  - "LPG era"
-  - "Technology"
-  - "India"
+- LPG era
+- Technology
 business_houses:
   - "Modi"
 author: sidart
 main_era: "LPG (1991-2010)"
 eras_covered:
-  - "LPG (1991-2010)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_types:
   - "Telecom & IT"
 regions:

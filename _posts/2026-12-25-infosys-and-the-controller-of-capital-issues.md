@@ -19,8 +19,7 @@ eras_covered:
   - "Licence Raj (1947-1991)"
   - "LPG (1991-2010)"
 business_houses:
-  - "Murthy (Infosys)"
-  - "Tata"
+- Murthy (Infosys)
 business_types:
   - "Banking & Finance"
   - "Telecom & IT"

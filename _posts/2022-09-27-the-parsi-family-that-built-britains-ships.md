@@ -65,6 +65,10 @@ read_next:
 - the-tata-shipping-line-that-lasted-a-year
 - sumati-morarjee-the-lioness-of-indian-shipping
 - davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry
+communities:
+- Parsi
+business_houses:
+- Wadia
 ---
 
 A ship launched at Bombay in 1817 can still be visited at Hartlepool, in the north-east of England. HMS *Trincomalee* was built for the Royal Navy towards the end of the period in which Britain and France had been fighting the Napoleonic Wars. Its remarkable survival owes much to the skill of the people who made it and the teak of which it was constructed.

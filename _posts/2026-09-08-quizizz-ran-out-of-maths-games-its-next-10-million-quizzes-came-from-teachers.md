@@ -24,7 +24,6 @@ business_types:
 regions:
 - Karnataka
 - 'Global: Americas'
-- Global
 cover_alt: Quizizz and Wayground co-founders Ankit Gupta and Deepak Joy Cheenath in front of a classroom where students use laptops and a teacher presents a colourful quiz, with Quizizz, Wayground and Kahoot logos
 key_facts:
 - label: 1 crore

@@ -27,7 +27,7 @@ business_types:
 regions:
 - Maharashtra
 - Rajasthan
-- Global
+- 'Global: Americas'
 cover_alt: Vintage collage of a nuclear power plant with domed reactors and cooling tower behind an atom symbol folder and shipping papers
 key_facts:
 - label: 1963 and 1969

@@ -19,7 +19,7 @@ eras_covered:
 business_types:
   - "FMCG & Personal Care"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
 ---
 ---
 

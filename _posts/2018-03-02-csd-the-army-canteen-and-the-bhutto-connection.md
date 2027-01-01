@@ -8,9 +8,10 @@ image: "/assets/img/uploads/csd-the-army-canteen-and-the-bhutto-connection.jpg"
 optimized_image: "/assets/img/uploads/csd-the-army-canteen-and-the-bhutto-connection.jpg"
 category: "markets"
 tags:
-  - "Licence Raj"
-  - "Bombay"
-  - "Defence"
+- Licence Raj
+- Bombay
+- Defence
+- Consumer & Retail
 author: "sidart"
 paginate: False
 main_era: "Licence Raj (1947-1991)"

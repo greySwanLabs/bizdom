@@ -20,8 +20,7 @@ business_types:
   - "Capital Markets"
   - "Commodities"
 regions:
-  - "Global: UK & Europe"
-  - "Global"
+- 'Global: UK & Europe'
 ---
 
 In 1611, Amsterdam opened a new exchange building where merchants could meet to conduct business. Among the things they traded were shares in a company whose ships might spend years at sea before returning with spices from Asia.

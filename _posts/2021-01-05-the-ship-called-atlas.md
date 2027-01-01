@@ -6,13 +6,14 @@ subtitle: Thirty-six Indian labourers arrived in Mauritius in 1834. The voyage h
 description: How the ship Atlas brought 36 Indian labourers to Mauritius in 1834 under five-year contracts and launched a global indentured labour system.
 image: /assets/img/uploads/the-ship-called-atlas.jpg
 optimized_image: /assets/img/uploads/the-ship-called-atlas.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Indian Ocean
 - Global
 - Bengal
 - Agriculture
+- Culture & History
 author: sidart
 paginate: false
 main_era: Company Raj (1757-1857)
@@ -24,7 +25,7 @@ business_types:
 - Transport & Logistics
 regions:
 - Kolkata & Bengal
-- Global
+- 'Global: Gulf & Africa'
 cover_alt: Vintage collage of a tall-masted sailing ship at sea beside an antique Atlantic map, a sealed parchment contract and raw sugar with sugarcane stalks
 key_facts:
 - label: 36 labourers

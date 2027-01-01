@@ -7,20 +7,20 @@ description: "How Monginis, Joy, Mrs Bector's Cremica and two refugee bakeries b
 image: /assets/img/uploads/the-bombay-basement-and-the-ludhiana-oven.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Consumer & Retail"
-  - "FMCG"
-  - "Food & Beverage"
-  - "Bombay"
-  - "Punjab"
-  - "Delhi"
-  - "South India"
+- Licence Raj
+- Consumer & Retail
+- FMCG
+- Food & Beverage
+- Bombay
+- Punjab
+- Delhi
+- South India
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "Licence Raj (1947-1991)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_houses:
   - "Wockhardt (Khorakiwala)"
 communities:

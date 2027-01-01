@@ -28,7 +28,7 @@ regions:
 - Maharashtra
 - Gujarat
 - Delhi NCR
-- Global
+- 'Global: Americas'
 cover_alt: 'From engine oil to Bt cotton: The Jalna trader who built India''s private seed industry, illustrated for theBizdom'
 key_facts:
 - label: Starting capital in seed

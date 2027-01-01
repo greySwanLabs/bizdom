@@ -20,7 +20,7 @@ eras_covered:
 business_types:
   - "Chemicals & Paints"
 regions:
-  - "Global"
+- 'Global: Americas'
 ---
 ---
 

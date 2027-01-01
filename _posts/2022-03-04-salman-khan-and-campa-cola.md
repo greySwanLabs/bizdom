@@ -9,15 +9,18 @@ image: /assets/img/uploads/salman-khan-and-campa-cola.jpg
 optimized_image: /assets/img/uploads/salman-khan-and-campa-cola.jpg
 description: The story of Salman Khan's first camera appearance — a 1983 underwater Campa Cola commercial shot in the Andaman Islands by Kailash Surendranath, featuring Ayesha Shroff and India's first underwater ad rig.
 tags:
-  - "Licence Raj"
-  - "Food & Beverage"
-  - "Bombay"
+- Licence Raj
+- Food & Beverage
+- Bombay
+- Advertising
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"
   - "Current (2010-)"
 business_types:
-  - "Food & Beverage"
+- Food & Beverage
+- Advertising & Brands
+- Entertainment & Cinema
 regions:
   - "All India"
 sources:

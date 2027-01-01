@@ -6,11 +6,10 @@ description: "An Irish brewing supplier, a Bangalore enzyme factory and the ferm
 image: /assets/img/uploads/biocon-papaya-enzymes-to-insulin.jpg
 category: founders
 tags:
-  - "LPG era"
-  - "Pharma & Healthcare"
-  - "Technology"
-  - "Karnataka"
-  - "India"
+- LPG era
+- Pharma & Healthcare
+- Technology
+- Karnataka
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

@@ -25,7 +25,7 @@ business_types:
 regions:
 - Punjab & Haryana
 - All India
-- Global
+- 'Global: UK & Europe'
 cover_alt: Ludhiana knitwear workshops with knitting machines, woollen sweaters and bundled export orders
 key_facts:
 - label: July 1984

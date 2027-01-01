@@ -10,7 +10,6 @@ category: culture
 tags:
 - Pre-1947
 - Culture & History
-- India
 eras_covered:
   - "Before 1757"
   - "Company Raj (1757-1857)"

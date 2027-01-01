@@ -6,9 +6,10 @@ description: "From Borofax to the green tube with the elephant: how Gour Mohan D
 image: /assets/img/uploads/boroline-the-elephant-that-outlived-the-empire.jpg
 category: brands
 tags:
-  - "Pre-1947"
-  - "Consumer & Retail"
-  - "Bengal"
+- Pre-1947
+- Consumer & Retail
+- Bengal
+- Advertising
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

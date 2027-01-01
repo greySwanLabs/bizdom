@@ -11,12 +11,14 @@ tags:
 - Pre-1947
 - Commodities
 - Bombay
+- Textiles
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
 - Company Raj (1757-1857)
 - Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
 - Current (2010-)
 communities:
 - Parsi

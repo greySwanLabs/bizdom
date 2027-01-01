@@ -7,15 +7,14 @@ description: "How a bank, spice shops, engineering agencies and refugee bakeries
 image: /assets/img/uploads/the-businesses-that-crossed-the-radcliffe-line.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "India"
-  - "Consumer & Retail"
-  - "Finance & Markets"
-  - "Punjab"
-  - "Delhi"
-  - "Bombay"
-  - "Food & Beverage"
-  - "Culture & History"
+- Pre-1947
+- Consumer & Retail
+- Finance & Markets
+- Punjab
+- Delhi
+- Bombay
+- Food & Beverage
+- Culture & History
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

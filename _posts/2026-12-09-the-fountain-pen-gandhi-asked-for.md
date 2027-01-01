@@ -7,14 +7,13 @@ description: "From a Rajahmundry goldsmith and an Irani cafe to Reynolds, Cello 
 image: /assets/img/uploads/the-fountain-pen-gandhi-asked-for.jpg
 category: brands
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Consumer & Retail"
-  - "Publishing & Media"
-  - "Delhi"
-  - "Bombay"
-  - "South India"
-  - "Engineering"
+- Licence Raj
+- Consumer & Retail
+- Publishing & Media
+- Delhi
+- Bombay
+- South India
+- Engineering
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

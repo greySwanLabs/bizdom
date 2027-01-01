@@ -25,7 +25,6 @@ business_types:
 - Food & Beverage
 regions:
 - Tamil Nadu
-- Global
 - All India
 cover_alt: Tea estate lines in Nilgiri hills with workers cottages and harvested tea leaves
 key_facts:

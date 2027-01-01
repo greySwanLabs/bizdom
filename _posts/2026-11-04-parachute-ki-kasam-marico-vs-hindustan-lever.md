@@ -15,7 +15,8 @@ author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"
 eras_covered:
-  - "LPG (1991-2010)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_houses:
   - "Marico (Mariwala)"
   - "Hindustan Lever (Unilever)"

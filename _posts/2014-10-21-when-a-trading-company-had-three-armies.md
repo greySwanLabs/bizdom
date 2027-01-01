@@ -6,11 +6,12 @@ subtitle: "The East India Company, established in 1600 to trade in Asian commodi
 description: "The East India Company, established in 1600 to trade in Asian commodities, eventually maintained three separate armies, named after its administrative presidencies."
 image: "/assets/img/uploads/when-a-trading-company-had-three-armies.jpg"
 optimized_image: "/assets/img/uploads/when-a-trading-company-had-three-armies.jpg"
-category: markets
+category: culture
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "Bengal"
+- Pre-1947
+- Bengal
+- Culture & History
+- Defence
 business_houses:
   - "East India Company"
 author: sidart

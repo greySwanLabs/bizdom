@@ -24,7 +24,8 @@ business_types:
 - Policy & Regulation
 regions:
 - Andhra & Telangana
-- Global
+- 'Global: UK & Europe'
+- 'Global: Americas'
 cover_alt: Vintage style collage of an ISRO GSLV rocket on a Sriharikota launchpad, a PSLV rocket fairing and a rocket engine stage in a test facility
 key_facts:
 - label: Rs 235 crore

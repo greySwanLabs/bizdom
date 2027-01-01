@@ -14,8 +14,9 @@ tags:
 author: sidart
 main_era: "Current (2010-)"
 eras_covered:
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
   - "Media & Publishing"
   - "Entertainment & Cinema"

@@ -8,9 +8,8 @@ image: /assets/img/uploads/when-wheel-detergent-became-a-political-problem.jpg
 optimized_image: /assets/img/uploads/when-wheel-detergent-became-a-political-problem.jpg
 category: brands
 tags:
-  - "Licence Raj"
-  - "FMCG"
-  - "India"
+- Licence Raj
+- FMCG
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

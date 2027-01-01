@@ -24,7 +24,6 @@ business_types:
 regions:
 - Tamil Nadu
 - 'Global: UK & Europe'
-- Global
 cover_alt: Early eighteenth century Tamil wooden type press and printed sheets inside a coastal mission house
 key_facts:
 - label: November 1620

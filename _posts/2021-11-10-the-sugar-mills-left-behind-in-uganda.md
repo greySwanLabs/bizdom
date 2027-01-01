@@ -6,17 +6,16 @@ subtitle: The expulsion of the Asian community in Uganda is usually told through
 description: How Ugandas 1972 expulsion of its Asian community disrupted Kakira and Lugazi sugar mills and why restitution required more than returning land.
 image: /assets/img/uploads/the-sugar-mills-left-behind-in-uganda.jpg
 optimized_image: /assets/img/uploads/the-sugar-mills-left-behind-in-uganda.jpg
-category: clusters
+category: founders
 tags:
-- LPG era
 - Global
 - Food & Beverage
-- Industrial Clusters
-- Culture & History
+- Licence Raj
 author: sidart
 paginate: false
-main_era: LPG (1991-2010)
+main_era: Licence Raj (1947-1991)
 eras_covered:
+- Licence Raj (1947-1991)
 - LPG (1991-2010)
 business_types:
 - Food & Beverage

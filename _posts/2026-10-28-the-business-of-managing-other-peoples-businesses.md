@@ -11,14 +11,16 @@ tags:
 - Licence Raj
 - Finance & Markets
 - Bengal
+- Calcutta
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)
 eras_covered:
-  - "Company Raj (1757-1857)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_houses:
 - Sassoon
 - Tata

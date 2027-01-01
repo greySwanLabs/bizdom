@@ -6,12 +6,11 @@ description: "How a cardiologist returning from America financed a 150-bed hospi
 image: /assets/img/uploads/apollo-the-hospital-that-needed-an-import-licence.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Pharma & Healthcare"
-  - "Madras"
-  - "Tamil Nadu"
-  - "South India"
-  - "India"
+- Licence Raj
+- Pharma & Healthcare
+- Madras
+- Tamil Nadu
+- South India
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

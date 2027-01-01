@@ -26,7 +26,7 @@ business_types:
 regions:
 - All India
 - Odisha
-- Global
+- 'Global: Americas'
 cover_alt: Vintage collage of a silver Dakota airliner marked Indian Airlines on a runway with a vintage suitcase and flight logbook
 key_facts:
 - label: '1947'

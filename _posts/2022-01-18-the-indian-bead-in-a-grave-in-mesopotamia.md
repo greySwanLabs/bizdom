@@ -24,7 +24,7 @@ business_types:
 - Crafts & Small Industry
 regions:
 - Gujarat
-- Global
+- 'Global: Gulf & Africa'
 cover_alt: Vintage archaeological still life of red carnelian beads, terracotta vessels and stone weights with an inset photo of an etched carnelian bead
 key_facts:
 - label: Etched carnelian

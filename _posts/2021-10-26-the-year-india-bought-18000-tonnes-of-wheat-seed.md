@@ -6,7 +6,7 @@ subtitle: India had been buying wheat abroad to feed itself. In 1966 it made a r
 description: How Indias 1966 purchase of 18,000 tonnes of Mexican wheat seed launched a farm productivity shift and new rural markets for farm tractors.
 image: /assets/img/uploads/the-year-india-bought-18000-tonnes-of-wheat-seed.jpg
 optimized_image: /assets/img/uploads/the-year-india-bought-18000-tonnes-of-wheat-seed.jpg
-category: clusters
+category: tech
 tags:
 - Licence Raj
 - Agriculture

@@ -6,16 +6,15 @@ subtitle: Hindustan Photo Films was built in Ooty to reduce India's dependence o
 description: Hindustan Photo Films at Ooty made Indu film and X-ray stock from 1960, but heavy debts and imports pushed it to liquidation before digital film use fell.
 image: /assets/img/uploads/the-film-factory-that-fell-before-digital-photography-took-off.jpg
 optimized_image: /assets/img/uploads/the-film-factory-that-fell-before-digital-photography-took-off.jpg
-category: founders
+category: tech
 tags:
-- LPG era
 - Technology
 - Manufacturing
 - South India
-- India
+- Licence Raj
 author: sidart
 paginate: false
-main_era: LPG (1991-2010)
+main_era: Licence Raj (1947-1991)
 eras_covered:
 - Licence Raj (1947-1991)
 - LPG (1991-2010)

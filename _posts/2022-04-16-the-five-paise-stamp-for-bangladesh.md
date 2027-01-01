@@ -12,7 +12,6 @@ tags:
 - Finance & Markets
 - Global
 - Culture & History
-- India
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

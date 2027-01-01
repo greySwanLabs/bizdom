@@ -10,12 +10,14 @@ tags:
 - Licence Raj
 - Food & Beverage
 - North India
+- Calcutta
 author: sidart
 description: Unknowingly, Mr. Haldiram started the Indian snack food industry into the world of branding. Read this Story and know more about the Male and most Female protagonists.
 main_era: Licence Raj (1947-1991)
 eras_covered:
 - Crown & Swadeshi (1858-1918)
 - Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_houses:
 - Haldiram (Agarwal)
 communities:

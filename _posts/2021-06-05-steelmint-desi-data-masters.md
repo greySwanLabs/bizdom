@@ -10,7 +10,6 @@ category: tech
 tags:
 - Current era
 - Technology
-- India
 author: sidart
 main_era: Current (2010-)
 eras_covered:

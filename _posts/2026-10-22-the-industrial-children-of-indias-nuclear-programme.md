@@ -8,9 +8,10 @@ image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.j
 optimized_image: /assets/img/uploads/the-industrial-children-of-indias-nuclear-programme.jpg
 category: tech
 tags:
-  - "Licence Raj"
-  - "Engineering"
-  - "Bombay"
+- Licence Raj
+- Engineering
+- Bombay
+- Energy
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

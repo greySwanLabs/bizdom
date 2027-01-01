@@ -13,7 +13,7 @@ tags:
   - "Bombay"
 author: sidart
 paginate: false
-main_era: "Current (2010-)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
   - "War & Freedom (1919-1947)"
   - "Licence Raj (1947-1991)"

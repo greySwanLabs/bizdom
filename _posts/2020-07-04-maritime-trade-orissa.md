@@ -8,19 +8,22 @@ image: "/assets/img/uploads/maritime-trade-orissa-74860b92.png"
 optimized_image: "/assets/img/uploads/maritime-trade-orissa-1f6f2778.png"
 category: "markets"
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Global"
+- Pre-1947
+- Commodities
+- Global
+- Logistics
+- Indian Ocean
 date: '2020-06-20 23:11:01'
 author: sidart
-main_era: "War & Freedom (1919-1947)"
+main_era: Before 1757
 eras_covered:
   - "Before 1757"
   - "Current (2010-)"
 business_types:
   - "Transport & Logistics"
 regions:
-  - "Odisha"
+- Odisha
+- 'Global: Burma & SE Asia'
 ---
 
 Indian western coast was trading with Arabs, Greeks & Romans, the eastern coast was doing this with South East Asia & China. A good maritime trade requires (a) inland water transport (b) coastal transport (c) overseas transport. From Maurya rule in 4th century B.C. till 15th C.  

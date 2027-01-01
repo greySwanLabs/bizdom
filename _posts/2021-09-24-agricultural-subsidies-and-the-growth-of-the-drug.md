@@ -8,9 +8,10 @@ image: "/assets/img/uploads/agricultural-subsidies-and-the-growth-of-the-drug-34
 subtitle: From Maize to Haze
 description: How US's agricultural Subsidies were/are Fueling the Drug Trade?
 tags:
-  - "Licence Raj"
-  - "Commodities"
-  - "Global"
+- Licence Raj
+- Commodities
+- Global
+- Agriculture
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"

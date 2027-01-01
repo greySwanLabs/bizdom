@@ -13,7 +13,8 @@ author: sidart
 paginate: false
 main_era: "Current (2010-)"
 eras_covered:
-  - "Current (2010-)"
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
   - "Transport & Logistics"
   - "Hotels & Hospitality"

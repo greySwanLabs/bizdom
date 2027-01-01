@@ -23,7 +23,7 @@ business_types:
 - Chemicals & Paints
 - Consumer Durables & Electronics
 regions:
-- Global
+- 'Global: UK & Europe'
 cover_alt: Non-Stick, Before Teflon editorial cover illustration for theBizdom
 questions:
 - What is the story behind Non-Stick, Before Teflon?

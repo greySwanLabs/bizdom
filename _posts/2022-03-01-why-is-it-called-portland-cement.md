@@ -12,7 +12,7 @@ tags:
   - "Pre-1947"
   - "Engineering"
   - "Global"
-main_era: "War & Freedom (1919-1947)"
+main_era: Company Raj (1757-1857)
 eras_covered:
   - "Company Raj (1757-1857)"
   - "Crown & Swadeshi (1858-1918)"

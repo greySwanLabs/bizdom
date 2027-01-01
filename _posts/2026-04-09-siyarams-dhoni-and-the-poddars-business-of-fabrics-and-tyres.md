@@ -29,7 +29,6 @@ business_types:
 regions:
 - All India
 - Uttar Pradesh
-- Global
 cover_alt: Siyaram's MSD range with Mahendra Singh Dhoni and the Kahani Karigar Ki tailoring campaign
 key_facts:
 - label: Company roots

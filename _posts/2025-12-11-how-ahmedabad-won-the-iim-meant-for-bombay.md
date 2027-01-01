@@ -6,13 +6,13 @@ subtitle: A new state, two members of Ahmedabad's textile families and an argume
 description: Ahmedabad won its IIM bid in 1960 and chose Harvard over the Ford Foundation preferred UCLA partner, backed by Vikram Sarabhai and Kasturbhai Lalbhai.
 image: /assets/img/uploads/how-ahmedabad-won-the-iim-meant-for-bombay.jpg
 optimized_image: /assets/img/uploads/how-ahmedabad-won-the-iim-meant-for-bombay.jpg
-category: founders
+category: culture
 tags:
 - Licence Raj
 - Gujarat
 - Education
-- India
 - Technology
+- Culture & History
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

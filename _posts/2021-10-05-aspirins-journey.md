@@ -11,14 +11,14 @@ image: "/assets/img/uploads/aspirins-journey-7ddd9910.png"
 subtitle: Trip to the Moon
 description: One of Bayer's greatest successes was aspirin, which was originally derived
   from willow tree bark.
-main_era: "War & Freedom (1919-1947)"
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "Licence Raj (1947-1991)"
 business_types:
   - "Pharma & Healthcare"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
 ---
 
 Many drugs have done well as brand names. Think Tylenol or Viagra. But the very first drug to be so successful under its own name was Aspirin.

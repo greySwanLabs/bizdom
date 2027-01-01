@@ -11,9 +11,8 @@ optimized_image: "/assets/img/uploads/baap-buy-at-any-price-09507257.png"
 image: "/assets/img/uploads/baap-buy-at-any-price-09507257.png"
 category: markets
 tags:
-  - "Licence Raj"
-  - "Finance & Markets"
-  - "India"
+- Licence Raj
+- Finance & Markets
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "War & Freedom (1919-1947)"

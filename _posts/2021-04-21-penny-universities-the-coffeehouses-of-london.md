@@ -6,11 +6,12 @@ subtitle: "Before coffee became popular in seventeenth-century England, it was q
 description: "Before coffee became popular in seventeenth-century England, it was quite common for people to start their day with beer or ale."
 image: "/assets/img/uploads/penny-universities-the-coffeehouses-of-london.jpg"
 optimized_image: "/assets/img/uploads/penny-universities-the-coffeehouses-of-london.jpg"
-category: markets
+category: culture
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "Global"
+- Pre-1947
+- Global
+- Culture & History
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "Before 1757"

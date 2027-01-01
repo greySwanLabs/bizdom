@@ -70,6 +70,8 @@ sources:
 - title: World History Encyclopedia
   url: https://www.worldhistory.org/article/2078/trade-goods-of-the-east-india-company/
   publisher: World History Encyclopedia
+business_houses:
+- East India Company
 ---
 
 For much of the seventeenth century, the English East India Company could return to London whenever it wanted an example of why it should distrust its Dutch counterpart. The example came from Amboyna, now Ambon, an island in Indonesia's Maluku group. A Dutch investigation in 1623 ended with the execution of English Company employees, Japanese soldiers and a Portuguese man accused of a conspiracy against Dutch authority. The proceedings, including the use of torture to obtain confessions, were disputed by the English.

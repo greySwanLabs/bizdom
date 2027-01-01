@@ -8,9 +8,10 @@ image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
 optimized_image: /assets/img/uploads/apeejay-from-jalandhar-to-park-street.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Engineering"
-  - "Bengal"
+- Licence Raj
+- Engineering
+- Bengal
+- Punjab
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:

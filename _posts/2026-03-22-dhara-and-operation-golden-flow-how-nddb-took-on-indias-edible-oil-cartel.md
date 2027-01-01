@@ -6,9 +6,10 @@ description: "Operation Golden Flow took on the Telia Rajahs with buffer stocks,
 image: /assets/img/uploads/dhara-and-operation-flood.jpg
 category: "brands"
 tags:
-  - "LPG era"
-  - "Consumer & Retail"
-  - "Gujarat"
+- LPG era
+- Consumer & Retail
+- Gujarat
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

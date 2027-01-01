@@ -11,7 +11,6 @@ tags:
 - Pre-1947
 - Global
 - Commodities
-- Bombay
 - Indian Ocean
 author: sidart
 paginate: false
@@ -28,7 +27,7 @@ business_types:
 regions:
 - Gujarat
 - Maharashtra
-- Global
+- 'Global: Americas'
 cover_alt: Vintage collage of a brass balance weighing rough diamonds beside an antique map of Golconda and Minas Gerais and a silver coin
 key_facts:
 - label: Kollur, Golconda

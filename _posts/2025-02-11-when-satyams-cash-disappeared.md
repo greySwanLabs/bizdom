@@ -8,12 +8,13 @@ image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
 optimized_image: /assets/img/uploads/when-satyams-cash-disappeared.jpg
 category: markets
 tags:
-  - "Current era"
-  - "Technology"
-  - "South India"
+- Technology
+- South India
+- LPG era
+- Finance & Markets
 author: sidart
 paginate: false
-main_era: "Current (2010-)"
+main_era: LPG (1991-2010)
 eras_covered:
   - "LPG (1991-2010)"
   - "Current (2010-)"

@@ -6,7 +6,9 @@ description: "How Indian industrial houses gave their names to entire towns: Jam
 image: /assets/img/uploads/when-indian-industrialists-built-their-own-towns.jpg
 category: clusters
 tags:
-  - "Pre-1947"
+- Pre-1947
+- Manufacturing
+- Engineering
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

@@ -7,13 +7,12 @@ description: "From a Sassoon in Bombay to a Sikh poet in Amritsar, the very diff
 image: /assets/img/uploads/the-maharajas-merchants-and-poets-who-built-indias-banks.jpg
 category: markets
 tags:
-  - "Pre-1947"
-  - "India"
-  - "Finance & Markets"
-  - "Bombay"
-  - "Punjab"
-  - "Gujarat"
-  - "Tamil Nadu"
+- Pre-1947
+- Finance & Markets
+- Bombay
+- Punjab
+- Gujarat
+- Tamil Nadu
 author: sidart
 paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"

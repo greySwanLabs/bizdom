@@ -7,13 +7,12 @@ description: "From a banker's silver corner and Reliance's delivery battle to th
 image: /assets/img/uploads/the-silver-gambler-and-the-quiet-millionaire.jpg
 category: markets
 tags:
-  - "Pre-1947"
-  - "India"
-  - "Finance & Markets"
-  - "Bombay"
-  - "Commodities"
-  - "Textiles"
-  - "FMCG"
+- Pre-1947
+- Finance & Markets
+- Bombay
+- Commodities
+- Textiles
+- FMCG
 author: sidart
 paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"
@@ -24,8 +23,9 @@ eras_covered:
 communities:
   - "Gujarati"
 business_types:
-  - "Banking & Finance"
-  - "Textiles & Apparel"
+- Banking & Finance
+- Capital Markets
+- Commodities
 regions:
   - "Maharashtra"
 ---

@@ -8,9 +8,10 @@ image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
 optimized_image: /assets/img/uploads/amrut-from-the-army-canteen-to-scotland.jpg
 category: brands
 tags:
-  - "Licence Raj"
-  - "Food & Beverage"
-  - "South India"
+- Licence Raj
+- Food & Beverage
+- South India
+- Karnataka
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

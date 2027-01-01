@@ -6,9 +6,10 @@ description: "From a milk collection business at Bhilawadi to polythene pouches,
 image: /assets/img/uploads/chitale-bandhu-the-dairy-farmer-who-put-bakarwadi-on-indias-retail-shelves.jpg
 category: brands
 tags:
-  - "Licence Raj"
-  - "Consumer & Retail"
-  - "Pune"
+- Licence Raj
+- Consumer & Retail
+- Pune
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

@@ -7,16 +7,17 @@ subtitle: On a monsoon day, 15 years before Goa was free.
 image: "/assets/img/uploads/18th-june-in-goa-f2f4bd8c.jpg"
 category: "culture"
 tags:
-  - "Pre-1947"
-  - "Culture & History"
-  - "India"
+- Pre-1947
+- Culture & History
 optimized_image: "/assets/img/uploads/18th-june-in-goa-f2f4bd8c.jpg"
 description: When a Goan physician called his friend in his home, it sowed an ember
   of HOPE among the people. And, how the narration of the related events on a cinema
   gave us an ICON.
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_types:
   - "Policy & Regulation"
 regions:

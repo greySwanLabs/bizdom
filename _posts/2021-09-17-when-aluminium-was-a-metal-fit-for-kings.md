@@ -14,7 +14,7 @@ tags:
   - "Global"
 author: sidart
 paginate: false
-main_era: Licence Raj (1947-1991)
+main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
 - Company Raj (1757-1857)
 - Crown & Swadeshi (1858-1918)

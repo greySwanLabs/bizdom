@@ -12,7 +12,6 @@ tags:
 - Global
 - Indian Ocean
 - Logistics
-- India
 author: sidart
 paginate: false
 main_era: Before 1757
@@ -23,7 +22,6 @@ eras_covered:
 business_types:
 - Transport & Logistics
 regions:
-- Global
 - Maharashtra
 - 'Global: Gulf & Africa'
 cover_alt: Sixteenth century galley in Red Sea strait beside Ottoman map and later steamship passage

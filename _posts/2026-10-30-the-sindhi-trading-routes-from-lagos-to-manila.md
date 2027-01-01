@@ -7,14 +7,13 @@ description: "How Sindhi merchants used port networks, trade restrictions and br
 image: /assets/img/uploads/the-sindhi-trading-routes-from-lagos-to-manila.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Global"
-  - "Consumer & Retail"
-  - "Textiles"
-  - "Food & Beverage"
-  - "Engineering"
-  - "Bombay"
+- Licence Raj
+- Global
+- Consumer & Retail
+- Textiles
+- Food & Beverage
+- Engineering
+- Bombay
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

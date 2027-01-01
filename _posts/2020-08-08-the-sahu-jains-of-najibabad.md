@@ -8,9 +8,9 @@ image: /assets/img/uploads/the-sahu-jains-of-najibabad.jpg
 optimized_image: /assets/img/uploads/the-sahu-jains-of-najibabad.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Finance & Markets"
-  - "Delhi"
+- Licence Raj
+- Delhi
+- Publishing & Media
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
@@ -24,7 +24,8 @@ communities:
 business_types:
   - "Media & Publishing"
 regions:
-  - "All India"
+- All India
+- Uttar Pradesh
 ---
 ---
 

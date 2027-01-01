@@ -7,11 +7,10 @@ subtitle: "From wines at Barygaza in the first century to Sula, Fratelli and KRS
 description: "The history of Indian wine — from the Periplus and Goan port-style wines to Champagne Indage, Grover Vineyards, Sula, Fratelli and the geography of Nashik, Nandi Hills and Hampi."
 image: /assets/img/uploads/the-making-of-indias-wine-industry.jpg
 optimized_image: /assets/img/uploads/the-making-of-indias-wine-industry.jpg
-category: clusters
+category: brands
 tags:
-  - "Licence Raj"
-  - "Food & Beverage"
-  - "India"
+- Licence Raj
+- Food & Beverage
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:

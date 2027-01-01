@@ -12,7 +12,6 @@ tags:
 - Finance & Markets
 - Tamil Nadu
 - Madras
-- Industrial Clusters
 author: sidart
 paginate: false
 main_era: Current (2010-)

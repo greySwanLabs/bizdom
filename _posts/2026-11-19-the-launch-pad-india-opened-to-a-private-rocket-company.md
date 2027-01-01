@@ -11,8 +11,6 @@ tags:
 - Current era
 - Technology
 - Engineering
-- India
-- Global
 author: sidart
 paginate: false
 main_era: Current (2010-)
@@ -24,7 +22,6 @@ business_types:
 regions:
 - Andhra & Telangana
 - All India
-- Global
 cover_alt: Private Vikram-S rocket on Sriharikota launch pad with IN-SPACe and Skyroot signage
 key_facts:
 - label: 18 November 2022

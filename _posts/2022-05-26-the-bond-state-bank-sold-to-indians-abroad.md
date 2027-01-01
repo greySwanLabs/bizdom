@@ -11,7 +11,6 @@ tags:
 - LPG era
 - Finance & Markets
 - Global
-- India
 - Bombay
 author: sidart
 paginate: false
@@ -23,7 +22,6 @@ business_types:
 - Banking & Finance
 - Capital Markets
 regions:
-- Global
 - Maharashtra
 - 'Global: Gulf & Africa'
 cover_alt: Passport, foreign currency notes and an official-looking bank bond certificate on a wooden desk

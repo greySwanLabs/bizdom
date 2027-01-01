@@ -12,7 +12,7 @@ tags:
 - Bombay
 - Maharashtra
 - Global
-- Industrial Clusters
+- Logistics
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
@@ -23,7 +23,6 @@ business_types:
 - Cement, Construction & Real Estate
 regions:
 - Maharashtra
-- Global
 cover_alt: Vintage collage of steamships and harbour cranes, a map of Egypt and the Red Sea, and an architectural harbour dredging drawing
 key_facts:
 - label: 17 Nov 1869

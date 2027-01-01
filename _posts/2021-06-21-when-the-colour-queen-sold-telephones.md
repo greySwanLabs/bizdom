@@ -8,16 +8,19 @@ image: /assets/img/uploads/colour-queen-telephones.jpg
 optimized_image: /assets/img/uploads/colour-queen-telephones.jpg
 description: How Padma Devi, the 'Colour Queen of India' from Kisan Kanya, came to advertise telephones for the Bombay Telephone Company — when British India had just 1,25,400 telephone lines.
 tags:
-  - "Pre-1947"
-  - "Publishing & Media"
-  - "Bombay"
-  - "Cinema"
+- Pre-1947
+- Publishing & Media
+- Bombay
+- Cinema
+- Advertising
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"
 business_types:
-  - "Media & Publishing"
-  - "Entertainment & Cinema"
+- Media & Publishing
+- Entertainment & Cinema
+- Advertising & Brands
+- Telecom & IT
 regions:
   - "Maharashtra"
 ---

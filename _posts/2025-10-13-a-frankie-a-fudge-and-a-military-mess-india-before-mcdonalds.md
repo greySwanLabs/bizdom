@@ -6,10 +6,11 @@ description: "How Amarjit Tibb's Rs 2 mutton roll in Bombay, Nirula's Hot Chocol
 image: /assets/img/uploads/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds.jpg
 category: "brands"
 tags:
-  - "Licence Raj"
-  - "Bombay"
-  - "Consumer & Retail"
-  - "Delhi"
+- Licence Raj
+- Bombay
+- Consumer & Retail
+- Delhi
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

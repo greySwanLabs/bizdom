@@ -7,19 +7,19 @@ description: "How medical representatives, distributors and chemistry graduates 
 image: /assets/img/uploads/the-sample-bags-that-built-indias-drugmakers.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Pharma & Healthcare"
-  - "Technology"
-  - "Bombay"
-  - "Gujarat"
-  - "South India"
+- Licence Raj
+- Pharma & Healthcare
+- Technology
+- Bombay
+- Gujarat
+- South India
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
 business_houses:
   - "Torrent (Mehta)"
 business_types:

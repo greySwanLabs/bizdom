@@ -5,16 +5,16 @@ title: "A Towel, a Biscuit and the Faces That Sold Them"
 subtitle: "From a young Maneka Anand and a Nawab in suitings to Gabbar's biscuits and a then-unknown Aishwarya Rai."
 description: "From a young Maneka Anand and a Nawab in suitings to Gabbar's biscuits and a then-unknown Aishwarya Rai."
 image: /assets/img/uploads/a-towel-a-biscuit-and-the-faces-that-sold-them.jpg
-category: culture
+category: brands
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Consumer & Retail"
-  - "FMCG"
-  - "Publishing & Media"
-  - "Textiles"
-  - "Cinema"
-  - "Bombay"
+- Licence Raj
+- Consumer & Retail
+- FMCG
+- Publishing & Media
+- Textiles
+- Cinema
+- Bombay
+- Advertising
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

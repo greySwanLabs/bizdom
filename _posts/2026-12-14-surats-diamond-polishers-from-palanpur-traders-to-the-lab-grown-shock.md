@@ -6,10 +6,9 @@ description: "How Banaskantha Jain merchants and Saurashtra farmers built a city
 image: /assets/img/uploads/surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock.jpg
 category: clusters
 tags:
-  - "Current era"
-  - "Commodities"
-  - "Gujarat"
-  - "Global"
+- Current era
+- Commodities
+- Gujarat
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

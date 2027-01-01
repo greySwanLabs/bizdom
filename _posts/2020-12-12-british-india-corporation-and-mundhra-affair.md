@@ -5,14 +5,15 @@ layout: post
 date: '2020-12-12 08:15:46'
 category: markets
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "North India"
+- Finance & Markets
+- North India
+- Licence Raj
+- Textiles
 image: "/assets/img/uploads/british-india-corporation-and-mundhra-affair-9e73a604.jpg"
 description: Once an Iconic company from Kanpur, how this company got involved with
   post-independence first scam.
 subtitle: After the Raj
-main_era: "Crown & Swadeshi (1858-1918)"
+main_era: Licence Raj (1947-1991)
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "War & Freedom (1919-1947)"

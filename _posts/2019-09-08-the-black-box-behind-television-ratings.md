@@ -6,7 +6,7 @@ subtitle: How Arthur C. Nielsen's company went from testing conveyor belts to Au
 description: How Arthur C. Nielsen's Audimeter, film cartridges and 25-cent coin rewards gave way to telephone-linked People Meters that shaped TV ratings.
 image: /assets/img/uploads/the-black-box-behind-television-ratings.jpg
 optimized_image: /assets/img/uploads/the-black-box-behind-television-ratings.jpg
-category: culture
+category: tech
 tags:
 - Licence Raj
 - Publishing & Media
@@ -23,7 +23,6 @@ business_types:
 - Media & Publishing
 - Advertising & Brands
 regions:
-- Global
 - 'Global: Americas'
 cover_alt: The Black Box Behind Television Ratings, illustrated for theBizdom
 key_facts:

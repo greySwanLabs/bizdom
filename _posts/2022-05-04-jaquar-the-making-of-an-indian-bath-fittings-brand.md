@@ -16,8 +16,8 @@ main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"
 business_types:
-  - "Crafts & Small Industry"
-  - "Retail & E-commerce"
+- Retail & E-commerce
+- Cement, Construction & Real Estate
 regions:
   - "Delhi NCR"
 ---

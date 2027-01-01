@@ -9,16 +9,17 @@ optimized_image: /assets/img/uploads/the-map-underneath.jpg
 category: clusters
 tags:
 - Pre-1947
-- Commodities
 - Punjab
+- Textiles
 author: sidart
 main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
-  - "Before 1757"
-  - "Company Raj (1757-1857)"
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Current (2010-)"
+- Before 1757
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_types:
 - Textiles & Apparel
 regions:

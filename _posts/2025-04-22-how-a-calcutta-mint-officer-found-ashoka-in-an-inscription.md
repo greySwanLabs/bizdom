@@ -12,7 +12,6 @@ tags:
 - Calcutta
 - Culture & History
 - Manufacturing
-- India
 author: sidart
 paginate: false
 main_era: Company Raj (1757-1857)

@@ -8,9 +8,8 @@ image: "/assets/img/uploads/the-millennium-bug-that-built-an-industry.jpg"
 optimized_image: "/assets/img/uploads/the-millennium-bug-that-built-an-industry.jpg"
 category: tech
 tags:
-  - "LPG era"
-  - "Technology"
-  - "India"
+- LPG era
+- Technology
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

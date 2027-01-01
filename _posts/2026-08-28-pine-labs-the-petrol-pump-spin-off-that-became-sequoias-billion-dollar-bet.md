@@ -26,7 +26,6 @@ business_types:
 regions:
 - Delhi NCR
 - All India
-- Global
 cover_alt: Pencil-sketch collage of four founders and executives with a BPCL petrol pump, an Ambassador car and a PetroCard smart card on the left, a Pine Labs Plutus Smart card terminal and contactless card on the right, and Pine Labs, GlobalLogic and Peak XV Partners logos at bottom right
 key_facts:
 - label: $1.2 million

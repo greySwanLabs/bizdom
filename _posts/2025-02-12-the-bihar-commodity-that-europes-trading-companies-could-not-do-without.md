@@ -11,7 +11,6 @@ tags:
 - Pre-1947
 - Commodities
 - Defence
-- India
 - Global
 author: sidart
 paginate: false
@@ -25,7 +24,6 @@ business_types:
 regions:
 - Bihar & Jharkhand
 - 'Global: UK & Europe'
-- Global
 cover_alt: Maund sacks of saltpetre stacked in holds of sailing ships at Patna river port
 key_facts:
 - label: 1733 to 1738

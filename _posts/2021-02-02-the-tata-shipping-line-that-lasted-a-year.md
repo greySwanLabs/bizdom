@@ -13,6 +13,7 @@ tags:
 - Global
 - Textiles
 - Commodities
+- Logistics
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
@@ -63,6 +64,10 @@ read_next:
 - great-eastern-shipping-the-sugar-traders-who-bought-a-ship
 - garden-reach-from-river-steamers-to-warships
 - before-tata-steel
+communities:
+- Parsi
+business_houses:
+- Tata
 ---
 
 In 1893, the shipping companies carrying goods from Bombay to Japan charged merchants as much as Rs 19 for a freight unit of forty cubic feet. Jamsetji Nusserwanji Tata proposed to carry the same volume for Rs 12. The businessman who would become associated with steel and electricity was, for a short period, in the shipping business.

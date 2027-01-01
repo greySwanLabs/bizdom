@@ -6,13 +6,13 @@ subtitle: The industrial disaster of 1984 prompted changes to India's environmen
 description: How the 1984 Bhopal disaster reshaped Indian factory law by naming a company director as occupier and tightening safety and liability rules.
 image: /assets/img/uploads/bhopal-and-the-name-on-the-factory-licence.jpg
 optimized_image: /assets/img/uploads/bhopal-and-the-name-on-the-factory-licence.jpg
-category: markets
+category: culture
 tags:
 - Licence Raj
 - Manufacturing
 - Engineering
-- Global
 - Technology
+- Culture & History
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

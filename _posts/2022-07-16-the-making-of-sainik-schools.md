@@ -6,12 +6,11 @@ subtitle: "How independent India created an affordable path from ordinary classr
 description: "How independent India created an affordable path from ordinary classrooms to the armed forces' officer cadre."
 image: /assets/img/uploads/the-making-of-sainik-schools.jpg
 optimized_image: /assets/img/uploads/the-making-of-sainik-schools.jpg
-category: markets
+category: culture
 tags:
-  - "Licence Raj"
-  - "Culture & History"
-  - "India"
-  - "Education"
+- Licence Raj
+- Culture & History
+- Education
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

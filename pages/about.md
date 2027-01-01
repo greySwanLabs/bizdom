@@ -21,7 +21,7 @@ The questions remain much the same. Why did this brand succeed? What made a part
 
 ## How to read the archive
 
-Every story belongs to one of six categories: **Brands & Battles**, **Founders & Houses**, **Markets**, **Tech**, **Clusters** or **Culture**.
+Every story belongs to one of six categories: **Brands & Battles**, **Founders & Houses**, **Markets**, **Tech**, **Clusters** or **Culture & History**.
 
 The Story atlas adds another way in. You can follow a period, business house, community, business type or region across the archive. [Curated reading paths](/collections/) connect stories around a larger theme, while [Explore the archive](/tags/) brings the full classification system together.
 

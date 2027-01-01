@@ -6,11 +6,13 @@ subtitle: The monsoon delivers nearly 70% of the rain needed by farms, besides r
 description: Sunshine, rains, storm, squalls—it’s all in a day’s work for the monsoons. The monsoon brings with it more than just winds.
 image: /assets/img/uploads/the-indian-monsoon-story-f7be99a9.png
 optimized_image: /assets/img/uploads/the-indian-monsoon-story-f7be99a9.png
-category: markets
+category: culture
 tags:
 - Current era
 - Commodities
 - Indian Ocean
+- Culture & History
+- Agriculture
 author: sidart
 main_era: Current (2010-)
 eras_covered:

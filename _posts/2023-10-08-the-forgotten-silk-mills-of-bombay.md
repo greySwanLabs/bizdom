@@ -8,9 +8,9 @@ image: /assets/img/uploads/the-forgotten-silk-mills-of-bombay.jpg
 optimized_image: /assets/img/uploads/the-forgotten-silk-mills-of-bombay.jpg
 category: clusters
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Bombay"
+- Pre-1947
+- Bombay
+- Textiles
 author: sidart
 main_era: "War & Freedom (1919-1947)"
 eras_covered:

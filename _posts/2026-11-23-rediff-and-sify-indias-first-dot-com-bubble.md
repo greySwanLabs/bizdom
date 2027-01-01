@@ -6,12 +6,11 @@ description: "The Rs 499 crore IndiaWorld purchase, cyber cafes, email and the t
 image: /assets/img/uploads/rediff-and-sify-indias-first-dot-com-bubble.jpg
 category: tech
 tags:
-  - "LPG era"
-  - "Technology"
-  - "Publishing & Media"
-  - "Communication"
-  - "Bombay"
-  - "India"
+- LPG era
+- Technology
+- Publishing & Media
+- Communication
+- Bombay
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"
