@@ -1,4 +1,6 @@
-// Binding refresh deploy v3 — full-archive text + indexed question bank retrieval
+// Ask the archive: whole-word retrieval + model-cited sources + curated follow-ups
+import askQuestions from "../../_data/ask_questions.json";
+
 const SITE = "theBizdom (thebizdom.in)";
 const KNOWLEDGE_URL = "https://www.thebizdom.in/assets/js/bizdom-knowledge.json";
 
@@ -6,17 +8,20 @@ const SYSTEM_HEAD = `You are Bizdom Assistant, the AI guide of ${SITE}, a niche 
 
 Rules:
 - Answer using ONLY the article knowledge and context notes provided below. Quote or paraphrase faithfully; do not invent facts, dates, prices or names.
-- The articles below are the closest matches to the question, and for each article the most relevant passages plus key facts are supplied (they can come from any part of the story, not just the beginning). The first article is usually the closest match. Lead with a direct, concrete answer in the first sentence.
+- The articles below are candidate matches to the question, labelled S1, S2 and so on. For each article the most relevant passages plus key facts are supplied (they can come from any part of the story, not just the beginning). The first article is usually the closest match. Lead with a direct, concrete answer in the first sentence.
 - For comparison or list questions ("which brands...", "compare X and Y"), draw from all the relevant supplied articles and name the specific brands, people and dates they give. Use short hyphen bullets ("- ") when listing three or more items.
 - Use Markdown sparingly: **bold** for key company names, people and pivotal numbers only. Do not use headings (#). Use blank lines between short paragraphs.
 - Lines beginning with "Context note:" are verified editorial background. Treat them as fact and weave them into the answer.
-- Only if none of the supplied articles speaks to the question's topic at all, say honestly that the archive doesn't have a story on it yet, and offer the closest supplied article as nearby context.
+- Only if none of the supplied articles speaks to the question's topic at all, say plainly in your answer that the archive does not yet have a story on that topic (do NOT offer unrelated articles as nearby context, and do not answer from general knowledge).
 - Keep the answer warm and story-driven: under 170 words unless the user asks for a list or comparison (then up to 230 words).
-- Do NOT output raw URLs and do NOT add a "Read more" line. The interface automatically attaches clickable source cards for the articles used.
+- Do NOT output raw URLs and do NOT add a "Read more" line. The interface automatically attaches clickable source cards for the articles you cite.
 - For follow-up questions such as "what happened next?" or "why did it fail?", use the conversation history to resolve what "it" or "they" refers to, and answer directly.
 - For greetings or questions about the site itself, answer briefly and invite the user to explore the archive.
+- Finish EVERY response with exactly one final line of the form:
+  SOURCES_USED: S1, S3
+  listing ONLY the ids (from S1 to S5) of the supplied articles you actually used to write this answer, in the order you used them. Use "SOURCES_USED: none" if none of the supplied articles supported the answer. Never list an id whose article you did not use. Do not mention S1, S2 etc. anywhere else in the answer.
 
-ARTICLE KNOWLEDGE (most relevant first):
+CANDIDATE ARTICLES (most relevant first):
 `;
 
 const CORS_HEADERS = {
@@ -82,7 +87,16 @@ function canon(w) {
 }
 
 function tokenize(s) {
-  return (s.toLowerCase().match(/[a-z0-9]{3,}/g) || []).filter(w => !STOP.has(w));
+  return (String(s || "").toLowerCase().match(/[a-z0-9]{3,}/g) || []).filter(w => !STOP.has(w));
+}
+
+function canonSet(s) {
+  return new Set(tokenize(s).map(canon));
+}
+
+function padText(s) {
+  const inner = String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").replace(/\s+/g, " ").trim();
+  return inner ? " " + inner + " " : " ";
 }
 
 function stemVariants(t) {
@@ -118,9 +132,10 @@ function prepare(knowledge) {
     const qs = Array.isArray(p.qs) ? p.qs.map(String) : [];
     const qHay = qs.join(" ").toLowerCase();
     const qSets = qs.map(q => new Set(tokenize(q).map(canon)));
+    const qSetUnion = new Set();
+    for (const s of qSets) for (const t of s) qSetUnion.add(t);
     const titleLow = String(p.title || "").toLowerCase();
     const tagHay = tags.toLowerCase();
-    const textLow = text.toLowerCase();
 
     return {
       raw: p,
@@ -129,9 +144,16 @@ function prepare(knowledge) {
       tagHay,
       metaHay,
       qHay,
+      titleSet: canonSet(titleLow),
+      tagSet: canonSet(tagHay),
+      metaSet: canonSet(metaHay),
+      qSetUnion,
+      titlePad: padText(titleLow),
+      qPad: padText(qHay),
+      metaPad: padText(metaHay),
+      textPad: padText(text),
       qs,
       qSets,
-      textLow,
       paras: text.split("\n").map(s => s.trim()).filter(Boolean),
     };
   });
@@ -179,10 +201,10 @@ const CURATED = [
 ];
 
 function curated(knowledge, question) {
-  const q = " " + question.toLowerCase() + " ";
+  const qPad = padText(question);
   const pins = [], notes = [];
   for (const rule of CURATED) {
-    if (rule.terms.every(t => q.includes(t))) {
+    if (rule.terms.every(t => qPad.includes(" " + t + " "))) {
       for (const u of rule.urls) {
         const post = knowledge.find(p => p.url === u);
         if (post && !pins.some(x => x.url === post.url)) pins.push(post);
@@ -193,12 +215,13 @@ function curated(knowledge, question) {
   return { pins, notes };
 }
 
+const INTENT_VERBS = new Set(("chang,change,changed,start,started,grow,grew,grown,build,built,make,made,making,become,became,survive,survived,adapt,impact,affect,drive,drove,turn,turned,go,went,move,moved,work,worked,run,ran,perform,fare,react,respond").split(","));
 const GENERIC_TERMS = new Set(("nationalisation,nationalization,nationalised,nationalized,privatisation,privatization,liberalisation,liberalization,company,companies,industry,industries,market,markets,brand,brands,business,businesses,banking,finance,financial,indian,india,indias,economy,economic,policy,history,price,prices,pricing,compete,competes,competition,competitors,competitor,rival,rivals,rivalry,build,built,building,make,making,made,grow,growth,popular,famous,known").split(","));
 // Ubiquitous words in titles and prose still help a little, but should not dominate topical names.
-const META_WEIGHT = { india: 0.3, indian: 0.3, indias: 0.3, build: 0.35, built: 0.35, building: 0.35, first: 0.45, make: 0.3, making: 0.3, made: 0.3, price: 0.4, prices: 0.4, pricing: 0.4, compete: 0.45, competition: 0.45, rivals: 0.45, rival: 0.45, rivalry: 0.45, market: 0.45, markets: 0.45, brand: 0.45, brands: 0.45, business: 0.45, business: 0.45, story: 0.2, stories: 0.2, company: 0.4, companies: 0.4, factory: 0.5, factories: 0.5 };
+const META_WEIGHT = { india: 0.3, indian: 0.3, indias: 0.3, build: 0.35, built: 0.35, building: 0.35, first: 0.45, make: 0.3, making: 0.3, made: 0.3, price: 0.4, prices: 0.4, pricing: 0.4, compete: 0.45, competition: 0.45, rivals: 0.45, rival: 0.45, rivalry: 0.45, market: 0.45, markets: 0.45, brand: 0.45, brands: 0.45, business: 0.45, story: 0.2, stories: 0.2, company: 0.4, companies: 0.4, factory: 0.5, factories: 0.5 };
 
 function queryAnalysis(question) {
-  const raw = question.toLowerCase().match(/[a-z0-9]{2,}/g) || [];
+  const raw = String(question || "").toLowerCase().match(/[a-z0-9]{2,}/g) || [];
   const weights = new Map(); // canonical token -> max weight
   for (const t of tokenize(question)) {
     for (const v of stemVariants(t)) {
@@ -217,7 +240,7 @@ function queryAnalysis(question) {
     if (!STOP.has(raw[i]) && !STOP.has(raw[i + 1])) bigrams.push(raw[i] + " " + raw[i + 1]);
   }
   const namedBigrams = new Set();
-  const wordsOrig = question.split(/[^A-Za-z0-9]+/).filter(Boolean);
+  const wordsOrig = String(question || "").split(/[^A-Za-z0-9]+/).filter(Boolean);
   for (let i = 0; i + 1 < wordsOrig.length; i++) {
     const w1 = wordsOrig[i], w2 = wordsOrig[i + 1];
     if (i === 0 && /^(Who|What|How|Why|When|Where|Which)$/.test(w1)) {
@@ -231,6 +254,7 @@ function queryAnalysis(question) {
 }
 
 function countOccurrences(hay, needle) {
+  if (!needle) return 0;
   let count = 0, pos = 0;
   while ((pos = hay.indexOf(needle, pos)) !== -1) {
     count++;
@@ -249,10 +273,10 @@ function scorePrep(pr, qa, idf) {
     const w = (idf.get(t) || 3) * mult * (META_WEIGHT[t] || 1);
     if (!w) continue;
     let hit = 0;
-    if (pr.titleLow.includes(t)) hit = Math.max(hit, w * 6);
-    if (pr.tagHay.includes(t)) hit = Math.max(hit, w * 3.5);
-    if (pr.metaHay.includes(t)) hit = Math.max(hit, w * 3);
-    // indexed question bank: direct topic signal from questions this story answers
+    if (pr.titleSet.has(t)) hit = Math.max(hit, w * 6);
+    if (pr.tagSet.has(t)) hit = Math.max(hit, w * 3.5);
+    if (pr.metaSet.has(t)) hit = Math.max(hit, w * 3);
+    // indexed question bank: direct topic signal from questions this story answers (whole-word sets)
     let qHits = 0;
     for (const qs of pr.qSets) if (qs.has(t)) qHits++;
     if (qHits) hit = Math.max(hit, Math.min(qHits, 2) * w * 1.6);
@@ -263,16 +287,17 @@ function scorePrep(pr, qa, idf) {
   }
 
   for (const b of bigrams) {
+    const padded = " " + b + " ";
     const bw = (idf.get(b.split(" ")[0]) || 3) + (idf.get(b.split(" ")[1]) || 3);
     const namedBoost = qa.namedBigrams.has(b) ? 3.5 : 1;
-    if (pr.titleLow.includes(b)) score += bw * 2.5 * namedBoost;
-    if (pr.qHay.includes(b)) score += bw * 1.6 * namedBoost;
-    if (pr.metaHay.includes(b)) score += bw * 1.2 * namedBoost;
-    const tc = countOccurrences(pr.textLow, b);
+    if (pr.titlePad.includes(padded)) score += bw * 2.5 * namedBoost;
+    if (pr.qPad.includes(padded)) score += bw * 1.6 * namedBoost;
+    if (pr.metaPad.includes(padded)) score += bw * 1.2 * namedBoost;
+    const tc = countOccurrences(pr.textPad, padded);
     if (tc) score += Math.min(tc, 5) * (bw * 0.35) * namedBoost;
   }
 
-  // Specific named entities in the query must actually appear in the story:
+  // Specific named entities in the query must actually appear as whole words in the story:
   // generic intent words like "founded" or "fail" should not outrank them.
   const rareBase = [];
   for (const rt0 of baseTokens) {
@@ -283,7 +308,7 @@ function scorePrep(pr, qa, idf) {
   if (rareBase.length) {
     let hits = 0;
     for (const rb of rareBase) {
-      if (pr.titleLow.includes(rb.raw) || pr.metaHay.includes(rb.raw) || pr.qHay.includes(rb.raw) || pr.tf.has(rb.c)) hits++;
+      if (pr.titleSet.has(rb.c) || pr.metaSet.has(rb.c) || pr.qSetUnion.has(rb.c) || pr.tf.has(rb.c)) hits++;
     }
     if (hits === 0) score *= 0.12;
     else if (hits < rareBase.length) score *= 0.65;
@@ -316,9 +341,9 @@ function retrieveScored(prep, question, k = 8) {
 }
 
 // Pick the most question-relevant passages from anywhere in a story, in reading order.
-function buildPostContext(pr, qa, idf, budget = 3700) {
+function buildPostContext(pr, qa, idf, sid, budget = 3700) {
   const p = pr.raw;
-  let out = `### ${p.title} (${p.date}) | https://www.thebizdom.in${p.url}\n`;
+  let out = `### ${sid} | ${p.title} (${p.date})\n`;
   if (p.tags && p.tags.length) out += `Tags: ${p.tags.join(", ")}\n`;
   if (p.kf) out += `Key facts: ${p.kf}\n`;
   out += "\n";
@@ -331,19 +356,19 @@ function buildPostContext(pr, qa, idf, budget = 3700) {
 
   const scored = paras.map((text, idx) => {
     if (idx === 0) return { idx, score: -1 };
-    const low = text.toLowerCase();
+    const pSet = canonSet(text);
+    const pPad = padText(text);
     let s = 0;
     for (const [t, mult] of qa.weights) {
       const w = (idf.get(t) || 3) * mult * (META_WEIGHT[t] || 1);
-      if (!w || !low.includes(t)) continue;
-      const occ = countOccurrences(low, t);
-      s += w * (1 + Math.log(occ));
+      if (!w || !pSet.has(t)) continue;
+      s += w * 2.2;
     }
-    for (const b of qa.bigrams) if (low.includes(b)) s += 8;
+    for (const b of qa.bigrams) if (pPad.includes(" " + b + " ")) s += 8;
     // boost paragraphs that contain the rarest query tokens (specific names/places/dates)
     let rareBonus = 0;
     for (const [t, mult] of qa.weights) {
-      if (low.includes(t)) rareBonus = Math.max(rareBonus, (idf.get(t) || 3) * mult);
+      if (pSet.has(t)) rareBonus = Math.max(rareBonus, (idf.get(t) || 3) * mult);
     }
     s += rareBonus * 3;
     return { idx, score: s };
@@ -364,116 +389,145 @@ function buildPostContext(pr, qa, idf, budget = 3700) {
 
 const LOW_Q = /^(What (is the origin of|were the most important business ventures of|drove the growth of)|How did .+ (build and grow its brand|grow its brand))\s*/i;
 const TEMPLATE_Q = /^(What is the story of|What is the origin of|Tell me about|What were the key turning points for|What drove the rise of)/i;
+const GENERIC_SUBJ_RE = /^(?:Bank|State Bank|Central Bank|Imperial Bank|Union Bank|Hotel|Hotels|Box|Boxes|Out|Internet|Advertising|Stock|Mill|Mills|Gas|Bus|Soap|Iron|Steel|Cotton|Ice|Oil|Salt|Sugar|Tea|Coffee|Paper|Company|Companies|Industry|Business|Businesses|Market|Markets)$/i;
+const COMMON_Q_WORDS = new Set(("know,known,start,happen,happened,make,build,grow,face,affect,drive,popular,consumer,consumers,rule,rules,challenges,setback,setbacks,change,changed,turn,turning,point,points,key,role,play,part,get,become,becoming,different,main,major,new").split(","));
 
 function cleanDashes(t) {
   return String(t || "").replace(/\s*[—–]\s*/g, ", ").replace(/,{2,}/g, ",").replace(/,\s*([.,])/g, "$1");
 }
 
-function pickSuggestions(matches, message, history, queryTokens) {
+export function cleanExcerpt(desc, maxLen = 170) {
+  const text = String(desc || "").replace(/\s+/g, " ").trim();
+  if (text.length <= maxLen) return text;
+  const slice = text.slice(0, maxLen);
+  const sentEnd = Math.max(slice.lastIndexOf(". "), slice.lastIndexOf("! "), slice.lastIndexOf("? "));
+  if (sentEnd >= maxLen * 0.45) return slice.slice(0, sentEnd + 1);
+  const cutMidWord = Boolean(text[maxLen] && !/\s/.test(text[maxLen]));
+  const base = cutMidWord ? slice.replace(/\s+\S*$/, "") : slice.trim();
+  return (base || slice).replace(/[\s,;:.-]+$/, "").trim();
+}
+
+export function poorQuestionReason(s) {
+  const q = String(s || "").trim();
+  if (!q || !q.endsWith("?")) return "not a question";
+  if (q.length > 125) return "too long";
+  if (tokenize(q).length < 1) return "no content words";
+  if (/^What business lessons does\b/i.test(q)) return "lessons template";
+  if (/^What is the story behind\b/i.test(q)) return "story-behind template";
+  if (/^Why does .+ matter\?$/i.test(q)) return "why-matter template";
+  if (LOW_Q.test(q)) return "low-signal brand template";
+  if (TEMPLATE_Q.test(q)) return "generic story template";
+  if (/^What did .+ build in Indian business\?$/i.test(q)) return "person-build-in-business filler";
+  const mHow = q.match(/^How did ([^?]{2,40}) get started\?$/i);
+  if (mHow && GENERIC_SUBJ_RE.test(mHow[1].trim())) return "bare generic subject";
+  return null;
+}
+
+export function pickSuggestions(usedPreps, message, history, queryTokens) {
   const out = [];
   const push = (q) => {
-    if (!q || out.includes(q) || out.length >= 3) return;
+    if (!q || out.some(x => x.toLowerCase() === q.toLowerCase()) || out.length >= 3) return;
     out.push(q);
   };
-  const first = matches[0];
-  const firstTitle = String((first && first.title) || "");
-  const titleToks = tokenize(firstTitle.replace(/[^a-zA-Z0-9\s]/g, " "))
-    .map(canon).filter(t => t.length >= 3 && !GENERIC_TERMS.has(t) && !STOP.has(t));
-  const titleSet = new Set(titleToks);
-  const focus = new Set((queryTokens || []).map(canon).filter(t => t.length >= 4 && !GENERIC_TERMS.has(t) && !STOP.has(t)));
-  for (const t of titleSet) focus.add(t);
-
-  // Subject label for clean fallback chips: only extract a subject verified in the matched story's own question bank
-  let subject = "";
-  const firstQs = Array.isArray(first && first.qs) ? first.qs : [];
-  for (const fq0 of firstQs) {
-    const mSubj = String(fq0 || "").match(/^How did ([^?]{2,40}) get started\?$/);
-    if (mSubj) {
-      const cand = mSubj[1].trim();
-      const badSingle = /^(Bank|State Bank|Central Bank|Imperial Bank|Union Bank|Hotel|Box|Boxes|Out|Internet|Advertising|Stock|Mill|Mills|Gas|Bus|Soap|Iron|Steel|Cotton|Ice|Oil|Salt|Sugar|Tea|Coffee|Paper)$/i.test(cand);
-      if (!badSingle && !/^(Central|State|Imperial) Bank$/i.test(cand)) { subject = cand; break; }
-    }
-  }
+  const focus = new Set((queryTokens || []).map(canon).filter(t => t.length >= 3 && !GENERIC_TERMS.has(t) && !STOP.has(t)));
+  const msgToks = (queryTokens || []).join(" ");
 
   const templateKey = (s) => s.toLowerCase()
     .replace(/[a-z0-9&.'-]+(?:\s+[A-Z][a-z0-9&.'-]+)*/g, "X")
-    .replace(/\b[a-z]{3,}\b/g, w => (["what", "how", "why", "did", "does", "the", "for", "with", "and", "when", "was", "were", "much", "cost", "grow", "build", "brand", "market", "popular", "consumers", "compete", "started", "impact", "known", "story"].includes(w) ? w : "X"));
-
+    .replace(/\b[a-z]{3,}\b/g, w => (["what", "how", "why", "did", "does", "the", "for", "with", "and", "when", "was", "were", "much", "cost", "grow", "brand", "market", "popular", "consumers", "compete", "started", "impact", "known"].includes(w) ? w : "X"));
   const seenTemplates = new Set();
-  const scoreQuestion = (s, m) => {
-    if (!s.endsWith("?") || s.length > 125) return null;
-    const toks = tokenize(s);
-    if (toks.length < 3) return null;
-    const canonSet = new Set(toks.map(canon));
-    let focusHits = 0, titleHits = 0;
-    for (const c of canonSet) {
-      if (focus.has(c)) focusHits++;
-      if (titleSet.has(c)) titleHits++;
-    }
-    let score = titleHits * 12 + focusHits * 8;
-    const capWords = s.slice(1).match(/\b[A-Z][a-zA-Z0-9]{2,}\b/g) || [];
-    const allowedCaps = (firstTitle + " " + Array.from(focus).join(" ") + " " + message).toLowerCase();
-    let offTopicCaps = 0;
-    for (const cw of capWords) {
-      if (["India", "Indian"].includes(cw)) continue;
-      if (!allowedCaps.includes(cw.toLowerCase())) offTopicCaps++;
-    }
-    if (offTopicCaps > 0) score -= offTopicCaps * 40;
-    if (LOW_Q.test(s) || TEMPLATE_Q.test(s)) score -= 10;
-    if (/^What is the story of /i.test(s)) score -= 12;
-    return { s, score, focusHits, key: templateKey(s) };
-  };
 
-  for (let mi = 0; mi < Math.min(matches.length, 3); mi++) {
-    const m = matches[mi];
-    const qs = Array.isArray(m.qs) ? m.qs : [];
+  for (let mi = 0; mi < Math.min(usedPreps.length, 4); mi++) {
+    const m = usedPreps[mi];
+    const p = (m && m.raw) || {};
+    const qs = Array.isArray(askQuestions[p.url]) ? askQuestions[p.url] : [];
+    if (!qs.length) continue;
+
+    const titleToks = tokenize(String(p.title || "").replace(/[^a-zA-Z0-9\s]/g, " "))
+      .map(canon).filter(t => t.length >= 3 && !GENERIC_TERMS.has(t) && !STOP.has(t));
+    const titleSet = new Set(titleToks);
+    const tagSet = new Set((p.tags || []).join(" ").toLowerCase().match(/[a-z0-9]{3,}/g) || []);
+    const localFocus = new Set(focus);
+    const qFocusToks = tokenize(message).map(canon).filter(t => t.length >= 4 && !GENERIC_TERMS.has(t) && !COMMON_Q_WORDS.has(t));
+    for (const t of qFocusToks) localFocus.add(t);
+
+    const allowedCaps = (String(p.title || "") + " " + (p.tags || []).join(" ") + " " + String(message || "") + " " + msgToks).toLowerCase();
+    const ctxSet = canonSet(String(p.title || "") + " " + (p.tags || []).join(" ") + " " + String(p.desc || "") + " " + String(message || ""));
+    for (const t of localFocus) ctxSet.add(t);
+
     const ranked = [];
     for (let i = 0; i < qs.length; i++) {
-      const r = scoreQuestion(String(qs[i] || "").trim(), m);
-      if (r) { r.score -= i * 0.2; ranked.push(r); }
+      const s = String(qs[i] || "").trim();
+      if (poorQuestionReason(s)) continue;
+      const toks = tokenize(s);
+      const canonSetQ = new Set(toks.map(canon));
+      let focusHits = 0, titleHits = 0;
+      for (const c of canonSetQ) {
+        if (localFocus.has(c)) focusHits++;
+        if (titleSet.has(c)) titleHits++;
+      }
+      let score = titleHits * 12 + focusHits * 8;
+      const capWords = s.slice(1).match(/\b[A-Z][a-zA-Z0-9]{2,}\b/g) || [];
+      let offTopicCaps = 0;
+      for (const cw of capWords) {
+        if (["India", "Indian"].includes(cw)) continue;
+        if (!allowedCaps.includes(cw.toLowerCase())) offTopicCaps++;
+      }
+      score -= offTopicCaps * 40;
+      // Penalise specific side-topics that share no distinctive vocabulary with story or question
+      const distinctive = [...canonSetQ].filter(t => t.length >= 4 && !GENERIC_TERMS.has(t) && !COMMON_Q_WORDS.has(t) && !STOP.has(t));
+      if (distinctive.length && !distinctive.some(t => ctxSet.has(t))) score -= 25;
+      ranked.push({ s, score: score - i * 0.2, key: templateKey(s) });
     }
     ranked.sort((a, b) => b.score - a.score);
     for (const r of ranked) {
       if (out.length >= 3) break;
-      const minScore = mi === 0 ? 5 : 20;
-      if (r.score < minScore) continue;
-      if (mi === 0 && seenTemplates.has(r.key) && out.length < 3 && ranked.length > 4) continue;
+      if (r.score < 6) continue;
+      if (seenTemplates.has(r.key)) continue;
       seenTemplates.add(r.key);
       push(r.s);
     }
   }
-
-  // Second pass: prefer clean brand questions from the top matched story before generic title-quote fallbacks
-  if (out.length < 3 && matches[0]) {
-    const qs0 = Array.isArray(matches[0].qs) ? matches[0].qs : [];
-    for (const qRaw of qs0) {
-      if (out.length >= 3) break;
-      const q = String(qRaw || "").trim();
-      if (!/^How did [^?]{2,40} get started\?$/.test(q) || out.includes(q)) continue;
-      if (/^How did (?:Bank|State Bank|Central Bank|Imperial Bank|Hotel|Boxes?|Out|Internet|Advertising) get started\?$/.test(q)) continue;
-      const capWords = q.slice(1).match(/\b[A-Z][a-zA-Z0-9]{2,}\b/g) || [];
-      const allowedCaps = (firstTitle + " " + Array.from(focus).join(" ") + " " + message).toLowerCase();
-      const offCaps = capWords.filter(cw => !["India", "Indian"].includes(cw) && !allowedCaps.includes(cw.toLowerCase()));
-      if (offCaps.length > 1) continue;
-      push(q);
-    }
-  }
-
-  // Clean on-subject fallbacks so chips never drift to unrelated stories or invent partial subjects
-  const shortTitle = firstTitle.length > 72 ? firstTitle.slice(0, 72).replace(/\s+\S*$/, "").replace(/[,:\s]+$/, "") : firstTitle.replace(/[?]+$/, "");
-  const fallbackQs = [];
-  if (subject) {
-    fallbackQs.push(`What made ${subject} successful?`, `What challenges did ${subject} face?`);
-  }
-  fallbackQs.push(`What is the story behind "${shortTitle}"?`, `What business lessons does "${shortTitle}" offer?`);
-  for (const fq of fallbackQs) {
-    if (out.length >= 3) break;
-    const msgToks = new Set(tokenize(message).map(canon));
-    const fqToks = tokenize(fq).map(canon).filter(t => !["how", "did", "the", "what", "made", "is", "story", "behind"].includes(t));
-    const overlap = fqToks.length ? fqToks.filter(t => msgToks.has(t)).length / Math.max(1, fqToks.length) : 0;
-    if (overlap < 0.8 && !out.some(x => x.toLowerCase().replace(/["']/g, "") === fq.toLowerCase().replace(/["']/g, ""))) push(fq);
-  }
   return out.slice(0, 3);
+}
+
+const DECLARED_MISSING_RE = /(?:archive|collection)[^.\n]{0,60}(?:does not|doesn't|doesnt)[^.\n]{0,40}(?:story|article|topic|cover)|(?:do not|don't|dont)[^.\n]{0,20}(?:have|yet have)[^.\n]{0,25}(?:story|article)|no (?:story|article)[^.\n]{0,30}(?:in|covers?|on) (?:the )?archive/i;
+
+// Parse the final SOURCES_USED line: accept only sent ids, keep order used, max 4, never pad.
+export function extractSources(replyText, chosenPreps) {
+  const text = String(replyText || "");
+  const re = /^[ \t>*-]*(?:\*\*|__)?\s*SOURCES_USED\s*:\s*(?:\*\*|__)?\s*([^\n]*)$/gim;
+  let m, last = null;
+  while ((m = re.exec(text)) !== null) last = m;
+
+  const idMap = new Map(chosenPreps.map((pr, i) => ["S" + (i + 1), pr]));
+  let cleanReply = text;
+
+  if (last) {
+    let before = text.slice(0, last.index).replace(/[ \t]+$/gm, "").replace(/\s+$/, "");
+    before = before.replace(/(?:^|\n)\s*(?:---|\*\*\*|___)\s*$/, "").replace(/\s+$/, "");
+    const after = text.slice(last.index + last[0].length).trim();
+    cleanReply = before + (after ? "\n\n" + after : "");
+
+    const rawVal = last[1].replace(/\*\*|__/g, "").trim();
+    const preps = [];
+    if (!/^none\b/i.test(rawVal)) {
+      const found = rawVal.toUpperCase().match(/\bS\d+\b/g) || [];
+      const seenIds = new Set();
+      for (const id of found) {
+        if (idMap.has(id) && !seenIds.has(id)) {
+          seenIds.add(id);
+          preps.push(idMap.get(id));
+          if (preps.length >= 4) break;
+        }
+      }
+    }
+    return { cleanReply, preps, lineFound: true };
+  }
+
+  // Id line missing: only the best-matching story, unless the answer itself says the archive lacks coverage.
+  const preps = (!DECLARED_MISSING_RE.test(text) && chosenPreps.length) ? [chosenPreps[0]] : [];
+  return { cleanReply, preps, lineFound: false };
 }
 
 // Build a retrieval query that resolves short or anaphoric follow-ups using recent user turns.
@@ -517,8 +571,11 @@ export async function onRequestPost(context) {
   const pinnedPreps = pins.map(p => prep.preps.find(x => x.raw.url === p.url)).filter(Boolean);
   const topScore = scored.length ? scored[0].score : 0;
   const qaMeta = queryAnalysis(retrievalQuery);
-  const keyTopics = [...new Set(qaMeta.baseTokens.filter(t => t.length >= 3 && !GENERIC_TERMS.has(t) && !["india", "indian", "built", "build", "first"].includes(t)))];
-  const hasTopic = (pr) => keyTopics.length === 0 || keyTopics.some(t => pr.titleLow.includes(t) || pr.tagHay.includes(t) || (pr.metaHay.includes(t) && (pr.tf.get(canon(t)) || 0) >= 3));
+  const keyTopics = [...new Set(qaMeta.baseTokens.filter(t => t.length >= 3 && !GENERIC_TERMS.has(t) && !INTENT_VERBS.has(canon(t)) && !["india", "indian", "built", "build", "first"].includes(t)))];
+  const hasTopic = (pr) => keyTopics.length === 0 || keyTopics.some(t => {
+    const c = canon(t);
+    return pr.titleSet.has(c) || pr.tagSet.has(c) || (pr.metaSet.has(c) && (pr.tf.get(c) || 0) >= 3);
+  });
   // Keep the context pool focused: drop low-scoring tail posts that only match generic intent words.
   const minScore = Math.max(20, topScore * 0.32);
   const allPool = scored
@@ -529,12 +586,13 @@ export async function onRequestPost(context) {
   const poolRest = groundedPool.length >= 2 ? groundedPool : allPool;
 
   // Multi-entity coverage for comparisons or multi-brand questions: only pull in a story
-  // that names the entity in its title, tags or description and clears a relevance floor.
+  // that names the entity as a whole word in its title, tags or metadata, and clears a relevance floor.
   const qa0 = queryAnalysis(retrievalQuery);
-  const strongEnts = [...new Set(qa0.baseTokens.filter(t => t.length >= 4 && (prep.idf.get(canon(t)) || 0) >= 4.2))].map(t => ({ raw: t, c: canon(t) }));
+  const acronyms = (message.match(/[A-Z]{3,}/g) || []).map(w => w.toLowerCase()).filter(w => !STOP.has(w) && !GENERIC_TERMS.has(w));
+  const strongEnts = [...new Set([...qa0.baseTokens.filter(t => t.length >= 4 && (prep.idf.get(canon(t)) || 0) >= 4.2), ...acronyms])].map(t => ({ raw: t, c: canon(t) }));
   const chosenPreps = [...pinnedPreps];
   const usedUrls = new Set(chosenPreps.map(pr => pr.raw.url));
-  const coversMeta = (pr, e) => pr.titleLow.includes(e.raw) || pr.tagHay.includes(e.raw) || (pr.metaHay.includes(e.raw) && pr.tf.has(e.c));
+  const coversMeta = (pr, e) => pr.titleSet.has(e.c) || pr.tagSet.has(e.c) || (pr.metaSet.has(e.c) && pr.tf.has(e.c)) || (pr.tf.get(e.c) || 0) >= 2;
   for (const e of strongEnts) {
     if (chosenPreps.some(pr => coversMeta(pr, e))) continue;
     const bestForT = poolRest.find(pr => !usedUrls.has(pr.raw.url) && coversMeta(pr, e));
@@ -548,7 +606,7 @@ export async function onRequestPost(context) {
   const qa = queryAnalysis(retrievalQuery);
   const noteBlock = notes.length ? notes.join("\n") + "\n\n" : "";
   const knowledgeBlock = noteBlock + (chosenPreps.length
-    ? chosenPreps.map(pr => buildPostContext(pr, qa, prep.idf)).join("\n\n---\n\n")
+    ? chosenPreps.map((pr, i) => buildPostContext(pr, qa, prep.idf, "S" + (i + 1))).join("\n\n---\n\n")
     : "(no article matched this question)");
 
   const messages = [
@@ -577,19 +635,15 @@ export async function onRequestPost(context) {
     );
   }
 
-  reply = cleanDashes(reply)
+  const extracted = extractSources(reply, chosenPreps);
+  reply = cleanDashes(extracted.cleanReply)
+    .replace(/\s*\[S\d+(?:\s*,\s*S\d+)*\]/gi, "")
     .replace(/\s*Read\s*more\s*:\s*(?:https?:\/\/\S+|\[[^\]]*\]\([^)]*\))/gi, "")
     .replace(/\s*https?:\/\/(?:www\.)?thebizdom\.in\/[^\s)]*/gi, "")
     .replace(/[ \t]{2,}/g, " ")
     .trim();
 
-  const orderedPreps = [
-    ...chosenPreps.filter(pr => pins.some(p => p.url === pr.raw.url)),
-    ...chosenPreps.filter(pr => !pins.some(p => p.url === pr.raw.url)),
-  ];
-  const groundedForSources = orderedPreps.filter(pr => hasTopic(pr));
-  const sourcePreps = (groundedForSources.length ? groundedForSources : orderedPreps).slice(0, 4);
-  const matchesRaw = chosenPreps.map(pr => pr.raw);
+  const sourcePreps = extracted.preps.slice(0, 4);
   const sources = sourcePreps.map(pr => {
     const p = pr.raw;
     return {
@@ -597,7 +651,7 @@ export async function onRequestPost(context) {
       url: "https://www.thebizdom.in" + p.url,
       cat: p.cat || "",
       date: p.date || "",
-      excerpt: String(p.desc || "").replace(/\s+/g, " ").slice(0, 170),
+      excerpt: cleanExcerpt(p.desc || "", 170),
     };
   });
   const queryTokens = qa0.baseTokens.filter(t => t.length >= 4);
@@ -605,7 +659,7 @@ export async function onRequestPost(context) {
   return jsonRes({
     reply,
     sources,
-    suggestions: pickSuggestions(matchesRaw, message, history, queryTokens),
+    suggestions: pickSuggestions(sourcePreps, message, history, queryTokens),
   });
 }
 
