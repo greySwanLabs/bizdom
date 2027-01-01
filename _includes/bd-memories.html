@@ -1,0 +1,41 @@
+{% assign story_slug = page.url | remove: '/' %}{% assign mem_question = site.data.reader_memories[story_slug] %}{% if mem_question and mem_question != '' %}
+<section class="bd-block bd-memories" data-pagefind-ignore data-mem-section data-story="{{ story_slug | escape }}" data-mem-origin="https://readers.thebizdom.in">
+  <h2>Do you remember this?</h2>
+  <p class="bd-mem-q">{{ mem_question | escape }}</p>
+  <div class="bd-mem-wrap bd-closed-form" data-mem-wrap>
+    <div class="bd-mem-list" data-mem-list></div>
+    <button type="button" class="bd-btn bd-mem-showall bd-saw-gone" data-mem-showall aria-expanded="false">Show all</button>
+  </div>
+  <div class="bd-mem-actions">
+    <button type="button" class="bd-btn bd-mem-open" data-mem-open aria-expanded="false" aria-controls="bd-mem-form">Share a memory</button>
+  </div>
+  <form class="bd-mform bd-mem-form bd-closed-form" id="bd-mem-form" data-mem-form data-kind="memory">
+    <div class="bd-fg">
+      <label for="mem-message">Your memory</label>
+      <textarea id="mem-message" name="message" rows="5" required minlength="20" maxlength="1500" aria-describedby="mem-message-note"></textarea>
+      <p class="bd-fn" id="mem-message-note">Please leave out phone numbers, addresses and other people's private details.</p>
+    </div>
+    <div class="bd-fg">
+      <label for="mem-name">Name to show</label>
+      <input type="text" id="mem-name" name="name" required maxlength="60" autocomplete="given-name" aria-describedby="mem-name-note">
+      <p class="bd-fn" id="mem-name-note">A first name is fine.</p>
+    </div>
+    <div class="bd-fg">
+      <label for="mem-place">Town or city</label>
+      <input type="text" id="mem-place" name="place" maxlength="60" autocomplete="address-level2" aria-describedby="mem-place-note">
+      <p class="bd-fn" id="mem-place-note">Shown beside your name.</p>
+    </div>
+    <div class="bd-fg">
+      <label for="mem-email">Email</label>
+      <input type="email" id="mem-email" name="email" maxlength="200" autocomplete="email" aria-describedby="mem-email-note">
+      <p class="bd-fn" id="mem-email-note">Never shown. We use it only if we have a question about your memory.</p>
+    </div>
+    <p class="bd-hp" aria-hidden="true"><label for="mem-website">Website</label><input type="text" id="mem-website" name="website" tabindex="-1" autocomplete="off"></p>
+    <div class="bd-ts" data-ts-box data-sitekey="{{ site.turnstile_site_key | escape }}"></div>
+    <p class="bd-fnote">We read every memory before it appears. We may shorten it or fix spelling. To have yours removed later, <a href="{{ site.baseurl }}/contact/">write to us</a>.</p>
+    <button type="submit" class="bd-btn bd-btn-primary bd-mem-send" data-mem-send>Send memory</button>
+  </form>
+  <p class="bd-fmsg" data-mem-msg role="status" aria-live="polite"></p>
+</section>
+<noscript><style>.bd-mem-open{display:none!important}</style></noscript>
+{% endif %}
