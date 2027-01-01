@@ -127,13 +127,13 @@ In his research on eastern India's jute industry, historian Omkar Goswami examin
 
 In seven of the ten jute mills managed by Bird and Heilgers, the agency houses owned less than 25 per cent of the ordinary shares. McLeod controlled five jute mills with shareholdings ranging between 1 and 18 per cent, while Begg Dunlop managed four mills with shareholdings of between 10 and 13 per cent.
 
+{% include pull.html text="For investors, the reputation of an established managing agent provided a degree of confidence when subscribing to shares in an unfamiliar industrial venture." %}
+
 The arrangement worked partly through voting proxies obtained from shareholders, many of whom were primarily interested in receiving regular dividends. Together with their own shares and representation on company boards, these proxies allowed managing agents to retain control over substantial industrial assets.
 
 The agency's income could also differ from that of the company it managed. An agent receiving a commission based on the quantity of goods produced could continue earning even when the manufacturing company incurred losses.
 
 For investors, the reputation of an established managing agent provided a degree of confidence when subscribing to shares in an unfamiliar industrial venture. For the agent, the arrangement allowed expansion into additional industries without having to finance their entire capital requirements.
-
-{% include pull.html text="For investors, the reputation of an established managing agent provided a degree of confidence when subscribing to shares in an unfamiliar industrial venture." %}
 
 Indian entrepreneurs also adopted this system. Tata Sons and Birla Brothers functioned as managing agents for several companies associated with their respective groups.
 

@@ -68,7 +68,6 @@ read_next:
 - lambretta-from-milan-to-lucknow
 - from-the-kothas-of-awadh-to-indian-cinema
 ---
-
 In 1937, two of Awadh’s largest landed estates entered into property arrangements that would shape the commercial geography of Hazratganj for nearly a century.
 
 The Raja of Jahangirabad granted a 99-year lease on a plot opposite St Joseph’s Church to Seth Gyan Chand Thadani, a Sindhi businessman who managed cinemas in Lucknow. Two years later, the Mayfair Cinema opened there.
@@ -91,13 +90,13 @@ The Mahmudabad family similarly held properties that included Mahmudabad Mansion
 
 The transfer of the provincial seat of government from Allahabad to Lucknow in 1920 expanded the market for office accommodation, government contracts, imported merchandise and entertainment.
 
-{% include pull.html text="The transfer of the provincial seat of government from Allahabad to Lucknow in 1920 expanded the market for office accommodation, government contracts, imported merchandise and entertainment." %}
-
 ## The Halwasiyas
 
 The Halwasiya name originated in Haluwas, a village near Bhiwani in present-day Haryana. Like several Marwari merchant families, its members established businesses far from their ancestral home.
 
 As I discussed in an earlier piece on [the origins of Indian surnames](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/), the surname of a merchant family often preserves the name of a small town or village long after the family has moved elsewhere.
+
+{% include pull.html text="The transfer of the provincial seat of government from Allahabad to Lucknow in 1920 expanded the market for office accommodation, government contracts, imported merchandise and entertainment." %}
 
 One prominent member, Rai Bahadur Bissessurlal Halwasiya, entered the commercial world of Calcutta during the 1880s and established a partnership with Hurgovind Dalmia in 1889.
 
@@ -129,13 +128,13 @@ Griffin had arrived in Lucknow in 1935 to work on the university's library. His 
 
 He died in Lucknow in February 1937 and was buried in Nishatganj. The architect of an Australian capital thus has his final resting place in the capital of Uttar Pradesh.
 
-{% include pull.html text="The architect of an Australian capital thus has his final resting place in the capital of Uttar Pradesh." %}
-
 ## A publisher's real estate
 
 There was another source of private wealth around Hazratganj: publishing.
 
 As covered in my earlier post, [Nawal Kishore: The Man Who Built an Empire of Books](https://www.thebizdom.in/nawal-kishore-empire-of-books/), in 1868, Munshi Nawal Kishore purchased a former Nawabi property called Inayat Sultan from the British authorities for Rs 9,000. It subsequently housed the offices of his Urdu newspaper, *Avadh Akhbar*.
+
+{% include pull.html text="The architect of an Australian capital thus has his final resting place in the capital of Uttar Pradesh." %}
 
 The proximity of the General Post Office helped his extensive mail-order publishing business, while his enormous requirement for paper led to his involvement in establishing the Upper India Couper Paper Mills in 1878.
 

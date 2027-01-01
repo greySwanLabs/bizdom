@@ -66,7 +66,6 @@ read_next:
 - carona-and-industrial-licensing
 - the-tata-shipping-line-that-lasted-a-year
 ---
-
 In the immediate aftermath of the Second World War, the Government of India found itself in possession of something which had been scarce before 1939: airports, trained pilots, maintenance facilities and a substantial number of transport aircraft. Wartime aviation had required a much larger physical infrastructure across the country than the small civilian industry could previously have justified.
 
 {% include pull.html text="Much of the airline network that independent India obtained in the 1950s had begun with an investment in aeroplanes which the government of another country had no further use for." %}
@@ -75,6 +74,8 @@ In the immediate aftermath of the Second World War, the Government of India foun
 
 One of the aircraft available in abundance was the military version of the [Douglas DC-3](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/), generally known in India as the Dakota. It was a twin-engined machine capable of carrying passengers or cargo and operating from comparatively modest airfields. The designs and technical skills to service it existed across a wide geographical area. The aircraft had proved its commercial usefulness even before the Allied forces began employing it in large numbers.
 
+{% include pull.html text="An aircraft might have been bought at a substantial discount to its original cost, but fuel had to be purchased at each appropriate station, pilots and engineers paid, licences obtained and spare parts stocked." %}
+
 When the war ended, Britain and the United States had little reason to take every surplus aircraft home. A prospective Indian airline operator no longer had to negotiate the manufacture and import of a new aeroplane. Existing machinery could be acquired, converted and employed in civil aviation. This removed one large obstacle to entering a business which remained expensive in almost every other respect.
 
 ## Kalinga Airlines takes shape
@@ -82,8 +83,6 @@ When the war ended, Britain and the United States had little reason to take ever
 [Biju Patnaik](https://www.thebizdom.in/two-faces-of-indian-aviation-indigos-1000-engine-bet-and-the-ghost-of-modiluft/), the pilot from Orissa who later became one of India's best-known politicians, was among the entrepreneurs who recognised the possibility. In 1947 he established Kalinga Airlines, based in Calcutta. It operated Dakotas, among other aircraft, carrying passengers and freight. Patnaik's wartime flying experience also gave him a rather unusual place in the history of diplomatic aviation: he assisted the leadership of the newly independent Indonesia during the country's struggle for recognition.
 
 Kalinga was hardly alone. Others, such as Air Services of India and the Himalayan Aviation company, were assembling businesses around available aircraft and newly accessible routes. Companies formed before the war, including Indian National Airways and Tata's airline, were also expanding. A country in which several train journeys took more than a day was understandably an attractive market for air travel.
-
-{% include pull.html text="An aircraft might have been bought at a substantial discount to its original cost, but fuel had to be purchased at each appropriate station, pilots and engineers paid, licences obtained and spare parts stocked." %}
 
 ## Thin margins and new borders
 

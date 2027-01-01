@@ -65,7 +65,6 @@ read_next:
 - the-company-that-ibm-left-behind
 - bookmyshow-from-rugby-tickets-to-bollywood
 ---
-
 In 2015, ixigo announced that it had analysed more than one crore railway booking records to estimate the chances of a waitlisted ticket getting confirmed. A passenger planning a journey from Gorakhpur to Mumbai could now make a more informed decision about which train to book.
 
 At the time, ixigo was not even in the business of selling railway tickets. Its train information app already had 15 lakh monthly active users. It would take another two years for the company to start accepting payments for train reservations.
@@ -84,13 +83,13 @@ In August 2011, SAIF Partners (now Elevation Capital) and MakeMyTrip announced a
 
 One of the travel sites to which ixigo directed its customers now owned part of the search engine.
 
-{% include pull.html text="One of the travel sites to which ixigo directed its customers now owned part of the search engine." %}
-
 ## The other Indian traveller
 
 By 2013-14, Bajpai and Kumar were reconsidering the business model they had brought back from Europe. Bajpai estimated that only about 4 per cent of Indians flew. The prevailing practice of first building an airline ticketing business and subsequently selling hotel rooms to those customers addressed a relatively small section of India.
 
 There was already an enormous domestic online travel business, run by a government company.
+
+{% include pull.html text="One of the travel sites to which ixigo directed its customers now owned part of the search engine." %}
 
 The [Indian Railway Catering and Tourism Corporation (IRCTC)](https://www.thebizdom.in/the-company-that-ibm-left-behind/) began taking reservations over the internet in August 2002. Initially, even an online booking required a physical ticket to be delivered to the passenger by courier. In 2005 came the facility to print an electronic reservation slip at home. By FY15, more than 18 crore tickets were being booked online annually.
 

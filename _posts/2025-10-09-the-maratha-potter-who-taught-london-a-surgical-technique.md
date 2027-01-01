@@ -73,7 +73,6 @@ sources:
   url: https://wellcomecollection.org/works/sf9ss9ma
   publisher: Wellcome Collection
 ---
-
 In October 1794, the London periodical The Gentleman's Magazine published an account of an operation performed in the vicinity of Poona. The patient was Cowasjee, a bullock driver who had served the British during the Third Anglo-Mysore War. Captured in 1792, he had been mutilated on the orders of Tipu Sultan. About a year later, an Indian practitioner made him a new nose. The report included an illustration of the result.
 
 {% include pull.html text="It could carry an account of an unfamiliar medical practice just as easily." %}
@@ -90,9 +89,9 @@ The route by which the British learnt about the operation is better documented. 
 
 The Gentleman's Magazine was hardly a specialised surgical journal. Founded in 1731 by London printer [Edward Cave](https://www.thebizdom.in/nawal-kishore-empire-of-books/), it was an early example of a magazine in the modern sense, assembling material across a remarkably wide range of subjects. A London physician could read an account of life in India alongside reports on literature, commerce and public affairs. The report of Cowasjee crossed the boundary between a trade secret of sorts, an observation made by the Company's personnel and an item of public knowledge.
 
-One reader was Joseph Constantine Carpue, an English surgeon and anatomist. Reconstructive surgery had older European precedents too. The Italian surgeon [Gaspare Tagliacozzi](https://www.thebizdom.in/from-insulin-to-ozempic-a-century-of-injectable-medicine/) had published a famous work on the subject in 1597, describing an approach that used tissue from the arm. By the time Carpue studied the Indian reports, such operations had fallen largely out of ordinary British surgical practice.
-
 {% include pull.html text="The movement of the restorative technique preceded those developments." %}
+
+One reader was Joseph Constantine Carpue, an English surgeon and anatomist. Reconstructive surgery had older European precedents too. The Italian surgeon [Gaspare Tagliacozzi](https://www.thebizdom.in/from-insulin-to-ozempic-a-century-of-injectable-medicine/) had published a famous work on the subject in 1597, describing an approach that used tissue from the arm. By the time Carpue studied the Indian reports, such operations had fallen largely out of ordinary British surgical practice.
 
 ## Carpue operates in 1814
 

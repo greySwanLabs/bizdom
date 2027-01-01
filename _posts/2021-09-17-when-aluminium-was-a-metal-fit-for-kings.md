@@ -69,7 +69,6 @@ read_next:
 - ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit
 - before-tata-steel
 ---
-
 Among the exhibits in London's Science Museum is a small bar of aluminium presented to the English scientist Michael Faraday at the wishes of Napoleon III around 1855. At the time, such a gift commanded considerably more attention than it would today.
 
 According to a frequently repeated account, Napoleon III reserved aluminium cutlery for his most distinguished dinner guests, while those further down the social hierarchy had to make do with gold and silverware.
@@ -124,11 +123,11 @@ Producing the metal within India required access to inexpensive electricity. Eve
 
 In 1943, India's first primary aluminium smelter commenced production at Alupuram, near Cochin, drawing electricity from [Travancore](https://www.thebizdom.in/the-mineral-sands-of-travancore/)'s Pallivasal hydroelectric project. The company was renamed Indian Aluminium Company, or **Indal**, in 1944.
 
-{% include pull.html text="Producing the metal within India required access to inexpensive electricity." %}
-
 ## From Renukoot to Novelis
 
 Meanwhile, G.D. Birla established Hindustan Aluminium Corporation in 1958. Its integrated aluminium manufacturing complex at Renukoot in Uttar Pradesh commenced operations in 1962, in technical collaboration with America's Kaiser Aluminum.
+
+{% include pull.html text="Producing the metal within India required access to inexpensive electricity." %}
 
 The government subsequently entered the industry through Bharat Aluminium Company (BALCO) in 1965 and National Aluminium Company (NALCO) in 1981.
 

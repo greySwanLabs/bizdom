@@ -74,10 +74,9 @@ sources:
   url: https://www.deccanherald.com/india/karnataka/mysore-and-the-metal-heads-774343.html
   publisher: Deccan Herald
 ---
+{% include pull.html text="A court that ordered thousands of articles from smiths was organising a manufacturing business, even if the customer happened to be the army." %}
 
 In July 2018, the Karnataka Department of Archaeology, Museums and Heritage returned to a well near the old fort at Nagara, in Shivamogga district. Earlier work at the site had turned up some unusual iron objects. The new excavation recovered more than a thousand corroded items identified as rockets from the period of the Mysore rulers. Contemporary reports gave different totals as the work progressed. For the archaeologists, the objects were evidence that Nagara had been more than a provincial fort. It had also been a manufacturing or storage centre for one of the military technologies for which Mysore became known abroad.
-
-{% include pull.html text="A court that ordered thousands of articles from smiths was organising a manufacturing business, even if the customer happened to be the army." %}
 
 ## Hyder Ali and the iron towns
 
@@ -91,9 +90,9 @@ The [Cape merchant](https://www.thebizdom.in/virji-vora-and-the-pepper-trade/) b
 
 When Tipu's capital, Srirangapatna, fell in 1799, the British acquired a substantial collection of Mysore's military stores. Indian rockets and related specimens were taken to Britain, where they became objects of study. The Royal Arsenal at Woolwich, on the Thames, was already an established manufacturing and research institution. An engineer working there had access to specialised metalworking facilities, government expenditure and a large prospective customer.
 
-William Congreve, the British inventor associated with the next generation of these rockets, pursued his work in the early years of the nineteenth century. By 1805, Congreve was demonstrating his own rockets, developed in part from knowledge of the Mysore examples. Britain thus acquired a new military capability through a familiar industrial arrangement: specimens obtained abroad, investigation at home and the resources of an arsenal that could turn an experimental article into a standard government purchase.
-
 {% include pull.html text="What they could not have done without Mysore was examine the products of an Indian military industry which had pursued this particular approach on a considerable scale." %}
+
+William Congreve, the British inventor associated with the next generation of these rockets, pursued his work in the early years of the nineteenth century. By 1805, Congreve was demonstrating his own rockets, developed in part from knowledge of the Mysore examples. Britain thus acquired a new military capability through a familiar industrial arrangement: specimens obtained abroad, investigation at home and the resources of an arsenal that could turn an experimental article into a standard government purchase.
 
 ## Congreve and the anthem
 

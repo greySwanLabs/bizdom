@@ -64,7 +64,6 @@ read_next:
 - flipkart-the-making-of-an-indian-retailer
 - the-narrative-of-zomatos-ipo
 ---
-
 In October 2014, when venture capital firm SAIF Partners signed a term sheet to invest in Swiggy, the startup was delivering just 40 orders every day. It had 25 restaurant partners, all in Bengaluru's Koramangala neighbourhood. A delivery took an average of 35 minutes, and its customers were ordering around four times a month.
 
 Mukul Arora, the investor who led the deal for SAIF (now Elevation Capital), had already met more than 50 food-delivery startups before deciding to invest in Swiggy.
@@ -97,11 +96,11 @@ Swiggy approached much the same customer with the promise of delivering food fro
 
 In April 2015, Swiggy announced a $2 million investment from SAIF Partners and Accel. [Foodpanda](https://www.thebizdom.in/the-narrative-of-zomatos-ipo/), the market leader backed by Germany's Rocket Internet, had already acquired two Indian competitors, TastyKhana and Just Eat India.
 
-{% include pull.html text="Swiggy approached much the same customer with the promise of delivering food from restaurants that had previously offered no home-delivery service." %}
-
 ## Who would deliver the food?
 
 For a restaurant, maintaining its own delivery staff meant paying people even during hours when nobody ordered. It could reasonably refuse an order for a single inexpensive dish if the cost of making the trip exceeded the money it made on the food.
+
+{% include pull.html text="Swiggy approached much the same customer with the promise of delivering food from restaurants that had previously offered no home-delivery service." %}
 
 By aggregating orders from different restaurants in a neighbourhood, Swiggy could keep its riders occupied for a greater part of the day. It could dispense with minimum order amounts and provide customers with an estimated delivery time.
 

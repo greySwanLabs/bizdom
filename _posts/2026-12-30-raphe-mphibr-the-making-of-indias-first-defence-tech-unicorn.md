@@ -64,7 +64,6 @@ read_next:
 - pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet
 - the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore
 ---
-
 Vivek and Vikash Mishra grew up near Allahabad in a family with little connection to aviation. Their father worked as a truck driver for Northern Coalfields Limited, a subsidiary of Coal India.
 
 Vivek studied electrical engineering at Maulana Azad National Institute of Technology in Bhopal before spending two years with Bharat Petroleum. He subsequently went to the Georgia Institute of Technology in the United States.
@@ -93,13 +92,13 @@ Raphe's ambition was considerably more expensive than assembling drones using im
 
 Recruiting people was another complication. The company developed its own training programme, teaching recruits physics, mathematics and specialised engineering. In some cases, it took a year and a half before an employee was ready for the work.
 
-{% include pull.html text="The company developed its own training programme, teaching recruits physics, mathematics and specialised engineering." %}
-
 ## The Damanis enter the picture
 
 Raphe remained largely unknown outside the [defence industry](https://www.thebizdom.in/the-250-year-arc-behind-sagar-defences-3409-crore-ipo/) while its financial performance steadily improved.
 
 In FY19, it generated revenue of less than Rs 4 lakh. By FY22, revenue had climbed to approximately Rs 53 crore, with a net profit of nearly Rs 15 crore.
+
+{% include pull.html text="The company developed its own training programme, teaching recruits physics, mathematics and specialised engineering." %}
 
 A funding round in August 2022 brought in an interesting collection of investors from India's financial markets, including Radhakishan Damani, the founder of [DMart](https://www.thebizdom.in/big-bazaar-and-dmart-two-ways-to-sell-to-india/), and his brother Srikant Damani.
 

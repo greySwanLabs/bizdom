@@ -78,6 +78,8 @@ It’s funny that I first heard of the name Haldiram, while watching my then act
 ### Bikanerwala
 Bikaner was growing as a business city as it was in-route to the [important trade route](https://www.thebizdom.in/shekhawati-region-hub-of-army-traders/) through to the ports of Gujarat, toward Delhi. The business community was also growing, so was the need for the quick, healthy and cheap snacks.  
 
+{% include pull.html text="The bhujia was spooned into small paper funnels made from old newspapers." %}
+
 Many little hole-in-the-wall shops started selling samosas and kachoris and a freshly fried bhujia.
 Dungar Singh (1872–87), was a forward-looking maharaja for those times, and was known for his desire for a modern administration. He was the first Indian king to introduce a police force, establish the state’s first hospital, and it was he who ensured that Bikaner was the first Indian princely state to introduce electricity in 1886. 
 Around 1885, it was during the reign of Maharaja Dungar Singh, that the first batch of bhujia was made in Bikaner, hence you will find ‘Dungar sev’ as a name. 
@@ -91,8 +93,6 @@ Somewhere between 1908 and 1918, Bhikharam, realizing the potential of this bhuj
 
 ### Haldiram & Champa Devi
 Making of the bhujia was mainly done by Haldiram only and he kept on improving the process. The initial sales were for a few measly paise per kilo. The bhujia was spooned into small paper funnels made from old newspapers. But living with peace in such a large family staying in a tiny home was difficult. Soon, crack in the family got started. A tipping point will come when Champa Devi (Haldiram’s wife) refuses to live in the same house and demands him to separate. Haldiram, was forced to leave his joint family.
-
-{% include pull.html text="The bhujia was spooned into small paper funnels made from old newspapers." %}
 
 ## On his own
 By 1944, at age 36, Haldiram and Champa Devi with three sons, daughters-in-law and a three-year-old grandson, were on their own. They struggled for a while until Haldiram released another masterpiece snack. Champa Devi was an expert in cooking moong dal. Haldiram applied his usual understanding of customer tastes and took to the streets armed with his wife’s special. 
@@ -114,7 +114,6 @@ By 1968, the three sons of Halidram were managing the business in Bikaner and Ca
 (a) Kaju Katli. It was prepared by thickening milk with sugar, dry fruits, mainly cashew nuts, and saffron. 
 (b) Getting into the restaurant business 
 Around, the same time the growing Calcutta business will trigger the two sons of Haldiram who broke their business and get separated from the Moolchand’s family. Rameshwarlal set up with Haldiram Bhujiawala in Kolkata and Satyanarayan managing a tiny piece of the business in the name of Haldiram & Sons.
-
 
 ### Manoharlal Agarwal 
 If Shiv Kishan was the man of execution, Manoharlal was the man of branding. While Halidiram had differentiated the product and given it a recall value, by calling it under its name. But what about the packing? In the ’70s, packaging had evolved from bhujia being served in a rolled-up newspaper cone to bhujia being packed in a low-quality plastic bag. They would pour Bhujia in through the open end and they would seal the packet with a few staples. This is when Manoharlal will push for the plastic bag to be ‘branded’. They started  using letterpress, with the “Haldiram Bhujiawala” brand name.

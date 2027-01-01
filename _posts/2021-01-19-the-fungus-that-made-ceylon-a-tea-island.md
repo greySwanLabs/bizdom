@@ -64,14 +64,15 @@ read_next:
 - the-green-packet-that-took-tata-tea-past-hindustan-lever
 - penny-universities-the-coffeehouses-of-london
 ---
+{% include pull.html text="A banker who had lent against an estate had no security against this particular form of deterioration." %}
 
 Turn over the leaf of a coffee plant affected by leaf rust and you will find small patches of orange powder. The powder consists of spores of a fungus called Hemileia vastatrix. As the disease progresses, the leaves fall, leaving the plant with less capacity to produce the berries from which coffee is made.
-
-{% include pull.html text="A banker who had lent against an estate had no security against this particular form of deterioration." %}
 
 ## Coffee rust hits Ceylon
 
 The disease was identified in Ceylon towards the end of the 1860s. By then, coffee was among the island's principal exports. European planters had converted large areas of the central highlands into estates, financed by merchants and banks. Roads and railways connected the plantations to the coast. Thousands of workers had been recruited from southern India to clear forests and maintain the crop.
+
+{% include pull.html text="Planters who had exhausted their resources trying to protect coffee could not necessarily finance this conversion." %}
 
 Coffee's difficulties were aggravated by the very scale of its success. A large expanse of closely planted bushes provided the fungus with successive hosts. Wind, rain and movement between estates dispersed spores. Planters could improve drainage, prune diseased plants or experiment with treatments, but none of these measures could immediately restore the productivity of an established plantation. A banker who had lent against an estate had no security against this particular form of deterioration.
 
@@ -80,8 +81,6 @@ Coffee's difficulties were aggravated by the very scale of its success. A large 
 There was, however, another plant growing in the highlands. James Taylor, a Scotsman employed at Loolecondera estate near Kandy, had begun cultivating tea commercially in 1867. Tea also required workers, suitable elevation, rainfall and access to export markets. The structures created for coffee could therefore be put to a different use, though processing tea required different machinery and knowledge.
 
 The transformation did not happen in a single season. Tea bushes took several years to mature. Estates needed rolling machines, drying equipment, factories and methods of grading the leaf. Planters who had exhausted their resources trying to protect coffee could not necessarily finance this conversion. The value of some old coffee estates fell considerably before they acquired a new crop.
-
-{% include pull.html text="Planters who had exhausted their resources trying to protect coffee could not necessarily finance this conversion." %}
 
 ## Lipton and the mass market
 

@@ -66,16 +66,15 @@ read_next:
 - lupin-the-flower-that-grew-in-barren-soil
 - the-two-cadilas-from-fighting-imported-medicines-to-buying-complan
 ---
-
 An antibiotic sold in an Indian chemist's shop might have been manufactured in a factory in Himachal Pradesh, packed in foil produced in Gujarat and marketed by a company headquartered in Mumbai. Yet those facts do not necessarily tell us where the active substance in the medicine was made. Much of India's pharmaceutical manufacturing depends upon stages of production which take place in other countries.
 
 This is particularly apparent in the history of the [penicillin business](https://www.thebizdom.in/the-pencil-and-penicillin/). India established public-sector production of penicillin at Hindustan Antibiotics in the 1950s. It wanted to replace imports of a medicine badly needed by its own population. Other Indian companies subsequently developed capabilities in the manufacture of bulk drugs and the finished preparations sold to hospitals and individual consumers.
 
-{% include pull.html text="Yet those facts do not necessarily tell us where the active substance in the medicine was made." %}
-
 ## Fermentation versus formulation
 
 A penicillin producer and a pharmaceutical company buying penicillin operate rather different kinds of factories. The former needs large fermentation facilities, continuous access to industrial utilities and a reliable supply of raw materials. The finished-drug manufacturer can purchase a standardised pharmaceutical ingredient from any suitably qualified supplier and convert it into preparations that can be prescribed and dispensed.
+
+{% include pull.html text="Yet those facts do not necessarily tell us where the active substance in the medicine was made." %}
 
 For many years Indian producers were competitive in both areas. Import restrictions and high duties made the development of domestic production attractive. The changes in India's commercial policy from the 1990s onwards exposed those factories to different prices.
 
@@ -85,13 +84,13 @@ China was meanwhile making substantial investments in industrial chemicals and f
 
 The position of the Indian formulation company illustrates the difficulty of the resulting commercial choice. If two acceptable sources offered the same ingredient at different prices, the company could reduce the cost of its own medicines by obtaining the cheaper one. If it also owned a bulk-drug facility in India, that factory would be competing for business against the Chinese supplier even when its customer belonged to the same corporate group.
 
-{% include pull.html text="If it also owned a bulk-drug facility in India, that factory would be competing for business against the Chinese supplier even when its customer belonged to the same corporate group." %}
-
 ## The Penicillin-G exit
 
 Penicillin-G became one of the conspicuous examples of the change. Indian manufacturers gradually exited production as imported material became more economical. Facilities belonging to companies with a long history of Indian pharmaceutical manufacture ceased operating in that particular business. Alembic's exit from [Penicillin-G production](https://www.thebizdom.in/the-german-connection-of-cipla/) in 2011 marked the disappearance of another important domestic source.
 
 The pharmaceutical industry as a whole did not contract. Indian companies were selling increasing quantities of [generic formulations](https://www.thebizdom.in/the-making-of-indias-generic-medicines-market/) to customers abroad, including in the highly regulated American market. Much of their commercial value lay in product development, regulatory approvals and the manufacture of finished medicines. Buying relatively cheap ingredients abroad could contribute to the competitiveness of those activities.
+
+{% include pull.html text="If it also owned a bulk-drug facility in India, that factory would be competing for business against the Chinese supplier even when its customer belonged to the same corporate group." %}
 
 The weakness of the arrangement became apparent during the pandemic in 2020. Interruptions to industrial production and international logistics made the geographical concentration of suppliers a subject of public policy. India could possess surplus manufacturing capacity for a finished drug and still experience difficulty increasing production if an important input was unavailable.
 

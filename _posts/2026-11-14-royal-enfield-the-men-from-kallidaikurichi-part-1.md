@@ -118,13 +118,13 @@ By 1930, Enfield was manufacturing eleven different motorcycle models.
 
 The Bullet name appeared in 1932, when three motorcycles of 250 cc, 350 cc and 500 cc were introduced at the Earls Court Motorcycle Show in London.
 
+{% include pull.html text="Two Bullets were part of the victorious British team at the International Six Days Trial held in Italy that year." %}
+
 During the Second World War, Enfield manufactured motorcycles for the British armed forces, including a lightweight model popularly known as the Flying Flea, designed for use by airborne troops.
 
 Another part of Enfield's wartime manufacturing operations was conducted at an underground facility near Bradford-on-Avon in Wiltshire.
 
 In 1948, the company developed a substantially redesigned 350 cc Bullet, incorporating swinging-arm rear suspension. Two Bullets were part of the victorious British team at the International Six Days Trial held in Italy that year.
-
-{% include pull.html text="Two Bullets were part of the victorious British team at the International Six Days Trial held in Italy that year." %}
 
 The new model was commercially introduced in Britain in 1949. A few thousand miles away, two businessmen in Madras were developing a market for British motorcycles.
 

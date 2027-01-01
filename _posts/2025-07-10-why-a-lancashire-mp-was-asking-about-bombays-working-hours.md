@@ -75,7 +75,6 @@ sources:
   url: https://en.wikipedia.org/wiki/Narayan_Meghaji_Lokhande
   publisher: Wikipedia
 ---
-
 On 10 July 1888, the British House of Commons was discussing the hours worked in Indian cotton mills. The question came from J.M. Maclean, the member for Oldham, the Lancashire town which contained a considerable part of Britain's cotton-spinning and cotton machinery industry. He cited an Indian newspaper's account of work beginning at 5.30 in the morning and continuing until 6.30 in the evening, including on Sundays.
 
 {% include pull.html text="The paper provided a channel through which complaints could travel beyond the gates of a mill." %}
@@ -94,9 +93,9 @@ The Indian Factory Act of 1881 introduced limited regulation. Children below sev
 
 The debate over further regulation was influenced by pressure from different directions. A Lancashire mill owner could argue that he had to comply with regulations which did not apply to his Indian competitor. A Bombay employer could object that the two industries were operating under different climatic, economic and social conditions, and that an intervention by the colonial government could favour British industrial interests. Neither argument removed the consequences of the long working day for employees in the Indian industry.
 
-Among the people who were concerned about those employees was Narayan Meghaji Lokhande, who had worked as a clerk in a Bombay mill. Lokhande became associated with the [Marathi newspaper Deenbandhu](https://www.thebizdom.in/the-great-indian-newspaper-wars/), which had emerged from the social reform movement in Maharashtra. The paper provided a channel through which complaints could travel beyond the gates of a mill.
-
 {% include pull.html text="Its activities involved giving a collective voice to people who had usually had to negotiate individually with their employers." %}
+
+Among the people who were concerned about those employees was Narayan Meghaji Lokhande, who had worked as a clerk in a Bombay mill. Lokhande became associated with the [Marathi newspaper Deenbandhu](https://www.thebizdom.in/the-great-indian-newspaper-wars/), which had emerged from the social reform movement in Maharashtra. The paper provided a channel through which complaints could travel beyond the gates of a mill.
 
 ## Petitions travel to London
 

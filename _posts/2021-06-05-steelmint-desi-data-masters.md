@@ -99,8 +99,6 @@ There are many ways to think about growth. Even though it should be considered i
 
 Soon they realised that such information was empowering the businesses to make informed decisions. The seeds of SteelMint were starting to germinate. Sumit’s affinity for sales ensured that the data gathered by Dhruv’s research started fetching them some extra income.
 
-{% include pull.html text="Soon they realised that such information was empowering the businesses to make informed decisions." %}
-
 Memories of the first order, is something that still brings a smile to their faces. But, given both were still deeply involved in their core business of iron-ore trading, not much was done at that time. Then came the slowdown and ban on exports of many minerals including iron-ore.
 
 ## The Birth of SteelMint
@@ -109,6 +107,8 @@ SteelMint was, thus born in 2010. Tarun shifted his base to Raipur to look after
 
 They felt that they can build their own MOAT around it to make the process more system driven. The Iron & sponge prices data service with an initial rate of Rs. 1.5-2k became an instant hit in a market starved of genuine spot price assessments.
 Despite getting good traction, the next few years were a struggle, with not much  of revenue surplus. Then, came the idea of doing an event on the Steel Industry. More than the paltry earnings, the event gave the company visibility and industry connections in the right places.
+
+{% include pull.html text="Soon they realised that such information was empowering the businesses to make informed decisions." %}
 
 Post 2014, they rocketed their hustle and started doing around 3 events a year, the scale of which was getting bigger and bigger now. In 2019, when they did their last BIG event, they sold ~600 paid tickets, an extremely impressive attendance by any standards.
 

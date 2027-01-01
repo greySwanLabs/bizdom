@@ -63,12 +63,11 @@ read_next:
 - mahindra-and-mohammed-the-partner-who-went-to-pakistan
 - the-leela-the-lace-exporter-who-built-palaces
 ---
+{% include pull.html text="There was a considerable difference between inheriting the physical assets of a business and inheriting a going concern." %}
 
 In August 1972 Uganda's president Idi Amin announced that most of the country's Asian residents would have to leave within ninety days. Among them were people whose grandparents had arrived in East Africa from India during the colonial period, and who had scarcely ever visited the subcontinent. Families tried to establish which countries would accept their passports and what portion of their property they could take with them.
 
 Britain received tens of thousands of these emigrants, and others travelled to India, Canada and elsewhere. Some found themselves leaving shops with stock still in them, or houses and businesses which represented the accumulated earnings of two or three generations. The Ugandan government established machinery to take custody of the property.
-
-{% include pull.html text="There was a considerable difference between inheriting the physical assets of a business and inheriting a going concern." %}
 
 ## Physical assets and going concerns
 

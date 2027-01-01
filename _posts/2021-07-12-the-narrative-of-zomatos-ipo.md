@@ -157,6 +157,8 @@ Within the organized chain segment, we expect QSR chains to grow faster, and hen
 
 As per Jefferies also, the online delivery estimated at c.US$4bn, penetration out of the relevant foodservices market will be at around 16-17%.
 
+{% include pull.html text="It is said that the public market values companies on numbers rather than narratives." %}
+
 Another issue is that the restaurant market in the top cities (at rented space) has seen a large churn. Since, most don't sustain operations due to high rent and low business.
 #### Zomato vs Swiggy
 Zomato wanting to be 'everything food' vs Swiggy wanting to be 'anything delivery' (like daily grocery needs), along with trying to sell their own food. Swiggy has developed two private label, internet-only, food brands: The Bowl Company and Homely.
@@ -196,8 +198,6 @@ Today, a huge amount of plastic waste is generated each month as a byproduct of 
 Over the last 3 years, Zomato has lost >Rs4000 crores. But the excitement of having a rising star in your portfolio can make you ignore this. 
 
 It is said that the public market values companies on numbers rather than narratives. This will be a testing time for this saying, esp in this bull market, since despite of whatever I have put together, **this will be a watershed moment!**
-
-{% include pull.html text="It is said that the public market values companies on numbers rather than narratives." %}
 
 But then, to make rational decisions in an uncertain world, you have to be able to sort reliable information from misinformation, and the credible from the incredible.
 

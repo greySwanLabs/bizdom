@@ -1,7 +1,7 @@
 {%- assign slug = page.url | remove: '/' -%}
-{%- if page.quiz -%}
-<section class="bd-block bd-quiz" aria-labelledby="bd-quiz-title" data-answer="{{ page.quiz.answer | escape }}" data-why="{{ page.quiz.explanation | escape }}">
+<section class="bd-block bd-quiz" aria-labelledby="bd-quiz-title"{% if page.quiz %} data-answer="{{ page.quiz.answer | escape }}" data-why="{{ page.quiz.explanation | escape }}"{% endif %}>
   <h2 id="bd-quiz-title">Test yourself</h2>
+  {%- if page.quiz %}
   <p>{{ page.quiz.question | escape }}</p>
   <div class="bd-options">
     {%- for o in page.quiz.options %}
@@ -9,11 +9,15 @@
     {%- endfor %}
   </div>
   <p class="bd-note" role="status"></p>
-  {% if site.data.play_stories contains slug %}<a href="https://play.thebizdom.in/?story={{ slug }}">Three more questions from this story</a>{% endif %}
+  {% endif %}
+  {%- if site.data.play_stories contains slug -%}
+  <p class="bd-quiz-play"><a href="https://play.thebizdom.in/?story={{ slug }}">Play this story's round on The Curiosity</a></p>
+  {%- else -%}
+  <p class="bd-quiz-play"><a href="https://play.thebizdom.in/">Play today's Daily 5 on The Curiosity</a></p>
+  {%- endif -%}
 </section>
-{%- elsif site.data.play_stories contains slug -%}
-<section class="bd-block bd-quiz">
-  <h2>Test yourself</h2>
-  <a href="https://play.thebizdom.in/?story={{ slug }}">Three questions from this story</a>
-</section>
-{%- endif -%}
+<style>
+.bd-quiz .bd-quiz-play { margin: 12px 0 0; }
+.bd-quiz .bd-quiz-play a { color: #0B6F66; font-weight: 600; text-decoration: none !important; box-shadow: none !important; border-bottom: 0 !important; }
+.bd-quiz .bd-quiz-play a:hover { color: #163936; text-decoration: none !important; }
+</style>

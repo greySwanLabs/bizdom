@@ -69,13 +69,13 @@ The firm claimed compensation of Rs. 1 lakh towards loss of business and the exp
 
 By then, the jute trading firm had acquired interests in several of the industries to which it had once supplied raw materials.
 
-{% include pull.html text="By then, the jute trading firm had acquired interests in several of the industries to which it had once supplied raw materials." %}
-
 ## Two families from Ratangarh
 
 Surajmull Jalan and Nagarmull Bajoria, both belonging to Ratangarh in Rajasthan's Churu district, were related by marriage. Their combined business, Surajmull Nagarmull (also spelt Soorajmull Nagarmull in contemporary commercial records), had developed considerable interests in commodity trading and real estate in Calcutta by the 1930s.
 
 The families expanded their involvement in jute manufacturing during the 1940s through a managing agency called Howrah Trading, which managed the Naskarpara Jute Mill near Calcutta.
+
+{% include pull.html text="By then, the jute trading firm had acquired interests in several of the industries to which it had once supplied raw materials." %}
 
 Partition in 1947 presented a peculiar commercial problem for Bengal's jute industry. Much of the land on which raw jute was cultivated fell within East Pakistan, while most of the manufacturing capacity remained on the Indian side. The industry, which had previously depended upon domestic procurement, now required import licences, foreign exchange and arrangements for cross-border transportation.
 

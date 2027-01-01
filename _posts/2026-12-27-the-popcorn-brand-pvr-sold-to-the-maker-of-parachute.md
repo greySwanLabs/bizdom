@@ -66,7 +66,6 @@ read_next:
 - balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays
 - the-making-of-marico
 ---
-
 In January 2012, researchers associated with the Smithsonian Institution reported a rather unusual archaeological discovery. Corncobs recovered from two excavation sites on the northern coast of Peru suggested that people had been eating popcorn nearly 6,700 years ago.
 
 Halfway across the world, the discovery would lend its name to an Indian consumer brand.
@@ -95,11 +94,11 @@ However, a cinema counter offers a snack manufacturer something a supermarket ca
 
 Outside the cinema, a packet of caramel popcorn competes for shelf space, household spending and repeat purchases with everything from [Haldiram's bhujia](https://www.thebizdom.in/haldiram-their-man-and-women/) to Lay's potato chips.
 
-{% include pull.html text="However, a cinema counter offers a snack manufacturer something a supermarket cannot: a relatively captive customer." %}
-
 ## Outgrowing the multiplex
 
 Over the next decade, 4700BC moved beyond its original gourmet popcorn kiosks. It entered packaged retail, airlines, Indian Railways, e-commerce and, eventually, quick commerce.
+
+{% include pull.html text="However, a cinema counter offers a snack manufacturer something a supermarket cannot: a relatively captive customer." %}
 
 It also expanded its product range to include makhana, crunchy corn, nachos and popped chips.
 
@@ -113,13 +112,13 @@ Meanwhile, PVR itself had undergone a considerable transformation. Its merger wi
 
 Running a national packaged food business would require further investments in manufacturing, distribution, product development and marketing. These were investments for which another kind of owner was arguably better equipped.
 
-{% include pull.html text="These were investments for which another kind of owner was arguably better equipped." %}
-
 ## From coconut oil to popcorn
 
 The company that eventually bought 4700BC had spent several decades solving a similar distribution problem.
 
 When Harsh Mariwala joined his family's Bombay Oil Industries, coconut oil was largely traded in barrels and 15 kg tins. Retailers would dispense smaller quantities to customers.
+
+{% include pull.html text="These were investments for which another kind of owner was arguably better equipped." %}
 
 Mariwala saw an opportunity to sell the same commodity in branded consumer packs. The familiar blue Parachute bottle that emerged from this exercise eventually became one of the foundations of [Marico](https://www.thebizdom.in/the-making-of-marico/), established in 1990.
 

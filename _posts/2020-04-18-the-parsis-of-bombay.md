@@ -62,13 +62,11 @@ questions:
 
 ## Bombay Before Bombay
  No one was interested in present-day Mumbai. Trade of Indian Ocean was controlled from Malabar, Goa & Gujarat (Surat, Madavi). Portugal grab it in 1534, and rewarded most of the land to religious orders (Franciscans and Jesuits), and named this place as Bom Baim (Good Harbor).
- 
+
 Back in Europe, they needed a strong ally, so their princess was married to English’s prince & Bombay ended up with Royal Crown and hence they offered this to East India Co, who rejected saying the cost is too high. Royal Crown tried on their own and failed royally, and hence again offered EIC at a huge discount.
 
 ### The Early builder
 EIC took it, but they needed human capital. A militia of Bhandaris, that was until then had made their living brewing liquor, was raised to ensure security. Muslim weavers were approached, Hindu bankers and traders and  Parsis traders & Shipbuilders. The Parsis had migrated to Gujarat in the 7th century. With the rise of the British in Western India, the Parsis' association with them began to grow. The Parsis became the first Indian community to establish a close rapport with them.
-
-{% include pull.html text="The Parsis became the first Indian community to establish a close rapport with them." %}
 
 #### The Wadias
 Soon the Shipyard built by Mr. Wadia was the linchpin for EIC’s Opium Trade. Ships built at the Wadia Shipyard revolutionised the modern world, as they witnessed two major events in modern history. 
@@ -77,15 +75,15 @@ The Treaty of Nanking, ceding Hong Kong to the British was signed on HMS Cornwal
 #### The Traders
 While EIC was also doing the trade from Calcutta (mostly British agencies). But Parsis traders as middlelayer was a better way to push this.
 
+{% include pull.html text="The Parsis became the first Indian community to establish a close rapport with them." %}
+
 Parsi merchants like Jeejeebhoys, Jivanjis, Banajis (Ghoga Street: Ghoga was the nickname of Cowasji Banaji, as in a loud voice he used to say "Go, Go." for his ships), and Wadias ran ships to China, established their own companies & entered partnerships with British trading houses.
 
 “Factory” system, with its continuing dependence on local traders and capital, persisted for roughly 2 centuries.  Traders such as the Banajis, the Amichunds, Tatas and the Jejeebhoys were able to build mansions within the walls of the Fort—Bombay’s original gated community.
 
-
 The Parsis became the agents and brokers of the British, learnt the British business methods like joint stock companies. They undertook trade with China and other countries, and became merchant princes and potential investors. Jivanji among the first Parsis to go China and establish business contacts (1700s). Trade proved profitable and made them adopt a new family surname (Readymoney: as they were always ready with money!). 
 
 When the Great Indian Peninsula Railway Company was launched, Framji Cowasji Banaji was the first and the only Indian to purchase its shares.
-
 
 ### Cotton
 From the 1850s, composition of export changed from Indigo and opium to [cotton](https://www.thebizdom.in/how-cotton-shaped-our-world/), jute and [tea](https://www.thebizdom.in/making-of-tea-capitalism-culture-and-more/). Lincoln’s abolition of slavery in America led to the American Civil War in the 1860s and abruptly cut off the supply of cotton from the Southern United States to the mills of Lancashire. The opening of the Suez Canal in 1869 had increased Cotton trade considerably from Bombay.
@@ -99,7 +97,7 @@ They also invested in real estate: Dadabhai Wadia, owned huge land in the early 
 
 ### Banking and Insurance
  They also invested in other British bank shares and sometimes became directors of the early British companies. In 1835. the first savings bank was opened in Bombay and Jamsetjee Jejeebhoy was one of its directors.  The Commerical Bank of India was founded in 1845 and the Mercantile Bank of India, London and China in 1853. Cowasjee N. Davar was a promoter of both the banks. In 1844 the Parsi merchants of Mumbai set up the Parsi Insurance Society, to insure their ships.
- 
+
 The Central Bank was established in 1911 by a Parsi house, and merged with the Tata banking business in the 1920s. Becoming partner is Railways also. In 1919, the New India Assurance Company was started by Tata’s  in the wake of the growing [Swadeshi Movement](https://www.thebizdom.in/swadeshi-movement/).
 
 ## Public Life

@@ -67,7 +67,6 @@ read_next:
 - virji-vora-and-the-pepper-trade
 - the-indian-bankers-of-the-silk-road
 ---
-
 On 28 June 1701, the English East India Company's council at Fort St. George in Madras was confronted with an expensive procurement problem. Indian merchants supplying cloth to the Company, led by a merchant named Serapa, complained that their Dutch competitors were attempting to take away their weavers.
 
 The prevailing practice was to advance five pagodas for each loom engaged in a substantial cloth contract. The pagoda was a gold coin widely used in southern India. The Dutch had offered ten.
@@ -116,13 +115,13 @@ Cow dung, which blended with the colour of unbleached cloth, was reportedly used
 
 Even when a merchant discovered inferior workmanship, his ability to recover the loss was limited. He could negotiate a reduction in the price, but the weaver retained the option of finding another buyer and refunding the original advance.
 
-{% include pull.html text="Even when a merchant discovered inferior workmanship, his ability to recover the loss was limited." %}
-
 ## When the merchant acquired political power
 
 The arrangement began to unravel in the second half of the eighteenth century.
 
 The Anglo-French rivalry in southern India had transformed the English East India Company into a [substantial military power](https://www.thebizdom.in/when-a-trading-company-had-three-armies/). In 1763, it acquired extensive revenue-collection rights over territories surrounding Madras.
+
+{% include pull.html text="Even when a merchant discovered inferior workmanship, his ability to recover the loss was limited." %}
 
 From 1768 onwards, the Company increasingly began advancing money directly to weavers, reducing its dependence on Indian intermediary merchants. Its expanding political authority also enabled it to restrict competing buyers and enforce increasingly exclusive supply arrangements.
 

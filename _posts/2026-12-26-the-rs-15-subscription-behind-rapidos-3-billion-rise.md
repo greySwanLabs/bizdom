@@ -65,7 +65,6 @@ read_next:
 - the-story-of-zomato
 - from-coca-colas-bottling-territories-to-flipkarts-delivery-routes
 ---
-
 Between 2017 and 2018, Rapido took nearly two years to close a single funding round. The money came in 12 instalments. The Bengaluru company was trying to persuade investors that there was money to be made ferrying passengers on the pillion seats of motorcycles, at a time when Ola and Uber were spending fortunes subsidising car rides.
 
 In an October 2024 interview with *The Arc*, co-founder Aravind Sanka recalled that for six and a half of the company's first nine years, its survival was uncertain. By then, however, Rapido had discovered a way of making money from [autorickshaws](https://www.thebizdom.in/the-japanese-origins-of-the-rickshaw/) that would eventually force both Ola and Uber to change their business models.
@@ -84,13 +83,13 @@ The company added autorickshaws in 2020. In April 2022, Swiggy led a $180 millio
 
 Swiggy had an obvious interest in Rapido's network of two-wheeler riders. The investment offered scope for the two companies to better utilise their respective fleets.
 
-{% include pull.html text="The investment offered scope for the two companies to better utilise their respective fleets." %}
-
 ## The Bengaluru experiment
 
 On 1 November 2022, Karnataka Rajyotsava, Bengaluru's autorickshaw drivers got a new booking app. Namma Yatri had been developed by payments technology company Juspay in association with the city's Auto Rickshaw Drivers Union, using the open Beckn protocol.
 
 The app initially charged drivers no commission. Within about a year, Namma Yatri was clocking 1.1 lakh auto rides a day in Bengaluru alone, against Rapido's roughly 60,000 in the city.
+
+{% include pull.html text="The investment offered scope for the two companies to better utilise their respective fleets." %}
 
 Rapido had begun experimenting with a fixed booking fee of Rs 5 per ride towards the end of 2022. It subsequently went a step further, offering drivers unlimited bookings for a daily subscription starting at Rs 15.
 
@@ -108,11 +107,11 @@ Operating revenue increased from Rs 443 crore in FY23 to Rs 934 crore in FY25, w
 
 The company then began exploring whether it could do something similar with [restaurant commissions](https://www.thebizdom.in/the-narrative-of-zomatos-ipo/).
 
-{% include pull.html text="WestBridge Capital had led a $200 million round in September 2024, making Rapido a unicorn." %}
-
 ## When an investment turns into a rivalry
 
 Rapido was hardly the first ride-hailing company to venture into food delivery. In December 2017, Ola acquired Foodpanda's Indian business from Germany's Delivery Hero and committed $200 million to the venture.
+
+{% include pull.html text="WestBridge Capital had led a $200 million round in September 2024, making Rapido a unicorn." %}
 
 In August 2025, Rapido began piloting Ownly in parts of Bengaluru, including Koramangala and HSR Layout. Its proposition to restaurants was a flat fee tied to the value of an order, rather than the customary percentage commission.
 

@@ -76,12 +76,12 @@ While, others mentioned above were diversified entities, Williamson-Magor, and D
 Two individuals of Calcutta, J. H. Williamson, whose brother had an association with the Assam Co, the first tea company of India, and R. B. Magor, an assistant with the Great Eastern Hotel in Calcutta, started Williamson Magor in 1869 with a main interest in tea. The company had its first office premises at 7 China Bazar Street, and later shifted to Four Mangoe Lane in 1894. Mangoe Lane tells its own story. It was lined with mango trees on both sides and presumably took its name from these.
 When R B Magor died in 1933, his grandson, Richard Magor introduced B M Khaitan to the Group. Let's know more about him.
 
-{% include pull.html text="The company had its first office premises at 7 China Bazar Street, and later shifted to Four Mangoe Lane in 1894." %}
-
 ## Khaitans
 Rai Bahadur Naurang Rai was superintendent in Rajasthan who left the service of the British Raj in the 1880s, later he moved to Bihar. He had seven sons, three of whom became a barrister, a son practised at one stage in England, first from Bihar to do so. However, the most famous of his seven sons was Devi Prasad Khaitan (he was a key law consultant to the Birlas and a member of the Assembly which drafted the constitution). 
 
 He started Khaitan & Co in 1911, which remained as the leading law firm of India. As he was growing his clientele, he was also opening the door for one of his brother-Gauri Prasad Khaitan.
+
+{% include pull.html text="The company had its first office premises at 7 China Bazar Street, and later shifted to Four Mangoe Lane in 1894." %}
 
 When the Birlas wanted someone to oversee the construction  of Bharat Sugar Mills (today’s MAGADH Sugar), Gouri Prasad was in the cane fields of north Bihar. He moved to Kanpur, and many other places on the advice of his brother, who by now was a leading force in the Marwadi community. While his father was on duty, young Brij Mohan was in Calcutta and started toying with the various business opportunities.
 

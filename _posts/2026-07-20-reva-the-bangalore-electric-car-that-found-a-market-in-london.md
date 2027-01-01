@@ -69,7 +69,6 @@ read_next:
 - mahindra-and-mohammed-the-partner-who-went-to-pakistan
 - maruti-800-the-peoples-car-that-took-two-attempts
 ---
-
 In 2004, an unusual little car began appearing on the streets of London. Barely eight feet long, with tiny wheels and enough space for two adults and two small children, it was called the G-Wiz.
 
 Its most attractive feature had less to do with engineering than municipal taxation. London had introduced its congestion charge in 2003, and electric vehicles were exempt. The G-Wiz also qualified for road-tax exemptions and free parking in certain areas.
@@ -152,13 +151,13 @@ In 2019, domestic production of the e2o Plus was discontinued amid weak demand a
 
 The little car that had introduced thousands of consumers to electric motoring had finally reached the end of its commercial journey.
 
-{% include pull.html text="The little car that had introduced thousands of consumers to electric motoring had finally reached the end of its commercial journey." %}
-
 ## Two different legacies
 
 Mahindra Electric Mobility was formally merged into Mahindra & Mahindra in 2023. Its electric vehicle capabilities subsequently found applications across passenger cars, commercial vehicles and electric three-wheelers.
 
 By FY26, Mahindra had sold 57,472 electric four-wheelers, compared with 14,183 in the previous year. Its new generation of electric SUVs, including the BE 6 and XEV 9e, addressed a very different segment from the price-sensitive urban commuter that Reva had once pursued.
+
+{% include pull.html text="The little car that had introduced thousands of consumers to electric motoring had finally reached the end of its commercial journey." %}
 
 Chetan Maini, meanwhile, returned to entrepreneurship in 2017, establishing SUN Mobility with Uday Khemka of the SUN Group. This time, his business was built around separating battery ownership from vehicle ownership through battery-swapping infrastructure.
 

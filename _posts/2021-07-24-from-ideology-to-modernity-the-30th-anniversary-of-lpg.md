@@ -65,13 +65,13 @@ questions:
 In May 1991, India had airlifted 20 tonnes of confiscated gold to Zurich to raise $240 million, but somehow news didn’t get its attention, but it did prepare the News reporters to follow the event. 
 Later, on 4 July 1991 the Reserve Bank of India was again given the task of transporting 47 tonnes of gold to the Bank of England. Commercial airlines had excused themselves from the operation due to its excessive risk, which meant that Heavy Lifting Cargo Airlines had to be chartered to take the load to England in four stages. A high security convoy was first needed to transport the gold from the RBI’s vaults in South Bombay to Sahar Airport in the north of the city.
 
-{% include pull.html text="Commercial airlines had excused themselves from the operation due to its excessive risk, which meant that Heavy Lifting Cargo Airlines had to be chartered to take the load to England in four stages." %}
-
 Since this was a second act, details of the gold lift, including a large picture of the plane being loaded with the precious metal, promptly made their way onto the pages of the Indian Express. 
 
 ### But Why are we sending these Gold?
 
 It was Prime Minister Chandra Shekhar and Finance Minister Yashwant Sinha—on the advice of the RBI Governor S. Venkitaramanan—who first decided to use our gold reserves to raise foreign loans to keep the wheels of the economy moving. Under Nehruvian socialism, the economy had suffered for quite a long time. 
+
+{% include pull.html text="Commercial airlines had excused themselves from the operation due to its excessive risk, which meant that Heavy Lifting Cargo Airlines had to be chartered to take the load to England in four stages." %}
 
 The decade 1980–1 to 1990–1 was marked by the low growth syndrome of the Indian economy on the brink of defaulting on its debt in 1991, while the world around us was changing: Soviet Union was in perceptible economic decline, China had turned to the market and East Asia’s economic success was widely attributed to its free market policies.
 
@@ -99,7 +99,7 @@ We only had $1.2 billion in reserves—just about enough to meet three weeks of 
 
 15 July 1991, the motion of confidence—moved three days earlier. was at his philosophical best
 > What have I done? What had the government done? We know that there are no alternatives to what we have done. We have only salvaged the prestige of this country. Sarvanashe samutpanne ardham tyajati panditah. This is precisely what we have done. I do not say that the economy has been booming or is going to boom immediately. What I am saying is sarvanashe samputpanne.
- 
+
 Left parties and those that made up the National Front (like the Janata Dal) decided to walk out. The BJP voted ‘no’, but was hopelessly outnumbered.
 
 But then,the policy still faced more opposition within Congress, veterans like Arjun Singh were still not happy. But Rao was in no mood to stop. Later, Jairam Ramesh added a preamble honouring the foundational ideas of Jawaharlal Nehru and Indira Gandhi and the Cabinet accepted the note on 23 July. As, in his book-TO THE BRINK AND BACK, he said:

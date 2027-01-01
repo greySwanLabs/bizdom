@@ -58,11 +58,11 @@ Tea is more than just a beverage. It's a way of life! It is such an integral par
 ### Origin
 There are few things that are as simple yet as complicated as tea.
 
-{% include pull.html text="There are few things that are as simple yet as complicated as tea." %}
-
 Centuries back, the present day of the region of Assam was visited by Buddhist monks who used to the trek to and from China and India. One such Chinese monk brought back the seeds from a new-to-him plant, the tea bush.
 
 Soon, other Buddhist monks in Korea and Japan followed his example and each soon discovered that tea was just the brew to stimulate devotees to remain steadfast in their hours of prayer and meditation. All began planting tea seeds on their respective monastery properties.
+
+{% include pull.html text="There are few things that are as simple yet as complicated as tea." %}
 
 Another Tea Legend is about The Story Of Bodhidharma. Today he is the form of daruma dolls, as the God of Luck and plays a happier role in Japanese life. These dolls, usually red with a black beard and moustache, have just two white circles for eyes. No eyelids.
 
@@ -115,7 +115,7 @@ Col. Arthur Wellesley, was dispatched by General Meadows to cut off the retreat 
 John Munro was interested in, and he acquired some 227 sq miles of land by the late 1870s. Soon they will discover that tea was best suited for the soil and altitude. Scottish firm of James Finlay will later buy this place (in Nilgiris) and later sold this to JRD Tata ( and become Tata Tea).
 
 Now, British in order to enhance the cultivation of Tea, were connecting Railways, developing new Towns (Hill Stations). A new Assam Company and trade body (Indian Tea Association- ITA) was formed & Marwadis also had sniffed the potential & started getting the taste of this business.
-	
+
 Dwarakanath, Rabindranath’s grandfather was also involved in the trade so were almost all the Calcutta’s other large British firms, like Andrew Yule, Shaw Wallace, [Williamson-Magor](https://www.thebizdom.in/williamson-magor-victim-of-a-massive-debt-trap/) and Duncan Brothers.
 
 Tea was boosting British industrialism, as an invaluable relaxant and stimulant for workers. Thus allowing the growth of industry, cities and population that had an interlocking effect on the British Empire. And, they gained enormous wealth during its years of tea trade in India.

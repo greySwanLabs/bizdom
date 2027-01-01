@@ -64,12 +64,9 @@ read_next:
 - alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors
 - the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks
 ---
-
 Federal Bank crossed Rs 3.14 lakh crore in deposits in March 2026, with both its non-resident deposits and current and savings account balances exceeding Rs 1 lakh crore. The Aluva-based bank also reported handling around a fifth of India's inward personal remittances, a remarkably large share for an institution whose branch network began in central Kerala.
 
 Remittance market share does not mean the bank retains a fifth of all the money that enters India. But processing a transfer gives it an opportunity to earn fees and establish a relationship with the recipient. If the family retains some of that money in the bank, the transaction helps fund its lending business as well.
-
-{% include pull.html text="Remittance market share does not mean the bank retains a fifth of all the money that enters India." %}
 
 ## The Travancore chitty bank
 
@@ -77,19 +74,21 @@ In April 1931, a company called Travancore Federal Bank Limited was incorporated
 
 The bank suffered setbacks and was close to liquidation before a young lawyer, K.P. Hormis, and his relatives and associates acquired control in 1944. The new shareholders increased the paid-up capital to Rs 71,000 the following year and reconstituted the board.
 
+{% include pull.html text="Remittance market share does not mean the bank retains a fifth of all the money that enters India." %}
+
 Hormis moved the registered office to Aluva in May 1945. The town's proximity to Kochi, its railway links and the commercial activity taking shape around the Periyar made it a better base for a bank looking beyond agricultural lending in its original village. Branches at Angamally and Perumbavoor followed.
 
 In 1947, the board resolved to remove the Travancore prefix from its name, a change formally registered in 1949. The bank survived the wider consolidation of India's private banking industry and received an RBI banking licence in 1959.
 
 Federal then absorbed five Kerala lenders between 1964 and 1968, including Chalakudy Public Bank, Cochin Union Bank and Alleppey Bank. These acquisitions extended its reach in markets where a local bank's relationships with merchants and families were still difficult for a new entrant to reproduce.
 
-{% include pull.html text="Federal then absorbed five Kerala lenders between 1964 and 1968, including Chalakudy Public Bank, Cochin Union Bank and Alleppey Bank." %}
-
 ## The Gulf changed the deposit base
 
 In 1973, Federal received permission to deal in foreign exchange and opened an international banking department in Mumbai. It was an important change in the capabilities of what was then still a predominantly Kerala bank.
 
 The oil price increases of the 1970s led to rapid construction and investment in the Gulf. Kerala supplied a substantial share of the workers required by the region's hospitals, offices, construction sites and industrial companies. For households receiving their income from abroad, a bank branch became the domestic end of an international financial relationship.
+
+{% include pull.html text="Federal then absorbed five Kerala lenders between 1964 and 1968, including Chalakudy Public Bank, Cochin Union Bank and Alleppey Bank." %}
 
 Federal worked with exchange houses and other intermediaries to help customers [remit funds](https://www.thebizdom.in/angadias-the-men-who-carried-indias-merchant-wealth/). A worker in the United Arab Emirates could send money to dependants in Kerala without necessarily having to visit a Federal Bank branch overseas. The family could receive the rupees in a local account and use them for everyday expenditure or accumulate savings.
 

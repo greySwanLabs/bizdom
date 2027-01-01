@@ -63,7 +63,6 @@ read_next:
 - four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own
 - the-narrative-of-zomatos-ipo
 ---
-
 On 16 May 2026, during [Delhivery](https://www.thebizdom.in/delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks/)'s quarterly earnings call, an analyst asked its chief executive, Sahil Barua, whether further consolidation was likely in India's express logistics industry.
 
 Barua believed there was room for three major players: Delhivery, [Blue Dart](https://www.thebizdom.in/four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own/) and Shadowfax. Asked specifically about Xpressbees, he replied, “I don't see a reason for them to exist.”
@@ -124,13 +123,13 @@ In February 2022, Xpressbees joined them, following a $300 million funding round
 
 Only $100 million of that transaction went into the business as fresh capital. The remaining $200 million allowed existing shareholders, including Alibaba, to sell shares.
 
-{% include pull.html text="Only $100 million of that transaction went into the business as fresh capital. The remaining $200 million allowed existing shareholders, including Alibaba, to sell shares." %}
-
 ## Buying an older courier
 
 Xpressbees's next ambition was to reduce its dependence on online retail.
 
 In August 2023, it acquired Trackon, a Delhi-based courier company established in 2002, in an all-cash transaction. Trackon brought approximately Rs 350 crore in annual revenue and a network of franchisees serving small and medium businesses.
+
+{% include pull.html text="Only $100 million of that transaction went into the business as fresh capital. The remaining $200 million allowed existing shareholders, including Alibaba, to sell shares." %}
 
 The e-commerce specialist, which had built its reputation delivering online shopping orders, was now buying access to the traditional courier market.
 

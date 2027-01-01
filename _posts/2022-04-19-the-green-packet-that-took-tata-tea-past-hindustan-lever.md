@@ -70,7 +70,6 @@ read_next:
 - how-hindustan-lever-survived-the-licence-raj
 - making-of-tea-capitalism-culture-and-more
 ---
-
 In the early 1980s, Darbari Seth approved Tata Tea's push into consumer packets with four forbidding conditions: no advertising, no marketing team, no extra recruitment and no blending.
 
 This was an odd way to challenge [Hindustan Lever](https://www.thebizdom.in/how-hindustan-lever-survived-the-licence-raj/). Its Brooke Bond and Lipton brands had mastered the visible parts of consumer marketing: advertising, distribution and a dependable cup. Tata Tea had something different. It had gardens.
@@ -91,13 +90,13 @@ The pack did more than reduce costs. During his [Tata Salt](https://www.thebizdo
 
 Freshness was therefore not just an advertising line. It was built into where and how the tea was sealed.
 
-{% include pull.html text="Freshness was therefore not just an advertising line. It was built into where and how the tea was sealed." %}
-
 ## Tea rode with salt
 
 The second missing piece was distribution. Tata Tea did not need to construct a national sales network because another Seth-led company had already done much of the work.
 
 Tata Salt, launched in August 1983, was expanding beyond its production base at Mithapur in Gujarat. Its dealers, trucks and relationships with neighbourhood shops offered the green tea packets a ready passage to market. The connection mattered commercially and organisationally: Seth chaired businesses on both sides of it.
+
+{% include pull.html text="Freshness was therefore not just an advertising line. It was built into where and how the tea was sealed." %}
 
 Without auction detours, central packing and an initial advertising burden, Tata Tea could position its packets above loose tea but below established packaged brands. The customer paid a modest premium for sealed, garden-packed freshness, not for a costly marketing machine.
 
@@ -117,9 +116,9 @@ The larger leap came in 2000, when Tata Tea acquired Britain's Tetley for £271 
 
 The financing was as important as the purchase. A British special-purpose vehicle used £70 million in equity and £235 million in debt, including £45 million raised through global depositary receipts. The borrowing was secured against Tetley's assets and cash flows, without recourse to Tata Tea in India. A company roughly one-third Tetley's size had acquired it through India's first major successful cross-border leveraged buyout.
 
-The green packet had taken Tata Tea into consumer goods. Tetley made it an international beverages company.
-
 {% include pull.html text="That crossover did not belong to one invention or one chairman." %}
+
+The green packet had taken Tata Tea into consumer goods. Tetley made it an international beverages company.
 
 ## 19.2 per cent against 18.6 per cent
 

@@ -64,14 +64,13 @@ read_next:
 - the-loan-behind-a-shipload-of-malabar-ivory
 - surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock
 ---
-
 Among the ornaments recovered from [Mesopotamian sites](https://www.thebizdom.in/the-indian-trade-routes-hidden-in-the-english-dictionary/) are beads made of carnelian, a reddish stone, with delicate white designs upon their surfaces. These are usually called etched carnelian beads. The white pattern is not simply paint applied to an existing ornament. Making it involved treating the stone in such a way that firing produced a permanent change in the surface.
 
 Beads of this kind have been found at Ur, Kish and other ancient settlements in what is now Iraq. Many of the archaeologists who have studied them associate a distinctive group with the settlements of the Indus civilisation. Similar objects and evidence of jewellery manufacture have been recovered much farther east, at Harappan sites on the Indian subcontinent.
 
-It is a remarkable journey for something small enough to sit in the palm of a hand. The people who buried beads at Ur in the third millennium BC were separated by thousands of kilometres from the settlements in which similar ornaments were manufactured. The evidence for the connection comes not from a surviving merchant's letter, but from the physical characteristics of the products.
-
 {% include pull.html text="A buyer who found a finished ornament in Mesopotamia was purchasing the result of work which was not easily reproduced simply by acquiring a piece of the same mineral." %}
+
+It is a remarkable journey for something small enough to sit in the palm of a hand. The people who buried beads at Ur in the third millennium BC were separated by thousands of kilometres from the settlements in which similar ornaments were manufactured. The evidence for the connection comes not from a surviving merchant's letter, but from the physical characteristics of the products.
 
 ## Etched carnelian and its craft
 

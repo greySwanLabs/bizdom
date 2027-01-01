@@ -67,7 +67,6 @@ read_next:
 - great-eastern-shipping-the-sugar-traders-who-bought-a-ship
 - the-narrative-of-zomatos-ipo
 ---
-
 In July 2014, Nykaa announced that it had raised Rs 20 crore from a group of private investors. The two-year-old Mumbai company stocked more than 300 beauty brands and 10,000 different products, and was preparing to open its first physical store at Terminal 3 of Delhi's international airport.
 
 Among its earliest investors was a family whose fortunes had been made transporting iron ore, coal and other commodities across the world's oceans.
@@ -88,13 +87,13 @@ In 2011, he acquired Fleet Management from Noble and subsequently disposed of mo
 
 The company took its name from the caravel, the small sailing vessel associated with European maritime exploration during the fifteenth century.
 
-{% include pull.html text="The company took its name from the caravel, the small sailing vessel associated with European maritime exploration during the fifteenth century." %}
-
 ## The investment banker selling lipstick
 
 Falguni Nayar belonged to the 1985 graduating batch of IIM Ahmedabad, where her classmates included cricket commentator Harsha Bhogle and her future husband, Sanjay Nayar.
 
 After spending nearly two decades at Kotak Mahindra, Falguni left investment banking in 2012 at the age of 49. Her father had run a small bearings business in Bombay, and she had grown up familiar with the workings of a family enterprise.
+
+{% include pull.html text="The company took its name from the caravel, the small sailing vessel associated with European maritime exploration during the fifteenth century." %}
 
 She named her company Nykaa, drawing upon the Sanskrit word *nayika*, the heroine or leading lady. The registered corporate name, FSN E-Commerce Ventures, incorporated her own initials.
 

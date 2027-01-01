@@ -64,7 +64,6 @@ read_next:
 - the-industrial-children-of-indias-nuclear-programme
 - hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop
 ---
-
 In February 1989 members of India's Parliament were informed that a fire at Semiconductor Complex Limited in the Punjab had extensively damaged the company's device-manufacturing facilities and part of its research establishment. The administration and some computer-aided design facilities remained intact. The physical apparatus needed to manufacture integrated circuits had suffered a much more serious loss.
 
 {% include pull.html text="In semiconductors, rebuilding after eight years meant establishing a factory in an industry which had undergone several rounds of technological change." %}
@@ -79,11 +78,11 @@ India's government established Semiconductor Complex Limited to acquire the tech
 
 Five micrometres is a very small distance by the standards of most engineering industries. In the semiconductor business, however, it was a measure of a rapidly changing manufacturing technology. Reducing the dimensions of structures on a chip could enable manufacturers to incorporate more components within the same area or obtain other desirable characteristics. Each advance could require substantial investment in equipment and knowledge.
 
+{% include pull.html text="In the years taken for reconstruction, semiconductor manufacturers elsewhere continued to improve their equipment, develop new processes and invest in facilities with greater capacity." %}
+
 The early products made at Mohali included circuits intended for relatively familiar devices. A company producing watches or [telecommunications equipment](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/) needed a particular integrated circuit to do a particular job. Designing that chip and having it manufactured locally involved a different set of capabilities from assembling a device using an imported chip. The factory therefore represented an attempt to build an earlier link in India's electronics supply chain.
 
 The fire was an especially severe setback because the buildings contained manufacturing environments and equipment which could not simply be replaced by purchasing another ordinary factory. Even when the cause of the damage was investigated, the more important commercial question was how to recover the productive capability. Officials told Parliament about the inquiry and subsequent evidence being considered. The publicly available record does not justify presenting deliberate sabotage as an established explanation.
-
-{% include pull.html text="In the years taken for reconstruction, semiconductor manufacturers elsewhere continued to improve their equipment, develop new processes and invest in facilities with greater capacity." %}
 
 ## Rebuilding after 1989
 

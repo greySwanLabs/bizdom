@@ -68,7 +68,6 @@ read_next:
 - the-green-packet-that-took-tata-tea-past-hindustan-lever
 - big-bazaar-and-dmart-two-ways-to-sell-to-india
 ---
-
 Every financial filing issued by Trent Limited carries a 21-character Corporate Identification Number: **L24240MH1952PLC008951**.
 
 The year embedded in that number is 1952. Westside did not exist then, and neither did Trent. The company incorporated on 5 December 1952 was [Lakmé](https://www.thebizdom.in/the-making-of-lakme/) Limited, a manufacturer of cosmetics, toiletries and perfumes.
@@ -145,13 +144,13 @@ Noel Tata subsequently expanded Westside around a predominantly private-label mo
 
 This allowed Trent to retain a larger share of the retail margin, although it also assumed the risks of unsold inventory.
 
-{% include pull.html text="This allowed Trent to retain a larger share of the retail margin, although it also assumed the risks of unsold inventory." %}
-
 ## The return of cosmetics
 
 Trent experimented with several retail formats over the following years. It entered grocery retail with Star Bazaar in 2004, acquired a controlling interest in the Landmark bookstore chain in 2005, and partnered with Spain's Inditex to bring Zara to India.
 
 An earlier experiment in affordable clothing, Fashion Yatra, proved unsuccessful. Trent revisited the segment with Zudio, initially testing the brand within its existing retail operations in 2016 before expanding it into standalone stores.
+
+{% include pull.html text="This allowed Trent to retain a larger share of the retail margin, although it also assumed the risks of unsold inventory." %}
 
 By September 2026, Trent operated 311 Westside stores and 999 Zudio outlets. Its standalone revenue for FY26 had reached Rs 19,701 crore.
 

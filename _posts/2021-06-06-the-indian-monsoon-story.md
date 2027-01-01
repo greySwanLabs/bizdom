@@ -63,6 +63,8 @@ Pliny the Elder labelled it Hippalus after the legendary sailor, but Roman and G
 
 It could have also come from another word-from wasama - ‘to mark’ and thus also meant ‘appropriate season (for a voyage, pilgrimage, etc.)’. For European traders, it was a new concept as they knew only summer, autumn, winter & spring. Then came Portuguese.
 
+{% include pull.html text="You can take our pepper, but you will never be able to take our rains." %}
+
 Portuguese sailors in the Indian Ocean discovered this Arabic word and started using it to indicate the season when the winds were just right to begin sailing towards the East Indies. The same was followed by Dutch traders and the word entered into English somewhere in 1584.
 
 ### What is it all about?
@@ -77,8 +79,6 @@ Legend has it that before leaving, Vasco Da Gama dares to ask the Zamorin of Cal
 ## Monsoon regions of India.
 ![](https://pbs.twimg.com/media/E2Pcz2EX0AQIpbP?format=png&name=small)
 The monsoons will travel towards the Malabar between May and October each year. Water currents from the south-west Arabian sea give rise to thunderstorms and showers that can last up to 10 days. Thus, the monsoon was the name given to the season of periodic winds experienced in the Indian seas.
-
-{% include pull.html text="You can take our pepper, but you will never be able to take our rains." %}
 
 But there is more than just rain involved. The three months that make up this season are critical for India’s economy as some 7–8% GDP comes from agriculture. The amount of our agricultural productivity relies on the Monsoons for a majority of India’s population.
 ![](https://pbs.twimg.com/media/E2PeKnlXMA8TEBN?format=png&name=small)

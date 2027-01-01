@@ -65,24 +65,23 @@ read_next:
 - the-indian-trade-routes-hidden-in-the-english-dictionary
 - maritime-trade-orissa
 ---
-
 On 2 November 1834, a ship called the Atlas arrived at Port Louis, Mauritius, from Calcutta. On board were thirty-six Indian labourers recruited for the firm of Hunter, Arbuthnot and Company. Their contracts specified five years of service, monthly wages of Rs 5, maintenance and other allowances. A [sugar plantation](https://www.thebizdom.in/sugar-shakkar-cheeni-and-misri/) on an island in the Indian Ocean was acquiring workers from a country whose villages its owners had never visited.
-
-{% include pull.html text="Their contracts specified five years of service, monthly wages of Rs 5, maintenance and other allowances." %}
 
 ## Why sugar planters needed new workers
 
 The timing is significant. Britain had passed the Slavery Abolition Act the previous year. From August 1834, slavery was abolished across much of the British Empire, although the transition through compulsory apprenticeship prolonged many features of the old system. In Mauritius, which Britain had taken from France in 1810, sugar was a substantial commercial industry built on enslaved labour. Planters needed an alternative supply of workers.
 
+{% include pull.html text="A contract that appeared to be a voluntary agreement in the office of a magistrate could be enforced in circumstances where the worker had very little bargaining power." %}
+
 India presented a possibility because several pieces of the arrangement were already in place. British agency houses in Calcutta financed trade across the Indian Ocean. Ships carried passengers and cargo to Mauritius. Labour recruiters in eastern India could assemble groups of workers for employment away from their villages. The additional instrument was a contract that bound the worker to an employer for a specified term.
+
+{% include pull.html text="Their contracts specified five years of service, monthly wages of Rs 5, maintenance and other allowances." %}
 
 ## Recruiting depots and contract terms
 
 The arrangement eventually acquired its own infrastructure. Planters ordered labour through recruiting agents. Local intermediaries assembled prospective migrants and brought them to depots near the port. Officials were supposed to establish whether the men and women understood the agreements. Medical examinations, shipping arrangements and registration followed. Upon arrival, the workers were allocated to estates.
 
 The cost of bringing a labourer to the island was therefore rather more than the monthly wage. It included recruitment, transport, accommodation at the depot, the ocean passage and administrative charges. An estate could calculate these expenses against several years of expected labour. For the migrant, however, the financial calculation was quite different. His wages were payable far from home, his ability to change employers was severely restricted, and the expense of returning to India could be prohibitive.
-
-{% include pull.html text="A contract that appeared to be a voluntary agreement in the office of a magistrate could be enforced in circumstances where the worker had very little bargaining power." %}
 
 ## Suspensions and colonial expansion
 

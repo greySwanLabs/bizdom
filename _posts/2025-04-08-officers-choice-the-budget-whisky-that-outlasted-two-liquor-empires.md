@@ -69,7 +69,6 @@ read_next:
 - the-battle-for-lt-the-chhabrias-ambanis-and-birlas
 - mcdowells-of-whisky-cola-and-pizzas
 ---
-
 On 2 July 2024, Allied Blenders and Distillers listed on the National Stock Exchange at Rs 320 a share, against an issue price of Rs 281. The listing valued the company at roughly Rs 8,890 crore. Its prospects rested overwhelmingly on one bottle: Officer's Choice, a mass-market whisky sold at the lower end of Indian liquor shops. A decade earlier, it had overtaken Johnnie Walker in global sales volume.
 
 The promoter behind the listing was Kishore Chhabria, a man who shunned newspaper profiles, kept the same cook for more than three decades and had turned teetotaller. For much of the 1980s and 1990s, he was simply the younger brother and operational lieutenant of Manohar "Manu" Chhabria, the Dubai-based corporate raider. The more conspicuous combatants were Manu and Vijay Mallya, the flamboyant chairman of the United Breweries Group. Yet Kishore emerged from their battles with the one brand that both sides had, at different points, allowed to slip away.
@@ -92,25 +91,25 @@ By April 1992, the Chhabria brothers had turned on each other. Manu accused Kish
 
 Kishore left with BDA, but he still needed distribution and a corporate shield against his elder brother. He found both with Manu's old adversary.
 
-{% include pull.html text="Kishore left with BDA, but he still needed distribution and a corporate shield against his elder brother." %}
-
 ## A title without control
 
 In 1993 and 1994, Kishore allied with Mallya. BDA became a wholly owned subsidiary of Herbertsons, the United Breweries Group company that owned Bagpiper whisky, Honey Bee brandy and Romanov vodka. Kishore and Mallya each held 26 per cent of Herbertsons. Mallya remained chairman; Kishore received the title of executive vice-chairman, a generous salary and a Mercedes.
 
 What he did not receive was operating control. As Kishore later recounted, Mallya had no intention of sharing it. The partnership had put Officer's Choice and Bagpiper under one roof, but left the man who brought the former with little say over the company.
 
+{% include pull.html text="Kishore left with BDA, but he still needed distribution and a corporate shield against his elder brother." %}
+
 Kishore responded through the stock market. Between October 1994 and 1997, a cluster of investment firms associated with him bought Herbertsons shares in separate transactions. IMFA Holdings acquired nearly 11 per cent, Mahameru Trading just under 5 per cent, and smaller lots went to other firms. The full position became clear only when the scale of buying emerged in late 1997 and 1998: Kishore and his associates had assembled roughly 49 per cent of the company.
 
 This was no longer a dispute over an executive's authority. Mallya faced the possibility of losing Herbertsons, including Bagpiper and the subsidiary that held Officer's Choice, to the partner he had invited in.
-
-{% include pull.html text="This was no longer a dispute over an executive's authority. Mallya faced the possibility of losing Herbertsons, including Bagpiper and the subsidiary that held Officer's Choice, to the partner he had invited in." %}
 
 ## The creeping ambush
 
 The fight moved through the Bombay High Court, the Company Law Board and the Securities and Exchange Board of India. At issue was whether Kishore and the investment firms had acted in concert and breached the 1994 Takeover Code by acquiring their stakes without making a mandatory public offer to other shareholders.
 
 In February 2002, SEBI ordered Kishore to reduce his holding to below 10 per cent. He appealed, and the Securities Appellate Tribunal struck down the divestment order. The legal victory kept his Herbertsons position alive, but it did not give him an operating business of his own. Officer's Choice remained inside the disputed structure.
+
+{% include pull.html text="This was no longer a dispute over an executive's authority. Mallya faced the possibility of losing Herbertsons, including Bagpiper and the subsidiary that held Officer's Choice, to the partner he had invited in." %}
 
 A settlement dated 11 February 2005 finally separated the partners. Mallya retained Herbertsons and Bagpiper. Kishore exited with BDA, Officer's Choice and about Rs 131 crore. After years of litigation and a creeping acquisition that nearly cost Mallya control, the two men divided the brands rather than continuing to share the company.
 

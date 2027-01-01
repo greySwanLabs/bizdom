@@ -66,11 +66,11 @@ The association of the Nath family with the printing business goes back to 1911,
 
 Vishwa Nath grew up playing with the metal letters used in the family's printing press. By the time he was in the eighth standard, he had already decided that he would publish magazines. Many years later, he recounted his childhood and his experiences of growing up during the freedom movement to V.S. Naipaul, who wrote about him in *India: A Million Mutinies Now* (1990).
 
-{% include pull.html text="Vishwa Nath grew up playing with the metal letters used in the family’s printing press." %}
-
 Delhi Press dates its establishment as a publishing house to 1939. Its first magazine, *Caravan*, came out in 1940, carrying fiction, humour, articles on international affairs and abridged versions of literary works.
 
 Five years later, Vishwa Nath launched a Hindi monthly called *Sarita* (meaning river). Priced at one rupee, an average issue ran into 120 pages, with some editions extending to 200 pages.
+
+{% include pull.html text="Vishwa Nath grew up playing with the metal letters used in the family’s printing press." %}
 
 The timing of its launch coincided with a change in the geography of Indian publishing. Calcutta, Lucknow and Allahabad had traditionally been important centres of publishing. In the years following Independence, Delhi and Bombay emerged as centres of commercial Hindi publishing, with several writers moving out of Allahabad. The requirements of the newly formed government for Hindi translators and bilingual officials also brought literary figures such as Harivansh Rai Bachchan and Ramdhari Singh Dinkar to Delhi.
 

@@ -64,10 +64,9 @@ read_next:
 - ram-advani-the-bookseller-of-hazratganj
 - mayapuri-the-press-that-gave-us-motu-patlu
 ---
+{% include pull.html text="The church possessed both an intended audience and the resources to finance such publications." %}
 
 In the middle of the sixteenth century [a printing press](https://www.thebizdom.in/nawal-kishore-empire-of-books/) was sent out from Europe for use in the Jesuit activities planned in Ethiopia. Its journey around the Cape of Good Hope brought it to Portuguese India in 1556. The arrangements for the Ethiopian mission encountered delays and obstacles, and the press was instead put to work in Goa. India obtained a machine for printing books considerably earlier than many people associate with the history of its publishing business.
-
-{% include pull.html text="The church possessed both an intended audience and the resources to finance such publications." %}
 
 ## A press diverted from Ethiopia
 

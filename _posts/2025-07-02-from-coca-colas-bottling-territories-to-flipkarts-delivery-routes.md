@@ -68,7 +68,6 @@ read_next:
 - where-2-technologies-the-sydney-desktop-app-that-became-google-maps
 - naspers-the-32-million-tencent-bet-and-indias-internet
 ---
-
 In December 2015, when [Flipkart](https://www.thebizdom.in/flipkart-the-making-of-an-indian-retailer/) acquired a substantial stake in MapmyIndia, the country's largest e-commerce company was attempting to solve a problem that had little to do with online shopping: the Indian address.
 
 A delivery address in India could contain the name of a neighbourhood, a nearby temple, a prominent sweet shop and instructions to take the second left. None of these necessarily corresponded to a standardised database. For an e-commerce company making millions of deliveries, the absence of reliable geographic information translated into an expensive logistics problem.
@@ -93,13 +92,13 @@ India's emerging telecom industry provided the next opportunity. Mobile operator
 
 The company was gradually accumulating something more valuable than the software with which it had started: a proprietary geographical database of India.
 
-{% include pull.html text="The company was gradually accumulating something more valuable than the software with which it had started: a proprietary geographical database of India." %}
-
 ## A year before Google Maps
 
 In 2004, the Vermas' son, Rohan, then an undergraduate at Stanford University, helped develop and launch MapmyIndia.com, an interactive online mapping portal. [Google Maps would make its public debut](https://www.thebizdom.in/where-2-technologies-the-sydney-desktop-app-that-became-google-maps/) in February 2005.
 
 MapmyIndia subsequently entered the satellite navigation market, launching personal GPS navigation devices in 2007, at a time when smartphones were yet to become ubiquitous in India.
+
+{% include pull.html text="The company was gradually accumulating something more valuable than the software with which it had started: a proprietary geographical database of India." %}
 
 Its technology attracted an interesting collection of investors. Qualcomm brought its expertise in wireless technologies, while Japan's Zenrin, one of the world's leading digital mapmakers, invested in the company in 2011.
 
@@ -125,13 +124,13 @@ Unlike several Indian consumer internet companies approaching the public markets
 
 Much of its business remained invisible to the ordinary consumer. Someone using a navigation system inside a car or tracking an e-commerce delivery could be using MapmyIndia's underlying technology without ever encountering its brand.
 
-{% include pull.html text="Much of its business remained invisible to the ordinary consumer." %}
-
 ## The trouble with becoming a consumer brand
 
 By FY24, 71 customers accounted for 80 per cent of MapmyIndia's revenue. Two years earlier, the corresponding number had been 35, reflecting a gradual broadening of its enterprise customer base.
 
 Yet the attraction of building a consumer-facing business remained.
+
+{% include pull.html text="Much of its business remained invisible to the ordinary consumer." %}
 
 In November 2024, the board approved a proposal under which Rohan Verma would establish a separate venture focused on consumer applications. The listed company would acquire a 10 per cent equity stake and invest another Rs 35 crore through compulsorily convertible debentures.
 

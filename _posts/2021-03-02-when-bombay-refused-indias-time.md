@@ -65,14 +65,13 @@ read_next:
 - wheeler-higginbotham-railway-booksellers
 - the-parsis-and-the-making-of-bombays-newspaper-industry
 ---
-
 For much of the first half of the twentieth century, a resident of Bombay could consult two clocks in the city and receive two different answers. Railway clocks observed Indian Standard Time. A number of municipal clocks continued to display Bombay Time, approximately thirty-nine minutes behind it.
-
-{% include pull.html text="A person travelling from Bombay to Calcutta could adjust his watch on arrival without inconveniencing very many people." %}
 
 ## Why railways and telegraphs needed standard time
 
 Until railways began carrying passengers over considerable distances, there was little reason for clocks in two towns to agree. Local time was established with reference to the sun. A person travelling from Bombay to Calcutta could adjust his watch on arrival without inconveniencing very many people. The railway changed that arrangement because a train left one town, passed through several others and arrived at its destination according to a single printed timetable.
+
+{% include pull.html text="If the factory expected him at six according to the new clock, he would have to start his journey considerably earlier by the old one." %}
 
 [Telegraphy](https://www.thebizdom.in/power-of-information/) produced a similar problem. A message sent from one office and received at another could appear to have arrived before it was sent if the clerks recorded their respective local times without noting the difference. Large railway and telegraph networks consequently began using standard time references before the general population did.
 
@@ -80,9 +79,9 @@ Until railways began carrying passengers over considerable distances, there was 
 
 The [International Meridian Conference](https://www.thebizdom.in/the-longitude-and-british-empire/), held in Washington in 1884, adopted the meridian through Greenwich as the principal reference for longitude and time. The conference did not directly establish the time zones of every country, but its decisions made a common international arrangement much easier. British India developed several competing time conventions, among them the time observed by the Madras Observatory, which the railways adopted widely.
 
-The government subsequently chose a single standard corresponding to the longitude of 82 degrees and 30 minutes east of Greenwich, five and a half hours ahead of Greenwich Mean Time. Indian Standard Time came into general official use on 1 January 1906.
+{% include pull.html text="A person travelling from Bombay to Calcutta could adjust his watch on arrival without inconveniencing very many people." %}
 
-{% include pull.html text="If the factory expected him at six according to the new clock, he would have to start his journey considerably earlier by the old one." %}
+The government subsequently chose a single standard corresponding to the longitude of 82 degrees and 30 minutes east of Greenwich, five and a half hours ahead of Greenwich Mean Time. Indian Standard Time came into general official use on 1 January 1906.
 
 ## Mill protests and municipal resistance
 

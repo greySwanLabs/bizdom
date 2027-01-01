@@ -71,7 +71,6 @@ questions:
 - Which Indian surnames come from keeping accounts?
 - What did the name Gandhi originally mean?
 ---
-
 In 1379, the tax collector in the English village of Great Harwood had quite a few Johns to contend with.
 
 John of Stansfeld, John of Rathedale, John of Stereland and John of Walbouk all paid four pence each. So did John the Bold.
@@ -182,8 +181,6 @@ A merchant who took old coins to a Mughal mint might first consult a **Sarraf**,
 
 The Arabic *sarraf* survives in India as **Sarraf** and **Saraf**. In some north Indian towns you can still find the jewellers by asking for the *sarafa bazaar*. In the name of the market we have retained the occupation of the men who did business there.
 
-{% include pull.html text="In the name of the market we have retained the occupation of the men who did business there." %}
-
 In Gujarat a **Parekh** or **Parikh**, from the Sanskrit *parikshaka*, was an examiner. In the bullion trade he tested the metal, as did the **Choksi**. A **Soni** or **Sonar** worked the gold. A **Zaveri** or **Jhaveri** dealt in jewels. And a **Nanavati** was a money changer.
 
 The English even made a verb of Shroff. To *shroff* money was to sort the coins and calculate the discount on each lot. By the time the compilers of *Hobson-Jobson* got around to the word, people were shroffing horses, men and even facts, sifting the good from the bad.
@@ -191,6 +188,8 @@ The English even made a verb of Shroff. To *shroff* money was to sort the coins 
 ### Who kept the Poddars’ accounts?
 
 One of the best-known Marwari firms of the 19th century, Tarachand Ghanshyamdas, belonged to the Poddars.
+
+{% include pull.html text="In the name of the market we have retained the occupation of the men who did business there." %}
 
 A branch of Tarachand Ghanshyamdas was supervised by a *munim*. Under him worked a number of *gomashtas*, or clerks. One wrote up the cashbook, another might copy out the *hundis*, the bills on which the firm received and remitted money.
 

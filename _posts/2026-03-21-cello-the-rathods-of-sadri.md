@@ -99,13 +99,13 @@ As covered in our earlier story on [Finolex](https://www.thebizdom.in/finolex-th
 
 Another Bombay-based businessman who had entered plastics manufacturing was Vrajlal Parekh. In 1934, Parekh had started manufacturing metal buttons using a single machine. In 1950, he acquired machinery from Windsor for processing plastics and established National Plastics. A subsequent business established by the Parekh family in 1981 would become Nilkamal Plastics.
 
+{% include pull.html text="The insulated casserole gradually became a familiar object in Indian kitchens." %}
+
 Cello introduced its own range of branded plastic household products in 1982, followed by a dedicated thermoware manufacturing facility in 1986.
 
 According to Ghisulal's grandson Gaurav, the idea for one of Cello's most successful products came during his grandfather's visit to the United States, where he encountered small insulated plastic containers used for storing food.
 
 The product was adapted for Indian households, where rotis were frequently prepared well before the family sat down for a meal. The insulated casserole gradually became a familiar object in Indian kitchens.
-
-{% include pull.html text="The insulated casserole gradually became a familiar object in Indian kitchens." %}
 
 Incidentally, the word *casserole* comes from French, where it refers to a cooking vessel. In India, the word acquired a somewhat different commercial meaning, referring largely to an insulated container used for keeping cooked food warm.
 

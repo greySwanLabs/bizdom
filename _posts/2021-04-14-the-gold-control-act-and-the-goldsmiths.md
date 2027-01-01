@@ -64,12 +64,9 @@ read_next:
 - the-pursuit-of-gold
 - bretton-woods-the-making-and-unmaking-of-an-economic-order
 ---
-
 For an Indian goldsmith in January 1963, a government order changed one of the basic specifications of his trade. The new Gold Control Rules restricted the purity of newly manufactured gold ornaments to fourteen carats. Much of his clientele had been buying jewellery of [twenty-two carats](https://www.thebizdom.in/muthoot-the-gold-loan-bankers-of-kerala/) for generations.
 
 The difference was considerable. Twenty-two-carat gold contains approximately 92% gold by weight. Fourteen-carat material contains just over 58%, with the remainder consisting of other metals. Both could be manufactured into a bangle, but they represented very different quantities of a precious metal. In a market where a woman might sell or pledge the bangle many years later, the distinction mattered as much as its appearance.
-
-{% include pull.html text="Both could be manufactured into a bangle, but they represented very different quantities of a precious metal." %}
 
 ## War reserves and currency pressure
 
@@ -81,11 +78,13 @@ Restrictions on gold imports were already in place. But gold carried considerabl
 
 The government decided to extend control into the domestic market. Dealers had to be licensed, goldsmiths registered or certified, and transactions recorded. The rules initially imposed the fourteen-carat limit and placed various restrictions on possession and manufacture. Changes introduced in 1966 withdrew the purity limitation, but the larger system of administrative control remained. In 1968, it was consolidated through the Gold (Control) Act.
 
+{% include pull.html text="Both could be manufactured into a bangle, but they represented very different quantities of a precious metal." %}
+
 The difficulty was that gold did not enter the domestic trade solely through an importer. An elderly woman needing money could sell an ornament made decades earlier. A family preparing for a wedding could have inherited jewellery melted and made into new pieces. A goldsmith might receive material from a customer, charge only for workmanship and return the finished article.
 
-Regulating these transactions required the authorities to distinguish between old ornaments, newly acquired metal, stock held by a dealer and gold being temporarily held by a craftsman. The same piece of metal could pass through all four categories without entering the country again.
-
 {% include pull.html text="The unofficial trade remained profitable as long as the domestic price sufficiently exceeded the international price." %}
+
+Regulating these transactions required the authorities to distinguish between old ornaments, newly acquired metal, stock held by a dealer and gold being temporarily held by a craftsman. The same piece of metal could pass through all four categories without entering the country again.
 
 ## Compliance costs for artisans
 

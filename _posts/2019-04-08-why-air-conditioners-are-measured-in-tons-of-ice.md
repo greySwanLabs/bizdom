@@ -75,7 +75,6 @@ sources:
 - title: Stuart W. Cramer's 1906 coinage of air conditioning and technical definitions of the ton of refrigeration, as cited
   publisher: Engineering reference records
 ---
-
 On 17 July 1902, Willis Haviland Carrier, a 25-year-old mechanical engineer and a recent graduate of Cornell University, completed the drawings for what is generally regarded as the first modern air-conditioning system. His client, the Sackett & Wilhelms Lithography and Printing Company in Brooklyn, had little interest in making its employees more comfortable.
 
 Its problem was paper.
@@ -100,13 +99,13 @@ As mechanical refrigeration began replacing harvested ice, manufacturers needed 
 
 One ton of refrigeration amounts to 12,000 British Thermal Units (BTU) per hour, or approximately 3.52 kilowatts of cooling capacity. Thus, Carrier's original Brooklyn installation was effectively a 54-ton air-conditioning system.
 
-{% include pull.html text="One ton of refrigeration amounts to 12,000 British Thermal Units (BTU) per hour, or approximately 3.52 kilowatts of cooling capacity." %}
-
 ## From cinema halls to Indian palaces
 
 In 1915, Carrier and six associates established the Carrier Engineering Corporation. During the 1920s, [cinema theatres](https://www.thebizdom.in/pvr-the-transport-family-that-built-indias-multiplex-habit/) became important customers for the emerging industry, offering audiences an escape from the summer heat alongside their entertainment.
 
 According to Carrier's corporate history, it installed India's first air-conditioning system at Jaipur's Rambagh Palace in 1936. Carrier India was formally established fifty years later, in 1986, followed by its manufacturing facility in Gurgaon in 1988.
+
+{% include pull.html text="One ton of refrigeration amounts to 12,000 British Thermal Units (BTU) per hour, or approximately 3.52 kilowatts of cooling capacity." %}
 
 More than a century after naturally harvested ice lost its commercial importance, a customer buying a 1.5-ton split [air conditioner](https://www.thebizdom.in/havells-the-name-that-came-with-the-purchase/) in India is still using a unit of measurement inherited from the nineteenth-century ice trade.
 

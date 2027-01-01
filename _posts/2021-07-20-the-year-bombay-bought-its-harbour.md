@@ -62,7 +62,6 @@ read_next:
 - sumati-morarjee-the-lioness-of-indian-shipping
 - cotton-railways-and-the-making-of-bombay
 ---
-
 On 17 November 1869 the Suez Canal was formally opened. Ships could sail between the Mediterranean and the Red Sea without going around the southern tip of Africa. For Bombay, the reduction in the distance to Britain was considerable. Yet another, less celebrated transaction in the same year was almost as significant to the history of the city. The Government acquired the harbour property of the Elphinstone Land and Press Company for about £2 million.
 
 {% include pull.html text="A shipping company which had spent a large sum acquiring a steamer wanted to keep it travelling and earning money, not waiting outside a harbour for merchants to move their cargo through scattered arrangements." %}
@@ -77,9 +76,9 @@ The Government acquired more than a speculative land holding. It obtained comple
 
 The original Bombay waterfront had evolved around a trade conducted by sailing ships. Cargo was transferred by smaller vessels, or landed through a succession of privately controlled facilities. An exporter needed several people to move merchandise the last short distance from a warehouse to a ship. Navigation, the monsoon and tides influenced the time at which a vessel could be loaded.
 
-[Steamships](https://www.thebizdom.in/the-tata-shipping-line-that-lasted-a-year/), particularly those travelling through the Suez Canal, changed the problem. Their regularity made them commercially valuable. A shipping company which had spent a large sum acquiring a steamer wanted to keep it travelling and earning money, not waiting outside a harbour for merchants to move their cargo through scattered arrangements. It needed sheltered berths, equipment capable of transferring goods quickly and warehouses close to the water.
-
 {% include pull.html text="A bale of cotton arriving by train could be stored near the ship on which it was to leave India." %}
+
+[Steamships](https://www.thebizdom.in/the-tata-shipping-line-that-lasted-a-year/), particularly those travelling through the Suez Canal, changed the problem. Their regularity made them commercially valuable. A shipping company which had spent a large sum acquiring a steamer wanted to keep it travelling and earning money, not waiting outside a harbour for merchants to move their cargo through scattered arrangements. It needed sheltered berths, equipment capable of transferring goods quickly and warehouses close to the water.
 
 ## Ships and wet docks
 

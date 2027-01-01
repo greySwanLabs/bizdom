@@ -77,7 +77,6 @@ sources:
 - title: H. E. Morgan letter in the Daily Chronicle (11 August 1914) and historical accounts of Selfridges, as cited
   publisher: Daily Chronicle and retail archives
 ---
-
 On 9 November 1914, barely three months after Britain entered the First World War, [Winston Churchill](https://www.thebizdom.in/operation-fish/), then First Lord of the Admiralty, addressed an audience at London's Guildhall.
 
 He described the attitude of the British people through a rather memorable motto:
@@ -94,6 +93,8 @@ Harry Gordon Selfridge, an American businessman who had previously worked at Mar
 
 One of his advertising associates was H. E. Morgan, who also worked with the British bookselling and publishing business W. H. Smith. In a letter published in the *Daily Chronicle* on 11 August 1914, Morgan employed the expression "business as usual" to articulate the commercial response to the outbreak of war.
 
+{% include pull.html text="Continuing to manufacture, trade and shop became something of a patriotic duty." %}
+
 Selfridges adopted the slogan, as did its rival Harrods.
 
 [David Lloyd George](https://www.thebizdom.in/alcohol-and-the-business-of-war/), Britain's Chancellor of the Exchequer, had already used similar language while reassuring bankers and businessmen about the government's economic policy.
@@ -102,18 +103,16 @@ At the time, the British government expected that the war could be financed with
 
 The realities of a prolonged war soon made this policy untenable. Government intervention in manufacturing, transportation and food distribution increased considerably. By 1918, rationing and [price controls](https://www.thebizdom.in/how-hindustan-lever-survived-the-licence-raj/) had become features of everyday British life.
 
-{% include pull.html text="Continuing to manufacture, trade and shop became something of a patriotic duty." %}
-
 ## From shopfront reassurance to Blitz defiance
 
 The expression returned during the Second World War. London shopkeepers whose premises had suffered extensive damage during the Blitz displayed notices announcing that they were conducting business as usual. What had once been a commercial reassurance had become an expression of civilian defiance.
-
-{% include pull.html text="What had once been a commercial reassurance had become an expression of civilian defiance." %}
 
 ## A warning against business as usual
 
 By the latter half of the twentieth century, the phrase had acquired a rather different meaning.
 
 In his famous 1963 *I Have a Dream* speech, Martin Luther King Jr. warned against America returning to "business as usual" without addressing racial injustice.
+
+{% include pull.html text="What had once been a commercial reassurance had become an expression of civilian defiance." %}
 
 The same expression that Selfridge had used to encourage shoppers and Churchill to reassure a nation at war was now being used to describe the dangers of allowing existing arrangements to continue unchanged.

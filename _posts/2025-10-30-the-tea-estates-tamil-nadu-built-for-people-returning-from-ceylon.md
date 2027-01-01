@@ -78,7 +78,6 @@ sources:
   url: https://timesofindia.indiatimes.com/city/coimbatore/handing-over-leased-forest-land-will-benefit-tantea-min/articleshow/95312535.cms
   publisher: The Times of India
 ---
-
 In November 2022, the Tamil Nadu government issued an order asking its tea plantation corporation to return 2,152 hectares of leased land to the Forest Department. The company, TANTEA, had been experiencing financial difficulties and a shortage of workers. The order was expected to affect plantations at Valparai and Naduvattam, among other places.
 
 {% include pull.html text="The new crop required a regular supply of labour for tending the bushes and plucking the leaves." %}
@@ -93,13 +92,13 @@ The origins of this population lay in the business of another crop: coffee. Duri
 
 The relationship between an employer and a plantation worker acquired a second dimension when Ceylon became independent in 1948. The new country's citizenship laws left a large proportion of the Indian-origin estate population without recognised citizenship. Many had spent their entire lives in Ceylon. India was an ancestral country for them, but citizenship in India was by no means assured either.
 
+{% include pull.html text="It could not necessarily be treated as an asset which the tea company owned outright and could dispose of as it wished." %}
+
 In October 1964, Ceylon's prime minister Sirimavo Bandaranaike and India's Lal Bahadur Shastri concluded an agreement dealing with the future of an estimated 9.75 lakh stateless people. India undertook to accept 5.25 lakh, while Ceylon would grant citizenship to 3 lakh. The status of the remaining 1.5 lakh was left for a later agreement. These were numerical commitments undertaken by two governments, whose implementation would involve individual families and take many years.
 
 ## How Tamil Nadu became an estate owner
 
 The Indian government and the states receiving the migrants had to find means of giving them work and accommodation. For Tamil Nadu, one possible occupation was an industry in which many of the returning families already had considerable experience. The state had land in the Nilgiris which could be allocated to a new plantation programme.
-
-{% include pull.html text="It could not necessarily be treated as an asset which the tea company owned outright and could dispose of as it wished." %}
 
 ## An estate business with welfare duties
 

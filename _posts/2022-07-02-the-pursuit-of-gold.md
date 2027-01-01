@@ -59,7 +59,6 @@ questions:
 - Who was Michael Lavelle?
 - Why did the Kolar Gold Fields decline?
 ---
-
 ## A Golden Narrative
 Narratives are how we make sense of the world; they can explain why something is happening to us or why something happened that didn’t actually happen. And sometimes we create narratives out of nothing as a way to try and shape the world into what we want it to be.
 Some stories are magical. The world of myth at time wove history, religion, science, and superstition. In that context let me start the Story of real KGF.
@@ -75,7 +74,6 @@ The first capital of the Ganga kings bore the sweet sound Kuvulala, later known 
 The hills of Nandydrug in Kolar remained a parallel power centre. No ruler from adjoining Mysore areas was able to win it. Until Hyder Ali (who was born in Kolar only, the father of Tipu Sultan, conquered the hillocks and the adjoining lands and made them a part of his kingdom in the year 1765.
 
 Gold has been mined here for ages—it is said that The Champion Reef in the region was excavated to a depth of 50 metres during the Gupta period (5th century A.D.). The Vijayanagar empire (1336-1565) and Tipu Sultan continued (attempted) these mining activities.
-
 
 ## Hopeium 
 Hope and faith are close bunched immensities that can both be destructive forces or powerful tools.
@@ -93,8 +91,6 @@ In the next few decades of this report not much happened. But, when the gold rus
 Meanwhile, around 1860, a small syndicate of military residents in Bangalore, the cantonment town for the British troops was formed. This group was young and eager to invest its surplus cash. The syndicate had enough capital to risk on new startups and was keen on prospecting and mining. But, alas no gold was found by any of the ventures started by this group. 
 But then, Hope is the opposite of resignation. The Call for “Wish-We-Would have done little more effort” remained with most of them. And they kept on talking about Gold and Kolar as they returned back to Bangalore. The Hope of Gold was still there in this Anglo- Indian syndicate
 
-{% include pull.html text="But then, Hope is the opposite of resignation." %}
-
 ### Mr. Lavelle 
 Michael Lavelle, an Irish soldier returned to Bengaluru for recuperation. While he was in New Zealand, he had learnt something about gold mining. The buzz about the possibility of gold in Kolar led him to prospecting and he set off to that district in 1871. Within 2 years, he applied to the Mysore government for a license to prospect for coal and other minerals.
 
@@ -104,13 +100,14 @@ But Mr. Lavelle was also a smart operator, given he was not very rich, he again 
 
 Lavelle was now rich enough to live a lavish life back in Bangalore, though he will try to get back into action, but his role in this story is over. Just that you should know that the famous Lavelle Road in today’s Bengaluru is named after him. He also renamed his house as “Oorgaum House” after the first shaft that he sank in Urigaum.
 
+{% include pull.html text="But then, Hope is the opposite of resignation." %}
+
 It takes courage to keep going, especially after a failure, but it is this that makes all the difference in achieving our goals. While the parties kept on changing, but someone from the Anglo-Indian society kept trying their luck for the Gold Rush.
 
 ## The Gold Rush
 By July 1881, eleven companies had been formed in Kolar with a capital of £1.2 million. By 1883, all the companies were struggling but had one exception: the Mysore Company owned by Messrs. John Taylor & Sons registered in London. 
 
 Kolar Gold Field’s modern success is attributed to the British company John Taylor & Sons. The company acquired the mines in 1880 and ran them until 1956.  Their motto was: ‘Don’t give up at early failures’ and they were not just successful here in India, but even in Australia (Charters Towers and Tasmania), New Zealand (Waihi), and Africa also (Egypt and Sudan). But their 'jewels in the crown' were the gold mines of Kolar only, Champion Reef, Ooregum & Nundydroog. The development and management of KGF was started by John Taylor III, the grandson of the founder of the London company. 
-
 
 ## Progress, Progress & Progress
 Progress is the ability given to us by nature, to better our surroundings. For the love of the money (err. Gold)
@@ -121,7 +118,6 @@ So, on April 27, 1882 the Maharaja of Mysore granted the ‘Eurasian and Anglo-I
 
 The discovery of gold—in quantities beyond anyone’s wildest imagination—had started transforming Kolar. By 1893, the railways were extended up to the Kolar gold fields. In 1902, Kolar Gold Fields became the first mining region in the world to use electric power. The mines were electrified with a 140-kilometre cable run by General Electric from the hydroelectric power plant at Shivanasamudra Falls—the first hydroelectric project of India. With Power, came the English People also.
 A new colonial settlement sprang up on the outskirts of the mines, complete with bungalows, clubhouses and gymkhanas.
-
 
 ### Social Challenges 
 The only thing the movie KGF resonate with the real story is the dreadful working condition of the workers. In 1897, a deadly rock-fall and landslide inside the Mysore Mine had killed upwards of fifty workers, injuring hundreds more. Sickness of all sorts was a constant presence in form of cholera, dysentery, malaria, asthma and lung cancer.

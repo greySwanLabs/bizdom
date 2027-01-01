@@ -65,7 +65,6 @@ read_next:
 - a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business
 - making-of-tea-capitalism-culture-and-more
 ---
-
 On 19 October 2012, [Starbucks](https://www.thebizdom.in/indian-coffee-house-the-caf-run-by-its-waiters/) opened its first Indian outlet at the historic Elphinstone Building in Bombay's Horniman Circle. The American chain had partnered with the [Tata group](https://www.thebizdom.in/the-green-packet-that-took-tata-tea-past-hindustan-lever/), which already owned extensive coffee plantations in southern India.
 
 Around the same time, a couple in Delhi was contemplating three business ideas: growing mushrooms, starting a microbrewery and roasting coffee.
@@ -90,13 +89,13 @@ The name had an Indian origin, despite sounding vaguely Japanese. According to t
 
 Blue Tokai printed the names of individual coffee estates, roasting dates and processing methods on its packaging. It wanted customers to distinguish between coffees from different farms, much as wine enthusiasts differentiated between vineyards.
 
-{% include pull.html text="It wanted customers to distinguish between coffees from different farms, much as wine enthusiasts differentiated between vineyards." %}
-
 ## Learning how much space a cup of coffee needed
 
 As online orders grew, Blue Tokai began supplying freshly roasted coffee to restaurants, hotels and bakeries. One of its early institutional customers was the French-style bakery chain L'Opéra.
 
 Shivam Shahi, an engineer from an agricultural family in Uttar Pradesh's Kushinagar district, joined the business in 2015 and became its third co-founder.
+
+{% include pull.html text="It wanted customers to distinguish between coffees from different farms, much as wine enthusiasts differentiated between vineyards." %}
 
 Blue Tokai entered physical retail with a roastery-café in Delhi's Said-ul-Ajaib neighbourhood. Customers could watch coffee being roasted while drinking it.
 

@@ -64,7 +64,6 @@ sources:
 - title: Naming of Aravind Eye Care after Aurobindo Ghose (Sri Aurobindo), as cited
   publisher: Institutional naming reference
 ---
-
 In 1976 after retiring from Madurai’s Government Medical College as head of its ophthalmology department. Govindappa Venkataswamy, started Aravind Eye Care as an eleven-bed [private clinic](https://www.thebizdom.in/daktar-burman-the-doctor-who-built-an-fmcg-empire/) in [Madurai, Tamil Nadu](https://www.thebizdom.in/tvs-the-bus-company-of-madurai/).
 
 {% include pull.html text="Govindappa Venkataswamy, started Aravind Eye Care as an eleven-bed private clinic in Madurai, Tamil Nadu." %}
@@ -72,8 +71,6 @@ In 1976 after retiring from Madurai’s Government Medical College as head of it
 ## Six beds for those who could not pay
 
 Six of those beds were reserved for those who could not pay. Aravind Eye Care is named after Aurobindo Ghose, a [freedom fighter](https://www.thebizdom.in/swadeshi-movement/)-turned mystic/spiritual leader from India.
-
-{% include pull.html text="Six of those beds were reserved for those who could not pay." %}
 
 ## Known as Dr. V
 

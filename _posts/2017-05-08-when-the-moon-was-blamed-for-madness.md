@@ -72,7 +72,6 @@ sources:
   publisher: Legal history and statute records
 - html: 'Section 12 and first illustration of the Indian Contract Act, 1872 and the 2019 Swiss study of 17,966 psychiatric cases: <a href="https://www.advocatekhoj.com/library/bareacts/indiancontract/12.php" target="_blank" rel="noopener noreferrer">Indian Contract Act, section 12</a>, Advocate Khoj; <a href="https://smw.ch/index.php/smw/article/view/2616" target="_blank" rel="noopener noreferrer">Is it the moon?</a>, Swiss Medical Weekly'
 ---
-
 The connection between the moon and madness is embedded in the English language. The word *lunatic* comes from the Latin *lunaticus*, derived from *luna*, meaning moon. The underlying belief was that the [waxing and waning of the moon](https://www.thebizdom.in/panchang-the-five-limbs-of-a-day/) influenced the mental condition of certain individuals, causing periodic disturbances in their behaviour.
 
 One of the earliest influential appearances of the word is in the Latin Vulgate Bible, whose translation was begun by St Jerome in the late fourth century. In the Gospel of Matthew, a father approaches Jesus seeking help for his son, describing him as *lunaticus*.
@@ -87,11 +86,11 @@ The association acquired legal significance in medieval England, particularly in
 
 In his eighteenth-century *Commentaries on the Laws of England*, the English jurist Sir William Blackstone described a lunatic as someone who experienced lucid intervals, which were supposedly influenced by changes in the moon. Such distinctions determined how the Crown administered the person's estate and its income.
 
-{% include pull.html text="A distinction was made between individuals considered permanently incapable of managing their affairs and those who experienced intermittent periods of mental incapacity." %}
-
 ## Lunacy laws in British India
 
 This vocabulary travelled to British India. The Indian Lunacy Act of 1912 governed the confinement of persons with mental illness in asylums and provided mechanisms for managing their property. It was eventually replaced by the Mental Health Act of 1987, which was itself superseded by the Mental Healthcare Act of 2017.
+
+{% include pull.html text="A distinction was made between individuals considered permanently incapable of managing their affairs and those who experienced intermittent periods of mental incapacity." %}
 
 {% include pull.html text="Yet the old vocabulary survives in a rather unexpected corner of Indian commercial law." %}
 

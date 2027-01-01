@@ -72,13 +72,13 @@ In October 2007, V.V.K. Chandra, a freelance web consultant based in Mahbubnagar
 
 Around this time, someone named Sachin had left a comment on his technology blog, along with a link to a website called Flipkart.com. Chandra found the book listed on the website and paid approximately Rs 500 using his credit card.
 
+{% include pull.html text="Despite sharing the same surname, the two were unrelated." %}
+
 However, the book was unavailable with Flipkart's distributors. A programming error had resulted in older inventory records being displayed on the website. After searching several bookshops and contacting distributors in Delhi and Mumbai, the founders eventually located a copy at Bangalore's Sapna Book House.
 
 Chandra had become Flipkart's first customer outside the founders' immediate circle.
 
 Sachin Bansal and Binny Bansal, both from Chandigarh and graduates of IIT Delhi, were former Amazon employees. Despite sharing the same surname, the two were unrelated. They started Flipkart with an initial investment of Rs 4 lakh, operating out of a two-bedroom apartment in Koramangala.
-
-{% include pull.html text="Despite sharing the same surname, the two were unrelated." %}
 
 Among their early marketing experiments was distributing bookmarks outside Gangaram's Book Bureau on Church Street. They handed them only to people carrying newly purchased books.
 

@@ -382,6 +382,8 @@
     - chal-meri-luna-the-moped-that-became-a-trophy
 
 - slug: computing-and-the-digital-turn
+  pathway_url: "https://timelines.thebizdom.in/path/numbers/"
+  pathway_label: "Follow the Timelines pathway on numbers and computing"
   title: "Computing & the Digital Turn"
   hook: "From human computers in Bombay to apps built in Udupi: how India learned to compute, write code and move money on software."
   tile_label: "Computing"

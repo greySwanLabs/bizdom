@@ -66,7 +66,6 @@ read_next:
 - the-leela-the-lace-exporter-who-built-palaces
 - wipro-the-vanaspati-company-that-wrote-software
 ---
-
 On 3 October 1965 President Lyndon Johnson signed an immigration bill near the Statue of Liberty. He played down the scale of the changes the law would bring. Among the people least likely to be thinking about the occasion were the students sitting in the engineering colleges of India.
 
 For much of the preceding half-century, America had admitted immigrants according to a system of national-origin quotas which favoured countries already well represented in the United States. Its provisions had been particularly restrictive towards Asians. Although some Indians had settled in California well before the Second World War, opportunities for further immigration had been severely limited.
@@ -85,8 +84,6 @@ The United States, meanwhile, had developed industries requiring engineers, scie
 
 The first arrivals often sponsored relatives. Over a period of years, therefore, the occupational characteristics of immigration changed. The existence of an established Indian family in a town could matter to the next immigrant quite as much as the availability of a particular professional job. An immigration provision which did not initially look like industrial policy helped generate a very distinctive small-business community.
 
-{% include pull.html text="An immigration provision which did not initially look like industrial policy helped generate a very distinctive small-business community." %}
-
 ## The motel business and family networks
 
 Consider the American motel. A small motel beside a highway was not an obvious investment for a family seeking a return on its capital. It required somebody to attend to guests at all hours, keep rooms clean and maintain an ageing property. An owner whose family lived on the premises could undertake much of that work themselves. Gujarati families, including many Patels, found an opportunity in properties which existing owners wanted to sell. A successful motel owner could introduce relatives to the business, help with the purchase of the next property and provide advice about operating it.
@@ -96,6 +93,8 @@ The Asian American Hotel Owners Association was established in 1989. [Indian-ori
 ## Software and the H-1B era
 
 Another channel opened in 1990, when America established the H-1B visa category under its new immigration legislation. It became important to [Indian software companies](https://www.thebizdom.in/the-millennium-bug-that-built-an-industry/) as their customers began purchasing computer services from outside the United States. The earlier network of Indian engineers in America offered connections between prospective customers, employers and Indian suppliers. By the late 2010s, India was by far the largest source of H-1B beneficiaries, and the American census counted millions of Indian-born residents.
+
+{% include pull.html text="An immigration provision which did not initially look like industrial policy helped generate a very distinctive small-business community." %}
 
 The architects of the 1965 Act were addressing the injustices and anomalies of an old American system of immigration. Their decisions interacted with a very different experiment in nation-building taking place in India. One result can be found in an American hospital, another in a Silicon Valley laboratory and a third in a family-owned motel. They were all made possible by the same law, but not one required the people who wrote it to have foreseen those particular businesses.
 
