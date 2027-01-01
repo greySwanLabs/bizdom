@@ -1,10 +1,13 @@
-{%- if site.newsletter.action and site.newsletter.action != '' -%}
 <section class="bd-block bd-news" aria-labelledby="bd-news-title">
-  <h2 id="bd-news-title">{{ site.newsletter.heading | escape }}</h2>
-  <form action="{{ site.newsletter.action }}" method="post" target="_blank">
-    <label for="bd-email">Email address</label>
-    <div><input id="bd-email" type="email" name="email" autocomplete="email" required>
-    <button type="submit">Subscribe</button></div>
-  </form>
+  <h2 id="bd-news-title">The Curiosity newsletter</h2>
+  <p class="bd-news-text">For people who like to know how things came to be. Free, by email.</p>
+  <p class="bd-news-cta"><a class="bd-news-btn" href="https://thecuriosity.substack.com/subscribe" onclick="if(typeof window.gtag==='function'){window.gtag('event','newsletter_click',{event_category:'newsletter',event_label:location.pathname});}">Subscribe on Substack</a></p>
 </section>
-{%- endif -%}
+<style>
+.bd-news .bd-news-title, .bd-news h2 { margin: 0 0 8px; }
+.bd-news .bd-news-text { margin: 0 0 14px; font-size: 0.98rem; line-height: 1.5; }
+.bd-news .bd-news-cta { margin: 0; }
+.bd-news a.bd-news-btn { display: inline-block; padding: 11px 18px; background: #163936; color: #FAF9F6 !important; border-radius: 6px; font-weight: 600; font-size: 0.95rem; text-decoration: none !important; box-shadow: none !important; border-bottom: 0 !important; }
+.bd-news a.bd-news-btn:hover { background: #0B6F66; text-decoration: none !important; }
+.bd-news a.bd-news-btn:focus-visible { outline: 3px solid #0B6F66; outline-offset: 2px; text-decoration: none !important; }
+</style>

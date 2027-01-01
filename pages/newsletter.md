@@ -1,18 +1,25 @@
 ---
-title: Newsletter
+title: "The Curiosity newsletter"
 layout: page
 permalink: "/newsletter/"
-description: "New theBizdom stories in your inbox: Indian business history, brand origin stories, and the making of Indian markets."
+description: "The Curiosity is a free email newsletter from the maker of theBizdom."
 ---
 
-### Why subscribe?
+<style>
+.page-main .newsletter-embed-wrap { max-width: 480px; margin: 18px 0 14px; }
+.page-main .newsletter-embed-wrap iframe { display: block; width: 100% !important; max-width: 480px; background: #fff; }
+.page-main a.nl-plain-link { text-decoration: none !important; box-shadow: none !important; border-bottom: 0 !important; color: #0B6F66; font-weight: 600; }
+</style>
 
-Curiosity is something many of us share? And what can we do to encourage it? Just Subscribe the newsletter. Never miss an update.
+# The Curiosity newsletter
 
-### Join the Curious crew
-<iframe src="https://thecuriosity.substack.com/embed" width="480" height="320" style="border:1px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
+For people who like to know how things came to be. Free, by email, from the maker of theBizdom.
 
-Be part of a community of people who are always curious about the things around us.
+<div class="newsletter-embed-wrap">
+<iframe src="https://thecuriosity.substack.com/embed" title="Subscribe to The Curiosity" width="100%" height="320" style="border:1px solid #EEE;background:white;" frameborder="0" scrolling="no"></iframe>
+</div>
+
+<p><a class="nl-plain-link" href="https://thecuriosity.substack.com/subscribe" onclick="if(typeof window.gtag==='function'){window.gtag('event','newsletter_click',{event_category:'newsletter',event_label:'newsletter_page'});}">Form not showing? Subscribe on Substack</a></p>
 
 ### Also from the Grey Swan stable
 

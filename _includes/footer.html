@@ -49,7 +49,7 @@
 
 <!-- Include the website scripts -->
 <script src="{{ '/assets/js/scripts.min.js' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
-<script>(function(){function cleanFamTargets(){var ns=document.querySelectorAll(".bd-net-nav a, .bd-family-footer-links a, .bd-drawer-sites a");for(var i=0;i<ns.length;i++){ns[i].removeAttribute("target");}}cleanFamTargets();if(window.setTimeout){setTimeout(cleanFamTargets,0);}if(window.addEventListener){window.addEventListener("load",cleanFamTargets);}})();</script>
+<script>(function(){function cleanFamTargets(){var ns=document.querySelectorAll(".bd-net-nav a, .bd-family-footer-links a, .bd-drawer-sites a, a.bd-news-btn, .page-main a.nl-plain-link");for(var i=0;i<ns.length;i++){ns[i].removeAttribute("target");}}cleanFamTargets();if(window.setTimeout){setTimeout(cleanFamTargets,0);setTimeout(cleanFamTargets,1500);}if(window.addEventListener){window.addEventListener("load",cleanFamTargets);}})();</script>
 
 <!-- Include Google Analytics script -->
 {% include stats.html %}
