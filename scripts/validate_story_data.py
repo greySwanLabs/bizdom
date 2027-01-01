@@ -7,6 +7,27 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 errors = []
 warnings = []
+source_warnings = []
+stories_with_source_link = 0
+
+
+def _item_has_url(item):
+    if isinstance(item, dict):
+        return bool(str(item.get("url") or "").strip())
+    if isinstance(item, str):
+        return item.strip().startswith(("http://", "https://"))
+    return False
+
+
+def _item_has_link(item):
+    if _item_has_url(item):
+        return True
+    if isinstance(item, dict):
+        html = str(item.get("html") or "")
+        return bool(re.search(r"href=[\"']?https?://", html, re.I))
+    if isinstance(item, str):
+        return bool(re.search(r"https?://", item))
+    return False
 
 approved_path = ROOT / "_data" / "approved_tags.yml"
 if not approved_path.is_file():
@@ -137,10 +158,34 @@ for path in sorted((ROOT / "_posts").glob("*.md")):
         if quiz.get("answer") not in (quiz.get("options") or []):
             errors.append(f"{path.name}: quiz answer is not one of its options")
 
+    # Source checks: warnings only, never fail the build. Inspect sources field only
+    # for "as cited in this story" (infographic captions may legitimately use it).
+    sources = meta.get("sources")
+    if not sources:
+        source_warnings.append(f"{path.name}: story has no sources field")
+    else:
+        if isinstance(sources, list):
+            missing_url = sum(1 for item in sources if not _item_has_url(item))
+            if missing_url:
+                source_warnings.append(f"{path.name}: {missing_url} source(s) with no url field")
+            if any(_item_has_link(item) for item in sources):
+                stories_with_source_link += 1
+        else:
+            source_warnings.append(f"{path.name}: sources field is not a list")
+            if _item_has_link(sources):
+                stories_with_source_link += 1
+        sources_dump = yaml.safe_dump(sources, allow_unicode=True) or str(sources)
+        if re.search(r"as cited in this story", sources_dump, re.I):
+            source_warnings.append(f"{path.name}: sources field contains 'as cited in this story'")
+
 for w in warnings:
     print("TAXONOMY WARNING: " + w, file=sys.stderr)
+
+for w in source_warnings:
+    print("SOURCE WARNING: " + w, file=sys.stderr)
 
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(f"Story-data validation failed: {len(errors)} problem(s)")
 print(f"Story front matter, taxonomy rules and optional blocks are valid ({len(warnings)} taxonomy warning(s)).")
+print(f"Stories with at least one source link: {stories_with_source_link}")
