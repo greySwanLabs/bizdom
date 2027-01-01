@@ -57,3 +57,5 @@ Incidentally, another famous publishing business owes its origins to a railway b
 - [The Business of Remembering](https://www.thebizdom.in/the-business-of-remembering/)
 - [The Compounders of India](https://www.thebizdom.in/the-compounders-of-india/)
 - [Maritime History of Andhradesa](https://www.thebizdom.in/maritime-history-of-andhradesa/)
+
+[The world event behind this story: Britain opens the first steam railways](https://timelines.thebizdom.in/1825-britain-opens-steam-railways/)

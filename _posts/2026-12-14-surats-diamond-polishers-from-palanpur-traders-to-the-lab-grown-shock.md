@@ -56,3 +56,5 @@ Then came trade tariffs. Following United States tariff hikes in 2025, Indian ge
 - [Tarachand Ghanshyamdas: The Great Marwari Firm](https://www.thebizdom.in/tarachand-ghanshyamdas-the-great-marwari-firm/)
 - [Pulwama to Umbergaon: The Making of India's Pencil Industry](https://www.thebizdom.in/pulwama-to-umbergaon-the-making-of-indias-pencil-industry/)
 - [The INOX Story: The Paper Traders Who Built a Business Around Thin Air](https://www.thebizdom.in/the-inox-story-the-paper-traders-who-built-a-business-around-thin-air/)
+
+[The world event behind this story: Diamonds are found in South Africa](https://timelines.thebizdom.in/1867-diamonds-found-south-africa/)

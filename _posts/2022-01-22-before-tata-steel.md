@@ -102,3 +102,5 @@ In 2006, IISCO was merged with the Steel Authority of India. The Kulti works, wh
 - [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)
 - [Kalol Kapadia Mills: The Forgotten Origins of Sintex](https://www.thebizdom.in/kalol-kapadia-mills-the-forgotten-origins-of-sintex/)
 - [Wheeler and Higginbotham's: The Booksellers of Indian Railways](https://www.thebizdom.in/wheeler-higginbotham-railway-booksellers/)
+
+[The world event behind this story: South Indian smiths make crucible steel](https://timelines.thebizdom.in/bce500-south-indian-smiths-make-crucible/)

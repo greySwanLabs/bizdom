@@ -110,3 +110,5 @@ More than a century later, pharmaceutical researchers have partially overcome th
 - [The Bachchans Bought Ipca in the Year of Sholay. Their Accountant Stayed for Half a Century.](https://www.thebizdom.in/the-bachchans-bought-ipca-in-the-year-of-sholay-their-accountant-stayed-for-half-a-century/)
 - [The Pencil and Penicillin](https://www.thebizdom.in/the-pencil-and-penicillin/)
 - [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)
+
+[The world event behind this story: Insulin is isolated in Toronto](https://timelines.thebizdom.in/1921-insulin-isolated-toronto/)

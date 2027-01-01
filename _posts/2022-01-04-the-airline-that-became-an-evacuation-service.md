@@ -99,3 +99,5 @@ The country at the same time needed more foreign exchange to purchase oil, whose
 There was another, less visible set of commercial claims left over from the evacuation. The United Nations established a compensation process after the Gulf War. Individuals and businesses who could establish losses connected to the conflict sought payments through that mechanism. A former emigrant therefore needed documentation of his employment, savings or property in a country he had left in extraordinary haste.
 
 The familiar account of the airlift celebrates the number of people successfully brought home. The business history behind it includes the [recruitment agents](https://www.thebizdom.in/federal-bank-how-keralas-remittance-business-financed-its-expansion/), employers, banks and airlines which had made Indian migration to the Gulf possible in the first place. Those same commercial connections, when ordinary trade collapsed, became part of the means by which people were rescued.
+
+[The world event behind this story: Iraq invades Kuwait](https://timelines.thebizdom.in/1990-iraq-invades-kuwait/)

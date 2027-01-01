@@ -99,3 +99,5 @@ Both explanations could describe different households, and even the same househo
 The episode also illustrates why jewellery continued to be an unusually important form of savings. A gold ornament was useful not simply because it retained value over long periods, but because an extensive network of merchants and lenders could convert it into locally acceptable money. The formal financial system could be far away; the holder's nearest goldsmith rarely was.
 
 Six decades later, in 1991, the Government of India and the [Reserve Bank](https://www.thebizdom.in/when-india-pledged-its-gold/) would themselves arrange for gold to be sent abroad to raise foreign exchange during a balance-of-payments crisis. The earlier Depression-era exports had involved a similar conversion of a stock of wealth into internationally acceptable purchasing power. In 1931, however, much of the stock had belonged to Indian households rather than the state.
+
+[The world event behind this story: Britain leaves the gold standard](https://timelines.thebizdom.in/1931-britain-leaves-gold-standard/)

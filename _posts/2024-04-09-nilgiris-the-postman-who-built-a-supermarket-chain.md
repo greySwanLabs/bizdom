@@ -123,3 +123,5 @@ Following Future Group's financial difficulties, a proposed sale of the Nilgiris
 Members of the founding family, meanwhile, continued operating independent food businesses. The original Bangalore bakery premises on Magrath Road became home to the family's Mount Blue Bakery.
 
 The association between the Mudaliar family and Bangalore's bread and butter thus survived even after the family relinquished ownership of the supermarket chain it had created.
+
+[The world event behind this story: Piggly Wiggly lets shoppers pick goods from the shelf](https://timelines.thebizdom.in/1916-piggly-wiggly-opens-self-service-store/)

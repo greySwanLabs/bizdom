@@ -80,3 +80,5 @@ Polson Limited, incorporated in 1938 and listed on the Bombay Stock Exchange, su
 - [Fair & Lovely: The Science Behind a ₹2,000-Crore Brand](https://www.thebizdom.in/fair-and-lovely-the-science-behind-a-2000-crore-brand/)
 - [Bandar Chhap: India's Original Charcoal Tooth Powder](https://www.thebizdom.in/bandar-chhap-indias-original-charcoal-tooth-powder/)
 - [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)
+
+[The world event behind this story: Germany's first cooperative bank opens](https://timelines.thebizdom.in/1852-germanys-cooperative-bank-opens/)

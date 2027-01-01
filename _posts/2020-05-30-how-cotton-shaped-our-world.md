@@ -82,3 +82,5 @@ In Japan, the Toyota story is also linked with Cotton. They started as manufactu
 - [The Business of Manufacturing Doubt](https://www.thebizdom.in/the-business-of-manufacturing-doubt/)
 - [How a Failed Siege Funded a Wonder of the World](https://www.thebizdom.in/how-a-failed-siege-funded-a-wonder-of-the-world/)
 - [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)
+
+[The world event behind this story: Britain mechanises cotton spinning and weaving](https://timelines.thebizdom.in/1764-britain-mechanises-cotton-spinning-weaving/)

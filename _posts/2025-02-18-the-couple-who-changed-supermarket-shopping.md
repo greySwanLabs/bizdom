@@ -49,3 +49,5 @@ Dunnhumby also set up a joint venture with Kroger in the US. When the two unwoun
 - [The couple behind Barbie and Hot Wheels](https://www.thebizdom.in/the-couple-behind-barbie-and-hot-wheels/)
 - [Before Bubble Wrap Was Packaging](https://www.thebizdom.in/before-bubble-wrap-was-packaging/)
 - [C-DOT and the Yellow PCO Booth: How India Connected Before Mobile Phones](https://www.thebizdom.in/c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones/)
+
+[The world event behind this story: Piggly Wiggly lets shoppers pick goods from the shelf](https://timelines.thebizdom.in/1916-piggly-wiggly-opens-self-service-store/)

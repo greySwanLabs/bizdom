@@ -47,3 +47,5 @@ In India, experimental rubber cultivation had begun at Calcutta's Botanical Gard
 - [The man who bet on bandwidth](https://www.thebizdom.in/the-man-who-bet-on-bandwidth/)
 - [Miasma: When Bad Air Was Blamed for Disease](https://www.thebizdom.in/miasma-when-bad-air-was-blamed-for-disease/)
 - [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)
+
+[The world event behind this story: Charles Goodyear discovers vulcanised rubber](https://timelines.thebizdom.in/1839-charles-goodyear-discovers-vulcanised-rubber/)

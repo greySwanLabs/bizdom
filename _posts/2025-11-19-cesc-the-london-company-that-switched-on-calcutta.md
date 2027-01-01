@@ -122,3 +122,5 @@ Few Indian enterprises offer such an uninterrupted commercial history, connectin
 - [The Jungle Origins of Indian Petroleum](https://www.thebizdom.in/the-jungle-origins-of-indian-petroleum/)
 - [Penny Universities: The Coffeehouses of London](https://www.thebizdom.in/penny-universities-the-coffeehouses-of-london/)
 - [When India Pledged Its Gold](https://www.thebizdom.in/when-india-pledged-its-gold/)
+
+[The world event behind this story: Swan and Edison bring electric light and the power station](https://timelines.thebizdom.in/1879-swan-edison-bring-electric-light/)

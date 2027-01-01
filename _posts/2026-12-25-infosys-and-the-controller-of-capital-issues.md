@@ -80,3 +80,5 @@ Six years later the American issue required one more conversion. Infosys issued 
 - [Infosys: Seven Engineers and Rs 10,000](https://www.thebizdom.in/infosys-seven-engineers-and-rs-10000/)
 - [When India Pledged Its Gold](https://www.thebizdom.in/when-india-pledged-its-gold/)
 - [When a Mobile Call Cost Rs 16.80 a Minute: The Modi Telstra Story](https://www.thebizdom.in/when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story/)
+
+[The world event behind this story: The United States makes companies tell investors the truth and sets up a regulator](https://timelines.thebizdom.in/1933-united-states-creates-securities-regulator/)

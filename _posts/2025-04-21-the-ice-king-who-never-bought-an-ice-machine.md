@@ -42,3 +42,5 @@ Had Tudor backed the machine, it would have paid first in Calcutta, Bombay and M
 - [Surajmull Nagarmull: The Marwari Acquisition Empire](https://www.thebizdom.in/surajmull-nagarmull-the-marwari-acquisition-empire/)
 - [Forbes: From Cotton Trading to Aquaguard](https://www.thebizdom.in/forbes-from-cotton-trading-to-aquaguard/)
 - [Jain Irrigation: From Kerosene to Mango Pulp](https://www.thebizdom.in/jain-irrigation-from-kerosene-to-mango-pulp/)
+
+[The world event behind this story: Ice from Massachusetts is shipped to Calcutta](https://timelines.thebizdom.in/1833-ice-massachusetts-shipped-calcutta/)

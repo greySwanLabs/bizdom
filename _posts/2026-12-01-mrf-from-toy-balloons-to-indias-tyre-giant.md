@@ -123,3 +123,5 @@ His company still begins its published corporate history with the tiny rubber sh
 - [TVS: The Bus Company of Madurai](https://www.thebizdom.in/tvs-the-bus-company-of-madurai/)
 - [TTK Prestige: How a Madras Distributor Built India's Pressure-Cooker Habit](https://www.thebizdom.in/ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit/)
 - [Maruti 800: The People's Car That Took Two Attempts](https://www.thebizdom.in/maruti-800-the-peoples-car-that-took-two-attempts/)
+
+[The world event behind this story: Charles Goodyear discovers vulcanised rubber](https://timelines.thebizdom.in/1839-charles-goodyear-discovers-vulcanised-rubber/)

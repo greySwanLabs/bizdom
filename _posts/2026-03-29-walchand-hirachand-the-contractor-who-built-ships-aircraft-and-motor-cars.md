@@ -129,3 +129,5 @@ Decades later, two enterprises originating from his industrial ventures found th
 - [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
 - [Cello: The Rathods of Sadri](https://www.thebizdom.in/cello-the-rathods-of-sadri/)
 - [Vinod Saraf's Bet on the Chemical Behind Ibuprofen](https://www.thebizdom.in/vinod-sarafs-bet-on-the-chemical-behind-ibuprofen/)
+
+[The world event behind this story: Ford starts the moving assembly line](https://timelines.thebizdom.in/1913-ford-starts-moving-assembly-line/)

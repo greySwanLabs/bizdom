@@ -212,3 +212,5 @@ The little Hyderabad workshop that began by undertaking machining work for BHEL 
 - [Finolex: The Chhabrias of Shikarpur](https://www.thebizdom.in/finolex-the-chhabrias-of-shikarpur/)
 - [Mahindra & Mohammed: The Partner Who Went to Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/)
 - [The Godrej Brothers: From Locks to Ballot Boxes](https://www.thebizdom.in/the-godrej-brothers-from-locks-to-ballot-boxes/)
+
+[The world event behind this story: Atomic bombs are dropped on Japan](https://timelines.thebizdom.in/1945-atomic-bombs-dropped-japan/)

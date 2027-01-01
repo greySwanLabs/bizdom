@@ -141,3 +141,5 @@ Let me end with an interesting point. Motilal Nehru, was among the first Indian 
 - [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
 - [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)
 - [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)
+
+[The world event behind this story: Isaac Singer patents his sewing machine](https://timelines.thebizdom.in/1851-isaac-singer-patents-his-sewing/)

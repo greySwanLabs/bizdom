@@ -68,3 +68,5 @@ In 2018, HCL agreed to acquire several IBM software products for $1.8 billion, i
 - [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
 - [DCM: The Delhi Cloth Mills and Lala Shri Ram](https://www.thebizdom.in/dcm-the-delhi-cloth-mills-and-lala-shri-ram/)
 - [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)
+
+[The world event behind this story: Intel sells a computer processor on one chip](https://timelines.thebizdom.in/1971-intel-sells-first-microprocessor/)

@@ -109,3 +109,5 @@ The Italian bee had become a considerably larger business in India than the Ital
 - [Lambretta: From Milan to Lucknow](https://www.thebizdom.in/lambretta-from-milan-to-lucknow/)
 - [Why Is It Called Portland Cement?](https://www.thebizdom.in/why-is-it-called-portland-cement/)
 - [Before Tata Steel](https://www.thebizdom.in/before-tata-steel/)
+
+[The world event behind this story: Piaggio turns an aircraft factory to scooters and launches the Vespa](https://timelines.thebizdom.in/1946-piaggio-launches-vespa-scooter/)

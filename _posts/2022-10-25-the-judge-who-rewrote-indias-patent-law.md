@@ -99,3 +99,5 @@ This distinction mattered to the development of India's pharmaceutical industry.
 The arrangement lasted for several decades. As a member of the World Trade Organization, India eventually had to bring its patent system into conformity with the agreement on trade-related intellectual property rights. In 2005 Parliament amended the Patents Act to provide for [product patents in pharmaceuticals](https://www.thebizdom.in/the-making-of-indias-generic-medicines-market/), among other changes.
 
 The two dates, 1959 and 2005, frame an unusual period in Indian industrial history. When Ayyangar wrote his report, India was still trying to acquire the ability to produce many of the medicines it imported. By the time the law implementing product patents was passed, several Indian manufacturers had become important suppliers of medicines to other countries. His principal question about patents had been what India obtained in exchange for granting them.
+
+[The world event behind this story: The World Trade Organization begins](https://timelines.thebizdom.in/1995-world-trade-organization/)

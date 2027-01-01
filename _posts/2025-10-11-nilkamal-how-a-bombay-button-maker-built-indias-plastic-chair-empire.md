@@ -108,3 +108,5 @@ And long before millions of Indians began sitting on Nilkamal chairs, the compan
 - [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
 - [Vijay Sales: The 40-Square-Foot Shop](https://www.thebizdom.in/vijay-sales-the-40-square-foot-shop/)
 - [The Stag story](https://www.thebizdom.in/the-stag-story/)
+
+[The world event behind this story: Leo Baekeland makes Bakelite, the first fully synthetic plastic](https://timelines.thebizdom.in/1907-leo-baekeland-makes-bakelite-fully/)

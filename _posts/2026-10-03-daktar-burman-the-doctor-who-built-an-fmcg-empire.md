@@ -175,3 +175,5 @@ E-commerce contributed 9.7 per cent of sales, growing 35 per cent during the yea
 More than 140 years after Daktar Burman began sending medicines through the post, his descendants are looking for businesses that sell directly to consumers without the conventional retail intermediary.
 
 The technology has changed considerably. The commercial idea would have been familiar to their great-great-grandfather.
+
+[The world event behind this story: Japan takes Rangoon](https://timelines.thebizdom.in/1942-japan-takes-rangoon/)

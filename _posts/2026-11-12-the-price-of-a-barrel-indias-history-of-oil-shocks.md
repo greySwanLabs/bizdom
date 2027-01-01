@@ -207,3 +207,5 @@ In the years since the first oil shock, India has built refineries much larger t
 - [Burshane to Bharatgas: How LPG Rewired the Indian Kitchen](https://www.thebizdom.in/burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen/)
 - [CESC: The London Company That Switched On Calcutta](https://www.thebizdom.in/cesc-the-london-company-that-switched-on-calcutta/)
 - [The Jungle Origins of Indian Petroleum](https://www.thebizdom.in/the-jungle-origins-of-indian-petroleum/)
+
+[The world event behind this story: Five oil producers found OPEC](https://timelines.thebizdom.in/1960-five-oil-producers-found-opec/)

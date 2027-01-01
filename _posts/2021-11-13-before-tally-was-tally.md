@@ -42,3 +42,5 @@ In 2021, Tally Solutions applied to the Reserve Bank of India for a small financ
 - [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)
 - [When “Computer” Was a Job Title](https://www.thebizdom.in/when-computer-was-a-job-title/)
 - [Story of Automation](https://www.thebizdom.in/story-of-automation/)
+
+[The world event behind this story: France brings in value added tax](https://timelines.thebizdom.in/1954-france-value-added-tax/)

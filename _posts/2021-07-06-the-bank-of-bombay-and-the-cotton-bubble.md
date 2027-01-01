@@ -95,3 +95,5 @@ The original bank was forced into liquidation, and a government-appointed commis
 The city, however, still required a bank. A new Bank of Bombay was constituted in 1868, distinct from the bankrupt institution. Along with the Bank of Bengal and the Bank of Madras it was merged in 1921 to form the [Imperial Bank of India](https://www.thebizdom.in/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/). In 1955 that bank became the State Bank of India.
 
 There is a reason the presidency banks figure prominently in SBI's history and the original Bank of Bombay's shareholders do not. One of the country's oldest banking lineages survived, but only after the owners of the institution which carried its name had discovered the difference between a share quoted at Rs 26,500 and money which a bank could actually recover.
+
+[The world event behind this story: The American Civil War cuts off Lancashire's cotton](https://timelines.thebizdom.in/1861-american-civil-war-cuts-off/)

@@ -108,3 +108,5 @@ Basmati rice, marketed under the brand name [Tilda](https://www.thebizdom.in/bra
 - [The Indian Bankers of the Silk Road](https://www.thebizdom.in/the-indian-bankers-of-the-silk-road/)
 - [The Indian Monsoon Story](https://www.thebizdom.in/the-indian-monsoon-story/)
 - [The Ice King Who Never Bought an Ice Machine](https://www.thebizdom.in/the-ice-king-who-never-bought-an-ice-machine/)
+
+[The world event behind this story: Idi Amin expels Asians from Uganda](https://timelines.thebizdom.in/1972-idi-amin-expels-asians-uganda/)

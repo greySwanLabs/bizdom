@@ -71,3 +71,5 @@ In 2016, a Singapore International Arbitration Centre (SIAC) tribunal awarded Da
 - [The Businesses That Crossed the Radcliffe Line](https://www.thebizdom.in/the-businesses-that-crossed-the-radcliffe-line/)
 - [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
 - [Rooh Afza: A Princess, a Newspaper and a Sharbat](https://www.thebizdom.in/rooh-afza-a-princess-a-newspaper-and-a-sharbat/)
+
+[The world event behind this story: America's Hatch-Waxman Act opens the door to generic medicines](https://timelines.thebizdom.in/1984-americas-hatch-waxman-act-opens/)

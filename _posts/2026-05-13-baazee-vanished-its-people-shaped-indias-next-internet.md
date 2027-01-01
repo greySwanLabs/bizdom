@@ -121,3 +121,5 @@ Zepto accepted the inventory and property work that Baazee had avoided because s
 In November 2024, Zepto raised $350 million at a $5 billion valuation. That valuation was exactly 100 times Baazee's approximately $50 million sale price. The figures are not interchangeable: one was an investor valuation during a funding round, the other an agreed acquisition price. Together, they mark how much the scale of Indian internet financing had changed.
 
 Baazee made a marketplace without buying the goods. Two decades later, its co-founder's firm backed Zepto at the beginning of a model that depended on filling neighbourhood warehouses with them.
+
+[The world event behind this story: The networks that became the internet switch to one common language, TCP/IP](https://timelines.thebizdom.in/1983-internet-gets-common-language/)

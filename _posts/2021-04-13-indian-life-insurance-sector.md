@@ -53,3 +53,5 @@ UTI bank was the first of the new private banks to have begun operations in 1994
 - [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)
 - [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
 - [British India Corporation and Mundhra Affair](https://www.thebizdom.in/british-india-corporation-and-mundhra-affair/)
+
+[The world event behind this story: The first life insurance policy office opens in London](https://timelines.thebizdom.in/1706-life-insurance-policy-office-opens/)

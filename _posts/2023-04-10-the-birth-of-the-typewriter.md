@@ -40,3 +40,5 @@ The QWERTY keyboard, developed during the evolution of Sholes' typewriter, survi
 - [The colours of Technicolor](https://www.thebizdom.in/the-colours-of-technicolor/)
 - [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
 - [Bit and Byte](https://www.thebizdom.in/bit-and-byte/)
+
+[The world event behind this story: The QWERTY typewriter goes on sale](https://timelines.thebizdom.in/1874-qwerty-typewriter-sale/)

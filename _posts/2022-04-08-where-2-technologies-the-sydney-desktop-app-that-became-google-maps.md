@@ -36,3 +36,5 @@ Making the service work reliably on slower connections and mobile networks requi
 - [The 200-Ton Synthesizer That Streamed Music Over Telephone Lines in 1906](https://www.thebizdom.in/the-200-ton-synthesizer-that-streamed-music-over-telephone-lines-in-1906/)
 - [The Stuffed Moose, the Teashop and the First Business Computers](https://www.thebizdom.in/the-stuffed-moose-the-teashop-and-the-first-business-computers/)
 - [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
+
+[The world event behind this story: The United States launches the first GPS satellite](https://timelines.thebizdom.in/1978-united-states-launches-gps-satellite/)

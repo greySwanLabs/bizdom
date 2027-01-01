@@ -41,3 +41,5 @@ The bridge, originally named Willingdon Bridge after the British Viceroy, is now
 - [The Man who talked to machines.](https://www.thebizdom.in/how-jindals-mastered-steel/)
 - [Apeejay: From Jalandhar to Park Street](https://www.thebizdom.in/apeejay-from-jalandhar-to-park-street/)
 - [Great Eastern Shipping: The Sugar Traders Who Bought a Ship](https://www.thebizdom.in/great-eastern-shipping-the-sugar-traders-who-bought-a-ship/)
+
+[The world event behind this story: Britain opens the first steam railways](https://timelines.thebizdom.in/1825-britain-opens-steam-railways/)

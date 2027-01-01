@@ -52,3 +52,5 @@ Thus, two seemingly unrelated words in modern English, one associated with mathe
 - [Alcohol: From Cosmetics to Chemistry](https://www.thebizdom.in/alcohol-from-cosmetics-to-chemistry/)
 - [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)
 - [Discovering X-rays](https://www.thebizdom.in/discovering-x-rays/)
+
+[The world event behind this story: Brahmagupta sets out rules for calculating with zero](https://timelines.thebizdom.in/628-brahmagupta-sets-out-rules-calculating/)

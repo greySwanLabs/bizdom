@@ -67,3 +67,5 @@ Tulip mania supplied the story that travelled through history. The merchants at 
 - [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
 - [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
 - [The Surat Merchant Who Cornered the Company’s Pepper](https://www.thebizdom.in/virji-vora-and-the-pepper-trade/)
+
+[The world event behind this story: The Dutch East India Company sells shares to the public in Amsterdam](https://timelines.thebizdom.in/1602-dutch-east-india-company-sells/)

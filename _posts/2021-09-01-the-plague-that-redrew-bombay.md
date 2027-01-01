@@ -95,3 +95,5 @@ The Trust's other great project was to extend Bombay northward. The Dadar, Matun
 ## Suburban Bombay expands
 
 The plague eventually receded, but the geography of the response survived. There is a distinction between the history of a disease and the history of the institutions built in response to it. A doctor confronted the plague in Mandvi. The Trust dealt with a set of problems involving land, housing, revenue and transport which outlasted the epidemic by many decades. Anyone travelling from the older southern neighbourhoods to the streets of Dadar today can still see something of the distinction.
+
+[The world event behind this story: Plague breaks out in Hong Kong](https://timelines.thebizdom.in/1894-plague-breaks-out-hong-kong/)

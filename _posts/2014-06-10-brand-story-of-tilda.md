@@ -38,3 +38,5 @@ Recently in the month of Jan, 2014, the Tilda was bought by US food group Hain C
 - [Brand Story of Britannia](https://www.thebizdom.in/brand-story-of-britannia/)
 - [Before Nivea turned blue](https://www.thebizdom.in/before-nivea-turned-blue/)
 - [The Mini story](https://www.thebizdom.in/the-mini-story/)
+
+[The world event behind this story: Idi Amin expels Asians from Uganda](https://timelines.thebizdom.in/1972-idi-amin-expels-asians-uganda/)

@@ -43,3 +43,5 @@ These developments, along with industrial-scale fermentation, brought down the p
 - [The history of computed tomography](https://www.thebizdom.in/the-history-of-computed-tomography/)
 - [Miasma: When Bad Air Was Blamed for Disease](https://www.thebizdom.in/miasma-when-bad-air-was-blamed-for-disease/)
 - [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)
+
+[The world event behind this story: Alexander Fleming notices penicillin](https://timelines.thebizdom.in/1928-alexander-fleming-notices-penicillin/)

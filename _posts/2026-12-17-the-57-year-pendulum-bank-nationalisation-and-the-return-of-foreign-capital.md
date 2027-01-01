@@ -78,3 +78,5 @@ Bank unions have opposed the changes, fearing a gradual dilution of the public c
 - [Why Corporate Accounts Outlive Consumer Discounts: TCI, Cox & Kings and the Ixigo–Yatra Deal](https://www.thebizdom.in/why-corporate-accounts-outlive-consumer-discounts-tci-cox-and-kings-and-the-ixigo-yatra-deal/)
 - [The Paycheques Behind India's Test Cricket](https://www.thebizdom.in/the-paycheques-behind-indias-test-cricket/)
 - [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
+
+[The world event behind this story: The Bank of England is founded to lend to the state](https://timelines.thebizdom.in/1694-bank-of-england-founded/)

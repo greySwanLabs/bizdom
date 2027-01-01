@@ -75,3 +75,5 @@ Karachi Bakery still carries a city’s name on biscuit boxes made in India. MDH
 - [The Hotels That Housed the Making of New Delhi](https://www.thebizdom.in/the-hotels-that-housed-the-making-of-new-delhi/)
 - [Oberoi: The Clerk Who Bought Clarke's](https://www.thebizdom.in/oberoi-the-clerk-who-bought-clarkes/)
 - [The Sindhi Trading Routes: From Lagos to Manila](https://www.thebizdom.in/the-sindhi-trading-routes-from-lagos-to-manila/)
+
+[The world event behind this story: Britain leaves India and Partition divides it](https://timelines.thebizdom.in/1947-britain-leaves-india-partition-divides/)

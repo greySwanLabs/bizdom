@@ -146,3 +146,5 @@ Commissioned several years before Ford introduced the Model T, it remains India'
 - [The Agricultural Origins of Culture](https://www.thebizdom.in/the-agricultural-origins-of-culture/)
 - [The Dark Origins of Nursery Rhymes](https://www.thebizdom.in/the-dark-origins-of-nursery-rhymes/)
 - [The Indian Jungle Book Written in Vermont](https://www.thebizdom.in/the-indian-jungle-book-written-in-vermont/)
+
+[The world event behind this story: Edwin Drake strikes oil in Pennsylvania](https://timelines.thebizdom.in/1859-edwin-drake-strikes-oil-pennsylvania/)

@@ -115,3 +115,5 @@ The company that had once introduced thousands of Indians to personal computing 
 - [Cotton, Railways and the Making of Bombay](https://www.thebizdom.in/cotton-railways-and-the-making-of-bombay/)
 - [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)
 - [Who Financed India's Early Cinema?](https://www.thebizdom.in/who-financed-indias-early-cinema/)
+
+[The world event behind this story: IBM launches the personal computer](https://timelines.thebizdom.in/1981-ibm-launches-personal-computer/)

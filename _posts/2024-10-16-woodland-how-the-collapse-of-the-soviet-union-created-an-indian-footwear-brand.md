@@ -118,3 +118,5 @@ The corporate name, Woodland (Aero Club) Private Limited, still preserves the id
 - [Jaquar: The Making of an Indian Bath Fittings Brand](https://www.thebizdom.in/jaquar-the-making-of-an-indian-bath-fittings-brand/)
 - [Kent: From Oil Meters to Water Purifiers](https://www.thebizdom.in/kent-from-oil-meters-to-water-purifiers/)
 - [Nivia: The Football from Jalandhar](https://www.thebizdom.in/nivia-the-football-from-jalandhar/)
+
+[The world event behind this story: The Soviet Union breaks up](https://timelines.thebizdom.in/1991-soviet-union-breaks-up/)

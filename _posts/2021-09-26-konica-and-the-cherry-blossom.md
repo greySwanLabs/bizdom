@@ -41,3 +41,5 @@ Konica merged with another Japanese camera manufacturer, Minolta, in 2003. Just 
 - [Before Electrolux](https://www.thebizdom.in/before-electrolux/)
 - [The Stag story](https://www.thebizdom.in/the-stag-story/)
 - [The Onitsuka Tiger Story](https://www.thebizdom.in/the-onitsuka-tiger-story/)
+
+[The world event behind this story: Daguerre announces photography in Paris](https://timelines.thebizdom.in/1839-daguerre-announces-photography/)

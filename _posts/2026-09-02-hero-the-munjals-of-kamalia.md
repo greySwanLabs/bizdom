@@ -70,3 +70,5 @@ Today, the Munjal family's businesses are divided among branches of the extended
 - [Mahindra & Mohammed: The Partner Who Went to Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/)
 - [Sonalika: Of Wheat and Tractors](https://www.thebizdom.in/sonalika-of-wheat-and-tractors/)
 - [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)
+
+[The world event behind this story: Nikolaus Otto builds a four-stroke engine that works well](https://timelines.thebizdom.in/1876-nikolaus-otto-builds-four-stroke-engine/)

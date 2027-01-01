@@ -146,3 +146,5 @@ The Shriram family retained control, but internal differences and financial diff
 DCM Shriram Consolidated, renamed DCM Shriram in 2014, has emerged as one of the larger surviving businesses. With interests in chemicals, fertilisers, sugar, agricultural inputs and Fenesta windows, it reported net revenue of approximately Rs 6,900 crore and profit after tax of Rs 670 crore in FY2018.
 
 Meanwhile, the original textile mill at Bara Hindu Rao, which closed in 1989, has given way to real estate development. The industrial history of that piece of Delhi land began with 2,800 shares purchased by the city's merchants. Today, the businesses descended from their investment include manufacturers of everything from cotton yarn and sewing machines to industrial chemicals and computers.
+
+[The world event behind this story: Isaac Singer patents his sewing machine](https://timelines.thebizdom.in/1851-isaac-singer-patents-his-sewing/)

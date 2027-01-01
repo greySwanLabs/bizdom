@@ -40,3 +40,5 @@ Over the next decade, TIPS built a substantial catalogue of Hindi film music, in
 - [When the Colour Queen sold telephones](https://www.thebizdom.in/when-the-colour-queen-sold-telephones/)
 - [The Ramanand Sagar's EPIC](https://www.thebizdom.in/the-ramanand-sagars-epic/)
 - [The lyricist who hit the jackpot](https://www.thebizdom.in/the-lyricist-who-hit-the-jackpot/)
+
+[The world event behind this story: Philips introduces the compact cassette](https://timelines.thebizdom.in/1962-philips-introduces-compact-cassette/)

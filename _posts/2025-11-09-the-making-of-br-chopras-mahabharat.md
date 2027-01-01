@@ -63,3 +63,5 @@ Incidentally, according to a parliamentary reply dated 22 November 1988, B.R. Fi
 - [Before JioSaavn, There Was BODVOD](https://www.thebizdom.in/before-jiosaavn-there-was-bodvod/)
 - [BookMyShow: From Rugby Tickets to Bollywood](https://www.thebizdom.in/bookmyshow-from-rugby-tickets-to-bollywood/)
 - [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)
+
+[The world event behind this story: Regular electronic television begins in London](https://timelines.thebizdom.in/1936-regular-electronic-television-begins-london/)

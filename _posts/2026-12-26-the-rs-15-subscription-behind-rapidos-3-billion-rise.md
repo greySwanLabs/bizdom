@@ -121,3 +121,5 @@ For Swiggy, the relationship had become complicated. The company announced its d
 On 15 May 2026, Prosus led a fresh $240 million primary investment in Rapido at a valuation of $3 billion.
 
 There was an interesting detail about the Dutch investor. At the end of March 2025, Prosus held 24.8 per cent of Swiggy, making it the food delivery company's largest shareholder.
+
+[The world event behind this story: Uber lets people call a car by phone](https://timelines.thebizdom.in/2009-uber-starts-ride-by-phone/)

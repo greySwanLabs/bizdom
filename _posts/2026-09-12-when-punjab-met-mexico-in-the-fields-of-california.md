@@ -159,3 +159,5 @@ El Ranchero operated for approximately forty years. Its menu preserved the histo
 - [Kissan: The Fruit Brand That Partition Divided](https://www.thebizdom.in/kissan-the-fruit-brand-that-partition-divided/)
 - [Dharamsi Morarji: From Cotton Mills to Sulphur Chemistry](https://www.thebizdom.in/dharamsi-morarji-from-cotton-mills-to-sulphur-chemistry/)
 - [The Indian Bankers of the Silk Road](https://www.thebizdom.in/the-indian-bankers-of-the-silk-road/)
+
+[The world event behind this story: The United States closes itself to most Asian immigration](https://timelines.thebizdom.in/1924-united-states-closes-itself-most/)

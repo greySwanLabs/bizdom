@@ -96,3 +96,5 @@ The late 1930s accordingly saw further efforts to regulate the industry. Manufac
 Independent India developed those arrangements further. Cane prices, the registration of growers, the assignment of supply areas and the payment of dues became recurring subjects of agricultural policy. A factory in a cane district functioned partly as the farmer's market and partly as his debtor, since cane was frequently delivered before its full payment was received.
 
 The circumstances under which a particular sugar mill closed, or owed money to its suppliers, can differ considerably from one district to another. But much of the physical and institutional geography of the business in eastern UP and Bihar dates from that burst of factory construction in the 1930s. The attempt to make an imported product more expensive resulted in a highly local industry, in which the price of sugar in a distant market remained connected to the amount of cane a farmer could sell to the mill nearest his village.
+
+[The world event behind this story: Countries raise tariffs and the British Empire trades within itself](https://timelines.thebizdom.in/1932-countries-raise-tariffs-british-empire/)

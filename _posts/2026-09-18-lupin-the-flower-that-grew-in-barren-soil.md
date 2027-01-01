@@ -156,3 +156,5 @@ The little Bombay enterprise that began with government orders for iron and foli
 Desh Bandhu Gupta died in June 2017. His wife, who financed his first business and persuaded him to continue making tuberculosis medicines when they became commercially unattractive, became Lupin's chairperson.
 
 Nearly six decades after that first Rs 5,000 investment, the company still produces tuberculosis medicines.
+
+[The world event behind this story: America's Hatch-Waxman Act opens the door to generic medicines](https://timelines.thebizdom.in/1984-americas-hatch-waxman-act-opens/)

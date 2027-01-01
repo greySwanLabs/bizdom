@@ -96,3 +96,5 @@ The Roman writer Pliny the Elder complained in his *Natural History* that luxury
 The merchants who organised these journeys operated within a combination of institutions that were familiar throughout the ancient world: loans, customs duties, shipping, inland transport and long-distance commercial relationships. The unusual feature of the Muziris papyrus is that part of their written arrangement survived.
 
 At Pattanam, near Kodungallur in Kerala, archaeological excavations have uncovered imported ceramics and other objects associated with extensive maritime trade. Several archaeologists identify the site with ancient Muziris, though the identification is not universally accepted. Thousands of kilometres away, in Vienna, a fragment of the merchant's paperwork allows us to see how such an expedition could be financed before any of its precious cargo reached the Mediterranean market.
+
+[The world event behind this story: Greek and Roman pilots sail directly to India on the monsoon](https://timelines.thebizdom.in/bce50-greek-roman-pilots-sail-directly/)

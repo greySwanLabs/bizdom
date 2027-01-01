@@ -62,3 +62,5 @@ Before carbonisation, that thread could be used as a fibre. Swan's wife, Hannah,
 - [The Moth in Relay 70: Why Computing Borrowed Edison's Word for a Fault](https://www.thebizdom.in/the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault/)
 - [Rediff and Sify: India's First Dot-Com Bubble](https://www.thebizdom.in/rediff-and-sify-indias-first-dot-com-bubble/)
 - [Jio 2016: The Price War That Ended Indian Telecom's Crowd](https://www.thebizdom.in/jio-2016-the-price-war-that-ended-indian-telecoms-crowd/)
+
+[The world event behind this story: Swan and Edison bring electric light and the power station](https://timelines.thebizdom.in/1879-swan-edison-bring-electric-light/)

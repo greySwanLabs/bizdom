@@ -98,3 +98,5 @@ The existence of that commerce preceded the Dutch, and they competed with other 
 Some Indian trade textiles from this period and later survive in Indonesian collections and in museums. Among them are cloths preserved as valued heirlooms in communities far from the place where they were manufactured. They supply particularly interesting evidence of a business which can be hard to appreciate from European accounting records alone.
 
 A history of the Dutch spice trade might begin at the docks in Amsterdam. The history of the purchases that made much of that trade possible begins considerably farther east, on the Coromandel coast, where a weaver and a dyer were working to meet the preferences of someone they were never likely to encounter.
+
+[The world event behind this story: The Dutch East India Company sells shares to the public in Amsterdam](https://timelines.thebizdom.in/1602-dutch-east-india-company-sells/)

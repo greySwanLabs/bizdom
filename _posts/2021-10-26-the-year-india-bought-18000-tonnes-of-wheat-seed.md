@@ -98,3 +98,5 @@ Indian wheat production rose from about 104 lakh tonnes in 1965-66 to around 238
 ## From grain surplus to farm machinery
 
 Later manufacturers of [pumps, tractors and fertilisers](https://www.thebizdom.in/sonalika-of-wheat-and-tractors/) acquired an expanding market in the same agricultural regions. A farmer who could confidently sell more grain had a greater reason to purchase those goods. The purchase of Mexican seed, therefore, also belongs in the commercial history of the Indian countryside. Importing eighteen thousand tonnes was an expensive and unusual way of starting an industry, but unlike an ordinary shipment of wheat, this one could be reproduced in India.
+
+[The world event behind this story: Mexico's dwarf wheat is offered to the world](https://timelines.thebizdom.in/1965-mexico-dwarf-wheat-offered-world/)

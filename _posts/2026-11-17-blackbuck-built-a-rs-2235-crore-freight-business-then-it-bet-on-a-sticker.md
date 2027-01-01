@@ -146,3 +146,5 @@ By FY26, BlackBuck's consolidated operating revenue had recovered to Rs 652 cror
 BlackBuck is now expanding its vehicle financing business and has introduced SuperLoads, a service that helps truck owners find consignments.
 
 Eleven years after setting out to organise Indian freight, BlackBuck is once again in the business of finding loads for trucks. This time, it already has a commercial relationship with the truck owner before the next load is booked.
+
+[The world event behind this story: The United States launches the first GPS satellite](https://timelines.thebizdom.in/1978-united-states-launches-gps-satellite/)

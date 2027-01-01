@@ -57,3 +57,5 @@ In 2025, global trade politics rattled the town twice in four months. In April 2
 - [Apollo: The Hospital That Needed an Import Licence](https://www.thebizdom.in/apollo-the-hospital-that-needed-an-import-licence/)
 - [Jockey: There is ONLY one](https://www.thebizdom.in/jockey-there-is-only-one/)
 - [Dhule: The Town Built Around a Road and a River](https://www.thebizdom.in/dhule-the-town-built-around-a-road-and-a-river/)
+
+[The world event behind this story: The United States raises tariffs on most of the world](https://timelines.thebizdom.in/2025-united-states-raises-tariffs-most/)

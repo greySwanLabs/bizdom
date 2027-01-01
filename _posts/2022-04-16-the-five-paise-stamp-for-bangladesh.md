@@ -97,3 +97,5 @@ The war which ended with the creation of Bangladesh in December 1971 lasted a re
 There are substantial records of the diplomacy and military history of 1971. The Refugee Relief stamps tell a smaller story about the financial capabilities of the Indian state. It possessed a system for collecting five paise at a time in almost every corner of the country. When confronted with an emergency in its eastern states, it could use that everyday apparatus of payments to help meet the cost.
 
 For later generations, the surviving stamps are attractive pieces of postal history. For anyone who bought one merely in order to post a letter, they were part of a remarkable exercise in public finance.
+
+[The world event behind this story: Bangladesh becomes independent](https://timelines.thebizdom.in/1971-bangladesh-becomes-independent/)

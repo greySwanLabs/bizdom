@@ -98,3 +98,5 @@ The World Trade Organization's Agreement on Textiles and Clothing provided for a
 The reverse was that every competitor was no longer constrained by the old limits. India had to contend with much larger manufacturers in China and increasingly capable garment producers in Bangladesh. A factory that had enjoyed the protection of India's particular allotment now had to generate its own advantages. Efficient logistics and the ability to deliver large orders consistently became more valuable than a record of exports made under the old system.
 
 The textile business did not suddenly become easier in 2005. One distinctive part of its economics simply disappeared. An exporter who had spent years building up the right to sell trousers to an American buyer found himself in a world where there was no longer a scarcity of that right. The buyer could choose which actual trousers to purchase.
+
+[The world event behind this story: Rich countries put quotas on clothing imports](https://timelines.thebizdom.in/1974-rich-countries-put-quotas-clothing/)

@@ -109,3 +109,5 @@ In 1915, Carrier and six associates established the Carrier Engineering Corporat
 According to Carrier's corporate history, it installed India's first air-conditioning system at Jaipur's Rambagh Palace in 1936. Carrier India was formally established fifty years later, in 1986, followed by its manufacturing facility in Gurgaon in 1988.
 
 More than a century after naturally harvested ice lost its commercial importance, a customer buying a 1.5-ton split [air conditioner](https://www.thebizdom.in/havells-the-name-that-came-with-the-purchase/) in India is still using a unit of measurement inherited from the nineteenth-century ice trade.
+
+[The world event behind this story: Willis Carrier designs a machine that controls the air in a printing works](https://timelines.thebizdom.in/1902-willis-carrier-designs-air-conditioning/)

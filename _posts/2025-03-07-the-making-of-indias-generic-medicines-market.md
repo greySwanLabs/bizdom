@@ -77,3 +77,5 @@ Seen from that counter in Amritsar, India's two experiments in generic medicines
 - [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
 - [The American Tariff That Encouraged Cotton Mills](https://www.thebizdom.in/the-american-tariff-that-encouraged-cotton-mills/)
 - [When Satyam's Cash Disappeared](https://www.thebizdom.in/when-satyams-cash-disappeared/)
+
+[The world event behind this story: The World Trade Organization begins](https://timelines.thebizdom.in/1995-world-trade-organization/)

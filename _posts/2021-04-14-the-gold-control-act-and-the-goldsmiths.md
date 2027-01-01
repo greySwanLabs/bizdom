@@ -98,3 +98,5 @@ The restrictions did not eliminate demand. Families continued to buy gold for we
 In 1990, Parliament repealed the Act. The statement accompanying the repeal acknowledged that the objectives had not been achieved and that the legislation had imposed particular hardships on small goldsmiths. Subsequent changes in the import regime made it possible to bring gold into the country through more regular commercial channels.
 
 Another approach to regulating the jewellery business gradually emerged. Instead of restricting the purity of a piece of jewellery, the [Bureau of Indian Standards](https://www.thebizdom.in/malabar-gold-the-jeweller-owned-by-its-neighbours/) introduced a hallmarking scheme to certify its purity. From the buyer's perspective, certification addressed a concern that had always existed in the business: whether a bangle contained the quantity of gold the seller claimed it did. The carat number that the government had once tried to lower became information it wanted the consumer to be able to trust.
+
+[The world event behind this story: War breaks out between India and China](https://timelines.thebizdom.in/1962-war-breaks-out-between-india/)

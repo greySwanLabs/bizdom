@@ -96,3 +96,5 @@ We do not know the names of the people who arranged this commerce, since the Ind
 More than four thousand years later, [Khambhat, formerly known internationally as Cambay](https://www.thebizdom.in/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean/), remains associated with the manufacture of agate and carnelian products. Its artisans have inherited longstanding regional knowledge of how different stones respond to processing and heat. There is no need to establish an unbroken family or institutional lineage extending all the way back to the Indus civilisation to appreciate the connection.
 
 The ancient bead and its more recent counterparts are products of a region with useful minerals and people who learned to work with them. In both cases the purchaser was quite capable of living elsewhere. The small stone found at Ur is a particularly durable piece of evidence that geography had ceased to determine the limits of that market some four millennia ago.
+
+[The world event behind this story: Mesopotamian cities trade by sea with Dilmun, Magan and Meluhha](https://timelines.thebizdom.in/bce2000-mesopotamian-cities-trade-sea-dilmun/)

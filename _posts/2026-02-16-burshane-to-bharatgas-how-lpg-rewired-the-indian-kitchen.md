@@ -104,3 +104,5 @@ Its pioneering dealership there, Navbharat Motor Agency, once required a trucklo
 - [Computer Point: The Department Store That Introduced India to Personal Computers](https://www.thebizdom.in/computer-point-the-department-store-that-introduced-india-to-personal-computers/)
 - [CESC: The London Company That Switched On Calcutta](https://www.thebizdom.in/cesc-the-london-company-that-switched-on-calcutta/)
 - [The Jungle Origins of Indian Petroleum](https://www.thebizdom.in/the-jungle-origins-of-indian-petroleum/)
+
+[The world event behind this story: Edwin Drake strikes oil in Pennsylvania](https://timelines.thebizdom.in/1859-edwin-drake-strikes-oil-pennsylvania/)

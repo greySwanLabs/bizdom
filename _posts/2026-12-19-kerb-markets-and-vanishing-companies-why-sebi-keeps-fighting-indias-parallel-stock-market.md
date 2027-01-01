@@ -76,3 +76,5 @@ India's regular equity market now settles predominantly on T+1, one business day
 - [The Early Days of the Indian Stock Market](https://www.thebizdom.in/the-early-days-of-the-indian-stock-market/)
 - [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
 - [The 57-Year Pendulum: Bank Nationalisation and the Return of Foreign Capital](https://www.thebizdom.in/the-57-year-pendulum-bank-nationalisation-and-the-return-of-foreign-capital/)
+
+[The world event behind this story: The United States makes companies tell investors the truth and sets up a regulator](https://timelines.thebizdom.in/1933-united-states-creates-securities-regulator/)

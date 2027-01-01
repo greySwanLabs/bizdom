@@ -77,3 +77,5 @@ Ram Manohar Lohia,  passed away in 1967.
 - [Gama and the Rise of Yoga](https://www.thebizdom.in/gama-and-the-rise-of-yoga/)
 - [Bad luck to any man](https://www.thebizdom.in/bad-luck-to-any-man/)
 - [How a Failed Siege Funded a Wonder of the World](https://www.thebizdom.in/how-a-failed-siege-funded-a-wonder-of-the-world/)
+
+[The world event behind this story: Spain and Portugal divide the sea routes of the world by the Treaty of Tordesillas](https://timelines.thebizdom.in/1494-spain-portugal-sign-treaty-tordesillas/)

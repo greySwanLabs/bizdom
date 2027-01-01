@@ -130,3 +130,5 @@ The approaching Tamil Nadu Assembly elections had generated additional demand. P
 - [Tiruppur: The Making of India's Banian Town](https://www.thebizdom.in/tiruppur-the-making-of-indias-banian-town/)
 - [Noida: The Emergency Township That Makes India's Phones](https://www.thebizdom.in/noida-the-emergency-township-that-makes-indias-phones/)
 - [The Banking Coast: How Udupi and Mangalore Gave India Five Banks](https://www.thebizdom.in/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks/)
+
+[The world event behind this story: The safety match is developed in Sweden](https://timelines.thebizdom.in/1844-safety-match-developed-sweden/)

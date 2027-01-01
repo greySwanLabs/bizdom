@@ -121,3 +121,5 @@ Railway securities and the panic strengthened the demand for reliable financial 
 The crisis did not invent central banking. The Bank of England had existed since 1694. The United States still lacked a permanent central bank in 1873, and its Federal Reserve was created only in 1913, after later banking crises, particularly the panic of 1907.
 
 India’s own central bank came later still. The Reserve Bank of India opened in 1935. By then, the rupee had already travelled through the silver debates, the closure of the mints and a redesigned monetary system. A banker’s failed railway could shut a market in New York; the changing price of the metal in an Indian coin could alter the colonial government’s bills in London.
+
+[The world event behind this story: Germany and the United States move away from silver](https://timelines.thebizdom.in/1873-germany-united-states-move-away/)

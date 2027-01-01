@@ -160,3 +160,5 @@ In November 2024, as part of Rajasthan's investment summit, textile companies in
 The historic cotton mills are no longer representative of the full breadth of Bhilwara's business. Nor is the town dependent on the Indian office-goer visiting his neighbourhood tailor for a pair of trousers.
 
 Some of the cloth manufactured in the Mewar town today travels to garment factories in Bangladesh before returning to the shelves of retailers in Europe and America.
+
+[The world event behind this story: DuPont's laboratory makes nylon](https://timelines.thebizdom.in/1935-dupont-laboratory-makes-nylon/)

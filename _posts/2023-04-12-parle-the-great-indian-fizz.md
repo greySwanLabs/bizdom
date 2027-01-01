@@ -46,3 +46,5 @@ On 12 November 1993, Parle assigned the trademarks of Thums Up, Limca, Maaza, Go
 - [Salman Khan and Campa Cola](https://www.thebizdom.in/salman-khan-and-campa-cola/)
 - [Mapro: The Pharmacist Who Built a Business Around Strawberries](https://www.thebizdom.in/mapro-the-pharmacist-who-built-a-business-around-strawberries/)
 - [The fairytale success of Lijjat Papad](https://www.thebizdom.in/the-fairytale-success-of-lijjat-papad/)
+
+[The world event behind this story: Coca-Cola goes on sale and later spreads through local bottlers](https://timelines.thebizdom.in/1886-coca-cola-spreads-by-franchise/)

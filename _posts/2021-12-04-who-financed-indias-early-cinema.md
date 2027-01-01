@@ -96,3 +96,5 @@ It was within this professionally managed, corporate-funded film studio that a y
 - [The lyricist who hit the jackpot](https://www.thebizdom.in/the-lyricist-who-hit-the-jackpot/)
 - [Mughal-E-Azam: The surrounding drama](https://www.thebizdom.in/mughal-e-azam-the-drama-around-it/)
 - [How TIPS got its name](https://www.thebizdom.in/how-tips-got-its-name/)
+
+[The world event behind this story: The Jazz Singer makes talking films a success](https://timelines.thebizdom.in/1927-jazz-singer-brings-talking-films/)

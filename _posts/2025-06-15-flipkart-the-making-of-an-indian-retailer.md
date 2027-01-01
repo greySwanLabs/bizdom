@@ -219,3 +219,5 @@ Eighteen years earlier, its founders had struggled to find a single book in Bang
 - [The Couple Who Changed Supermarket Shopping](https://www.thebizdom.in/the-couple-who-changed-supermarket-shopping/)
 - [Before Tally was Tally](https://www.thebizdom.in/before-tally-was-tally/)
 - [Before Bubble Wrap Was Packaging](https://www.thebizdom.in/before-bubble-wrap-was-packaging/)
+
+[The world event behind this story: Jeff Bezos starts Amazon as an online bookshop](https://timelines.thebizdom.in/1994-jeff-bezos-starts-amazon/)

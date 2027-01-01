@@ -96,3 +96,5 @@ There was a second, less familiar consequence of the financial rescue of 1773. I
 ## Warren Hastings and parliamentary oversight
 
 For American historians, 1773 is a stage in the dissolution of British authority in the Atlantic colonies. In India, the same year marks an important extension of British parliamentary oversight over a company which had previously conducted something resembling an independent foreign policy. Both developments began, rather prosaically, with the trouble a trader was having collecting revenue and selling its merchandise.
+
+[The world event behind this story: The Boston Tea Party](https://timelines.thebizdom.in/1773-boston-tea-party/)

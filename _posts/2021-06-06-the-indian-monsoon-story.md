@@ -136,3 +136,5 @@ Let's pray for another good season of Barsaat!!
 - [Spices: A Chilli and Pepper Story](https://www.thebizdom.in/spices-a-chilli-and-pepper-story/)
 - [How Cotton Shaped our World?](https://www.thebizdom.in/how-cotton-shaped-our-world/)
 - [The Business of Manufacturing Doubt](https://www.thebizdom.in/the-business-of-manufacturing-doubt/)
+
+[The world event behind this story: Vasco da Gama reaches Calicut by sea](https://timelines.thebizdom.in/1498-vasco-da-gama-reaches-calicut/)

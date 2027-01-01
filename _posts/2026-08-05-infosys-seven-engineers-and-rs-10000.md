@@ -67,3 +67,5 @@ One of the less remarked consequences of Infosys's rise was the wealth created o
 - [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
 - [Faqir Chand Kohli and his role in India’s IT revolution](https://www.thebizdom.in/faqir-chand-kohli-and-his-role-in-indias-it-revolution/)
 - [The women who knew too much](https://www.thebizdom.in/the-women-who-knew-too-much/)
+
+[The world event behind this story: The world repairs its computers for the year 2000](https://timelines.thebizdom.in/1996-world-repairs-computers-year-2000/)

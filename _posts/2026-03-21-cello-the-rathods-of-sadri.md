@@ -233,3 +233,5 @@ More than thirty years after Pankaj Rathod ventured into manufacturing pens, the
 - [A Frankie, a Fudge and a Military Mess: India Before McDonald's](https://www.thebizdom.in/a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds/)
 - [Ajit Kerkar: The Man Who Built the Taj Group](https://www.thebizdom.in/ajit-kerkar-the-man-who-built-the-taj-group/)
 - [Carona: The Forgotten Rival of Bata](https://www.thebizdom.in/carona-the-forgotten-rival-of-bata/)
+
+[The world event behind this story: Leo Baekeland makes Bakelite, the first fully synthetic plastic](https://timelines.thebizdom.in/1907-leo-baekeland-makes-bakelite-fully/)

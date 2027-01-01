@@ -63,3 +63,5 @@ In 2003, Hindustan Lever sold its Dalda brand and edible-oil business in India a
 - [A Towel, a Biscuit and the Faces That Sold Them](https://www.thebizdom.in/a-towel-a-biscuit-and-the-faces-that-sold-them/)
 - [The Comic Books That Raised a Generation](https://www.thebizdom.in/the-comic-books-that-raised-a-generation/)
 - [Cadbury Dairy Milk: The Chocolate That Grew Up](https://www.thebizdom.in/cadbury-dairy-milk-the-chocolate-that-grew-up/)
+
+[The world event behind this story: Chemists learn to harden vegetable oil](https://timelines.thebizdom.in/1901-chemists-learn-harden-vegetable-oil/)

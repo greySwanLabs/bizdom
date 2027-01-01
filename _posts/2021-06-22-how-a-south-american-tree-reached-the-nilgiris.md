@@ -96,3 +96,5 @@ The British were not alone in transplanting cinchona. The Dutch established plan
 ## Java competition and mauveine
 
 The Nilgiris experiment nonetheless helped establish the manufacture of a drug in India whose raw material, scientific knowledge and original market had all come from different corners of the world. Quinine even proved useful to an industry which had nothing to do with malaria: the young chemist William Henry Perkin was trying to synthesise it when he accidentally discovered the purple dye mauveine. A particular South American plant thus contributed to two very different industrial histories, one in a London laboratory and another on Indian hillsides.
+
+[The world event behind this story: Britain takes cinchona from South America](https://timelines.thebizdom.in/1860-britain-takes-cinchona-south-america/)

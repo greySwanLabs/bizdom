@@ -48,3 +48,5 @@ However, Post the War recession was to test this new Tata empire. Tata Construct
 - [The Sahu Jains of Najibabad](https://www.thebizdom.in/the-sahu-jains-of-najibabad/)
 - [The Parsis of Bombay](https://www.thebizdom.in/the-parsis-of-bombay/)
 - [Thomas Lipton: The Man Who Invented Himself](https://www.thebizdom.in/thomas-lipton-the-man-who-invented-himself/)
+
+[The world event behind this story: The First World War](https://timelines.thebizdom.in/1914-first-world-war/)

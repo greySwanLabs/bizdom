@@ -97,3 +97,5 @@ The entire experiment happened to take place during the Emergency. Whatever the 
 In July 1976 the particular service ended. The satellite had other commitments and India did not own it. It had nevertheless acquired practical knowledge that could be useful when its own communications satellites became available. The development of the INSAT system in the 1980s permitted television broadcasting to reach much larger parts of India.
 
 A satellite is often evaluated by what is placed in orbit and the technical capabilities it possesses. SITE acquired an additional set of results. India learned about the performance of antennas, the repair of receivers and the difficult business of preparing television programmes for a very widely dispersed audience. The borrowed piece of American equipment could leave. Some of the capabilities required to make it useful in India had already been created on the ground.
+
+[The world event behind this story: Sputnik opens the space age](https://timelines.thebizdom.in/1957-sputnik-opens-space-age/)

@@ -61,3 +61,5 @@ The RBI repaid the gold-backed loans between September and November. SBI bought 
 - [The Pursuit of Gold](https://www.thebizdom.in/the-pursuit-of-gold/)
 - [Operation Fish: When Britain's gold went to Canada](https://www.thebizdom.in/operation-fish/)
 - [Keynes, the Fund Manager](https://www.thebizdom.in/keynes-the-fund-manager/)
+
+[The world event behind this story: Iraq invades Kuwait](https://timelines.thebizdom.in/1990-iraq-invades-kuwait/)

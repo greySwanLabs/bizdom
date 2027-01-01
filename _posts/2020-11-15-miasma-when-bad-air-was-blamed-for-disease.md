@@ -80,3 +80,5 @@ Much of the sewerage infrastructure that Victorian London built to protect its i
 - [Shinobu Ishihara and the Colour Blindness Test](https://www.thebizdom.in/shinobu-ishihara-and-the-colour-blindness-test/)
 - [Discovering X-rays](https://www.thebizdom.in/discovering-x-rays/)
 - [Alexander Graham Bell and the Metal Detector](https://www.thebizdom.in/alexander-graham-bell-and-the-metal-detector/)
+
+[The world event behind this story: The first cholera pandemic begins near Calcutta](https://timelines.thebizdom.in/1817-first-cholera-pandemic-near-calcutta/)

@@ -34,3 +34,5 @@ The secrecy outlasted the test. People in the surrounding area saw the flash, an
 - [The Invention of Glass and its Hummingbird Effect.](https://www.thebizdom.in/the-invention-of-glass-and-its-hummingbird-effect/)
 - [The Japanese Origins of the Rickshaw](https://www.thebizdom.in/the-japanese-origins-of-the-rickshaw/)
 - [Einstein's Nobel Prize and the Physics of a Leaf](https://www.thebizdom.in/einsteins-nobel-prize-and-the-physics-of-a-leaf/)
+
+[The world event behind this story: Atomic bombs are dropped on Japan](https://timelines.thebizdom.in/1945-atomic-bombs-dropped-japan/)

@@ -99,3 +99,5 @@ Another source of demand came from smaller orders placed by buyers in other over
 The adjustment was far from effortless and not all manufacturers survived. Those who had developed relationships with different buyers or possessed the means to reorganise production had advantages. The network of firms capable of undertaking individual parts of the manufacturing process, however, could be recombined for different kinds of garments and different customers. It was no longer necessary for all the people who previously worked on an export order to work on the same new order.
 
 The Soviet Union's history usually ends in December 1991. In Ludhiana it ended differently, in the gradual replacement of one collection of customers with another. A form of manufacturing which had been useful for fulfilling extremely large overseas orders also proved useful in serving a much more fragmented market. The buyers had changed; much of the knowledge needed to make a sweater remained in the town.
+
+[The world event behind this story: The Soviet Union breaks up](https://timelines.thebizdom.in/1991-soviet-union-breaks-up/)

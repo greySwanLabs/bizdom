@@ -68,3 +68,4 @@ Parikh’s 2026 win brought the contest back to a familiar scene: a student at a
 - [The Parsis and the Making of Bombay's Newspaper Industry](https://www.thebizdom.in/the-parsis-and-the-making-of-bombays-newspaper-industry/)
 - [The Comic Books That Raised a Generation](https://www.thebizdom.in/the-comic-books-that-raised-a-generation/)
 
+[The world event behind this story: The United States ends national-origin quotas](https://timelines.thebizdom.in/1965-united-states-ends-national-origin/)

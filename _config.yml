@@ -31,6 +31,8 @@ menu:
     url: /category/tech/
   - title: Collections
     url: /collections/
+  - title: Timelines
+    url: https://timelines.thebizdom.in/
   - title: About
     url: /about
   - title: DataLab

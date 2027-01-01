@@ -137,3 +137,5 @@ By 1802, colonial authorities were imposing increasingly elaborate systems of in
 A century earlier, when the Dutch offered five additional pagodas, the English East India Company had been obliged to find another 15,000.
 
 Its acquisition of political power had removed much of the need to compete for the loom.
+
+[The world event behind this story: France founds its own East India Company](https://timelines.thebizdom.in/1664-france-founds-east-india-company/)

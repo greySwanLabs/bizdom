@@ -80,3 +80,5 @@ Many others survived. Bank of India, Union Bank, Indian Bank, Punjab National Ba
 - [The origins of ICICI](https://www.thebizdom.in/the-origins-of-icici/)
 - [The Story of Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/)
 - [The Original Equity Cult of India](https://www.thebizdom.in/the-original-equity-cult-of-india/)
+
+[The world event behind this story: The Bank of England is founded to lend to the state](https://timelines.thebizdom.in/1694-bank-of-england-founded/)

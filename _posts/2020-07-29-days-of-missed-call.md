@@ -94,3 +94,5 @@ After a few years, this is how today's Vodafone-Idea in their earlier avatar wer
 - [Einstein's Nobel Prize and the Physics of a Leaf](https://www.thebizdom.in/einsteins-nobel-prize-and-the-physics-of-a-leaf/)
 - [The man who gave Microsoft its start](https://www.thebizdom.in/the-man-who-gave-microsoft-its-start/)
 - [Panchang: The Five Limbs of a Day](https://www.thebizdom.in/panchang-the-five-limbs-of-a-day/)
+
+[The world event behind this story: WhatsApp launches](https://timelines.thebizdom.in/2009-whatsapp-launches/)

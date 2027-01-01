@@ -81,3 +81,5 @@ Four years after Independence, Parliament passed the Industries (Development and
 - [Tata War Babies](https://www.thebizdom.in/tata-war-babies/)
 - [India's Largest Business Houses in 1939](https://www.thebizdom.in/indias-largest-business-houses-1939/)
 - [Walchand Hirachand: The Contractor Who Built Ships, Aircraft and Motor Cars](https://www.thebizdom.in/walchand-hirachand-the-contractor-who-built-ships-aircraft-and-motor-cars/)
+
+[The world event behind this story: The Second World War](https://timelines.thebizdom.in/1939-second-world-war/)

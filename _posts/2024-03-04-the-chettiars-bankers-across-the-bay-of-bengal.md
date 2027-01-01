@@ -46,3 +46,5 @@ The overseas commercial history of the Chettiars can still be read through the a
 - [The Indian Bankers of the Silk Road](https://www.thebizdom.in/the-indian-bankers-of-the-silk-road/)
 - [The Parsi Merchant Who Owned Powai](https://www.thebizdom.in/the-parsi-merchant-who-owned-powai/)
 - [Of Banias, Agarwals and Marwaris](https://www.thebizdom.in/of-banias-agarwals-and-marwaris/)
+
+[The world event behind this story: Japan takes Rangoon](https://timelines.thebizdom.in/1942-japan-takes-rangoon/)

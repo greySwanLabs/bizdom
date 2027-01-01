@@ -133,3 +133,5 @@ NSE was created to remove the conflict between brokers owning a marketplace and 
 - [Cotton, Railways and the Making of Bombay](https://www.thebizdom.in/cotton-railways-and-the-making-of-bombay/)
 - [Kerb Markets and Vanishing Companies: Why SEBI Keeps Fighting India's Parallel Stock Market](https://www.thebizdom.in/kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market/)
 - [UPI: How India Built a Payment Network](https://www.thebizdom.in/upi-how-india-built-a-payment-network/)
+
+[The world event behind this story: Black and Scholes publish a formula for the price of an option](https://timelines.thebizdom.in/1973-black-scholes-prices-options/)

@@ -50,3 +50,5 @@ In 2003, Hindustan Lever sold its edible oils business, including Dalda, to Bung
 - [When Rin Became Its Own Competitor](https://www.thebizdom.in/when-rin-became-its-own-competitor/)
 - [When Wheel Detergent Became a Political Problem](https://www.thebizdom.in/when-wheel-detergent-became-a-political-problem/)
 - [The Salt Wars: How Tata Salt Turned a Commodity into a National Brand](https://www.thebizdom.in/the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand/)
+
+[The world event behind this story: Chemists learn to harden vegetable oil](https://timelines.thebizdom.in/1901-chemists-learn-harden-vegetable-oil/)

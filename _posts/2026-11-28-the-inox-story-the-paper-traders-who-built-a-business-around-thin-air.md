@@ -268,3 +268,5 @@ A hundred years after Siddhomal Jain began trading paper and newsprint, his name
 - [The Maharajas, Merchants and Poets Who Built India's Banks](https://www.thebizdom.in/the-maharajas-merchants-and-poets-who-built-indias-banks/)
 - [Arvind: The Ahmedabad Mill That Bet on Denim](https://www.thebizdom.in/arvind-the-ahmedabad-mill-that-bet-on-denim/)
 - [Dhara and Operation Golden Flow: How NDDB Took On India's Edible Oil Cartel](https://www.thebizdom.in/dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel/)
+
+[The world event behind this story: The Montreal Protocol starts phasing out CFC gases](https://timelines.thebizdom.in/1987-montreal-protocol-starts-phasing-out/)

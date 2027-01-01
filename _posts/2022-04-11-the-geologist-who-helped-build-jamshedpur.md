@@ -63,3 +63,5 @@ In 1919, Viceroy Lord Chelmsford renamed Sakchi as Jamshedpur and Kalimati stati
 - [The Steel Company Gandhi Helped Save](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/)
 - [The Shroffs: A Family That Shaped India's Chemical Industry](https://www.thebizdom.in/the-shroffs-a-family-that-shaped-indias-chemical-industry/)
 - [How the Marwaris Came to Calcutta](https://www.thebizdom.in/how-the-marwaris-came-to-calcutta/)
+
+[The world event behind this story: Henry Bessemer patents cheap steel](https://timelines.thebizdom.in/1856-henry-bessemer-patents-cheap-steel/)

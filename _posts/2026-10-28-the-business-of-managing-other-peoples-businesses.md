@@ -232,3 +232,5 @@ In 1987, six of the tea companies associated with Andrew Yule, including Banarha
 - [Indian Life Insurance Sector](https://www.thebizdom.in/indian-life-insurance-sector/)
 - [The Great Gambler of Borrowed Capital](https://www.thebizdom.in/the-great-gambler-of-borrowed-capital/)
 - [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
+
+[The world event behind this story: Parliament ends the East India Company's monopoly of trade with India](https://timelines.thebizdom.in/1813-parliament-ends-east-india-company/)

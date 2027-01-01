@@ -37,3 +37,5 @@ Over the next two decades, Amadeus outgrew its original role as a defensive alli
 - [The Durand Cup: How a Hill-Station Recovery Built Asia's Oldest Football Tournament](https://www.thebizdom.in/the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament/)
 - [Four Inventors, a Matchbox and a Civil War Hospital: The Tangled History of Foosball](https://www.thebizdom.in/four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball/)
 - [Bretton Woods: The Making and Unmaking of an Economic Order](https://www.thebizdom.in/bretton-woods-the-making-and-unmaking-of-an-economic-order/)
+
+[The world event behind this story: The United States lets airlines set their own fares and routes](https://timelines.thebizdom.in/1978-united-states-frees-airline-fares/)

@@ -107,3 +107,5 @@ CDSL reported consolidated total income of Rs 1,239 crore and net profit of Rs 4
 The company still has a profitable infrastructure business, but it faces a less discretionary set of expenses than many software companies. Depositories cannot suspend maintenance or defer essential security work because a quarter's trading activity was disappointing.
 
 CDSL's promoters at BSE had envisaged a competing electronic ledger. What they could not have anticipated in 1997 was the proliferation of inexpensive brokerage accounts that would eventually make the smaller ledger indispensable to a much larger section of India's investing public.
+
+[The world event behind this story: The United States makes companies tell investors the truth and sets up a regulator](https://timelines.thebizdom.in/1933-united-states-creates-securities-regulator/)

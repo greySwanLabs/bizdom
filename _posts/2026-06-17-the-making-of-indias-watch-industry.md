@@ -72,3 +72,5 @@ There is still a small second-hand trade in Allwyn watches. For someone buying o
 - [The Making of India's Ceramic Industry](https://www.thebizdom.in/the-making-of-indias-ceramic-industry/)
 - [Rajkot: The Making of an Engineering Town](https://www.thebizdom.in/rajkot-the-making-of-an-engineering-town/)
 - [Garden Reach: From River Steamers to Warships](https://www.thebizdom.in/garden-reach-from-river-steamers-to-warships/)
+
+[The world event behind this story: Seiko sells the first quartz wristwatch](https://timelines.thebizdom.in/1969-seiko-sells-quartz-wristwatch/)

@@ -100,3 +100,5 @@ The outbreak also revealed the limits of the medicine then available. Antibiotic
 For the census authorities, the challenge came three years later. In areas where births and deaths had not been reliably registered, they had to reconstruct the disappearance of an expected decade's population growth. They attributed the extraordinary result to the epidemic together with other adverse conditions of the period.
 
 By 1931, the census series was increasing again. India's subsequent population history is often told through the growing size of the numbers in that table. The almost imperceptible reversal between 1911 and 1921 records a very different chapter, when factories, farms and households lost millions of the people on whom their ordinary economic activity depended.
+
+[The world event behind this story: The influenza pandemic](https://timelines.thebizdom.in/1918-influenza-pandemic/)

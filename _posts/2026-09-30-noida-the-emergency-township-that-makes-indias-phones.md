@@ -60,3 +60,5 @@ The clearest symbol of who actually owns this boom is Micromax's own second act.
 - [Hero: The Munjals of Kamalia](https://www.thebizdom.in/hero-the-munjals-of-kamalia/)
 - [The Bullock-Cart Satellite Dish: How Texas Instruments Came to Bangalore](https://www.thebizdom.in/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore/)
 - [Motherson: The Silver Trader Who Won Maruti's Business With a Plastic Connector](https://www.thebizdom.in/motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector/)
+
+[The world event behind this story: The United States and China begin a tariff war](https://timelines.thebizdom.in/2018-united-states-china-begin-tariff/)
