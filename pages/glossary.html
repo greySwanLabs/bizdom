@@ -1,0 +1,15 @@
+---
+title: "Glossary of Indian business history"
+layout: plain
+permalink: /glossary/
+description: "Plain meanings for the words that turn up in Indian business history, from badla and hundi to managing agency."
+---
+<main class="bd-follow">
+  <h1>Glossary</h1>
+  <p class="bd-follow-lead">Words that turn up often in Indian business history.</p>
+  <dl class="bd-gloss-list">
+    {% assign terms = site.data.glossary | sort: "term" %}
+    {% for t in terms %}<div id="{{ t.term | slugify }}"><dt>{{ t.term }}</dt><dd>{{ t.meaning }}{% if t.story %} <a href="{{ site.baseurl }}/{{ t.story }}/">Read the story</a>{% endif %}</dd></div>
+    {% endfor %}
+  </dl>
+</main>

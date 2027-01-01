@@ -1,0 +1,44 @@
+---
+title: "Follow"
+layout: plain
+permalink: /follow/
+description: "Get new stories from Indian business history in Google Search, an RSS reader or your home screen."
+---
+{% assign feed = "/feed.xml" | prepend: site.baseurl | prepend: site.url %}
+<main class="bd-follow">
+  <h1>Follow {{ site.name }}</h1>
+  <p class="bd-follow-lead">New stories, in the place you already read.</p>
+
+  <section aria-labelledby="follow-google">
+    <h2 id="follow-google">On Google</h2>
+    <p>Add {{ site.name }} to your Google favourites, and its stories can show up more often when you search. Tick the box beside thebizdom.in.</p>
+    <p><a class="bd-follow-button" href="https://www.google.com/preferences/favorites?q=thebizdom.in" target="_blank" rel="noopener" data-follow="google">Add to favorites on Google</a></p>
+  </section>
+
+  <section aria-labelledby="follow-rss">
+    <h2 id="follow-rss">In an RSS reader</h2>
+    <p>An RSS reader is a free app that collects new stories from the sites you choose. Every story arrives in full.</p>
+    <p class="bd-follow-row">
+      <a class="bd-follow-button" href="https://feedly.com/i/subscription/feed%2Fhttps%3A%2F%2Fwww.thebizdom.in%2Ffeed.xml" target="_blank" rel="noopener" data-follow="feedly">Follow in Feedly</a>
+      <a class="bd-follow-button" href="https://www.inoreader.com/feed/https%3A%2F%2Fwww.thebizdom.in%2Ffeed.xml" target="_blank" rel="noopener" data-follow="inoreader">Follow in Inoreader</a>
+    </p>
+    <p>Using another reader? Paste in this address:</p>
+    <p class="bd-follow-row"><code>{{ feed }}</code> <button type="button" class="bd-follow-copy" data-copy="{{ feed }}" data-follow="copy">Copy address</button></p>
+    <h3>Follow one category</h3>
+    <ul>
+      {% for p in site.data.pillars %}<li><a href="{{ site.baseurl }}/category/{{ p.slug }}/feed.xml" data-follow="category-{{ p.slug }}">{{ p.short }} feed</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section aria-labelledby="follow-phone">
+    <h2 id="follow-phone">On your phone</h2>
+    <p>Add {{ site.name }} to your home screen and it opens like an app. Stories you have read stay available without a connection.</p>
+    <p><b>Android:</b> open the Chrome menu and choose Add to Home screen. <b>iPhone:</b> tap Share in Safari, then Add to Home Screen.</p>
+  </section>
+
+  <section aria-labelledby="follow-email">
+    <h2 id="follow-email">By email</h2>
+    <p><a href="{{ site.baseurl }}/newsletter/">The Curiosity newsletter</a> is a free email for people who like to know how things came to be.</p>
+  </section>
+</main>

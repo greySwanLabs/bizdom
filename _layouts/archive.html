@@ -1,0 +1,30 @@
+---
+layout: plain
+---
+<main class="bd-archive">
+  <nav class="bd-archive-crumb" aria-label="Breadcrumb"><a href="{{ site.baseurl }}/tags/#{% if page.kind == 'house' %}business-houses{% else %}regions{% endif %}">{% if page.kind == 'house' %}Business houses{% else %}Places{% endif %}</a></nav>
+  <h1>{{ page.label | escape }}</h1>
+  <p class="bd-archive-count">{{ page.count }} stories, arranged by the period they are mainly about.</p>
+  {% if page.eras.size > 1 %}
+  <nav class="bd-archive-eras" aria-label="Periods">
+    {% for era in page.eras %}<a href="#{{ era.name | slugify }}">{{ era.name | escape }} <span>{{ era.stories.size }}</span></a>{% endfor %}
+  </nav>
+  {% endif %}
+  {% for era in page.eras %}
+  <section aria-labelledby="{{ era.name | slugify }}">
+    <h2 id="{{ era.name | slugify }}">{{ era.name | escape }}</h2>
+    <ul>
+      {% for story in era.stories %}
+      <li><a href="{{ story.url | prepend: site.baseurl }}">
+        {% assign story_image = story.cover_plain | default: story.optimized_image | default: story.image %}
+        {% include responsive-image.html image=story_image alt="" sizes="(min-width: 641px) 200px, 112px" %}
+        <span><b>{{ story.title | escape }}</b><small>{{ story.description | escape }}</small></span>
+      </a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</main>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":{{ page.label | jsonify }},"description":{{ page.description | jsonify }},"url":"{{ site.url }}{{ page.url | replace: 'index.html', '' }}","isPartOf":{"@type":"WebSite","url":"{{ site.url }}/"}}
+</script>

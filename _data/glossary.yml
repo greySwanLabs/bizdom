@@ -1,0 +1,54 @@
+# term: shown in the pop-up and on /glossary/.
+# match: exact spellings to look for in stories. Capitals matter.
+# story: the slug of a story that explains more. Optional.
+- term: Agency house
+  match: [agency house, agency houses]
+  meaning: A private trading partnership, mostly British, that handled trade, remittances, loans and savings for others in Company-era India.
+  story: calcutta-agency-houses
+- term: Badla
+  match: [badla]
+  meaning: A system on Indian stock exchanges for carrying a trade into the next settlement period by paying a charge. It was abolished in 2001.
+  story: kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
+- term: Chit fund
+  match: [chit fund, chit funds]
+  meaning: A savings group whose members pay in regularly and take turns to receive the pooled money, often by bidding for it.
+- term: Debenture
+  match: [debenture, debentures]
+  meaning: A loan to a company, split into units that investors can buy. A convertible debenture can be exchanged for shares.
+- term: Diwani
+  match: [diwani]
+  meaning: The right to collect revenue. The East India Company obtained it for Bengal, Bihar and Orissa in 1765.
+  story: the-east-india-company-and-the-two-revolutions-of-1773
+- term: Hundi
+  match: [hundi, hundis]
+  meaning: A traditional Indian bill of exchange, used by merchants to send money, give credit and pay in another town.
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: Jagir
+  match: [jagir]
+  meaning: The right to the revenue of a piece of land, granted to a person by a ruler.
+- term: Licence Raj
+  match: [Licence Raj]
+  meaning: The decades before the 1991 reforms when many Indian businesses needed government permission to start, expand or import.
+- term: Managing agency
+  match: [managing agency, managing agencies, managing agent, managing agents]
+  meaning: A firm that ran other companies under contract for a fee or commission. The system was abolished in India in 1970.
+  story: the-business-of-managing-other-peoples-businesses
+- term: Pargana
+  match: [pargana, parganas]
+  meaning: A group of villages treated as one unit for administration and revenue.
+  story: why-bengal-has-24-parganas
+- term: Princely state
+  match: [princely state, princely states]
+  meaning: A state ruled by an Indian prince under British supremacy. More than 560 had to be brought into independent India.
+  story: the-price-of-uniting-india
+- term: Promoter
+  match: [promoter, promoters]
+  meaning: In Indian business, the person or group that founded or controls a company.
+- term: Vanaspati
+  match: [vanaspati]
+  meaning: Vegetable oil hardened with hydrogen to resemble ghee.
+  story: how-dada-became-dalda
+- term: Zamindar
+  match: [zamindar, zamindars]
+  meaning: A landholder who collected rent from cultivators and paid land revenue to the government.
+  story: the-general-who-lost-america-and-settled-bengals-land-revenue
