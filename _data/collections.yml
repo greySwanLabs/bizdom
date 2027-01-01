@@ -30,6 +30,20 @@
       short: "Stock market"
       count: 3
       note: "Finish here for the market end of the trail. The Bombay Stock Exchange's history, trading and badla credit on the unofficial kerb market, and Reliance's 1977 issue explain how share prices were set and what ordinary subscribers stood to lose when promoters failed to deliver."
+    - title: "Lenders, budgets and market plumbing"
+      short: "Lenders & market plumbing"
+      count: 6
+      note: "From the Bank of Bombay's brush with the cotton bubble and James Wilson's first budget\
+  \ to Kotak Mahindra's move from finance company to bank and the US-64 fund that\
+  \ sat in household portfolios. Manappuram's return to gold loans shows how collateral\
+  \ lending adapted to modern regulation."
+    - title: "Gold, foreign exchange and the balance of payments"
+      short: "Gold & foreign exchange"
+      count: 6
+      note: "Trace the foreign-exchange constraint across the rupee's exchange rate, the bond\
+  \ issued to Indians abroad and the rupee trade arrangement with the Soviet Union.\
+  \ The sterling balances Britain owed India, the Gold Control Act and the sale of\
+  \ household gold show why bullion kept sitting at the centre of policy."
   stories:
     - the-business-of-managing-other-peoples-businesses
     - calcutta-agency-houses
@@ -53,6 +67,18 @@
     - the-story-of-bombay-stock-exchange
     - kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
     - the-original-equity-cult-of-india
+    - the-bank-of-bombay-and-the-cotton-bubble
+    - james-wilson-and-swadeshi-capital
+    - the-early-days-of-the-indian-stock-market
+    - kotak-mahindra-bank-the-finance-company-inside-a-bank
+    - us-64-the-fund-every-indian-family-owned
+    - manappurams-return-to-gold
+    - the-bond-state-bank-sold-to-indians-abroad
+    - the-rupee-that-was-supposed-to-be-worth-two-shillings
+    - how-india-paid-the-soviet-union-in-rupees
+    - britain-india-sterling-balances
+    - the-gold-control-act-and-the-goldsmiths
+    - when-indias-households-sold-their-gold
 
 - slug: clusters-that-built-india
   title: "Clusters That Built India"
@@ -85,6 +111,20 @@
       short: "Factories & townships"
       count: 7
       note: "Rajkot's pump foundries, Kallidaikurichi's motorcycle merchants and Hosur's cross-border estate show industry spreading through suppliers and dealers before single factories mattered. Finish with Noida, company-built towns and the Singur to Sanand car plant move to compare private town building with competition between states for factories, and add Kota to see a factory town turn its classrooms into its main industry."
+    - title: "Knitwear, silk, sugar and cheese"
+      short: "Textiles, sugar & cheese"
+      count: 5
+      note: "Ludhiana's sweater knitters found a market vanish when the Soviet Union collapsed,\
+  \ while Bombay's silk mills faded for different reasons. Follow sugar mills shifting\
+  \ to the Gangetic plain under tariff protection, tea estates built for families\
+  \ returning from Ceylon and Bengal's two European cheese traditions."
+    - title: "Fertiliser, foundries and planned estates"
+      short: "Plants & industrial estates"
+      count: 5
+      note: "Sindri's fertiliser works came out of wartime famine planning, while Agra's 292 industrial\
+  \ units had to change furnaces or move after a Supreme Court order. Compare the\
+  \ Okhla estate that grew into Noida, Hyderabad's state-owned Allwyn factories and\
+  \ Travancore's mineral sands."
   stories:
     - kannauj-the-making-of-indias-perfume-industry
     - dhule-the-town-built-around-a-road-and-a-river
@@ -110,6 +150,16 @@
     - when-indian-industrialists-built-their-own-towns
     - singur-to-sanand-the-car-factory-that-changed-states
     - kota-the-factory-town-that-took-to-teaching
+    - ludhianas-sweaters-and-the-demise-of-the-soviet-union
+    - the-forgotten-silk-mills-of-bombay
+    - the-tariff-that-sent-sugar-mills-to-the-gangetic-plain
+    - the-tea-estates-tamil-nadu-built-for-people-returning-from-ceylon
+    - bengals-two-european-cheeses
+    - sindri-the-fertiliser-factory-conceived-during-a-famine
+    - the-taj-mahal-and-agras-292-factories
+    - the-okhla-in-noida
+    - hyderabad-allwyn-ballot-boxes-to-indian-kitchen
+    - the-mineral-sands-of-travancore
 
 - slug: david-vs-goliath
   title: "David vs Goliath"
@@ -142,6 +192,21 @@
       short: "Monopoly breakers"
       count: 4
       note: "Gulshan Kumar used cheaper version recordings to loosen HMV's hold on cassette buyers, while four European airlines pooled their booking computers against Sabre. Rapido's Rs 15 daily subscription and the hostile bids for L&T show challengers attacking an incumbent's commission structure or shareholding base directly."
+    - title: "Soap, shampoo and generic-drug challengers"
+      short: "FMCG & pharma challengers"
+      count: 6
+      note: "Tata's OK soap ran into Lifebuoy's grip on the market, while Indian generic drugmakers\
+  \ such as Alkem built brands through medical representatives and distributors. Finish\
+  \ with newer personal-care entrants: Cadila's long contest with imported medicines,\
+  \ and how Minimalist and Innovist ended up inside Hindustan Unilever's and L'Oreal's\
+  \ portfolios."
+    - title: "Apps, freight and takeover battles"
+      short: "Apps, freight & buyouts"
+      count: 6
+      note: "Blue Dart veterans built a large courier business only to face customers building\
+  \ their own networks, and ixigo built an audience on railway waiting lists. Pair\
+  \ Swiggy and Zomato's fight for restaurant delivery with Rivigo's bet on faster\
+  \ trucking and Vijay Mallya's twenty-year pursuit of Shaw Wallace."
   stories:
     - parachute-ki-kasam-marico-vs-hindustan-lever
     - the-soap-war-of-india
@@ -163,6 +228,18 @@
     - how-four-rival-airlines-built-amadeus-to-fight-an-american-booking-monopoly
     - the-rs-15-subscription-behind-rapidos-3-billion-rise
     - the-battle-for-lt-the-chhabrias-ambanis-and-birlas
+    - lifebuoy-and-the-curious-case-of-tatas-ok-soap
+    - the-sample-bags-that-built-indias-drugmakers
+    - before-alkem-laboratories
+    - the-two-cadilas-from-fighting-imported-medicines-to-buying-complan
+    - innovist-the-shampoo-maker-rejected-300-times
+    - the-shampoo-quiz-behind-hindustan-unilevers-rs-2955-crore-minimalist-bet
+    - four-blue-dart-veterans-built-a-rs-7000-crore-courier-then-its-biggest-customer-built-one-of-its-own
+    - the-railway-waiting-list-that-built-ixigo
+    - rivigo-cut-a-three-day-truck-journey-to-24-hours-it-still-lost-hundreds-of-crores
+    - swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business
+    - the-story-of-zomato
+    - shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait
 
 - slug: merchants-and-trade-routes
   title: "Merchants & Trade Routes"
@@ -195,6 +272,20 @@
       short: "Shipping & containers"
       count: 5
       note: "Great Eastern Shipping began by chartering vessels for its sugar trade before buying ships, while Sumati Morarjee steered Scindia's liner services through independence and shipping nationalisation debates. The Somany and Essar stories trace traders moving into ceramics and marine berths, and the container essay explains how inland freight depots and Vizhinjam changed port economics."
+    - title: "Cloth, cotton and jute on the trade routes"
+      short: "Cloth, cotton & jute"
+      count: 6
+      note: "Indian cloth once paid for Indonesian spices, and cotton later pulled Bombay's geography\
+  \ into Lancashire's supply chains and inland railways. Read the Bengal jute trade's\
+  \ wartime shock beside India's clothing export quotas and the spice island that\
+  \ shifted the East India Company's priorities."
+    - title: "Ships, canals, harbours and docks"
+      short: "Ships, canals & harbours"
+      count: 6
+      note: "Follow the long pull of the Suez route and Bombay's purchase of its own harbour against\
+  \ the later decline of London's docks. Tata's short-lived shipping line, the Parsi\
+  \ family building ships for Britain and Garden Reach's move from river steamers\
+  \ to warships show Indian firms entering shipbuilding itself."
   stories:
     - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
     - maritime-trade-orissa
@@ -218,6 +309,18 @@
     - the-somanys-the-gun-shop-and-oil-mill-behind-hindware-and-cera
     - before-essar-became-essar
     - how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland
+    - the-indian-cloth-that-bought-indonesias-spices
+    - how-cotton-shaped-our-world
+    - cotton-railways-and-the-making-of-bombay
+    - how-the-first-world-war-changed-bengals-jute-trade
+    - when-the-right-to-export-a-shirt-was-worth-money
+    - the-clove-island-that-changed-the-east-india-companys-priorities
+    - suez-before-suez
+    - the-year-bombay-bought-its-harbour
+    - when-london-lost-its-docks
+    - the-tata-shipping-line-that-lasted-a-year
+    - the-parsi-family-that-built-britains-ships
+    - garden-reach-from-river-steamers-to-warships
 
 - slug: business-of-print-and-ideas
   title: "The Business of Print & Ideas"
@@ -250,6 +353,21 @@
       short: "Writing tools"
       count: 3
       note: "Close with three short histories of how information was written down or found: printed business directories such as Thacker's and the Yellow Pages, the push for an Indian fountain pen and the ballpoint that replaced it, and the typewriter keyboard layout that survived onto smartphone screens."
+    - title: "Early presses, type and newspaper houses"
+      short: "Presses & newspaper houses"
+      count: 5
+      note: "A press bound for Ethiopia landed in Goa in 1556, and German missionaries later built\
+  \ a Tamil printing centre at Tranquebar. Follow the typesetting problem behind the\
+  \ Indus script and Tata Press, then the Sahu Jains' Bennett Coleman newspaper business\
+  \ and a newspaper contest that became the Spelling Bee."
+    - title: "Paper, books and the business of ideas"
+      short: "Paper, books & rights"
+      count: 5
+      note: "Start with the merchant tradition of opening fresh account books each April and a\
+  \ low-tack glue that became Post-it notes, then move to a Calcutta publisher's link\
+  \ to Pather Panchali and the music publishing copyright behind Happy Birthday. Close\
+  \ with how a South African newspaper group turned its publishing base into global\
+  \ internet investments."
   stories:
     - the-great-indian-newspaper-wars
     - nawal-kishore-empire-of-books
@@ -271,6 +389,16 @@
     - the-rise-of-indias-business-directories
     - the-fountain-pen-gandhi-asked-for
     - the-birth-of-the-typewriter
+    - indias-first-printing-press-was-going-somewhere-else
+    - the-danish-trading-post-that-became-a-tamil-printing-centre
+    - how-the-indus-valley-script-led-to-titan
+    - the-sahu-jains-of-najibabad
+    - scripps-spelling-bee-newspapers-indian-america
+    - akbars-tax-calendar
+    - the-post-it-notes-story
+    - the-book-that-became-pather-panchali
+    - the-business-of-singing-happy-birthday
+    - naspers-the-32-million-tencent-bet-and-indias-internet
 
 - slug: origin-stories-and-naming
   title: "Origin Stories & Naming"
@@ -303,6 +431,20 @@
       short: "Code & renames"
       count: 3
       note: "Three closing stories look at names with a specific job to do. TIPS stood for To Introduce Promising Singers, Fair & Lovely linked a skin-cream formula and its later rename to a changing market, and Los Alamos chose an innocent workshop word, gadget, to keep visitors and workmen guessing."
+    - title: "Words with older lives behind them"
+      short: "Older word origins"
+      count: 6
+      note: "Indian trade routes left words inside the English dictionary, and a Roman reed basket\
+  \ gave public finance its vocabulary. Track the shared Latin root of pencil and\
+  \ penicillin, ginger's long travels, alcohol's shift from cosmetics to chemistry\
+  \ and the surprising size of a buttload."
+    - title: "Names for people, months, brands and games"
+      short: "Names of people & things"
+      count: 6
+      note: "Occupational surnames carry work histories inside family names, just as July and\
+  \ August carry Roman rulers. From a gambler's sandwich and Red Bull's Thai predecessor\
+  \ to a moth inside Relay 70 and a renamed Pac-Man, each story shows a label outliving\
+  \ where it came from."
   stories:
     - indian-brands-firangi-names
     - how-dada-became-dalda
@@ -324,6 +466,18 @@
     - how-tips-got-its-name
     - fair-and-lovely-the-science-behind-a-2000-crore-brand
     - the-bomb-they-called-the-gadget
+    - the-indian-trade-routes-hidden-in-the-english-dictionary
+    - fiscus-how-a-roman-reed-basket-gave-public-finance-its-vocabulary
+    - the-pencil-and-penicillin
+    - the-long-journey-of-ginger
+    - alcohol-from-cosmetics-to-chemistry
+    - how-much-is-a-buttload
+    - how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+    - how-july-and-august-got-their-names
+    - sandwich-a-gamblers-meal
+    - red-bull-the-thai-origins-of-an-austrian-brand
+    - the-moth-in-relay-70-why-computing-borrowed-edisons-word-for-a-fault
+    - why-puck-man-became-pac-man
 
 - slug: brand-wars-and-advertising
   title: "Brand Wars & the Advertising Game"
@@ -357,6 +511,20 @@
       short: "Icons & disputes"
       count: 5
       note: "Cadbury's borrowed James Bond campaign for Gems ended in a trademark dispute with an Indian confectioner, a legal sequel to the ad's popularity. The other four stories track what advertisers do with a winning device once they have it: Cadbury pitching chocolate to adults, Gwalior Suitings using three generations of Pataudis, Orient moving from PSPO to MS Dhoni, and Luna turning Piyush Pandey's jingle into a cultural hook."
+    - title: "Slogans, billboards and publicity stunts"
+      short: "Slogans & stunts"
+      count: 6
+      note: "Citroen lit up the Eiffel Tower for eleven years and DuPont's chemistry slogan tried\
+  \ to soften a gunpowder maker's image. Read wartime slogans and wartime tonic advertising\
+  \ alongside a government film about tourist touts and the Hyderabad remedy whose\
+  \ slogan promised a medicine for every home."
+    - title: "Star endorsements, sports marketing and TV audiences"
+      short: "Endorsements & audiences"
+      count: 6
+      note: "Arthur Nielsen's meters taught advertisers to count audiences, while Bombay's Colour\
+  \ Queen and Hema Malini sold telephones and water purifiers. Compare MSD's cricket\
+  \ tie-ups and Shri Dinesh Mills dressing Gavaskar with Dabur's pamphlets dropped\
+  \ from a plane."
   stories:
     - rooh-afza-a-princess-a-newspaper-and-a-sharbat
     - the-dalda-tin-that-went-to-the-movies
@@ -380,6 +548,18 @@
     - gwalior-suitings-the-rise-and-fall-of-the-nawabs-fabric
     - orient-fans-from-pspo-to-captain-cool
     - chal-meri-luna-the-moped-that-became-a-trophy
+    - when-the-eiffel-tower-became-citroens-billboard
+    - better-living-through-chemistry
+    - business-as-usual-a-catchphrase-born-again-in-wartime
+    - vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta
+    - itna-laalchi-mat-baniye
+    - karkhana-zinda-tilismath-since-1920
+    - the-black-box-behind-television-ratings
+    - when-the-colour-queen-sold-telephones
+    - kent-from-oil-meters-to-water-purifiers
+    - siyarams-dhoni-and-the-poddars-business-of-fabrics-and-tyres
+    - the-suiting-brand-that-gave-dinesh-karthik-his-name
+    - daktar-burman-the-doctor-who-built-an-fmcg-empire
 
 - slug: computing-and-the-digital-turn
   pathway_url: "https://timelines.thebizdom.in/path/numbers/"
@@ -414,6 +594,20 @@
       short: "Internet & payments"
       count: 7
       note: "C-DOT's village exchanges and yellow public telephone booths came first, and Jio's 2016 data price war later put cheap internet on a phone. The seven stories then trace what got built on those networks: the first dot-com listings, Baazee's sale and legal fallout, Flipkart's retail scale, the National Stock Exchange's electronic matching engine and UPI's payment network."
+    - title: "Chips, machines and mobile networks"
+      short: "Chips & mobile networks"
+      count: 6
+      note: "A fire set back India's semiconductor plans, while the Tandons built a floppy disk\
+  \ business and Ajinomoto's chemistry ended up inside microchip packaging. Trace\
+  \ what smartphones borrowed from older industries beside India's early mobile-call\
+  \ price shock and the world's first handheld mobile call placed to a rival."
+    - title: "Software, platforms and digital payments"
+      short: "Software, maps & payments"
+      count: 6
+      note: "Two Sydney coders built the desktop app that became Google Maps, and an early chatbot\
+  \ unsettled its own creator. Add the company IBM left behind, Pine Labs' move from\
+  \ petrol pumps to payment terminals, UPI's missing-refund problem and the small\
+  \ audit that linked Naukri's owner to Zomato."
   stories:
     - when-computer-was-a-job-title
     - samarendra-kumar-mitra-and-the-making-of-indias-first-computer
@@ -437,6 +631,18 @@
     - flipkart-the-making-of-an-indian-retailer
     - nse-the-rs-10000-crore-matching-engine
     - upi-how-india-built-a-payment-network
+    - the-fire-that-interrupted-indias-chip-industry
+    - syrma-sgs-the-tandons-and-indias-floppy-disk-business
+    - ajinomoto-from-umami-to-microchips
+    - the-industries-that-built-the-smartphone-before-it-existed
+    - when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story
+    - the-first-mobile-call-was-to-a-rival
+    - where-2-technologies-the-sydney-desktop-app-that-became-google-maps
+    - the-first-chatbot-and-its-reluctant-creator
+    - the-company-that-ibm-left-behind
+    - pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet
+    - upi-and-the-missing-refund
+    - the-rs-1-lakh-audit-that-connected-naukri-and-zomato
 
 - slug: business-of-feeding-india
   title: "The Business of Feeding India"
@@ -469,6 +675,20 @@
       short: "Restaurants & cafés"
       count: 5
       note: "Krishna Rao and Seetharama Rao carried Udupi cooking to Madras hotel dining rooms, while Indian Coffee House turned former Coffee Board canteens into cooperative cafés run by their waiters. The remaining stories cover the eating-out habits that grew around them: Rajasthan's princely sweet shops, the Frankie and Nirula's businesses that fed Indian cities before McDonald's, and Blue Tokai's specialty coffee roaster scaling up from Delhi."
+    - title: "Tea gardens, coffee cups and soda bottles"
+      short: "Tea, coffee & soda"
+      count: 6
+      note: "Thomas Lipton packaged tea for mass retail and a fungus pushed Ceylon's planters\
+  \ from coffee to tea, while a crash in coffee prices reset that market. Pair Third\
+  \ Wave Coffee's garage beginnings with London's penny-a-cup coffeehouses and banta's\
+  \ marble-stopper bottle."
+    - title: "Bakeries, biscuits and food shops"
+      short: "Bakeries & food retail"
+      count: 6
+      note: "Bombay basements and Ludhiana ovens turned refugee bakeries into packaged treats,\
+  \ while the Marie biscuit travelled from a royal wedding biscuit to India's chai\
+  \ staple. Add Giani's ice cream, Tilda's basmati rice, Nilgiris' supermarket chain\
+  \ and the Delhi hotels that housed the making of a capital."
   stories:
     - polson-the-butter-brand-that-led-to-the-birth-of-amul
     - making-of-tea-capitalism-culture-and-more
@@ -492,3 +712,15 @@
     - rajasthans-sweet-shops-that-outlived-their-maharajas
     - a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds
     - blue-tokai-the-delhi-coffee-roaster-that-went-to-tokyo-before-dubai
+    - thomas-lipton-the-man-who-invented-himself
+    - the-fungus-that-made-ceylon-a-tea-island
+    - the-great-crash-and-coffee
+    - third-wave-coffee-the-rs-5000-a-month-garage-that-became-a-rs-2000-crore-business
+    - penny-universities-the-coffeehouses-of-london
+    - banta-and-the-codd-bottle
+    - the-bombay-basement-and-the-ludhiana-oven
+    - the-princess-on-your-marie-biscuit
+    - giani-from-rabri-faluda-to-ice-cream
+    - brand-story-of-tilda
+    - nilgiris-the-postman-who-built-a-supermarket-chain
+    - the-hotels-that-housed-the-making-of-new-delhi
