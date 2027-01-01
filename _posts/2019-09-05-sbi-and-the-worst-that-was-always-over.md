@@ -22,7 +22,7 @@ business_types:
 - Banking & Finance
 regions:
 - All India
-cover_alt: SBI and the Worst That Was Always Over editorial cover illustration for TheBizdom
+cover_alt: SBI and the Worst That Was Always Over editorial cover illustration for theBizdom
 questions:
 - What is the story behind SBI and the Worst That Was Always Over?
 - What were the key turning points for SBI and the Worst That Was Always Over?

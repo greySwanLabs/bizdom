@@ -34,7 +34,7 @@ regions:
 - Kolkata & Bengal
 - Maharashtra
 - Global
-cover_alt: Vijay Mallya waited 20 years to buy Shaw Wallace. Its biggest beer went to his rival, illustrated for TheBizdom
+cover_alt: Vijay Mallya waited 20 years to buy Shaw Wallace. Its biggest beer went to his rival, illustrated for theBizdom
 key_facts:
 - label: Origins in Konnagar
   value: Eric Hayward built Bengal Distilleries from an alum factory's arack sideline; the family sold it to Shaw Wallace in 1958

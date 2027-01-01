@@ -23,7 +23,7 @@ business_types:
 regions:
   - "Global: Pakistan & Bangladesh"
   - "Global: China & East Asia"
-cover_alt: When Pakistan Went Mobile Before India, illustrated for TheBizdom
+cover_alt: When Pakistan Went Mobile Before India, illustrated for theBizdom
 key_facts:
 - label: Paktel licence
   value: Granted on 19 April 1990; ran on Bell Labs' AMPS analogue technology

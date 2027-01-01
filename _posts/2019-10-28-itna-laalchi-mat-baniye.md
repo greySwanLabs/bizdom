@@ -25,7 +25,7 @@ business_types:
 regions:
 - All India
 - Global
-cover_alt: Itna Laalchi Mat Baniye editorial cover illustration for TheBizdom
+cover_alt: Itna Laalchi Mat Baniye editorial cover illustration for theBizdom
 questions:
 - What is the story behind Itna Laalchi Mat Baniye?
 - What were the key turning points for Itna Laalchi Mat Baniye?

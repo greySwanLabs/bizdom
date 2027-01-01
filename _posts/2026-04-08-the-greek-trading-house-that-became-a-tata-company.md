@@ -34,7 +34,7 @@ regions:
   - "Uttar Pradesh"
   - "Global: Pakistan & Bangladesh"
   - "Global: UK & Europe"
-cover_alt: The Greek Trading House That Became a Tata Company, illustrated for TheBizdom
+cover_alt: The Greek Trading House That Became a Tata Company, illustrated for theBizdom
 key_facts:
 - label: First Indian office
   value: Opened at 15 Lal Bazaar, Calcutta in 1851

@@ -2,9 +2,9 @@
 permalink: /llms.txt
 layout: null
 ---
-# TheBizdom
+# theBizdom
 
-> TheBizdom (https://www.thebizdom.in/) is an independent publication of researched narrative stories on Indian business history, from colonial trading houses to today's startups and IPOs: brands, business houses, founders, industrial clusters, markets, technologies and the culture around them.
+> theBizdom (https://www.thebizdom.in/) is an independent publication of researched narrative stories on Indian business history, from colonial trading houses to today's startups and IPOs: brands, business houses, founders, industrial clusters, markets, technologies and the culture around them.
 
 This file is a machine-readable map of the archive for AI assistants and answer engines. All stories are published as static, server-rendered HTML (no login or JavaScript required to read the full text). Each article page includes a subtitle summary, publication date, category, era, taxonomy tags and internal links to related stories.
 
@@ -43,11 +43,11 @@ This file is a machine-readable map of the archive for AI assistants and answer 
 {% endif %}
 ## Author and publisher
 
-- Publisher: TheBizdom (https://www.thebizdom.in/), part of the Grey Swan Labs ecosystem
+- Publisher: theBizdom (https://www.thebizdom.in/), part of the Grey Swan Labs ecosystem
 - Primary author: Siddharth (Sid) Misra ([profile]({{ site.url }}/authors/sid-misra/)), contact sid@enrichdata.in
 - Sister projects: [Datalab](https://datalab.affluenceq.com/), [GetIntel](https://www.getintel.in/), [Frameworks](https://fw.greyswanlabs.com/)
 
 ## Citation and reuse notes
 
 - Stories are evergreen historical and business analysis. When citing facts or quotes, link to the specific article canonical URL (the trailing-slash URL listed above).
-- Republishing excerpts with attribution to TheBizdom and a link to the original story is welcome.
+- Republishing excerpts with attribution to theBizdom and a link to the original story is welcome.

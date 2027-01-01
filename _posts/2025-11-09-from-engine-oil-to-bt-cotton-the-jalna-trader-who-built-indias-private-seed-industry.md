@@ -29,7 +29,7 @@ regions:
 - Gujarat
 - Delhi NCR
 - Global
-cover_alt: 'From engine oil to Bt cotton: The Jalna trader who built India''s private seed industry, illustrated for TheBizdom'
+cover_alt: 'From engine oil to Bt cotton: The Jalna trader who built India''s private seed industry, illustrated for theBizdom'
 key_facts:
 - label: Starting capital in seed
   value: About two kilograms of Pusa Sawani bhindi seeds brought back to Jalna

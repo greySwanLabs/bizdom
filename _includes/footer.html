@@ -1,11 +1,12 @@
 <footer>
   <div class="footer-inner">
     <div class="footer-brand">
-      <strong>THEBIZDOM</strong>
+      <strong>theBizdom</strong>
       <p class="bd-footer-line">{{ site.brand_line }}</p>
       <span>{{ site.footer_text }}</span>
     </div>
     <div class="footer-meta">
+      <nav class="footer-network bd-family-footer" aria-label="theBizdom sites and newsletter"><div class="bd-family-footer-links"><a href="https://www.thebizdom.in/">Stories</a><a href="https://timelines.thebizdom.in/">Timelines</a><a href="https://play.thebizdom.in/">Play</a><a href="https://ask.thebizdom.in/">Ask</a><a href="https://www.thebizdom.in/collections/">Collections</a><a href="https://www.thebizdom.in/newsletter/">Newsletter</a><a href="https://www.thebizdom.in/contact/">Contact</a></div></nav>
       <nav class="footer-network" aria-label="Grey Swan Labs projects">
         <span>GREY SWAN LABS</span>
         <div>
@@ -48,6 +49,7 @@
 
 <!-- Include the website scripts -->
 <script src="{{ '/assets/js/scripts.min.js' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
+<script>(function(){function cleanFamTargets(){var ns=document.querySelectorAll(".bd-net-nav a, .bd-family-footer-links a, .bd-drawer-sites a");for(var i=0;i<ns.length;i++){ns[i].removeAttribute("target");}}cleanFamTargets();if(window.setTimeout){setTimeout(cleanFamTargets,0);}if(window.addEventListener){window.addEventListener("load",cleanFamTargets);}})();</script>
 
 <!-- Include Google Analytics script -->
 {% include stats.html %}

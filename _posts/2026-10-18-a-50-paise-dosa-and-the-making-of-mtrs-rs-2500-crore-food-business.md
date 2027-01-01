@@ -29,7 +29,7 @@ business_types:
 regions:
 - Karnataka
 - Kerala
-cover_alt: A 50-paise dosa and the making of MTR's Rs 2,500 crore food business, illustrated for TheBizdom
+cover_alt: A 50-paise dosa and the making of MTR's Rs 2,500 crore food business, illustrated for theBizdom
 key_facts:
 - label: Origins
   value: Brahmin Coffee Club opened near Lalbagh in 1924; rava idli created during WWII rice shortages from Burma

@@ -115,7 +115,7 @@ questions:
 
 **The Lost Companies of India — Part 2**
 
-*Editorial illustration created for TheBizdom. The documents, industrial scenes and buildings in this montage are illustrative, not archival records.*
+*Editorial illustration created for theBizdom. The documents, industrial scenes and buildings in this montage are illustrative, not archival records.*
 
 On 24 February 1920, E.D. Sassoon & Co. entered into an agreement to manage a textile company in Bombay. The appointment was for thirty years from the registration of the company, with provisions for continuation thereafter. The Sassoons were entitled to 7.5 per cent of the annual net profits. If that amount fell below Rs. 1.2 lakh, the company was required to make up the difference. The agents could thus receive their minimum remuneration even in a year in which the mill earned no profit.
 

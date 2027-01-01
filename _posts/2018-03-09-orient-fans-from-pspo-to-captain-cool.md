@@ -27,7 +27,7 @@ business_types:
 - Advertising & Brands
 regions:
 - Kolkata & Bengal
-cover_alt: 'Orient Fans: From PSPO to Captain Cool, illustrated for TheBizdom'
+cover_alt: 'Orient Fans: From PSPO to Captain Cool, illustrated for theBizdom'
 key_facts:
 - label: PSPO meaning
   value: Peak Speed Performance Output, developed and patented by Orient in the early 1990s

@@ -70,7 +70,7 @@ One such product was denim.
 
 ## One hundred million metres of workwear cloth
 
-The jeans industry originally developed from the need for durable garments for American workers. The story of Levi Strauss and the development of blue jeans has previously featured on TheBizdom.
+The jeans industry originally developed from the need for durable garments for American workers. The story of Levi Strauss and the development of blue jeans has previously featured on theBizdom.
 
 India had its own earlier association with durable cotton fabric. The expression dungaree is widely traced to Dongri, Bombay, as discussed in *Dungarees: The Bombay Connection*.
 

@@ -27,7 +27,7 @@ business_types:
 regions:
 - Kerala
 - Maharashtra
-cover_alt: 'Goodknight Mohan: From Mosquito Mats to Chandni Bar, illustrated for TheBizdom'
+cover_alt: 'Goodknight Mohan: From Mosquito Mats to Chandni Bar, illustrated for theBizdom'
 key_facts:
 - label: Early capital
   value: Transelektra started with Rs 5 lakh capital and a Rs 20 lakh loan; Rs 1 crore first-year turnover

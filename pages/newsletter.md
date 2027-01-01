@@ -2,7 +2,7 @@
 title: Newsletter
 layout: page
 permalink: "/newsletter/"
-description: "New TheBizdom stories in your inbox: Indian business history, brand origin stories, and the making of Indian markets."
+description: "New theBizdom stories in your inbox: Indian business history, brand origin stories, and the making of Indian markets."
 ---
 
 ### Why subscribe?

@@ -31,7 +31,7 @@
     {% if page.image %}
         {% assign image_alt = page.title | default: site.site_title %}
     {% else %}
-        {% assign image_alt = 'TheBizdom: ' | append: site.brand_line %}
+        {% assign image_alt = 'theBizdom: ' | append: site.brand_line %}
     {% endif %}
     {% assign image_extension = image_path | split: '.' | last | downcase %}
     {% if image_extension == 'png' %}
@@ -90,7 +90,7 @@
     <meta property="og:image:height" content="{{ image_height }}">
     <meta property="og:image:alt" content="{{ image_alt | escape_once }}">
     <meta property="og:description" content="{{ description | escape_once }}">
-    <meta property="og:site_name" content="TheBizdom">
+    <meta property="og:site_name" content="{{ site.name }}">
     <meta property="og:locale" content="en_IN">
     <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
     {% if page.layout == 'post' %}
@@ -145,7 +145,7 @@
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": {{ site.name | jsonify }},
-      "alternateName": "TheBizdom",
+      "alternateName": "theBizdom",
       "url": "{{ site.url }}/",
       "description": {{ site.description | jsonify }},
       "publisher": {

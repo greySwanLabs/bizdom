@@ -22,7 +22,7 @@ business_types:
 regions:
   - "Global"
   - "Kolkata & Bengal"
-cover_alt: 'Vignette: The Little Vine That Became a Literary Form, illustrated for TheBizdom'
+cover_alt: 'Vignette: The Little Vine That Became a Literary Form, illustrated for theBizdom'
 key_facts:
 - label: Etymology
   value: From French vignette, diminutive of vigne (vine)

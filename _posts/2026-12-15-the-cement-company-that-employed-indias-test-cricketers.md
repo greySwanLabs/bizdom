@@ -28,7 +28,7 @@ regions:
 - Maharashtra
 - Andhra & Telangana
 - 'Global: Pakistan & Bangladesh'
-cover_alt: The Cement Company That Employed India's Test Cricketers, illustrated for TheBizdom
+cover_alt: The Cement Company That Employed India's Test Cricketers, illustrated for theBizdom
 key_facts:
 - label: Formed in 1936
   value: ACC was incorporated on 1 August 1936 by combining ten cement companies linked to four business houses, including the Tatas and Khataus

@@ -31,7 +31,7 @@ business_types:
 regions:
 - Karnataka
 - Andhra & Telangana
-cover_alt: 'The King of Good Times: How Heineken Inherited Vijay Mallya''s Biggest Brand, illustrated for TheBizdom'
+cover_alt: 'The King of Good Times: How Heineken Inherited Vijay Mallya''s Biggest Brand, illustrated for theBizdom'
 key_facts:
 - label: Brand relaunch
   value: UB dates the modern commercial launch of Kingfisher Premium to 1978; Vijay Mallya became chairman in 1983

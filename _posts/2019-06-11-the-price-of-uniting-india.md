@@ -23,7 +23,7 @@ business_types:
 - Policy & Regulation
 regions:
 - All India
-cover_alt: The Price of Uniting India editorial cover illustration for TheBizdom
+cover_alt: The Price of Uniting India editorial cover illustration for theBizdom
 questions:
 - What is the story behind The Price of Uniting India?
 - What were the key turning points for The Price of Uniting India?

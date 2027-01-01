@@ -24,7 +24,7 @@ business_types:
 regions:
 - Global
 - 'Global: Americas'
-cover_alt: Why Puck Man Became Pac-Man editorial cover illustration for TheBizdom
+cover_alt: Why Puck Man Became Pac-Man editorial cover illustration for theBizdom
 questions:
 - What is the story behind Why Puck Man Became Pac-Man?
 - What were the key turning points for Why Puck Man Became Pac-Man?

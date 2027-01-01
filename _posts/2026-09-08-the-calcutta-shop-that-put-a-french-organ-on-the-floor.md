@@ -33,7 +33,7 @@ regions:
 - Maharashtra
 - Karnataka
 - Global
-cover_alt: The Calcutta Shop That Put a French Organ on the Floor, illustrated for TheBizdom
+cover_alt: The Calcutta Shop That Put a French Organ on the Floor, illustrated for theBizdom
 key_facts:
 - label: French patent
   value: Alexandre Debain patented the harmonium in Paris on 3 June 1842

@@ -85,7 +85,7 @@ That year, the company commissioned its Cossipore generating station. Further ex
 
 ## The economics of a colonial monopoly
 
-As explored in TheBizdom's [The Business of Managing Other People's Businesses](https://www.thebizdom.in/the-business-of-managing-other-peoples-businesses/), British managing agencies were instrumental in organising capital, technology and management across colonial India's industrial economy.
+As explored in theBizdom's [The Business of Managing Other People's Businesses](https://www.thebizdom.in/the-business-of-managing-other-peoples-businesses/), British managing agencies were instrumental in organising capital, technology and management across colonial India's industrial economy.
 
 Electricity was particularly suited to this structure.
 
