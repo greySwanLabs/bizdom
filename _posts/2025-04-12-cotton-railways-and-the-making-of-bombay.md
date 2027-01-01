@@ -137,13 +137,13 @@ According to the Gazetteer of the Bombay Presidency, an estimated 180,000 pack b
 
 Following improvements to the road through the Thal Ghat, bullock carts began replacing pack animals during the 1840s. A round trip could take around six weeks, with the cart drivers earning approximately Rs 20–25.
 
+{% include pull.html text="The buyers were effectively paying freight charges on material that could not be used in manufacturing." %}
+
 Bombay merchants financed the trade through a network of agents operating in the cotton-growing districts. Advances were made to landholders, village headmen and local dealers, who procured cotton for the export houses.
 
 The monsoon introduced considerable uncertainty into these commercial arrangements. A delay in transporting cotton could result in missing a scheduled shipment, besides exposing the commodity to moisture and deterioration.
 
 During the parliamentary debate of May 1847, Bright cited complaints from Liverpool cotton brokers about the quantity of dirt, leaves and seeds found in consignments of Indian cotton. The buyers were effectively paying freight charges on material that could not be used in manufacturing.
-
-{% include pull.html text="The buyers were effectively paying freight charges on material that could not be used in manufacturing." %}
 
 The nominal freight rate from Bombay could be comparable to that from New Orleans. However, when expressed as a proportion of the value of cotton being transported, the burden on Indian cotton was substantially higher.
 

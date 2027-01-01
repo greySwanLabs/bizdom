@@ -79,7 +79,6 @@ sources:
   url: https://www.icomos.org/images/DOCUMENTS/Secretariat/HeritageAlerts/2021/ICOMOS_IIMA-Heritage_alert_03022021.pdf
   publisher: ICOMOS
 ---
-
 Among the papers preserved in the archives of the Indian Institute of Management Ahmedabad is a handwritten letter from Vikram Sarabhai to Kasturbhai Lalbhai. The subject was an American university. The Ford Foundation, which was helping India establish institutions for management education, had settled on the University of California, Los Angeles, as a partner for the proposed Ahmedabad institute. Sarabhai wanted to explore a relationship with Harvard.
 
 A communication from the foundation dated 29 April 1961 treated the choice of UCLA as final. Sarabhai had already approached Harvard. In his letter to Lalbhai, he was concerned with the right of an institution that did not yet exist to choose the people from whom it would learn.
@@ -94,13 +93,13 @@ The original Indian proposals envisaged two institutes, in Calcutta and Bombay. 
 
 Ahmedabad's industrialists possessed much of the capital and organisational experience required to fulfil those conditions. The city's cotton mills had helped finance educational and scientific institutions well before the arrival of the proposed management school. Two men particularly well placed to assemble the new institution were Vikram Sarabhai and Kasturbhai Lalbhai.
 
+{% include pull.html text="Cases drawn from Indian organisations would gradually provide their own body of teaching material." %}
+
 Sarabhai was a physicist educated at Cambridge, who had helped establish the Physical Research Laboratory in Ahmedabad in 1947. He belonged to one of the city's prominent textile families but pursued scientific research and institution-building. Lalbhai was an industrialist closely associated with Ahmedabad's mills, including the group which would become known for [Arvind](https://www.thebizdom.in/arvind-the-ahmedabad-mill-that-bet-on-denim/). He had also played a major role in the Ahmedabad Education Society, established in the 1930s to support higher education.
 
 ## The argument over Harvard
 
 Ahmedabad's bid for the institute thus drew on facilities and relationships accumulated for purposes that had little to do with postgraduate management education. There were industrialists willing to sponsor it, a state government willing to provide valuable land and people with experience of building other educational institutions.
-
-{% include pull.html text="Cases drawn from Indian organisations would gradually provide their own body of teaching material." %}
 
 ## An American academic partner
 

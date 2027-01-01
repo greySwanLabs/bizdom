@@ -65,7 +65,6 @@ read_next:
 - axis-bank-from-uti-to-indias-affluent-banking-market
 - the-mafatlals-from-cotton-mills-to-petrochemicals-and-school-uniforms
 ---
-
 In the early 1990s the Indian government had a financial problem which would have been difficult to explain to someone unfamiliar with its trade with the Soviet Union. It owed money under arrangements negotiated with a state that no longer existed. The currency and exchange-rate provisions under which the obligations had originally arisen could not simply be applied without further discussion with Russia.
 
 {% include pull.html text="Soviet purchasers could use the rupees available under those arrangements to pay Indian exporters." %}
@@ -80,9 +79,9 @@ One particular obstacle for India at the time was the availability of convertibl
 
 The basic principle was simple. Indian importers paid money in rupees, entering the relevant accounts maintained under the bilateral arrangements. Soviet purchasers could use the rupees available under those arrangements to pay Indian exporters. The details and provisions for settlement changed under successive agreements, and long-term Soviet credits for Indian projects added a separate set of obligations.
 
-The attraction to an industrialising country was considerable. India could obtain equipment and products which were difficult to finance through its existing foreign exchange resources. The relationship came to include large industrial projects such as the [Bhilai steel plant](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/), as well as major purchases of oil and other products. In turn, the Soviet side had to find goods in India on which to spend the rupees.
-
 {% include pull.html text="Indian manufacturers made investments that were justified by their expectations of continued access to that market." %}
+
+The attraction to an industrialising country was considerable. India could obtain equipment and products which were difficult to finance through its existing foreign exchange resources. The relationship came to include large industrial projects such as the [Bhilai steel plant](https://www.thebizdom.in/the-steel-company-gandhi-helped-save/), as well as major purchases of oil and other products. In turn, the Soviet side had to find goods in India on which to spend the rupees.
 
 ## Steel credits and tea exports
 

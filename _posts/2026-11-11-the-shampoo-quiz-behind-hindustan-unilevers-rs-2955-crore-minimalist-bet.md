@@ -66,7 +66,6 @@ read_next:
 - trents-birth-certificate-belongs-to-a-cosmetics-company
 - the-making-of-lakme
 ---
-
 In October 2020, a Jaipur skincare brand put the names and concentrations of its active ingredients on the front of its bottles. Niacinamide 10%, Salicylic Acid 2%, Alpha Arbutin 2%. Minimalist even identified suppliers such as Swiss company Lonza for its niacinamide. The monochrome packaging was deliberate: the founders wanted no ambiguity in their labels.
 
 Within eight months of launch, co-founder Mohit Yadav reckons Minimalist had reached an annual revenue run rate of Rs 100 crore.
@@ -107,11 +106,11 @@ A customer living in a remote town could watch a dermatologist in America on the
 
 On 10 June 2022, Nykaa announced that The Ordinary had finally arrived in India. By then, Minimalist had completed a financial year with Rs 108 crore in operating revenue. It would reach Rs 184 crore in FY23.
 
-{% include pull.html text="A customer living in a remote town could watch a dermatologist in America on the same internet as someone in Bombay, even if their spending power was different." %}
-
 ## A familiar buyer
 
 In July 2021, Minimalist had raised Rs 110 crore, or $15 million, in a round led by Sequoia Capital India, with participation from Unilever Ventures. The latter now had a financial interest in a beauty company whose products were still primarily sold online.
+
+{% include pull.html text="A customer living in a remote town could watch a dermatologist in America on the same internet as someone in Bombay, even if their spending power was different." %}
 
 Unilever's Lux featured actress Leela Chitnis in India in 1941. In 2005, Shah Rukh Khan became the first male star to endorse the soap.
 

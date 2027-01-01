@@ -93,7 +93,6 @@ Bengal Barrister Jogesh Chandra Chaudhury had been organising the exhibition of 
 ![](https://pbs.twimg.com/media/EbehUQmUYAA3KgH?format=png&name=small)
 By 1909, Congress started printing the Directory of Indian Goods and Industries. Indigenous entrepreneurship also spread into other consumer goods, like matchboxes and cigarettes. But it was not one-way traffic. Swadeshi dacoities were on rise and a counteract was also done. India was a big market for American companies, like BAT cigarettes. So, they started setting up their factories in Bengal to convince locals. It worked also that many Indian products were NOT as good. Thus, MNCs (Lever's) managed to win back their customers.
 
-
 ## Phase 3: Non-cooperation and revival of Swadeshi under Gandhi
 Few more companies such as Calcutta Chemical Company launched Margo, Godrej also started their Desi Soap and Tata’s entered into many businesses. 
 But the movement had taken a Hit. 
@@ -135,8 +134,6 @@ In nearby Sonepat (Haryana) in 1950, Atlas Cycles, was started by Lahore-born fo
 Mohanlal Dayal's family were primarily traders of silk and embroidery imported from Europe. It was under the influence of the Swadeshi movement that they switched to manufacturing confectionery in 1929. And soon launched the iconic brand of Comfort Food. 
 The movement also inspired Abanindranath to incorporate elements of Chinese and Japanese calligraphy into his Mughal-inspired paintings of epic stories, and produced one of his most famous pieces—a depiction of Bharat Mata, or Mother India. The Swadeshi war cry thus had multiple meanings. For some it essentially signified our capacity to become a self-sufficient industrial nation; for others, like Gandhi, it was more about rejecting foreign machines and unpatriotic lifestyles and returning to traditional goods & tastes.
 
-{% include pull.html text="The Swadeshi war cry thus had multiple meanings." %}
-
 Let me end with an interesting point. Motilal Nehru, was among the first Indian to own an automobile in 1907. Criticized for purchasing a foreign vehicle, he wrote to his son, “Would you advise me to wait till motor cars are manufactured in India.”
 
 ## Further reading
@@ -144,5 +141,7 @@ Let me end with an interesting point. Motilal Nehru, was among the first Indian 
 - [When a Trading Company Had Three Armies](https://www.thebizdom.in/when-a-trading-company-had-three-armies/)
 - [Remembering Karl Marx](https://www.thebizdom.in/remembering-karl-marx/)
 - [How Congress got its hand symbol](https://www.thebizdom.in/how-congress-got-its-hand-symbol/)
+
+{% include pull.html text="The Swadeshi war cry thus had multiple meanings." %}
 
 [The world event behind this story: Isaac Singer patents his sewing machine](https://timelines.thebizdom.in/1851-isaac-singer-patents-his-sewing/)

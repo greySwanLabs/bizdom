@@ -65,10 +65,7 @@ read_next:
 - virji-vora-and-the-pepper-trade
 - the-long-journey-of-ginger
 ---
-
 In the collection of papyri at the Austrian National Library in Vienna is a document identified as P. Vindob. G 40822. It is written in Greek and dates, according to most scholars, to the second century AD. The two sides of the surviving fragment deal with apparently related subjects: a loan connected with a commercial voyage to Muziris and the valuation of goods imported aboard a ship called the Hermapollon.
-
-{% include pull.html text="The two sides of the surviving fragment deal with apparently related subjects: a loan connected with a commercial voyage to Muziris and the valuation of goods imported aboard a ship called the Hermapollon." %}
 
 ## Pepper ivory and monsoon winds
 
@@ -79,6 +76,8 @@ An expedition from Egypt to India involved considerable advance expenditure. A m
 ## Red Sea ports Nile barges and credit
 
 The surviving loan text refers to arrangements for the carriage of goods from a port on Egypt's Red Sea coast across the Eastern Desert to the Nile, and thence towards Alexandria. The creditor was given rights connected with the imported merchandise. The precise reconstruction of some of the terms is debated, but the document shows that the loan was linked to identifiable cargo and a specified commercial journey.
+
+{% include pull.html text="The two sides of the surviving fragment deal with apparently related subjects: a loan connected with a commercial voyage to Muziris and the valuation of goods imported aboard a ship called the Hermapollon." %}
 
 The other side records portions of the valuation of the Hermapollon's goods. Among the commodities named are ivory, nard and textiles. Nard, an aromatic substance obtained from a plant associated with the Himalayan region, was valued in the Mediterranean for perfumes and other uses. Its presence in a Malabar cargo suggests an inland trading network that brought merchandise from considerable distances to an Indian port.
 

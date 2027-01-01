@@ -69,10 +69,7 @@ communities:
 business_houses:
 - Tata
 ---
-
 In 1893, the shipping companies carrying goods from Bombay to Japan charged merchants as much as Rs 19 for a freight unit of forty cubic feet. Jamsetji Nusserwanji Tata proposed to carry the same volume for Rs 12. The businessman who would become associated with steel and electricity was, for a short period, in the shipping business.
-
-{% include pull.html text="The businessman who would become associated with steel and electricity was, for a short period, in the shipping business." %}
 
 ## Cotton demand from Meiji Japan
 
@@ -84,15 +81,17 @@ There was a curious geographical problem. Bombay and Kobe were connected by sea,
 
 Members of the Japanese spinning industry wanted a more direct and cheaper supply arrangement. During a visit to Japan, Tata negotiated with Nippon Yusen Kaisha (NYK), the Japanese shipping company. It was prepared to cooperate, provided the Indian merchant also committed resources to running vessels on the route.
 
-Tata proceeded to London to charter ships. One of them, the Annie Barrow, reportedly cost him £1,050 a month. He called the venture the Tata Line. His arrangements with NYK provided for sailing between Bombay, China and Japan. Unlike a merchant merely purchasing freight space, Tata now had to pay for the vessel whether or not he could fill its hold.
+{% include pull.html text="The businessman who would become associated with steel and electricity was, for a short period, in the shipping business." %}
 
-{% include pull.html text="Unlike a merchant merely purchasing freight space, Tata now had to pay for the vessel whether or not he could fill its hold." %}
+Tata proceeded to London to charter ships. One of them, the Annie Barrow, reportedly cost him £1,050 a month. He called the venture the Tata Line. His arrangements with NYK provided for sailing between Bombay, China and Japan. Unlike a merchant merely purchasing freight space, Tata now had to pay for the vessel whether or not he could fill its hold.
 
 ## Predatory rate cuts and withdrawal
 
 This distinction was important once P&O and its partners responded. The established lines could reduce freight charges, initially losing money on the contested route, while relying on business elsewhere. Historical accounts describe rates falling far below Tata's proposed Rs 12 and, for certain cargoes, being offered at almost no charge. Shippers were also encouraged through rebates to continue sending their goods through existing carriers rather than use the newcomer.
 
 For a Bombay merchant, the attraction of Tata's service was a lower freight bill. Once his competitors undercut him, that merchant had little reason to continue using the new line, particularly if doing so jeopardised the terms offered on future shipments. Tata complained about the practices to the British authorities, arguing that they obstructed an enterprise intended to reduce the cost of India's overseas trade.
+
+{% include pull.html text="Unlike a merchant merely purchasing freight space, Tata now had to pay for the vessel whether or not he could fill its hold." %}
 
 The shipping experiment did not survive. Tata withdrew from the service in the mid-1890s after suffering substantial losses. NYK, however, continued to develop shipping connections with India. Japan's textile industry expanded rapidly over the following decades and became a major market for Indian raw cotton.
 

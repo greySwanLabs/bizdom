@@ -139,13 +139,13 @@ British Prime Minister Margaret Thatcher's engagement diary for 26 November 1983
 
 Less than a decade after Kerkar opened his first hotel in Goa, the region was hosting some of the world's most prominent political leaders.
 
-{% include pull.html text="Less than a decade after Kerkar opened his first hotel in Goa, the region was hosting some of the world’s most prominent political leaders." %}
-
 ## Beyond Indian shores
 
 The international expansion of Indian Hotels began in 1979 with the Taj Pamodzi in Lusaka, Zambia.
 
 In 1982, the group acquired St James' Court in London.
+
+{% include pull.html text="Less than a decade after Kerkar opened his first hotel in Goa, the region was hosting some of the world’s most prominent political leaders." %}
 
 Meanwhile, Indian Hotels developed several domestic partnerships. PIEM Hotels, originally promoted by the Nagpal family, operated Hotel President in Bombay and other properties subsequently brought under the Taj brand. Benares Hotels, associated with the former royal family of Benares, operated the Taj Ganges.
 

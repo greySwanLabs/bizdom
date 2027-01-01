@@ -63,18 +63,17 @@ read_next:
 - when-india-pledged-its-gold
 - the-one-rupee-book
 ---
-
 On 24 November 1920 a member of the British House of Commons asked the Secretary of State for India about the exchange value of the rupee. British exporters were facing difficulties with contracts concluded with Indian purchasers earlier in the year. The government had taken a number of decisions in February which merchants could reasonably have interpreted as a commitment to maintaining a particular value of the currency.
 
 Edwin Montagu, the Secretary of State, disputed the suggestion that the government had undertaken to stabilise the rupee at that value. It was a rather unsatisfactory clarification for someone who had bought goods on the assumption that it would.
-
-{% include pull.html text="It was a rather unsatisfactory clarification for someone who had bought goods on the assumption that it would." %}
 
 ## The silver standard and sterling
 
 The problem had its origins in the unusual nature of the Indian currency. The rupee had traditionally been a silver coin. During the late nineteenth century, the decline of silver relative to gold had created considerable difficulties for a government whose Indian revenue was collected in rupees, but which had substantial obligations payable in pounds sterling.
 
 After the closing of India's mints to unrestricted [silver coinage](https://www.thebizdom.in/the-panic-of-1873-and-indias-silver-rupee/) in 1893, officials had gradually established a system under which they attempted to manage the value of the rupee in relation to sterling. It was an administrative arrangement rather than a straightforward promise that any amount of silver could be exchanged for a fixed quantity of British gold.
+
+{% include pull.html text="It was a rather unsatisfactory clarification for someone who had bought goods on the assumption that it would." %}
 
 The First World War unsettled that system. The price of silver rose considerably, making the maintenance of India's supply of silver coins increasingly expensive. Britain's own [currency arrangements](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/) were disturbed by war finance. A committee chaired by Sir Henry Babington Smith examined India's currency problem and recommended establishing the value of the rupee at two shillings in gold, a much higher valuation than that prevailing before the war.
 
@@ -84,11 +83,11 @@ On 2 February 1920 the government published the committee's report and announced
 
 The situation was different when the goods arrived. India's balance of trade deteriorated as imports increased and some export markets weakened. The government attempted to support the exchange market by selling drafts payable in London. These operations used substantial amounts of its external resources but did not establish a lasting two-shilling rupee.
 
-{% include pull.html text="The distinction between two shillings in gold and two shillings in the depreciated British currency was an important one." %}
-
 ## Import invoices go wrong
 
 The importer's dilemma was simple. Suppose he had agreed to pay £1,000 for merchandise, calculated the cost in rupees at [ten rupees to the pound](https://www.thebizdom.in/when-india-printed-a-rupee-that-indians-could-not-spend/) and promised it to customers in India at an appropriate price. If he subsequently needed fifteen rupees to buy the same pound's worth of foreign currency, he had to find another Rs 5,000. The shipment had not changed. Its commercial value to him had.
+
+{% include pull.html text="The distinction between two shillings in gold and two shillings in the depreciated British currency was an important one." %}
 
 The correspondence and parliamentary exchanges that followed record complaints about cancelled contracts and Indian merchants refusing or struggling to honour earlier commitments. British manufacturers who were themselves emerging from the dislocation of the war had an additional problem in finding an alternative purchaser for custom-ordered merchandise. Each side wanted the losses to be borne by the other.
 

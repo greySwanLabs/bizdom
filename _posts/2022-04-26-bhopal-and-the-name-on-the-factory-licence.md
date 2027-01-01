@@ -65,7 +65,6 @@ read_next:
 - the-industrial-children-of-indias-nuclear-programme
 - singur-to-sanand-the-car-factory-that-changed-states
 ---
-
 Among the details recorded on the licence of an Indian factory is the person identified as its occupier. The word does not ordinarily refer to the person physically present on the premises. In the language of the Factories Act it concerns the person possessing ultimate control over the affairs of the factory. Identifying that person became a particularly important issue after the Bhopal disaster.
 
 {% include pull.html text="In the case of a company, one of its directors was to be deemed the occupier." %}
@@ -82,11 +81,11 @@ It was therefore possible for the person asked to answer for conditions within t
 
 The revised Factories Act also contained new provisions addressing hazardous processes. These related, among other things, to disclosure of information, health safeguards and the duties of those operating such factories. The Environment (Protection) Act of 1986 had meanwhile given the central government additional powers relating to environmental regulation.
 
-{% include pull.html text="The legal responsibility for compliance could no longer simply be assigned to any employee the company preferred to nominate." %}
-
 ## Hazardous process rules
 
 For an industrial undertaking, these were not merely changes in the identity of an official who might contact it. They altered the information that management needed from the factory. Knowledge of materials, safety practices and emergency arrangements could no longer remain exclusively within the production department. It needed to be available to people with authority to make financial and organisational decisions.
+
+{% include pull.html text="The legal responsibility for compliance could no longer simply be assigned to any employee the company preferred to nominate." %}
 
 Further rules concerning hazardous chemicals followed in 1989. Then the [Public Liability Insurance](https://www.thebizdom.in/indian-life-insurance-sector/) Act of 1991 introduced another mechanism for enterprises handling specified hazardous substances: insurance providing a form of immediate relief in the event of an accident. The claimant was not required to prove fault to obtain relief under that mechanism. The sums available under the statutory scheme were limited, however, and did not represent full compensation for all the losses such an accident might cause.
 

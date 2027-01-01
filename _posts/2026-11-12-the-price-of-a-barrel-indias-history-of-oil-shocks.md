@@ -188,6 +188,8 @@ Figures presented to the [Lok Sabha on 23 July 2026](https://sansad.in/getFile/l
 
 The [IEA's October 2026 Oil Market Report](https://www.iea.org/reports/oil-market-report-october-2026), released on 14 October, estimated that global oil demand would decline by 2.6 million barrels a day on average in 2026. It also projected a reduction in global supply of 5.8 million barrels a day. Gulf exports had begun recovering in September, but the availability of diesel and LPG remained particularly constrained. A recovery of crude supply alone could not immediately restore the availability of every refined product.
 
+{% include pull.html text="The number of things that Indian businesses make out of a barrel of oil has grown considerably since then; the country’s own production of crude has barely kept pace." %}
+
 On 7 October, the [RBI increased the repo rate by 25 basis points to 5.50 per cent](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742) and adopted a stance of calibrated tightening. Its [October Monetary Policy Report](https://www.rbi.org.in/scripts/bs_viewbulletin.aspx/scripts/BS_ViewBulletin.aspx?Id=24513) placed the Indian crude basket at $116 per barrel in September. Under a scenario of crude being 10 per cent above its baseline and assuming full domestic price pass-through, the RBI estimated inflation could be about 50 basis points higher and GDP growth about 15 basis points lower.
 
 ![The 2026 oil shock's transmission through Indian business.](/assets/img/uploads/03-shock-transmission.jpg)
@@ -195,8 +197,6 @@ On 7 October, the [RBI increased the repo rate by 25 basis points to 5.50 per ce
 India decided in January 2004 to build strategic petroleum reserves. Today, the three operational sites at Visakhapatnam, Mangaluru and Padur have a combined capacity of 5.33 million tonnes, stored in underground rock caverns ([Ministry of Petroleum](https://www.mopng.gov.in/en/international-cooperation/isprl)). At the import rate reported for FY2025–26, that capacity is equivalent to just under eight days of crude imports if fully available for use. Commercial inventories are separate.
 
 In the years since the first oil shock, India has built refineries much larger than any of those owned by Burmah Shell, discovered oilfields, changed the ownership of its petroleum companies and developed an industry of synthetic materials. The figure of 28 million tonnes in the July parliamentary reply is, however, also close to what India was producing in 1983–84, more than forty years ago. The number of things that Indian businesses make out of a barrel of oil has grown considerably since then; the country's own production of crude has barely kept pace.
-
-{% include pull.html text="The number of things that Indian businesses make out of a barrel of oil has grown considerably since then; the country’s own production of crude has barely kept pace." %}
 
 ---
 

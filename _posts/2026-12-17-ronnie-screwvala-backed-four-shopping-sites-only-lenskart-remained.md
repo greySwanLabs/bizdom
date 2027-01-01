@@ -63,7 +63,6 @@ read_next:
 - who-funded-indian-cinema
 - flipkart-the-making-of-an-indian-retailer
 ---
-
 On 4 February 2014, the *Economic Times* reported that Valyoo Technologies was looking to sell three of its four e-commerce websites. BagsKart, WatchKart and JewelsKart together accounted for an estimated 30 per cent of its revenue. The fourth website, Lenskart, would retain the company's attention and capital.
 
 A year earlier, media entrepreneur Ronnie Screwvala's Unilazer Ventures and existing investor IDG Ventures India had invested Rs 53 crore in Valyoo. The attraction then appeared to be a portfolio of specialised online retailers. As *The Arc* would later report, Screwvala was now advising Peyush Bansal to get out of everything except eyewear.
@@ -98,13 +97,13 @@ Bansal was now preparing to give up watches to concentrate on that very market.
 
 The complications of selling prescription glasses online offered Lenskart a certain commercial advantage. A spectacle frame could be designed and manufactured in bulk, but its lenses had to be prepared to an individual prescription. Eye examinations, fitting and adjustments required services that a general e-commerce retailer was not necessarily equipped to provide.
 
-{% include pull.html text="Eye examinations, fitting and adjustments required services that a general e-commerce retailer was not necessarily equipped to provide." %}
-
 ## An online retailer opens shops
 
 Lenskart had already opened its first physical store in Delhi in 2013. In 2017, it established its first manufacturing facility in Gurugram. It could use its stores to conduct eye tests, fit customers and collect prescriptions, while centralising much of its manufacturing.
 
 The business attracted an increasingly international group of investors. PremjiInvest, the investment office of [Azim Premji](https://www.thebizdom.in/wipro-the-vanaspati-company-that-wrote-software/), entered in 2016. In 2019, SoftBank invested at a valuation of around Rs 10,000 crore. Singapore's Temasek and the Abu Dhabi Investment Authority subsequently became major shareholders.
+
+{% include pull.html text="Eye examinations, fitting and adjustments required services that a general e-commerce retailer was not necessarily equipped to provide." %}
 
 In August 2022, Lenskart acquired 92.27 per cent of Japanese eyewear retailer Owndays for Rs 2,513 crore, gaining access to an established retail network across Asia.
 

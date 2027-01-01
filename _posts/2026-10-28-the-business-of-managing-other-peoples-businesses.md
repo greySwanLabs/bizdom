@@ -147,6 +147,8 @@ In Bombay and Ahmedabad, Indian entrepreneurs adopted similar arrangements. Tata
 
 Under the arrangement, a mill was usually a limited company with its own shareholders and board of directors. The managing agent was a separate individual, partnership or company. Its authority came principally from its contract and was reinforced by its own shareholding, nominated directors and proxies obtained from other shareholders.
 
+{% include pull.html text="The long tenure of the management contract also made replacing the agent considerably more complicated than replacing an individual manager." %}
+
 P.S. Lokanathan's *Industrial Organization in India* (1935), and Omkar Goswami's subsequent research on eastern India, document the relatively modest shareholdings through which some agencies controlled their industrial companies. In seven of the ten jute mills managed by Bird and Heilgers, the agents held less than a quarter of the ordinary shares. McLeod held between 1 and 18 per cent in five mills, while Begg Dunlop held between 10 and 13 per cent in four.
 
 ![Selected shareholdings of three managing agencies in jute mills](/assets/img/uploads/the-business-of-managing-other-peoples-businesses-agency-shareholdings.jpg)
@@ -154,8 +156,6 @@ P.S. Lokanathan's *Industrial Organization in India* (1935), and Omkar Goswami's
 *Source: Lokanathan (1935) and Goswami (1989), as discussed in Part 1 and the supporting historical research. Ranges refer to selected mills, not the entire portfolio of each agency.*
 
 A dispersed body of investors could be persuaded to vote in favour of a managing agent that had a record of paying dividends. The long tenure of the management contract also made replacing the agent considerably more complicated than replacing an individual manager. Some contracts provided compensation for premature termination.
-
-{% include pull.html text="The long tenure of the management contract also made replacing the agent considerably more complicated than replacing an individual manager." %}
 
 The terms of remuneration varied. A managing agent could receive a share of profits, commissions related to production or sales, and payments for procuring supplies. Administrative costs could also be recovered from the managed companies. A guaranteed minimum, as in the Sassoon contract, transferred part of the commercial risk of poor performance to the shareholders of the mill.
 

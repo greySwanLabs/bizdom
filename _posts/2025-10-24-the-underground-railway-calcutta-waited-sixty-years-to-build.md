@@ -81,10 +81,7 @@ sources:
   url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2015110&lang=2&reg=48
   publisher: Press Information Bureau
 ---
-
 On 24 October 1984, a train carrying passengers left Esplanade station in Calcutta and travelled 3.4 kilometres to Bhowanipore, now called Netaji Bhavan. The journey inaugurated commercial operations on the first Indian metro railway. There were five stations on the short stretch. It had taken twelve years of construction to make these few kilometres available to passengers.
-
-{% include pull.html text="Calcutta had the commercial importance and passenger demand to make such a system conceivable, but the project required an extraordinary investment in relation to the resources available for it." %}
 
 ## Proposals from London to Roy
 
@@ -94,15 +91,17 @@ London's [Metropolitan Railway](https://www.thebizdom.in/the-railway-contractors
 
 The attraction of a similar arrangement in Calcutta was obvious. [Howrah railway station](https://www.thebizdom.in/the-railway-waiting-list-that-built-ixigo/), on one bank of the river, served enormous numbers of people who needed to travel to the offices, markets and other workplaces on the Calcutta side. Trams, buses and ferries served the city's growing population. An underground railway would offer another way of moving passengers through districts where the space available on the roads was already under pressure.
 
+{% include pull.html text="Calcutta had the commercial importance and passenger demand to make such a system conceivable, but the project required an extraordinary investment in relation to the resources available for it." %}
+
 The proposal reappeared in the period after independence. In 1949, Bengal's chief minister Bidhan Chandra Roy enlisted French technical expertise to investigate the possibility of a metro. Roy, a physician and politician closely associated with several of West Bengal's large development projects, had much experience of the cost of establishing new public facilities. The investigation did not translate into a working underground railway.
+
+{% include pull.html text="A metro project which did not earn passenger revenue until completion could be a difficult proposition for a government with numerous competing railway investments." %}
 
 A government planning exercise in the late 1960s eventually produced a detailed network proposal, completed in 1971. By June 1972 the Indian government had sanctioned a mass rapid transit project. Prime Minister Indira Gandhi laid its foundation stone in December. The railways were responsible for building a new form of urban transport within a city which already contained a substantial accumulation of infrastructure.
 
 ## The railway underneath an existing city
 
 Much of the central section was created using the method called cut and cover. Contractors opened a large trench from the surface, constructed the rail tunnel and then reconstructed the road above it. This meant that the costs of the project were borne for years by people who lived, worked or travelled along the affected streets, in addition to the government which was paying for the civil engineering work.
-
-{% include pull.html text="A metro project which did not earn passenger revenue until completion could be a difficult proposition for a government with numerous competing railway investments." %}
 
 ## Soil water and utility lines
 

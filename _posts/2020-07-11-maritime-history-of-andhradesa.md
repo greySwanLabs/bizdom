@@ -59,6 +59,8 @@ questions:
 ---
 Andhras as a people were mentioned as early as the fifth century B.C. The Jataka stories talk about Andhakapura and Andhradesa. The inscriptions of Asoka mention Andhras as border peoples.  
 
+{% include pull.html text="It will take them 100 years to get the price advantage." %}
+
 The Greek ambassador Megasthenes, who had attended the courts of Ashoka’s grandfather and father, and had also written in his book ‘Indika; about a group of people whom he called ‘Andarae’, describing them as a ‘powerful race, which possesses many villages, and thirty towns defended by walls and towers, and which supplies its king with an army of 100,000 infantry, 2000 cavalry, and 1000 elephants’. 
 However, the origin of the word Andhra is complex and hence I will skip that part. 
 
@@ -77,7 +79,6 @@ Exports from early Andhra to Rome were Muslins, grain, salt, spices, pepper, ban
 ![](https://www.mintageworld.com/blog/wp-content/uploads/2018/03/2-1.jpg)
 The ship-mast coins of Yajnasri Satakarni reveal the brisk maritime trade of the Satavahana period. To further support these brisk trading relationships are the fact that many gold coins of the Roman emperors have been unearthed in many parts of Satavahana-lkshvaku locations.
 
-
 ## The Ports of Early Andhra
 Andhra Pradesh, being in the central portion of the East Coast, had its glorious maritime tradition from the ports of Machilipatnam, Visakhapatnam, Yanam, Kakinada, Coringa, Krishnapatnam, Bhavanapadu, Kalingapatnam, Bheemunipatnam, and Gangavaram.
 ### Peth and Patnam
@@ -91,8 +92,6 @@ Initially, along with Persian traders, the Masulipatnam Armenians also had an en
 
 Now, after gaining control over the trade routes, the next logical extension was the production of cotton on their own. East India Company, started cultivating cotton in the hinterland of India (in their controlled land) and also copied the design pattern of Masulipatnam chintz. It will take them 100 years to get the price advantage. By 1813, English chintz, now cheaper than the Masulipatnam product, flooded the Persian markets. And, they have also shifted the trade from western coast. 
 Suddenly Masulipatnam had lost its power.
-
-{% include pull.html text="It will take them 100 years to get the price advantage." %}
 
 Then in 1839, Coringa, got destroyed by the powerful winds of a hurricane and a resulting storm surge that reached a height of 40 feet. These cyclones also affected other ports, and the era was almost closed at the ancient ports. 
 

@@ -64,18 +64,17 @@ read_next:
 - muthoot-the-gold-loan-bankers-of-kerala
 - murugappa-from-burma-to-madras
 ---
-
 For a smaller bank, a business relationship that includes a trader's current account, working-capital facility and property offered as security can be considerably more useful than a share of a large corporate loan. The lender can see the merchant's receipts and payments, review the stock and receivables financed by the loan, and pursue collateral if repayment fails.
 
 This approach continues to define City Union Bank (CUB), whose deposits and gross advances reached Rs 78,308 crore and Rs 66,699 crore, respectively, at the end of March 2026. Tamil Nadu still accounts for a substantial majority of its business, more than a century after the bank was established in Kumbakonam.
-
-{% include pull.html text="Tamil Nadu still accounts for a substantial majority of its business, more than a century after the bank was established in Kumbakonam." %}
 
 ## Twenty citizens and a banking company
 
 On 31 October 1904, twenty prominent citizens of Kumbakonam signed the founding documents of The Kumbakonam Bank Limited. The group included lawyers, merchants and local figures such as R. Santhanam Iyer, S. Krishna Iyer, V. Krishnaswami Iyengar and T.S. Raghavachariar.
 
 Kumbakonam, in the Cauvery delta, was both a pilgrimage town and a centre of agricultural commerce. The trade in rice and other commodities required credit for purchasing stock, storing it and paying suppliers before the merchant could realise the proceeds of a sale.
+
+{% include pull.html text="Tamil Nadu still accounts for a substantial majority of its business, more than a century after the bank was established in Kumbakonam." %}
 
 For its first quarter-century, the bank conducted business through the arrangements of a single regional institution. S. Mahalinga Iyer, who became its first full-time managing director in 1929, oversaw the subsequent expansion. Its first branch outside Kumbakonam opened at Mannargudi in 1930.
 

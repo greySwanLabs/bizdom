@@ -62,18 +62,17 @@ read_next:
 - the-origins-of-icici
 - upi-how-india-built-a-payment-network
 ---
-
 When Axis Bank completed the purchase of Citibank's Indian consumer business on 1 March 2023, it paid Rs 11,603 crore in cash. The transaction gave India's third-largest private bank access to customers who had taken Citibank several decades to acquire, including affluent depositors, credit cardholders and wealth-management clients.
 
 The attraction was not simply the size of the loan portfolio. For a bank trying to grow retail lending, the customers' existing savings balances and spending relationships were particularly valuable. Axis could acquire those relationships in one transaction instead of spending years persuading customers to move their principal bank accounts.
-
-{% include pull.html text="Axis could acquire those relationships in one transaction instead of spending years persuading customers to move their principal bank accounts." %}
 
 ## The UTI bank
 
 The first branch of UTI Bank was inaugurated by finance minister [Manmohan Singh](https://www.thebizdom.in/from-ideology-to-modernity-the-30th-anniversary-of-lpg/) in Ahmedabad on 2 April 1994. The company had been incorporated in December 1993 following the [Reserve Bank of India](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/)'s decision to permit a new generation of private-sector banks.
 
 Its initial capital of Rs 115 crore came from the Unit Trust of India (UTI), which contributed Rs 100 crore, and Life Insurance Corporation and the public-sector general insurers, which supplied the remainder. Although licensed as a private bank, it initially had almost entirely state-owned financial institutions as shareholders.
+
+{% include pull.html text="Axis could acquire those relationships in one transaction instead of spending years persuading customers to move their principal bank accounts." %}
 
 UTI was an unusually useful sponsor. Its flagship [US-64](https://www.thebizdom.in/us-64-the-fund-every-indian-family-owned/) scheme had made the institution a household name long before most Indians had encountered a privately owned commercial bank. UTI Bank could begin gathering deposits with a familiar name, while expanding into services that the mutual fund itself did not offer.
 
@@ -83,13 +82,13 @@ The original sponsorship agreement permitted the bank to use the UTI name withou
 
 UTI Asset Management sought terms for extending the bank's use of the name. Under P.J. Nayak, Axis decided to create its own identity instead. The change took effect on 30 July 2007 and reportedly cost around Rs 50 crore to implement across branches, ATMs, signs and stationery. Retaining the burgundy colour helped customers recognise their bank even after the familiar three letters disappeared.
 
-{% include pull.html text="Retaining the burgundy colour helped customers recognise their bank even after the familiar three letters disappeared." %}
-
 ## The economics of a salary account
 
 Under Shikha Sharma, who succeeded Nayak in 2009, and Amitabh Chaudhry, who became chief executive in 2019, Axis expanded its retail banking services alongside corporate lending. Salary accounts became an important route to customers who might subsequently need a credit card, housing loan, investment product or personal loan.
 
 For the bank, current and savings accounts (CASA) usually provide cheaper funding than fixed deposits. A firm's payroll relationship can bring thousands of individual accounts without Axis having to acquire every customer separately. Regular salary credits also give the bank a more detailed transaction history than it would have for an applicant arriving solely to borrow.
+
+{% include pull.html text="Retaining the burgundy colour helped customers recognise their bank even after the familiar three letters disappeared." %}
 
 Axis's move towards retail banking followed an expensive period in corporate credit. As its infrastructure and industrial borrowers struggled, gross non-performing assets (NPAs) increased from approximately Rs 6,088 crore in March 2016 to Rs 34,249 crore in March 2018. Large provisions produced a net loss of Rs 2,189 crore in the March 2018 quarter.
 

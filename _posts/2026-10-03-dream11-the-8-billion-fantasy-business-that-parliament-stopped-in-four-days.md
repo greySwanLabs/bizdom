@@ -63,7 +63,6 @@ read_next:
 - bookmyshow-from-rugby-tickets-to-bollywood
 - the-narrative-of-zomatos-ipo
 ---
-
 In the middle of 2013, an MBA student at Columbia University knocked on the office door of Vishal Misra, a professor of computer science. Someone at Columbia Business School had directed him to Misra after hearing that he was building a cricket-related business in India.
 
 Misra had co-founded Cricinfo in the 1990s while pursuing his graduate studies in the United States. Over the next year, he introduced the young entrepreneur to people at Cricinfo, cricket broadcaster WillowTV and several American venture capital firms.
@@ -132,11 +131,11 @@ Even by FY23, when annual revenue had reached Rs 6,384 crore, Dream11 had cash a
 
 The company's $8 billion valuation offered little help in settling a liability of that size.
 
-{% include pull.html text="Even by FY23, when annual revenue had reached Rs 6,384 crore, Dream11 had cash and bank balances of only Rs 779 crore." %}
-
 ## Four days in August
 
 On Tuesday, 19 August 2025, the Union Cabinet cleared the Promotion and Regulation of Online Gaming Bill.
+
+{% include pull.html text="Even by FY23, when annual revenue had reached Rs 6,384 crore, Dream11 had cash and bank balances of only Rs 779 crore." %}
 
 The Lok Sabha passed it on Wednesday, the Rajya Sabha on Thursday, and President Droupadi Murmu gave her assent on Friday.
 

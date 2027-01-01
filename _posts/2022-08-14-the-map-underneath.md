@@ -89,13 +89,13 @@ In western and central India, Ahmedabad, Surat, Burhanpur, Nagpur, Umred and Pai
 
 The geography of a finished piece of cloth could thus extend across several regions of India.
 
-{% include pull.html text="The geography of a finished piece of cloth could thus extend across several regions of India." %}
-
 ### Kasimbazar and the silk trade
 
 The cultivation of mulberry trees and the rearing of silkworms supported a substantial rural industry in Murshidabad and Malda. Kasimbazar, situated on the Bhagirathi river, emerged as one of the principal commercial centres of the Bengal silk trade.
 
 Gujarati and Marwari merchants were active in the town, alongside Bengali traders and representatives of the European companies. The English established a factory there in 1658, following the Dutch.
+
+{% include pull.html text="The geography of a finished piece of cloth could thus extend across several regions of India." %}
 
 An estimate for 1663 puts Kasimbazar's silk production at approximately 22,000 bales. European merchants reportedly purchased only about a third of this quantity. Much of the remaining silk was acquired by Asian merchants or transported to Ahmedabad and Surat.
 

@@ -64,10 +64,7 @@ read_next:
 - the-german-connection-of-cipla
 - ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational
 ---
-
 In September 1959 an Indian judge completed a report on a subject which, though enormously important to the country's economic development, had attracted relatively little public attention. Justice N. Rajagopala Ayyangar had been appointed in 1957 to examine the Indian patent system. The work required him to study not only the details of a particular law, but also the kind of industrial economy that law would serve.
-
-{% include pull.html text="A patent confers on its owner exclusive rights over an invention for a limited period, in exchange for disclosure of that invention." %}
 
 ## Patents inherited from 1911
 
@@ -81,9 +78,11 @@ Ayyangar examined the experiences of countries whose industries had developed un
 
 For a country lacking an extensive pharmaceutical manufacturing base, the question was whether the rules should be designed chiefly to protect an existing inventor's market or to encourage the establishment of additional manufacturers. That was especially important for medicines, since consumers might be dependent upon obtaining a particular product and could not always substitute some different article for it.
 
-The 1959 report did not immediately become law. The government had to devise legislation to replace the existing provisions, and several years of legislative work followed. A bill introduced in 1965 was succeeded by a revised bill in 1967, which was examined by a parliamentary committee. The eventual Patents Act was passed in 1970.
+{% include pull.html text="A patent confers on its owner exclusive rights over an invention for a limited period, in exchange for disclosure of that invention." %}
 
 {% include pull.html text="If protection is given only to the original method, the second manufacturer has a reason to find a genuinely different one." %}
+
+The 1959 report did not immediately become law. The government had to devise legislation to replace the existing provisions, and several years of legislative work followed. A bill introduced in 1965 was succeeded by a revised bill in 1967, which was examined by a parliamentary committee. The eventual Patents Act was passed in 1970.
 
 ## Process patents of 1970
 

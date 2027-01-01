@@ -62,7 +62,6 @@ read_next:
 - the-narrative-of-zomatos-ipo
 - infosys-and-the-controller-of-capital-issues
 ---
-
 In the early 1990s, the purchase of shares in an Indian company frequently came with a second transaction. After paying a broker for the shares, the buyer had to send the physical certificates to the company's registrar to have ownership transferred. Certificates could be lost, signatures disputed and entire batches of shares returned because of deficiencies in the documents. The resulting delay made the shares difficult to sell again.
 
 The Depositories Act of 1996 created the framework for keeping the records of ownership electronically. The National Securities Depository Limited (NSDL), backed by the [National Stock Exchange](https://www.thebizdom.in/nse-the-rs-10000-crore-matching-engine/) and other institutions, began operations that year. The [Bombay Stock Exchange](https://www.thebizdom.in/the-story-of-bombay-stock-exchange/), which had been competing with NSE in electronic trading, promoted a second depository in December 1997: Central Depository Services (India) Limited, or CDSL.
@@ -71,11 +70,11 @@ CDSL commenced operations in February 1999 with a small team of around 30 employ
 
 The first entrant had a useful advantage. Brokers, banks and other depository participants had already built connections to NSDL. Companies had made arrangements to admit their shares into its system. CDSL needed to persuade each part of the market to build a second set of connections.
 
-{% include pull.html text="Unlike the exchanges, which brought buyers and sellers together, the depositories were concerned with the ownership of the securities after the trade had taken place." %}
-
 ## The broker behind the investor
 
 The smaller depository took until 2005 to reach one million demat accounts and until 2015 to reach ten million. Its growth accelerated as a different kind of stockbroker emerged. Discount brokers offered low-cost trades, simplified account opening and mobile applications to customers who did not necessarily need a relationship manager or a local brokerage office.
+
+{% include pull.html text="Unlike the exchanges, which brought buyers and sellers together, the depositories were concerned with the ownership of the securities after the trade had taken place." %}
 
 For a broker processing tens of thousands of digital account applications every month, the price and functionality of the depository connection mattered. CDSL became the depository used by many of these brokers, including [Zerodha](https://www.thebizdom.in/how-a-self-taught-ca-developed-popular-investing-platforms/) and Groww. An investor could open an account through one of them without ever visiting a CDSL office.
 

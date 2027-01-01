@@ -64,16 +64,15 @@ read_next:
 - infosys-and-the-controller-of-capital-issues
 - bajaj-finance-emi-card
 ---
-
 Kotak Mahindra Bank earned a standalone profit of Rs 14,008 crore in FY26 and a consolidated profit of Rs 19,288 crore. Several businesses contributing to the difference predated its banking licence.
 
 The company that became Kotak Mahindra Bank began in the gaps left by India's highly regulated banking system. For nearly two decades, it had to find ways to earn spreads on credit without the inexpensive deposit funding available to [commercial banks](https://www.thebizdom.in/the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks/).
 
-{% include pull.html text="Kotak Mahindra Bank earned a standalone profit of Rs 14,008 crore in FY26 and a consolidated profit of Rs 19,288 crore." %}
-
 ## The bill-discounting business
 
 In 1985, Uday Kotak and his small team operated from a roughly 300-square-foot office in South Mumbai. They began with Rs 30 lakh in capital mobilised from family and friends, and offered a service known as bill discounting.
+
+{% include pull.html text="Kotak Mahindra Bank earned a standalone profit of Rs 14,008 crore in FY26 and a consolidated profit of Rs 19,288 crore." %}
 
 A supplier that had delivered goods to a large company might ordinarily have to wait several months for payment. Kotak could advance the supplier money against the bill, deduct a charge and collect the amount from the company when the bill matured.
 

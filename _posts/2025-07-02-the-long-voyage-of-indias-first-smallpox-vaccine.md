@@ -76,7 +76,6 @@ sources:
   url: https://www.gavi.org/vaccineswork/indian-queens-vaccine-selfie-oils
   publisher: Gavi
 ---
-
 On 2 July 1802, the Bombay Medical Board prepared a report on a new method of protecting people against smallpox. At the centre of the report was a child about three years old, the daughter of a servant in the household of a Captain Hardie. Her surname appears in different accounts as Dusthall or Dusthill. Anna had become the first person in Bombay known to have been successfully vaccinated following Edward Jenner's experiments in England.
 
 The Board attached considerable importance to this case. It explained that the vaccine material then being prepared for distribution elsewhere in India had been obtained through Anna. The previous attempts at introducing the new practice into Bombay had largely failed.
@@ -95,13 +94,13 @@ John de Carro, a physician in Vienna who enthusiastically promoted Jenner's tech
 
 This was not the sort of route which had been drawn up as a health programme. It was possible because a network of consuls, physicians and merchants already operated between the eastern Mediterranean, the Gulf and the western coast of India. British residents had access to ships and diplomatic communications. Local medical practitioners provided a means of preserving the supply of the vaccine along the route, using the methods available in their period. The new medical practice was superimposed on an older commercial geography.
 
-{% include pull.html text="The new medical practice was superimposed on an older commercial geography." %}
-
 ## From seven children to wider supply
 
 The Bombay Board's report describes Anna's case and the first small group of other children subsequently vaccinated. The doctors recorded that five of seven children responded to the vaccination. Supplies were soon being made available to other settlements, including [Surat and Poona](https://www.thebizdom.in/virji-vora-and-the-pepper-trade/). The material that had taken such a complicated route to reach Bombay now had a local source.
 
 Administering it across India, however, was a more difficult task than delivering it to one harbour city. In many places the colonial medical service was small, and families had their own experiences of smallpox and its treatment. Some older inoculators resisted the alternative, which could threaten an existing livelihood. Others were recruited as vaccinators. Medical historians have also drawn attention to a portrait made around 1805 of women of the Mysore royal household. One interpretation is that the exposed arm of a young queen was intended to encourage acceptance of vaccination. The interpretation is intriguing, though the purpose of the gesture is not conclusively established.
+
+{% include pull.html text="The new medical practice was superimposed on an older commercial geography." %}
 
 The vaccine introduced in 1802 was only part of the very long history of smallpox control in India. Its manufacture, standardisation, storage and distribution changed enormously over the following century and a half. Even after independence, an enormous surveillance and vaccination programme was needed to interrupt transmission. India recorded its last naturally occurring smallpox case in 1975.
 

@@ -97,11 +97,11 @@ Among the officers of Indo-Commercial Bank was T.S. Narayanaswami, who became a 
 
 According to the company's history, during a visit to Thalaiyuthu in 1942, Sankaralinga Iyer came across limestone deposits suitable for manufacturing cement. His family recalls him travelling around the district in a bullock cart, identifying prospective quarries and acquiring land.
 
-{% include pull.html text="His family recalls him travelling around the district in a bullock cart, identifying prospective quarries and acquiring land." %}
-
 On 21 February 1946, Sankaralinga Iyer and T.S. Narayanaswami incorporated The India Cements Limited. Its maiden public issue of Rs 1 crore was oversubscribed.
 
 The machinery and technical assistance came from F.L. Smidth & Co. of Denmark. The company's first general manager, S. Kruse, was also a Dane.
+
+{% include pull.html text="His family recalls him travelling around the district in a bullock cart, identifying prospective quarries and acquiring land." %}
 
 Commercial production commenced in August 1949 with an initial capacity of one lakh tonnes per annum. The industrial township that developed around the factory became known as Sankarnagar, while the cement was marketed under the Sankar brand.
 

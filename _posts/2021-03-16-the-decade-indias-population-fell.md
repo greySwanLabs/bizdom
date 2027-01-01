@@ -66,12 +66,9 @@ read_next:
 - gin-tonic-and-the-british-empire
 - karkhana-zinda-tilismath-since-1920
 ---
-
 There is an unusual entry in the historical population series published by the Census of India. In 1911, the population of the territory corresponding broadly to present-day India stood at about 25.2 crore. Ten years later it was slightly lower, at approximately 25.1 crore. In the subsequent census, it rose again.
 
 It was the only decline in that particular twentieth-century census series. The year 1921 came to be described by demographers as the Great Divide, separating an earlier period of slow and erratic population growth from the sustained increase that followed. One of the principal explanations arrived at the docks of Bombay in 1918.
-
-{% include pull.html text="One of the principal explanations arrived at the docks of Bombay in 1918." %}
 
 ## How the 1918 influenza reached India
 
@@ -79,17 +76,19 @@ In June of that year, doctors began reporting an unusual wave of illness among d
 
 The initial outbreak was followed by a much more severe second wave in the autumn. Influenza spread along passenger routes, through towns and into rural districts. Its victims included unusually large numbers of young adults, many of whom would ordinarily have been expected to recover from commonplace infections.
 
+{% include pull.html text="One of the principal explanations arrived at the docks of Bombay in 1918." %}
+
 Modern estimates of mortality in India vary, commonly falling between 1.2 crore and 1.7 crore. The distribution was remarkably uneven. The Central Provinces and Berar, parts of Bombay Presidency, Punjab and the United Provinces suffered particularly heavily. The figures collected by sanitary officials depended on the completeness of [local registrations](https://www.thebizdom.in/the-london-shopkeeper-who-counted-the-dead/), which varied enormously across the country.
 
 ## War shortages and mill absenteeism
 
 The epidemic reached India at a particularly unfortunate moment. The First World War had altered shipping schedules and international supplies. Prices had risen substantially, and parts of India were experiencing crop failures. A household struck by influenza could find itself without both its principal wage earner and the money required to purchase increasingly expensive food.
 
+{% include pull.html text="Antibiotics had not yet been discovered, and doctors possessed no effective antiviral treatment for influenza." %}
+
 The manufacturing economy encountered a different set of difficulties. In Bombay, employers had to maintain production despite illness among their workers. A mill organised around successive shifts of workers could not easily keep all its machinery operating when many people fell ill together. Textile production depended on the coordination of workers in spinning, weaving and finishing departments, so the absence of labour in one part of the mill could affect the output of another.
 
 The rural consequences continued long after the epidemic subsided. Fields still had to be cultivated, harvests collected and irrigation works maintained. Economists studying the effects of the pandemic have made use of differences in mortality among Indian districts to examine subsequent changes in labour supply, agriculture and wages. Separating the influence of influenza from that of wartime inflation, rainfall and other disturbances is difficult, but the variation between districts provides a means of investigating it.
-
-{% include pull.html text="Antibiotics had not yet been discovered, and doctors possessed no effective antiviral treatment for influenza." %}
 
 ## Remedies before antibiotics
 

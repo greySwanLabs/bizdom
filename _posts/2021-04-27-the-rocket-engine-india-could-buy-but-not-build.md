@@ -65,10 +65,9 @@ read_next:
 - raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn
 - the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore
 ---
+{% include pull.html text="Buying an engine could provide the performance required for a particular launch; possessing the manufacturing capability would allow the same kind of stage to be made for subsequent launches." %}
 
 On 5 January 2014, a Geosynchronous Satellite Launch Vehicle, GSLV-D5, lifted off from Sriharikota carrying the GSAT-14 communications satellite. One of the principal achievements of the flight was the performance of its upper stage, developed in India. The journey to that launch had begun more than twenty years earlier with a commercial agreement in Moscow.
-
-{% include pull.html text="Buying an engine could provide the performance required for a particular launch; possessing the manufacturing capability would allow the same kind of stage to be made for subsequent launches." %}
 
 ## Why heavy satellites need upper stage power
 

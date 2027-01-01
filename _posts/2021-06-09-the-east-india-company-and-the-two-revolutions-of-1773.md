@@ -67,12 +67,9 @@ read_next:
 business_houses:
 - East India Company
 ---
-
 For a housewife in Boston contemplating a packet of tea in 1773, there was little obvious connection between her purchase and a rice field in Bengal. One of the striking things about the pamphlets written against the East India Company in the American colonies is that their authors nevertheless made the connection. Mercy Otis Warren, the Massachusetts writer and historian, warned of the prospect of Americans being reduced to the condition of the Company's Asian subjects.
 
 The East India Company had become something more than a merchant of Asian goods. In August 1765, following its victories in Bengal, it obtained the Mughal emperor's [grant of the diwani](https://www.thebizdom.in/when-indian-weavers-could-walk-away-from-the-east-india-company/). This gave it the right to collect revenue in Bengal, Bihar and Orissa. Until then, it had essentially earned money by buying goods at one price and selling them at another. It could now use taxes collected in India to pay for the goods it sent to Europe.
-
-{% include pull.html text="For a housewife in Boston contemplating a packet of tea in 1773, there was little obvious connection between her purchase and a rice field in Bengal." %}
 
 ## Diwani and the revenue machine
 
@@ -81,6 +78,8 @@ Investors in London understood the attraction. The Company had seemingly acquire
 ## Bengal famine and the 1772 cash crisis
 
 In 1769 and 1770, harvest failures in Bengal culminated in a terrible famine. Estimates of deaths vary, but contemporary descriptions indicate an enormous loss of life. Villages were deserted, cultivation declined and the revenue system, which remained exceptionally demanding, compounded the distress. The Company's financial difficulties cannot be attributed entirely to the famine. It also faced expenses in India, poorly supervised local administrators, commitments to the British government and a severe crisis in the [London credit market in 1772](https://www.thebizdom.in/the-panic-of-1873-and-indias-silver-rupee/).
+
+{% include pull.html text="For a housewife in Boston contemplating a packet of tea in 1773, there was little obvious connection between her purchase and a rice field in Bengal." %}
 
 For a while, the directors had managed an improbable combination: a state which collected taxes from Indian subjects, a corporation which owed dividends to English shareholders, and an importer which had to find customers for the goods stored in its London warehouses. In 1772 the combination ran out of cash. The directors approached the British government for assistance.
 

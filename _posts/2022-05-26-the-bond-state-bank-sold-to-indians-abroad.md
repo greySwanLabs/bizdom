@@ -63,7 +63,6 @@ read_next:
 - kotak-mahindra-bank-the-finance-company-inside-a-bank
 - manappurams-return-to-gold
 ---
-
 In August 1998 the State Bank of India's chairman, M. S. Verma, announced a remarkable result from an international fundraising exercise. In a few weeks the bank had received more than 74,000 applications for an instrument created specifically for Indians abroad and certain associated overseas entities. The final amount raised through the Resurgent India Bonds was equivalent to about $4.23 billion.
 
 The exercise resembled neither the ordinary sale of sovereign debt to institutional investors nor the collection of deposits by a branch of SBI in India. The bank had combined elements of both in a financial product directed at an unusual market: a community linked by its relationship with a particular country but dispersed across dozens of countries.
@@ -80,9 +79,9 @@ There was a precedent. In 1991, when India's external finances had come under se
 
 The bonds were issued in three foreign currencies, including US dollars. The dollar issue paid interest at 7.75 per cent annually and ran for five years. That was an attractive return compared with the yields then available on many conventional dollar deposits and government securities. National sentiment was part of the marketing, but an overseas Indian choosing between investments had a perfectly ordinary financial reason to consider the offer.
 
-The currency denomination was particularly important. A person earning and saving in dollars might be reluctant to make a five-year investment whose value depended entirely on the future exchange rate of the rupee. The bonds promised payments in the specified foreign currency. The financial arrangements between SBI and the Indian authorities therefore had to address the risk that the corresponding cost measured in rupees could be higher when the money was repaid.
-
 {% include pull.html text="A means of fundraising assembled for unusual circumstances had become something the country could employ again." %}
+
+The currency denomination was particularly important. A person earning and saving in dollars might be reluctant to make a five-year investment whose value depended entirely on the future exchange rate of the rupee. The bonds promised payments in the specified foreign currency. The financial arrangements between SBI and the Indian authorities therefore had to address the risk that the corresponding cost measured in rupees could be higher when the money was repaid.
 
 ## Trust built by a state bank
 

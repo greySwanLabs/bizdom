@@ -65,12 +65,11 @@ read_next:
 - motherson-the-silver-trader-who-won-marutis-business-with-a-plastic-connector
 - hosur-how-a-cattle-farm-became-indias-two-wheeler-workshop
 ---
-
 In the early 2010s Delhi's transport officials began encountering a rather unusual addition to the city's streets. It was a vehicle equipped with an electric motor and batteries, capable of carrying several passengers a short distance. There was considerable uncertainty over which parts of India's [Motor Vehicles Act](https://www.thebizdom.in/ashok-leyland-the-legacy-of-raghunandan-saran/) applied to it. The vehicles were already being sold openly before the authorities had arrived at a consistent regulatory arrangement.
 
-India had been experimenting with electric cars for some years. [The Reva, developed in Bangalore](https://www.thebizdom.in/reva-the-bangalore-electric-car-that-found-a-market-in-london/), was a relatively small vehicle aimed chiefly at customers purchasing personal transport. The new electric rickshaw belonged to a different commercial world. It was more closely related to the cycle and hand-pulled rickshaws that earned revenue from a succession of fare-paying passengers.
-
 {% include pull.html text="A manufacturer could establish a brand around the finished rickshaw without necessarily owning factories making all its principal parts." %}
+
+India had been experimenting with electric cars for some years. [The Reva, developed in Bangalore](https://www.thebizdom.in/reva-the-bangalore-electric-car-that-found-a-market-in-london/), was a relatively small vehicle aimed chiefly at customers purchasing personal transport. The new electric rickshaw belonged to a different commercial world. It was more closely related to the cycle and hand-pulled rickshaws that earned revenue from a succession of fare-paying passengers.
 
 ## Chinese components meet Delhi
 

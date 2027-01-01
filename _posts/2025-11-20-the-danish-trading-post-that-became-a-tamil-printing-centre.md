@@ -73,12 +73,9 @@ sources:
   url: https://en.wikipedia.org/wiki/Bartholom%C3%A4us_Ziegenbalg
   publisher: Wikipedia
 ---
-
 In November 1620, an expedition led by the Danish nobleman [Ove Gjedde](https://www.thebizdom.in/the-indian-cloth-that-bought-indonesias-spices/) concluded an agreement with Raghunatha Nayak, the ruler of Thanjavur. Denmark obtained a trading settlement on the Coromandel coast at Tharangambadi, a Tamil town which the Europeans called Tranquebar. Within a few years the Danes had built Fort Dansborg, a warehouse, defensive structure and administrative headquarters close to the sea.
 
 The Danish East India Company, chartered in 1616 by King Christian IV, was a relatively small participant in the competition among European trading companies. It had access to Indian textiles and spices but could seldom match the much larger operations of the Dutch and the British. Denmark's Indian presence was never comparable in scale to the empires which grew out of those companies. One of its most enduring contributions, however, came from a business which had very little to do with the purchase of pepper or painted cloth.
-
-{% include pull.html text="One of its most enduring contributions, however, came from a business which had very little to do with the purchase of pepper or painted cloth." %}
 
 ## Missionaries arrive in 1706
 
@@ -86,15 +83,17 @@ On 9 July 1706, two German missionaries, Bartholomäus Ziegenbalg and Heinrich P
 
 The language was unfamiliar to the European institutional network which had sent him. Every missionary who required a text in Tamil faced the expense of preparing it by hand or arranging the production of a printed edition. The problem was particularly acute for someone who wanted books for schools and for circulation among readers beyond the immediate settlement.
 
+{% include pull.html text="One of its most enduring contributions, however, came from a business which had very little to do with the purchase of pepper or painted cloth." %}
+
 Portuguese missionaries had printed in Indian languages before the Danes arrived. The Jesuits had published Tamil religious texts in the sixteenth century, including the famous [Thambiran Vanakkam](https://www.thebizdom.in/indias-first-printing-press-was-going-somewhere-else/). The early press at Goa, originally travelling towards an intended destination elsewhere, had already demonstrated how missionary networks could bring printing technology to India. Ziegenbalg needed a continuing supply of printed books for his own linguistic and educational work.
 
 ## A press financed from London
 
+{% include pull.html text="It was an adjacent industry created by the presence of organisations with different reasons for maintaining a settlement." %}
+
 The Society for Promoting Christian Knowledge, established in England in 1698, became a supporter of the Protestant mission at Tranquebar. A printing press and supplies reached the settlement in 1712. Developing the Tamil printing operation involved an international division of labour: funds and equipment from Europe, expertise in language and translation assembled in India, and the specialised work of producing and managing type.
 
 Tamil presented the printers with a very different system of letters from those for which their equipment had principally been developed. Types were required for the characters and their combinations. Work on the type and the operation of the press continued through the mission's contacts in Europe and India. A Tamil edition of the New Testament appeared in the middle of the following decade, with portions being printed from 1714 and the work completed by 1715, according to bibliographical accounts.
-
-{% include pull.html text="It was an adjacent industry created by the presence of organisations with different reasons for maintaining a settlement." %}
 
 ## Supplies and funding for print
 

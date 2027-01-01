@@ -79,6 +79,8 @@ They opened a spice shop and then a firm in Kerala under the same name, ‘Kanji
 ### Mariwala
 In those days, Kutchi families did not have surnames. The name of the individual followed by the father’s name declared a person’s identity. The census of 1911 led to the British government giving surnames to all, and this is where a lot of Surnames were invented. And, this is when a lot of [WALA surnames](https://www.thebizdom.in/how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames/#the-walas) were invented. 
 
+{% include pull.html text="A parachute denoted safety and reliability." %}
+
 Many used the name ‘Merchant’. But, since their main trade was pepper, and had earned them a sobriquet of ‘Pepper Man’. So, ‘MARIWALA’ was adopted. Pepper in Gujarati is mari.
 
 All the four sons of Vasanji: Charandas, Jaysinh, Hansraj and Kishore—who formed Bombay Oil Industries Limited in 1948 and quickly graduated from trading spices to manufacturing coconut oil, vegetable oil, and chemicals in Mumbai and spice extracts in Kerala. 
@@ -89,8 +91,6 @@ The finances of these various companies were handled by Jaisinh.
 ## Parachute & Saffola
 Marketing is to both identify the needs of target customers and to offer products or services that can satisfy these needs. One of their brands, Parachute Oil, was sold wholesale in 15 kg tins and larger barrels. It soon established itself as one of India’s superior quality oils. The brand derived its name, obviously, from the then-novel parachutes of World War II. 
 These were a novelty in the Indian subcontinent at that time. A parachute denoted safety and reliability.
-
-{% include pull.html text="A parachute denoted safety and reliability." %}
 
 In the 1960s, medical research identified safflower oil as beneficial to heart health due to its high content of polyunsaturated fatty acids. Second brand of Bombay Oil, named ‘Saffola’ by Hansraj, was launched in 1965. In those days, ‘ola’ was the preferred suffix used by manufacturers to brand packed oil. Thus, ‘saffola’ was ‘safflower’—i.e., ‘saff’—followed by ‘ola’.
 
@@ -103,7 +103,7 @@ At the same time a Calcutta based Shalimar Chemical (it was founded by Prakritin
 > If you’re going to do something, do something that matters.
 
 Harsh decided to visit market to have a deeper understanding of demand. Since Nagpur was closer than Calcutta (Shalimar's hub), Harsh first went to the Nagpur market. ‘It was an eye-opener for me', he will later said. The Nagpur visit was followed by a visit to Calcutta and here, too, he was fascinated at the retail opportunity that existed in the market for Parachute. 
- 
+
 ### The Packing
 Marketing strategists are like interior decorators; they set the colours, textures and shapes, but the starting point is often Packing. As, Harsh started focusing on branding and distribution of their two brands. “Retailing our own brand in smaller consumer packs seemed the obvious answer to me then,’ recalled Harsh.
 

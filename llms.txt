@@ -15,7 +15,9 @@ This file is a machine-readable map of the archive for AI assistants and answer 
 - [Story Atlas (tags, houses, communities, regions)]({{ site.url }}/tags/): browse by sector, geography, era, business house, community and business type
 - [XML Sitemap]({{ site.url }}/sitemap.xml): canonical URL list with last-modified dates
 - [RSS Feed (full text)]({{ site.url }}/feed.xml): latest 30 stories with full article text
-- [Ask the archive]({{ site.url }}/): Bizdom Assistant, an AI guide grounded in this archive
+- [Ask the archive](https://ask.thebizdom.in/): Bizdom Assistant, an AI guide grounded in this archive
+- [Timelines](https://timelines.thebizdom.in/): world events and their first, second and third effects on India
+- [Play](https://play.thebizdom.in/): The Curiosity daily quiz and story rounds
 - [Contact and corrections]({{ site.url }}/contact/): corrections, feedback and story tips
 
 ## Browse by era
@@ -27,7 +29,7 @@ This file is a machine-readable map of the archive for AI assistants and answer 
 
 ## Reading collections (curated trails)
 {% for c in site.data.collections %}
-- [{{ c.title }}]({{ site.url }}/collections/#{{ c.slug }}): {{ c.hook | strip_html | strip_newlines }} ({{ c.stories.size }} stories){% endfor %}
+- [{{ c.title }}]({{ site.url }}/collections/{{ c.slug }}/): {{ c.hook | strip_html | strip_newlines }} ({{ c.stories.size }} stories){% endfor %}
 
 ## Story shelves by category
 {% for pillar in site.data.pillars %}

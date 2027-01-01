@@ -84,8 +84,6 @@ But the fun fact is that the name banyan is derived from Indian traders, it's fr
 
 Near the nowadays beautiful Horniman (formerly Elphinstone) Circle garden there was one such Banyan tree which would then witness the unfolding of a distinct phase of business history in India. It was under this Banyan tree where the revolution in Indian capitalism began in the 18th century.
 
-{% include pull.html text="It was under this Banyan tree where the revolution in Indian capitalism began in the 18th century." %}
-
 ### Association 
 Some brokers achieved official recognition, and though they were not formally organized but a group of around twenty-two who began trading under a banyan tree opposite the Bombay Town Hall contributing a rupee each to assemble themselves into an institution that came to be known as the Native Share and Stockbrokers Association. The word ‘Native’ in the initial title was a sign of exclusiveness and pride.
 On 9 July 1875, the entrance fee for new members was fixed as Re. 1 and there were 318 members added to this list. And Bombay Stock Exchange earned the notable distinction of becoming the first stock exchange in Asia.
@@ -99,7 +97,6 @@ The [Swadeshi movement](https://www.thebizdom.in/swadeshi-movement/) let loose a
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1595712760/Screenshot_2020-07-26_at_3.02.16_AM_xibg79.png)
 In the early days, broking firms were known by the names of the head of the family. Some of them exist even today such as, DS Prabhudas & Co (DSP), Jamnadas Morarjee (todays JM), Champaklal Devidas (which later on came to be known as Cifco Finance) and Brijmohan Laxminarayan (established in 1915), headed by Purshhottam Ruia.
 
-
 In 1973, BSE started the construction of the iconic BSE Tower. BSE Towers, will be later renamed as Phiroze Jeejeebhoy Towers after the death of the BSE chief.
 
 ## SENSEX and SEBI
@@ -109,6 +106,8 @@ But, this Sensitive Index will have to wait till 1989, for the word we use so of
 > “Started doing a column for Business Standard, checked with the editor (Jaggi) if I could shorten the index name in my column and he asked me to go ahead. I knew a few business journalists/editors and convinced them (over a few drinks) to use the word in their writings.”
 
 While presenting the Union Budget for 1987-88, Prime Minister, holding the additional charge of Finance, Rajiv Gandhi declared the establishment of a separate board for the regulation and orderly functioning of the capital market and for protection of investor interests.
+
+{% include pull.html text="It was under this Banyan tree where the revolution in Indian capitalism began in the 18th century." %}
 
 Around the same time in August 1987 it was linked for an instant display of share prices and other related information through the PTI Stockscan Service.
 

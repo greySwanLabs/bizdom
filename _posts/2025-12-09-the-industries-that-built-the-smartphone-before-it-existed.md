@@ -66,7 +66,6 @@ read_next:
 - the-first-mobile-call-was-to-a-rival
 - the-invention-of-glass-and-its-hummingbird-effect
 ---
-
 A little over a month before the original iPhone was scheduled to reach American stores in June 2007, Steve Jobs summoned a group of Apple executives to discuss a problem. The prototype he had been carrying in his pocket had accumulated dozens of tiny scratches from his keys. Jobs wanted the plastic display cover replaced with glass, and he wanted it ready in six weeks.
 
 The search took Apple to Wendell Weeks, the chief executive of Corning, a glass manufacturer established in 1851. In 1960, under an initiative called Project Muscle, Corning had begun experimenting with chemically strengthened glass. Its researchers developed a material called Chemcor, which found applications in automobiles, pharmaceuticals and other industries without becoming the commercial breakthrough the company had anticipated.
@@ -115,13 +114,13 @@ In 1991, Sony introduced commercially manufactured lithium-ion batteries, with c
 
 It was the Japanese consumer electronics industry's demand for lighter products that helped commercialise a technology originally investigated by an American petroleum company. Whittingham, Goodenough and Yoshino received the 2019 Nobel Prize in Chemistry, by which time their battery chemistry had become a foundation of both mobile computing and electric vehicles.
 
-{% include pull.html text="It was the Japanese consumer electronics industry's demand for lighter products that helped commercialise a technology originally investigated by an American petroleum company." %}
-
 ## The particle accelerator that needed fewer switches
 
 When Motorola engineer Martin Cooper made his famous [handheld mobile telephone call to a rival at Bell Labs](https://www.thebizdom.in/the-first-mobile-call-was-to-a-rival/) on 3 April 1973, his prototype weighed roughly two pounds and featured a physical keypad. Yet the technology that would eventually eliminate much of that keypad was already being investigated elsewhere.
 
 In 1965, Eric Arthur Johnson, an engineer at Britain's Royal Radar Establishment in Malvern, published an account of a touch-sensitive computer display. His intended users were air traffic controllers, whose work involved making rapid selections while monitoring aircraft movements. Johnson recognised that operators could interact more efficiently with computers by touching the screen itself, using the electrical properties of a human fingertip to register their selections.
+
+{% include pull.html text="It was the Japanese consumer electronics industry's demand for lighter products that helped commercialise a technology originally investigated by an American petroleum company." %}
 
 A similar problem arose at CERN, the European particle physics laboratory near Geneva. Its new Super Proton Synchrotron was considerably more complex than earlier accelerators, making the conventional arrangement of individual cables, mechanical switches and control panels increasingly impractical.
 
@@ -133,13 +132,13 @@ Over the following decades, advances in display manufacturing, capacitive sensin
 
 The same physical surface could now serve as a telephone keypad, typewriter, map, camera control or musical instrument.
 
-{% include pull.html text="The same physical surface could now serve as a telephone keypad, typewriter, map, camera control or musical instrument." %}
-
 ## Two scientists listening to a Soviet satellite
 
 On 4 October 1957, the Soviet Union launched Sputnik 1. At the Johns Hopkins Applied Physics Laboratory in Maryland, scientists William Guier and George Weiffenbach began listening to its radio transmissions. By analysing changes in the frequency of the signal as Sputnik passed overhead, they worked out a method of determining the satellite's orbit.
 
 Their supervisor, Frank McClure, recognised that the mathematical problem could be reversed. If a receiver at a known location could determine a satellite's trajectory, a satellite with a known trajectory could help establish the location of a receiver.
+
+{% include pull.html text="The same physical surface could now serve as a telephone keypad, typewriter, map, camera control or musical instrument." %}
 
 The US Navy was particularly interested in the second application, which resulted in the development of Transit, an early satellite navigation system that became operational in 1964. Subsequent American military programmes led to GPS, using satellites equipped with highly accurate atomic clocks to transmit timing signals from which receivers could determine their position.
 

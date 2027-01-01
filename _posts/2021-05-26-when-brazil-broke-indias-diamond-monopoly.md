@@ -67,7 +67,6 @@ read_next:
 - bad-luck-to-any-man
 - the-magical-mineral
 ---
-
 In the middle of the seventeenth century the French traveller and gem merchant Jean-Baptiste Tavernier visited the diamond workings at Kollur, on the Krishna River. He described thousands of people working on ground which did not look particularly valuable. They removed the earth, washed it and examined what remained. Occasionally somebody found a stone worth more than all the other stones recovered that day.
 
 {% include pull.html text="A handful of diamonds purchased in India could instead be consigned to a trusted London merchant and sold on arrival." %}
@@ -82,9 +81,9 @@ Diamonds travelled from the Deccan to [merchants in Surat](https://www.thebizdom
 
 The Company's bills of exchange were subject to restrictions. Shipping bulky commodities involved expense and risk. A handful of diamonds purchased in India could instead be consigned to a trusted London merchant and sold on arrival. The surviving papers of the Company's servants contain orders and consignments of jewels alongside more conventional private trade. In 1704 a ship leaving Surat, the *Susanah*, carried a private consignment of diamonds and a diamond brooch. European traders were effectively using the gemstones as a form of portable capital.
 
-It was a particularly attractive business while almost all the world's easily accessible supplies came from Indian mines. Then, in the 1720s, the Portuguese colony of Brazil began to send diamonds from the gold-mining country of Minas Gerais. The new stones reached Lisbon before the decade was out. Within a few years the Portuguese Crown was attempting to regulate the trade and capture part of its proceeds.
-
 {% include pull.html text="What had looked like a natural monopoly in India was giving way to a trade in which governments and merchants tried to manufacture scarcity." %}
+
+It was a particularly attractive business while almost all the world's easily accessible supplies came from Indian mines. Then, in the 1720s, the Portuguese colony of Brazil began to send diamonds from the gold-mining country of Minas Gerais. The new stones reached Lisbon before the decade was out. Within a few years the Portuguese Crown was attempting to regulate the trade and capture part of its proceeds.
 
 ## Brazilian supply breaks the monopoly
 

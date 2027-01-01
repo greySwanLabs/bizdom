@@ -64,10 +64,7 @@ read_next:
 - calico-mills-the-making-of-the-sarabhai-empire
 - singur-to-sanand-the-car-factory-that-changed-states
 ---
-
 In 1932 the colonial legislature passed a law protecting the manufacture of sugar in India. The legislation contemplated a period of protection extending until March 1946, subject to intermediate review. It had been framed in an empire committed for much of the nineteenth century to the relative freedom of international trade. What justified treating sugar differently?
-
-{% include pull.html text="Much of its consumption took the form of gur and other products made close to the fields in relatively small establishments." %}
 
 ## Depression and sugar protection
 
@@ -81,13 +78,15 @@ The Depression changed the arithmetic. Falling international commodity prices ma
 
 The tariff gave Indian manufacturers room to invest. North Bihar and the eastern districts of the United Provinces were obvious locations for the new mills. They possessed sugarcane land, a labour force, and railway facilities that could remove the finished product. Since cane is expensive to carry and deteriorates after it is harvested, it made more sense to move the place of manufacturing towards the fields than to send the cane to the country's large coastal cities.
 
-In the first half of the 1930s the number of sugar factories increased very rapidly. The names of the proprietors reflect a change in the ownership of Indian industry during the period. The established British firms were joined by Indian businessmen, including the [Dalmias and Birlas](https://www.thebizdom.in/the-battle-for-lt-the-chhabrias-ambanis-and-birlas/), who had accumulated interests in trading and other kinds of manufacturing. The sugar mill offered an opportunity for capital to be invested in an agricultural district without requiring the investor to sell processed products overseas.
+{% include pull.html text="Much of its consumption took the form of gur and other products made close to the fields in relatively small establishments." %}
 
-{% include pull.html text="The tariff gave Indian manufacturers room to invest." %}
+In the first half of the 1930s the number of sugar factories increased very rapidly. The names of the proprietors reflect a change in the ownership of Indian industry during the period. The established British firms were joined by Indian businessmen, including the [Dalmias and Birlas](https://www.thebizdom.in/the-battle-for-lt-the-chhabrias-ambanis-and-birlas/), who had accumulated interests in trading and other kinds of manufacturing. The sugar mill offered an opportunity for capital to be invested in an agricultural district without requiring the investor to sell processed products overseas.
 
 ## Mills of the Gangetic plain
 
 The initial success created another problem. A sugar mill requires a large supply of cane to utilise its expensive equipment efficiently. Several mills built close to one another might compete for the same growers. A manufacturer could find himself unable to operate at the level on which his original calculations had been based. When the industry grew faster than the market for refined sugar, mills also faced difficulty selling their output at attractive prices.
+
+{% include pull.html text="The tariff gave Indian manufacturers room to invest." %}
 
 The late 1930s accordingly saw further efforts to regulate the industry. Manufacturers tried to coordinate production and sales while provincial governments became involved in regulating cane purchase and the price paid to growers. The very industry created to provide an outlet for cultivators' cane needed a continuing set of arrangements governing the relationship between the cultivator and the factory.
 

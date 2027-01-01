@@ -64,7 +64,6 @@ read_next:
 - the-greek-trading-house-that-became-a-tata-company
 - before-tata-steel
 ---
-
 In March 1915 a question was asked in the British House of Commons about the purchase of sandbags. The usual specification, the government explained, was jute. Britain was relying on a remarkably ordinary article manufactured from a fibre grown largely in the delta of Bengal. What had become indispensable to military procurement in Europe was already familiar to anyone who packed grain on the Indian subcontinent.
 
 {% include pull.html text="It mattered enormously which part of the business a person owned." %}
@@ -79,11 +78,11 @@ By the end of the nineteenth century the balance had changed. British businessme
 
 The First World War disturbed both ends of that trade. Before 1914, jute growers in eastern Bengal had sold fibre into a global market that included continental Europe. The conflict obstructed that commerce and made the prices growers could obtain uncertain. At the same time an immense government demand for specified jute manufactures appeared. A mill could sell bags under arrangements that looked little like its previous trade with agricultural merchants.
 
+{% include pull.html text="Much of the commercial machinery of the jute trade was British even when the fibre and the labour were Indian." %}
+
 It mattered enormously which part of the business a person owned. Cultivators did not necessarily benefit in proportion to the price of finished goods abroad. Mill companies possessed manufacturing capacity that a government could not readily reproduce. A broker who understood the fluctuations in the raw material market might make money simply by holding or selling stock at the appropriate time.
 
 The peculiar financial organisation of Bengal's jute industry added a further layer. The mills were often individual companies managed by [British agency houses](https://www.thebizdom.in/the-business-of-managing-other-peoples-businesses/). A single managing agent might supervise factories with different sets of shareholders and arrange their finance, purchases and sales. A successful government contract could therefore enrich not only the owners of a mill but also the commercial organisation conducting its business.
-
-{% include pull.html text="Much of the commercial machinery of the jute trade was British even when the fibre and the labour were Indian." %}
 
 ## Agency houses and managing agents
 

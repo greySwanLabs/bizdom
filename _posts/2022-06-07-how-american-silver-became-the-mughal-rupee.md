@@ -63,26 +63,25 @@ read_next:
 - the-loan-behind-a-shipload-of-malabar-ivory
 - surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock
 ---
-
 A silver rupee struck in the reign of Akbar bears inscriptions which identify its imperial authority and, often, the mint in which it was produced. The coin belongs to a remarkably consistent form of money, typically weighing a little over eleven grams. It tells us rather less about the place from which the actual silver was obtained.
 
 The great Mughal territories did not possess domestic silver mines sufficient to meet all the demands of their monetary system. Their capacity to maintain an extensive currency relied substantially on the importation of precious metals. The history of the rupee consequently has an unexpected connection to a mountain in Bolivia.
-
-{% include pull.html text="The history of the rupee consequently has an unexpected connection to a mountain in Bolivia." %}
 
 ## Potosi and global silver
 
 In 1545, during the Spanish colonisation of South America, enormous [silver deposits](https://www.thebizdom.in/the-silver-gambler-and-the-quiet-millionaire/) were discovered at Potosí. The development of the mines, relying heavily on coerced Indigenous labour, made the place one of the most important sources of precious metal anywhere in the world. The Spanish acquired silver in other parts of the Americas as well. The resulting output changed the international trade in money.
 
+{% include pull.html text="Merchants also depended on money changers and financiers, commonly called shroffs, who understood the differing weights, fineness and acceptability of the coins in circulation." %}
+
 Some of the silver travelled across the Atlantic to Spain, where it was used to settle the expenses of the monarchy and purchase merchandise from other parts of Europe. Once introduced into European circulation it did not necessarily remain there. Traders dealing with several Asian countries found that silver was one of relatively few European exports which could readily be exchanged for the merchandise they wanted.
+
+{% include pull.html text="The history of the rupee consequently has an unexpected connection to a mountain in Bolivia." %}
 
 ## Atlantic and Pacific routes
 
 There was another route across the Pacific. The Manila galleons connected the Spanish possessions in the Americas with the Philippines. Silver carried across the ocean was exchanged for Asian products. The trade linked China, Southeast Asia and the networks of Asian and European merchants operating farther west. It is difficult to establish which particular pieces of American silver reached India by each of the available routes, since the material was repeatedly traded, melted and recoined.
 
 The attraction of India to merchants dealing in silver lay in what the country produced. Its merchants could offer [cotton fabrics](https://www.thebizdom.in/how-cotton-shaped-our-world/) of many kinds, indigo, pepper and other merchandise for which there was a steadily growing international demand. European goods were by no means entirely absent from the return trade, but the companies buying Indian products frequently needed to import bullion to settle the difference.
-
-{% include pull.html text="Merchants also depended on money changers and financiers, commonly called shroffs, who understood the differing weights, fineness and acceptability of the coins in circulation." %}
 
 ## Surat and the money changers
 

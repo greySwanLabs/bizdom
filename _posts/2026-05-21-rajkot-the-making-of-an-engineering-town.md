@@ -136,11 +136,11 @@ The company has also entered electric mobility, although conventional engine-pow
 
 Another product developed around the requirements of Saurashtra's farmers was the mini tractor.
 
-{% include pull.html text="Another product developed around the requirements of Saurashtra’s farmers was the mini tractor." %}
-
 In 1994, two farmer brothers, G.T. Patel and M.T. Patel, established Asha Exim, subsequently renamed Captain Tractors. Their objective was to develop a compact tractor for small farmers who could not economically justify purchasing a conventional one.
 
 The first prototype was developed in 1998, but commercial sales commenced only in 2001, following certification and regulatory approvals.
+
+{% include pull.html text="Another product developed around the requirements of Saurashtra’s farmers was the mini tractor." %}
 
 By December 2024, Captain had an installed annual capacity of 12,000 tractors and 7,000 agricultural implements. According to CARE Ratings, its operating income stood at Rs. 267 crore in FY2024.
 

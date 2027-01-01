@@ -70,7 +70,6 @@ communities:
 business_houses:
 - Wadia
 ---
-
 A ship launched at Bombay in 1817 can still be visited at Hartlepool, in the north-east of England. HMS *Trincomalee* was built for the Royal Navy towards the end of the period in which Britain and France had been fighting the Napoleonic Wars. Its remarkable survival owes much to the skill of the people who made it and the teak of which it was constructed.
 
 The history of those shipbuilders began considerably earlier. In 1736 the East India Company's Bombay authorities persuaded a [Parsi shipwright](https://www.thebizdom.in/garden-reach-from-river-steamers-to-warships/), Lowjee Nusserwanjee Wadia, to move from the Surat region to Bombay. The Company was developing its dockyard and needed people familiar with the construction of ships in western India. Lowjee was an experienced shipbuilder before he entered its service.
@@ -87,9 +86,9 @@ The Company was in the process of turning Bombay into one of its principal marit
 
 The timber itself made Bombay particularly attractive as a place to build large wooden vessels. Indian teak had useful qualities for a seagoing ship, including durability and resistance to some forms of deterioration. [Teak could be obtained through trade](https://www.thebizdom.in/how-a-south-american-tree-reached-the-nilgiris/) with forested districts along India's western coast. Shipbuilders in Britain faced different conditions in acquiring suitable oak, particularly as the demands upon the Royal Navy grew during the prolonged wars with France.
 
-That difference in timber supply did not automatically make Indian construction attractive to everyone in Britain. British shipwrights and dockyard interests had built valuable businesses around the orders placed by the Navy and the East India Company. Arguments about the comparative qualities and costs of ships built in India consequently became arguments about employment, investment and the distribution of commercial opportunities within the empire.
-
 {% include pull.html text="In 1841 he became the first Indian elected a Fellow of the Royal Society." %}
+
+That difference in timber supply did not automatically make Indian construction attractive to everyone in Britain. British shipwrights and dockyard interests had built valuable businesses around the orders placed by the Navy and the East India Company. Arguments about the comparative qualities and costs of ships built in India consequently became arguments about employment, investment and the distribution of commercial opportunities within the empire.
 
 ## Trincomalee and Minden
 

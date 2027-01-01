@@ -65,7 +65,6 @@ read_next:
 - delhivery-started-with-dinner-orders-then-it-bet-rs-1522-crore-on-filling-trucks
 - firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist
 ---
-
 On 24 July 2026, [Flipkart](https://www.thebizdom.in/flipkart-the-making-of-an-indian-retailer/) sold 3.37 crore shares of Shadowfax Technologies at an average price of Rs 204.45, collecting nearly Rs 690 crore. Six months earlier, it had sold another Rs 400 crore worth of shares during Shadowfax’s [initial public offering](https://www.thebizdom.in/the-narrative-of-zomatos-ipo/).
 
 There was a curious bit of history behind the transaction. Among the earliest investors in Shadowfax were Kunal Bahl and Rohit Bansal, the founders of Flipkart’s once formidable rival, Snapdeal.
@@ -110,13 +109,13 @@ An e-commerce return and a restaurant order had considerably different delivery 
 
 Shadowfax could now offer its delivery partners work beyond the lunch and dinner rush. The acquisition also gave it access to the much larger business of collecting and delivering parcels across India.
 
-{% include pull.html text="Shadowfax could now offer its delivery partners work beyond the lunch and dinner rush." %}
-
 ## When Walmart came back
 
 In 2018, Walmart paid $16 billion to acquire control of Flipkart. A year later, Flipkart led a $60 million funding round in Shadowfax at a reported valuation of around $250 million.
 
 Bansal, who had worked on Walmart assignments as a young consultant, now had a Walmart-owned company as one of his largest shareholders.
+
+{% include pull.html text="Shadowfax could now offer its delivery partners work beyond the lunch and dinner rush." %}
 
 Flipkart already operated Ekart, its captive logistics business. Its investment in Shadowfax gave it access to a separate delivery network capable of handling everything from same-day shipments to returns, without having to build the entire capacity itself.
 

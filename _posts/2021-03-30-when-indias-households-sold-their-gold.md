@@ -65,16 +65,15 @@ read_next:
 - from-ideology-to-modernity-the-30th-anniversary-of-lpg
 - operation-fish
 ---
-
 In February 1933, the budget presented to India's legislature recorded an extraordinary change in the country's foreign trade. In the fifteen months between September 1931 and December 1932, India had exported, on balance, gold valued at a little over Rs 107 crore.
 
 For previous generations of British officials, India's imports of precious metals had been a persistent subject of discussion. Merchants had exchanged textiles, spices and other exports for silver and gold for centuries. Households converted part of their savings into jewellery, which remained outside the banking system but could be pledged to raise funds. What had induced people to reverse this longstanding practice?
 
-{% include pull.html text="In the fifteen months between September 1931 and December 1932, India had exported, on balance, gold valued at a little over Rs 107 crore." %}
-
 ## Why the rupee gold price rose
 
 Part of the explanation lay in a decision taken in London on 21 September 1931. Britain abandoned the [gold standard](https://www.thebizdom.in/the-panic-of-1873-and-indias-silver-rupee/), under which the pound sterling had been convertible into a specified quantity of gold. The rupee was linked to sterling at the time. When the pound depreciated against gold, the rupee price of gold rose substantially.
+
+{% include pull.html text="In the fifteen months between September 1931 and December 1932, India had exported, on balance, gold valued at a little over Rs 107 crore." %}
 
 At the same time, the Great Depression had produced the opposite movement in the prices of many of the goods sold by Indian households. Agricultural commodities, raw cotton and other exports became much cheaper. The price of grain might fall sharply, while the rent due to a landholder or the principal owed to a moneylender remained fixed in rupees.
 
@@ -84,9 +83,9 @@ For a cultivator, this produced a difficult calculation. Selling an additional q
 
 The route taken by the gold was already established. A family could sell or [pledge an ornament](https://www.thebizdom.in/muthoot-the-gold-loan-bankers-of-kerala/) to a local goldsmith or lender. Gold acquired in this way could be melted, aggregated by larger dealers, assayed and sent to a bullion market in a town or city. Bombay, with extensive overseas trading facilities, was particularly well placed to organise exports to Britain.
 
-Contemporary currency accounts recorded more than Rs 57 crore of net gold exports in the six months from October 1931 to March 1932 alone. British financial officials welcomed the effect of these exports on India's exchange position. The gold provided a source of international purchasing power at a time when the value of many Indian exports had collapsed.
-
 {% include pull.html text="A tenant required to pay an unchanged rent out of a sharply smaller crop income was in another position." %}
+
+Contemporary currency accounts recorded more than Rs 57 crore of net gold exports in the six months from October 1931 to March 1932 alone. British financial officials welcomed the effect of these exports on India's exchange position. The gold provided a source of international purchasing power at a time when the value of many Indian exports had collapsed.
 
 ## Willing sellers or distress sales
 

@@ -66,7 +66,6 @@ read_next:
 - the-panic-of-1873-and-indias-silver-rupee
 - cotton-railways-and-the-making-of-bombay
 ---
-
 A district officer in British India in the late nineteenth century had a manual of instructions for dealing with an approaching famine. It contained directions for observing grain prices, opening relief works, distinguishing people capable of physical labour from those who were not, and arranging assistance for the latter. These instructions were the descendants of an enquiry established after one of the worst disasters of the nineteenth century.
 
 {% include pull.html text="But it does establish that the commercial system could transport and sell grain at prevailing market prices while people without the means to buy it starved." %}
@@ -87,11 +86,11 @@ The authorities also opened relief works, including road construction and earthw
 
 Sir Richard Temple, a senior British official sent to supervise relief, became associated with particularly severe restrictions on the quantity of food allowed to relief workers. Critics objected that the prescribed allowance could scarcely sustain a healthy person, let alone someone already weakened by hunger who was performing hard physical work. The controversy concerned a matter that would recur in subsequent relief systems: how an administrator could establish an adequate wage when the cost of food was changing every week.
 
-{% include pull.html text="The wage was expected to enable the worker to obtain food without making relief so attractive that people left ordinary employment." %}
-
 ## The 1880 Commission and famine codes
 
 The Famine Commission of 1880, chaired by Sir Richard Strachey, examined the administration's response. Its recommendations led to famine codes drawn up by [provincial governments](https://www.thebizdom.in/james-wilson-and-swadeshi-capital/). They specified what officials should monitor before a crisis, when to declare scarcity, how to organise public works and which categories of people required relief without labour.
+
+{% include pull.html text="The wage was expected to enable the worker to obtain food without making relief so attractive that people left ordinary employment." %}
 
 The codes made the grain merchant an important source of administrative information. Changes in market prices offered an indication of shortage. Traders could report stocks, transport difficulties and anticipated supplies. [Railways](https://www.thebizdom.in/the-railway-contractors-of-kutch/), which were sometimes criticised for facilitating exports from famine-stricken regions, could also carry grain into areas that had little local production. What the railway could do depended on freight arrangements, the availability of grain and who could afford to purchase it.
 

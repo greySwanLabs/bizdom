@@ -73,7 +73,6 @@ sources:
   url: https://queensu.scholaris.ca/items/1bced4d8-4dc5-4409-966a-22fb5e353e97
   publisher: Queen's University repository
 ---
-
 Between 1733 and 1738, the English East India Company's annual exports of saltpetre from Bengal varied from roughly 24,000 to 47,000 maunds. The maund was a traditional measure of weight whose value differed across regions and periods. These were substantial consignments of a mineral salt. Unlike the [fine muslins](https://www.thebizdom.in/when-indian-weavers-could-walk-away-from-the-east-india-company/) for which Bengal is remembered, much of this cargo was valued by European governments and military suppliers rather than fashionable consumers.
 
 {% include pull.html text="A bulky, low-value mineral could complement a shipment of relatively light, expensive textiles." %}
@@ -84,13 +83,13 @@ Saltpetre, the historical commercial name for [potassium nitrate](https://www.th
 
 The Gangetic plain offered a remarkably favourable combination of natural conditions and skilled labour. Bihar had deposits of nitrate-bearing material in the soil, especially in areas long occupied by people and animals. Communities including the Nuniyas were associated with the saltpetre trade. Their earnings depended on finding, gathering and preparing material to a quality at which a merchant could sell it. The trade supported buyers, processors, transporters and financiers as well as the workers collecting it.
 
+{% include pull.html text="The cloth merchant and the gunpowder supplier could thus influence the economics of the same voyage without sharing a customer." %}
+
 European companies could buy saltpetre in western India in the early decades of the seventeenth century. But the large producing areas lay much further east. Traders who established themselves at Patna and nearby centres enjoyed access to the commodity before it acquired the costs of a further journey. The [Dutch East India Company](https://www.thebizdom.in/the-indian-cloth-that-bought-indonesias-spices/) established a commercial presence at Patna and had refining facilities at Chhapra. The English followed the Dutch into that part of Bihar.
 
 ## A trade from Patna to the Thames
 
 A historical study of the commercial towns of Patna and Benares records that in 1659 the English Company's representatives were instructed to obtain around 800 tons of saltpetre annually from Patna. Prices there were substantially lower than in the Bengal port of Hugli. The Company had a reason to establish a presence hundreds of kilometres up the Ganges. The commodity also had an advantage for the long maritime voyage: its density allowed merchants to carry it in the lower part of their ships, where cargo weight was needed for stability. Banglapedia, the encyclopaedia of Bangladesh, notes its role as paying ballast.
-
-{% include pull.html text="The cloth merchant and the gunpowder supplier could thus influence the economics of the same voyage without sharing a customer." %}
 
 ## Paying ballast on the voyage home
 

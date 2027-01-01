@@ -64,7 +64,6 @@ read_next:
 - big-bazaar-and-dmart-two-ways-to-sell-to-india
 - flipkart-the-making-of-an-indian-retailer
 ---
-
 On 22 June 2004, eBay agreed to acquire every outstanding share of Baazee.com for about $50 million, plus acquisition costs and adjustments. Contemporary Indian reports put the headline amount at roughly Rs 230 crore. For a start-up founded in March 2000, during the [dot-com bust](https://www.thebizdom.in/rediff-and-sify-indias-first-dot-com-bubble/), a buyer had arrived barely four years later.
 
 Baazee had more than one million confirmed registered users. Its website would eventually disappear inside eBay India. Its more durable contribution would come through the people who had built it and a criminal case arising from something listed on it.
@@ -93,11 +92,11 @@ Bajaj's own case took a different route. In 2012, the Supreme Court quashed the 
 
 Baazee's worst episode therefore outlasted its brand in a specific way. The conditions under which an intermediary could be protected became a national legislative question, rather than remaining an argument confined to one auction listing.
 
-{% include pull.html text="That decision resolved his prosecution on that basis; it was not a sweeping declaration of immunity for every internet executive or platform." %}
-
 ## Two venture firms and an operating diaspora
 
 The founders' next acts placed them on the other side of the investment table. In 2006, Sujan co-founded Nexus Venture Partners with Sandeep Singhal and Naren Gupta. Bajaj started Matrix Partners' Indian operations with Rishi Navani that year. Matrix India rebranded as Z47 in 2024, with a portfolio including [Ola Electric](https://www.thebizdom.in/ather-energy-the-scooter-that-took-five-years-to-reach-the-road/), OfBusiness and Razorpay.
+
+{% include pull.html text="That decision resolved his prosecution on that basis; it was not a sweeping declaration of immunity for every internet executive or platform." %}
 
 Their operating colleagues also dispersed. Amarjit Singh Batra spent more than five years at Baazee and eBay India. He played a founding role at OLX India in 2009, applying marketplace experience to online classifieds, and joined [Spotify](https://www.thebizdom.in/before-jiosaavn-there-was-bodvod/) India in April 2018.
 

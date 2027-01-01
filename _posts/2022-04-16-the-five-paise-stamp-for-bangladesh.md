@@ -62,12 +62,11 @@ read_next:
 - wheeler-higginbotham-railway-booksellers
 - business-as-usual-a-catchphrase-born-again-in-wartime
 ---
-
 A collector going through a bundle of Indian envelopes from the early 1970s sometimes encounters an additional [postage stamp](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/) bearing the words Refugee Relief. Some examples carry a special overprint, while others depict people walking with bundles of belongings. The denomination is five paise. It was a small part of the financing of one of the largest humanitarian undertakings in independent India's history.
 
-In 1971 millions of inhabitants of [East Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/) fled into India. By the end of the year roughly one crore refugees had crossed the frontier. Most entered the eastern states, where the government and voluntary organisations had to arrange shelter, food, water, sanitation and medical assistance. There was a considerable uncertainty about how long the people would have to remain.
-
 {% include pull.html text="The postal system already possessed an extensive collection apparatus which reached small towns and villages." %}
+
+In 1971 millions of inhabitants of [East Pakistan](https://www.thebizdom.in/mahindra-and-mohammed-the-partner-who-went-to-pakistan/) fled into India. By the end of the year roughly one crore refugees had crossed the frontier. Most entered the eastern states, where the government and voluntary organisations had to arrange shelter, food, water, sanitation and medical assistance. There was a considerable uncertainty about how long the people would have to remain.
 
 ## One crore refugees
 
@@ -83,8 +82,6 @@ Postal services were only one part of the arrangement. Other measures debated an
 
 Each measure had an existing institution behind it. Railway companies and the civil aviation system could collect amounts when issuing tickets. The tax system already dealt with stamped documents used by businesses in conducting financial transactions. The postal authorities could draw upon the printing facilities at the [India Security Press](https://www.thebizdom.in/when-india-printed-a-rupee-that-indians-could-not-spend/) in Nashik. The government did not have to invent a new means of collecting money for every type of payment.
 
-{% include pull.html text="The government did not have to invent a new means of collecting money for every type of payment." %}
-
 ## Existing collection networks
 
 A levy on a frequently repeated transaction has a peculiar political quality. It can raise a useful sum in aggregate without requiring the individual making the payment to draw a large amount out of his savings. At the same time it does not necessarily distinguish between a transaction made by a prosperous business and one made by a very poor person. The precise choice of exemptions and the effect on small enterprises consequently mattered.
@@ -94,6 +91,8 @@ The war which ended with the creation of Bangladesh in December 1971 lasted a re
 ## Phasing out the surcharge
 
 There are substantial records of the diplomacy and military history of 1971. The Refugee Relief stamps tell a smaller story about the financial capabilities of the Indian state. It possessed a system for collecting five paise at a time in almost every corner of the country. When confronted with an emergency in its eastern states, it could use that everyday apparatus of payments to help meet the cost.
+
+{% include pull.html text="The government did not have to invent a new means of collecting money for every type of payment." %}
 
 For later generations, the surviving stamps are attractive pieces of postal history. For anyone who bought one merely in order to post a letter, they were part of a remarkable exercise in public finance.
 

@@ -65,7 +65,6 @@ read_next:
 - pine-labs-the-petrol-pump-spin-off-that-became-sequoias-billion-dollar-bet
 - reva-the-bangalore-electric-car-that-found-a-market-in-london
 ---
-
 In May 2019, Sangeet Agrawal and Navin Parwal walked into a Bengaluru cafeteria carrying a prototype of a suitcase they had spent months developing. They placed it on the table, expecting somebody to ask them where they had bought it.
 
 Nobody did.
@@ -112,13 +111,13 @@ The company also discovered an unexpected use for one of its travel products. Be
 
 Mokobara had originally designed a product for the airport. Its customers had found a use for it on their daily commute.
 
-{% include pull.html text="Mokobara had originally designed a product for the airport. Its customers had found a use for it on their daily commute." %}
-
 ## From Instagram to the shopping mall
 
 In July 2022, Mokobara announced a $6.5 million Series A funding round led by Saama Capital and Sauce VC. Its investors included some familiar names from India's consumer startup industry: Mamaearth's Varun Alagh, Livspace's Ramakant Sharma and actress Deepika Padukone.
 
 While Instagram helped build the brand's visibility, luggage remained a relatively difficult product to sell exclusively online. Customers spending upwards of Rs 6,000 on a suitcase often wanted to examine its material, test its wheels and inspect its compartments.
+
+{% include pull.html text="Mokobara had originally designed a product for the airport. Its customers had found a use for it on their daily commute." %}
 
 On 16 May 2023, Mokobara opened its first physical store at Phoenix Marketcity in Bengaluru's Whitefield. An 800-square-foot flagship store in Indiranagar followed in July.
 

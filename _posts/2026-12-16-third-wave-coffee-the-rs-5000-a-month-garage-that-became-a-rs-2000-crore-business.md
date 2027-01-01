@@ -63,7 +63,6 @@ read_next:
 - a-50-paise-dosa-and-the-making-of-mtrs-rs-2500-crore-food-business
 - haldiram-their-man-and-women
 ---
-
 In 2013, Ayush Bathwal was working as an engineer at Qualcomm in San Diego when he tasted a cup of black coffee that reminded him of guava. The coffee contained neither guava nor any added flavouring. The taste came from the beans.
 
 Bathwal, who had grown up in Ranchi and studied engineering at the University of Illinois, began exploring how coffee was sourced, roasted and brewed. India grew some excellent coffee, yet much of what Indians drank was instant coffee or a beverage in which the taste of the beans was largely masked by milk and sugar.
@@ -90,11 +89,11 @@ For nearly 20 months, the founders worked on the shop floor, preparing orders an
 
 Their third co-founder, Sushant Goel, was another school friend from Ranchi. A Northwestern University graduate, Goel had started a software analytics business called Clustr in 2014 before joining Third Wave full-time in 2019.
 
-{% include pull.html text="For nearly 20 months, the founders worked on the shop floor, preparing orders and even mopping the premises." %}
-
 ## Bengaluru's entrepreneurs buy into coffee
 
 Third Wave attracted an interesting set of early investors, including [Zerodha](https://www.thebizdom.in/how-a-self-taught-ca-developed-popular-investing-platforms/) co-founder Nikhil Kamath, Udaan co-founder Sujeet Kumar and Cleartrip’s Ayyappan Rajagopal.
+
+{% include pull.html text="For nearly 20 months, the founders worked on the shop floor, preparing orders and even mopping the premises." %}
 
 These were entrepreneurs who understood consumer businesses, and whose professional circles were among the regular clientele of Bengaluru’s speciality coffee shops.
 

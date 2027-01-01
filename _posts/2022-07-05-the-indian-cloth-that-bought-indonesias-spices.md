@@ -63,10 +63,7 @@ read_next:
 - from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
 - how-cotton-shaped-our-world
 ---
-
 The merchants who established the Dutch East India Company, or VOC, in 1602 had an obvious objective: to obtain goods in Asia which could be sold at a handsome profit in Europe. Before long, they discovered that purchasing those goods involved conducting considerably more business within Asia than simply sailing to a spice-producing island and buying its harvest.
-
-{% include pull.html text="Merchants could obtain spices in exchange for fabrics which the local people actually wanted to wear." %}
 
 ## The spice trade meets cloth
 
@@ -75,6 +72,8 @@ The inhabitants of the [Indonesian archipelago](https://www.thebizdom.in/spices-
 Within the Indian textile economy, the Coromandel coast possessed an attractive combination of characteristics. Its producers manufactured relatively coarse and inexpensive fabrics for ordinary use, as well as [painted and patterned cloths](https://www.thebizdom.in/when-indian-weavers-could-walk-away-from-the-east-india-company/) requiring considerable artistic and technical skill. The difference between the two types mattered enormously to the merchants arranging their sale. A cloth made for one market could be difficult to dispose of in another.
 
 The Dutch established a [trading base at Pulicat](https://www.thebizdom.in/virji-vora-and-the-pepper-trade/), to the north of what subsequently became Madras, in the early seventeenth century. They developed Fort Geldria there and operated through a network of trading settlements on the coast. Their purpose was not principally to sell Dutch merchandise to the Indian population. Pulicat was one of the places at which they could acquire goods useful to their operations elsewhere in Asia.
+
+{% include pull.html text="Merchants could obtain spices in exchange for fabrics which the local people actually wanted to wear." %}
 
 The company could not conduct the work directly with every weaver and dyer. It depended upon local merchants and brokers who knew the manufacturing communities and could assemble large consignments from numerous relatively small producers. Advances of money helped arrange the manufacture of specified cloth. The broker had commercial relationships with both the purchaser at the coast and the people who would actually make the goods inland.
 

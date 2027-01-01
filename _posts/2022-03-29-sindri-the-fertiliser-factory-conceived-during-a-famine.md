@@ -66,16 +66,15 @@ read_next:
 - more-from-less-the-chemistry-of-indian-industry
 - the-agricultural-origins-of-culture
 ---
-
 When the fertiliser factory at Sindri, near Dhanbad, began production in 1951, it became an early example of the kind of industrial undertaking that the new Indian government would come to be associated with. Its purpose was rather more closely connected to village agriculture than the size and engineering complexity of the plant might suggest. It was to supply Indian farms with manufactured plant nutrients.
-
-{% include pull.html text="Its purpose was rather more closely connected to village agriculture than the size and engineering complexity of the plant might suggest." %}
 
 ## Famine and fertiliser policy
 
 The decision to establish a large fertiliser works had taken shape several years before Independence. In 1943 Bengal experienced a [catastrophic famine](https://www.thebizdom.in/the-rulebook-written-after-a-famine/) involving the deaths of millions of people. The causes included wartime disruptions, rising prices, administrative failures and the collapse of access to food for large numbers of people. Economists have long disputed the relative importance of actual changes in supply and the inability of households to purchase that food.
 
 One of the conclusions drawn by administrators was that India needed to increase and stabilise agricultural output. Expanding cultivation indefinitely was not a practical answer in densely settled regions. The use of manufactured fertilisers, which was increasing internationally, offered a second possibility: obtaining more produce from the same land.
+
+{% include pull.html text="Its purpose was rather more closely connected to village agriculture than the size and engineering complexity of the plant might suggest." %}
 
 India had some chemical undertakings producing fertiliser before the war, and smaller quantities were imported. The scale of agriculture made a large domestic factory attractive. Technical advice was obtained during the final years of British rule, and the site selected for the project was Sindri, near the Damodar valley's coalfields.
 

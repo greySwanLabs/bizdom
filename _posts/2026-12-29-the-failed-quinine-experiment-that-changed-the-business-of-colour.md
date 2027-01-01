@@ -69,7 +69,6 @@ read_next:
 - levi-strauss-and-the-birth-of-blue-jeans
 - aspirins-journey
 ---
-
 During the Easter holidays of 1856, William Henry Perkin, an eighteen-year-old student at London's Royal College of Chemistry, was trying to manufacture quinine in a makeshift laboratory at his family home.
 
 Quinine was then among the world's most commercially important medicines. European colonial expansion into tropical territories had created enormous demand for it, but its supply depended on the bark of the cinchona tree, native to South America.
@@ -168,13 +167,13 @@ In 1917, acting upon the persistent appeals of Raj Kumar Shukla, Mahatma Gandhi 
 
 One of the defining episodes in India's independence movement thus had an unlikely commercial connection to decades of chemical research in Germany.
 
-{% include pull.html text="One of the defining episodes in India's independence movement thus had an unlikely commercial connection to decades of chemical research in Germany." %}
-
 ## From colouring cloth to targeting disease
 
 The ability of synthetic dyes to attach themselves selectively to different materials interested a young German physician named Paul Ehrlich.
 
 While studying cells under a microscope, Ehrlich observed that different dyes stained different tissues and microorganisms. He began wondering whether chemical substances could be designed to target disease-causing organisms selectively inside the human body.
+
+{% include pull.html text="One of the defining episodes in India's independence movement thus had an unlikely commercial connection to decades of chemical research in Germany." %}
 
 In 1891, Ehrlich and his colleague Paul Guttmann experimented with methylene blue as a treatment for malaria.
 

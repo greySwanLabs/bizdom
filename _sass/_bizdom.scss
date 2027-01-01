@@ -1977,3 +1977,38 @@ footer .bd-family-footer-links a:focus-visible {
     justify-content: flex-start;
   }
 }
+
+/* Search overlay chips: override .search-form .search-list a full-row links so shelf/era chips wrap side by side */
+.search-form .search-list .bd-search-chips {
+  display: flex !important;
+  flex-direction: row;
+  flex-wrap: wrap !important;
+  gap: 8px;
+  align-items: center;
+}
+.search-form .search-list .bd-search-chips a,
+.search-form .search-list .bd-search-chips button {
+  width: auto !important;
+  flex: 0 0 auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px !important;
+  margin: 0;
+  border: 1px solid rgba(22, 57, 54, 0.28) !important;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--bd-ink) !important;
+  font-size: rem(13px);
+  line-height: 1.3;
+  text-decoration: none !important;
+  box-shadow: none !important;
+}
+.search-form .search-list .bd-search-chips a:hover,
+.search-form .search-list .bd-search-chips a:focus-visible,
+.search-form .search-list .bd-search-chips button:hover,
+.search-form .search-list .bd-search-chips button:focus-visible {
+  background: var(--bd-ink) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+}

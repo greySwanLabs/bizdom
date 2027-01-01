@@ -78,10 +78,9 @@ sources:
   url: https://onin.com/fp/fphistory.html
   publisher: onin.com
 ---
+{% include pull.html text="The identification of a contracting party was an administrative expense." %}
 
 In July 1858, William James Herschel, a young officer in the Indian Civil Service, placed an order for road-making material at Jungipoor, on the upper reaches of the Hooghly. The supplier was Rajyadhar Konai, a local contractor from the village of Nista. Konai wrote the agreement himself in the customary commercial manner. Before the contract was completed, Herschel asked for an additional form of authentication.
-
-{% include pull.html text="The identification of a contracting party was an administrative expense." %}
 
 ## A hand on a supply contract
 

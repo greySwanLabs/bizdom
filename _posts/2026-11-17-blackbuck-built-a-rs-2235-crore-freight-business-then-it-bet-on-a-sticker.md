@@ -64,7 +64,6 @@ read_next:
 - flipkart-the-making-of-an-indian-retailer
 - the-narrative-of-zomatos-ipo
 ---
-
 In August 2024, Zinka Logistics Solutions, better known as BlackBuck, completed the sale of its corporate freight business for an estimated Rs 95.85 crore.
 
 Three months later, the company went public at a valuation of Rs 4,818 crore.
@@ -93,11 +92,11 @@ That premium proved difficult to sustain in a market where freight contracts rem
 
 By 2019, Rivigo had become a unicorn. BlackBuck followed in July 2021. Yet both were already rethinking their original business models.
 
-{% include pull.html text="That premium proved difficult to sustain in a market where freight contracts remained fiercely price-sensitive." %}
-
 ## The other payment revolution of 2016
 
 In December 2016, the National Payments Corporation of India (NPCI), which had launched the Unified Payments Interface earlier that year, rolled out another interoperable payment network: National Electronic Toll Collection.
+
+{% include pull.html text="That premium proved difficult to sustain in a market where freight contracts remained fiercely price-sensitive." %}
 
 Experiments with electronic tolling had begun in 2014 on the Ahmedabad-Mumbai stretch of the Golden Quadrilateral. FASTag allowed a toll plaza to identify a vehicle through radio-frequency identification technology and deduct the applicable charge electronically.
 
@@ -131,11 +130,11 @@ The FASTag had become a distribution channel for other products.
 
 Rivigo, meanwhile, had attempted to reduce its dependence on owning trucks. After several changes to its business model and difficulties raising additional capital, it sold its flagship business-to-business express division to Mahindra Logistics for Rs 225 crore in 2022.
 
-{% include pull.html text="The FASTag had become a distribution channel for other products." %}
-
 ## Flipkart's decade-long bet
 
 When BlackBuck listed in November 2024, its IPO valuation was 36 per cent below the Rs 7,500 crore valuation it had commanded in 2021.
+
+{% include pull.html text="The FASTag had become a distribution channel for other products." %}
 
 For early investors, the discount was less painful.
 

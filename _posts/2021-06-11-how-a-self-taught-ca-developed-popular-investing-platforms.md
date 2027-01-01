@@ -74,8 +74,6 @@ He became a full-time broker by 1984, and by 1987 he was among the most active b
 
 The stock market was altogether a different ball game. There was not much information available, and one must buy stocks in lots. It all began with little bets and he was using these bets with his own form of method in the madness approach.
 
-{% include pull.html text="It all began with little bets and he was using these bets with his own form of method in the madness approach." %}
-
 ## There is no greater skill in life than making great decisions.
 The idea was to discover better bets based on data or as Ayush Mittal says: "Find Good Unpopular Companies". 
 One of the early bets for them was SBI and CIPLA . And then the big moment came with DLF in 1994. As Satya Prakash Mittal put it
@@ -90,6 +88,8 @@ Ayush, was not very keen on picking those as his future trade and even went to K
 
 As they say: “Make one great decision today and it will compound over hours, days, weeks, months and years to eventually create a significant and positive impact on your life.”
 It all took him just a week to realize that it was better to work with PE, Price-to-book, ROCE, etc than mugging up those chemical compounds. His Mantra was to pick small companies at attractive valuations (PE in single digits, P/B of 1.5 & growth more than 20%). Someday Ayush should write a book on “How to separate short-term distractions from the real opportunities”.
+
+{% include pull.html text="It all began with little bets and he was using these bets with his own form of method in the madness approach." %}
 
 In the Small-cap boom Of 2003- 2007, they made good money. Pratyush soon joined his BHAI and PAPA, having got this Equity Trading as his True North, soon after passing his 10th grade. To their pleasant surprise, his introduction brought some big disruptions!
 
@@ -137,13 +137,12 @@ Many of us use it for Screening for our stock Ideas. To find ideas:
 2. read the past numbers 
 3. build a universe of stocks to research (to avoid bias)
 
-
 ### How does it help?
 One of the most boring parts about investing is learning how to read financial statements. It's also one of the most important parts. This is where Screener helps retail investors.
 1. A basic understanding of ratios help you find opportunities and limit risks in an organization’s performance. Ratios are often used as a measure of liquidity, efficiency, profitability, solvency and other aspects important to the life cycle of a business. 
 2. They also provide changes in different income statement items: Sales, Gross Margin, Operating Income and Net Income.
 3. A cash flow statement provides an overview of a company’s historical and projected cash flows. It is a good reflection of your financial stability and working capital management. The statement will aid you in answering questions such as: Does the company have enough cash to finance its operations? Is the timing of cash inflows right proportionate to cash outflows? What is the company's working capital requirement?
- 
+
 Apart from these Financial deep-dive, the regular utility of Screener is:
 1. Create your watchlist: Add stocks to your watchlist to keep track of their latest announcements
 2. Set Screen Alerts: You can create queries to find new stock ideas. Further, you can set alerts on these queries to keep track of new results. Set Screen Alerts: You can create queries to find new stock ideas. Further, you can set alerts on these queries to keep track of new results. 
@@ -168,7 +167,6 @@ So, for their own platform, they want to leverage their user base, by working on
 Decisions about new investments are too often driven by emotions, like excitement, and not enough using the hard data through analytics. Markets don't accurately discount all the information that is known about the fundamentals, but rather they may over- or underestimate that information, depending on the market's emotional environment. A much more realistic model of how markets actually work is that prices are determined by a combination of fundamentals and emotions.
 As Ayush Concluded : 
 > "Facts only help"
-
 
 Bonus: Companies been invested via MITTAL ANALYTICS PRIVATE LIMITED
 ![](https://res.cloudinary.com/thebizdom-in/image/upload/v1623409011/sc1_f3kjei.jpg)

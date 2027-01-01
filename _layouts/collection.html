@@ -172,6 +172,9 @@ body > footer { margin-top: 0; }
         <h1>{{ trail.title }}</h1>
         <p class="bct-hook">{{ trail.hook }}</p>
         <p class="bct-meta">{{ trail.stories.size }} stories in this trail &middot; Read in order or pick any story</p>
+        {% if trail.pathway_url %}
+        <p class="bct-pathway-link" style="margin:12px 0 0;"><a href="{{ trail.pathway_url }}" style="color:#0B6F66;font-weight:600;text-decoration:none!important;box-shadow:none!important;border-bottom:0!important;">{{ trail.pathway_label }}</a></p>
+        {% endif %}
         <div class="bct-actions">
           {% if lead_post %}
             <a class="bct-btn" href="{{ lead_post.url | prepend: site.baseurl }}">Start with story 1</a>
