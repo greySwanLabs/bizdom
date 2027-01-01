@@ -75,19 +75,19 @@ sources:
   publisher: Business Standard
 ---
 
-On 30 December 1996, the Supreme Court of India delivered an order affecting 292 industrial units in and around Agra. The units were operating in the Taj Trapezium Zone, an area of roughly 10,400 square kilometres established for the protection of the [Taj Mahal and other monuments](mysore-lamps-the-royal-factory-that-lit-the-taj-mahal). They had been identified as users of fuels including coke and coal that contributed to air pollution. The court required them to switch to natural gas or relocate outside the protected area.
+On 30 December 1996, the Supreme Court of India delivered an order affecting 292 industrial units in and around Agra. The units were operating in the Taj Trapezium Zone, an area of roughly 10,400 square kilometres established for the protection of the [Taj Mahal and other monuments](https://www.thebizdom.in/mysore-lamps-the-royal-factory-that-lit-the-taj-mahal/). They had been identified as users of fuels including coke and coal that contributed to air pollution. The court required them to switch to natural gas or relocate outside the protected area.
 
 {% include pull.html text="A small foundry generally had considerably less technical capacity and access to finance." %}
 
 ## An engineering cluster near the Taj
 
-Agra's association with the tourist trade and its older crafts can make it easy to overlook its engineering industry. It also had a substantial number of foundries, where metal was melted and poured into moulds to manufacture components. [Agricultural pumps](moradabad-the-mughal-town-that-makes-americas-christmas-decorations), machinery parts, fittings and ornamental ironwork were among the products of the foundry business in this part of Uttar Pradesh. The firms had developed access to buyers, metal suppliers, experienced moulders and repair workers over many years.
+Agra's association with the tourist trade and its older crafts can make it easy to overlook its engineering industry. It also had a substantial number of foundries, where metal was melted and poured into moulds to manufacture components. [Agricultural pumps](https://www.thebizdom.in/moradabad-the-mughal-town-that-makes-americas-christmas-decorations/), machinery parts, fittings and ornamental ironwork were among the products of the foundry business in this part of Uttar Pradesh. The firms had developed access to buyers, metal suppliers, experienced moulders and repair workers over many years.
 
 The fuel most commonly employed in such operations was a source of inexpensive, intense heat. In a town whose engineering enterprises included many small firms, replacing the equipment required to use that fuel was a significant financial proposition. The industrial technology around which the foundries had grown, however, imposed a cost on a different industry and on Agra's residents.
 
 The marble of the Taj Mahal was vulnerable to atmospheric pollution. Emissions from industries, vehicles and other sources in the surrounding area concerned scientists and conservationists. The environmental lawyer M.C. Mehta had approached the Supreme Court in the 1980s seeking action. The litigation eventually drew on a number of investigations into the sources of pollution and the changes needed to protect the monuments.
 
-In the two decades following the United Nations Conference on the Human Environment in Stockholm in 1972, India had also acquired a larger body of legislation and institutions concerned with environmental protection. Courts could draw on specialist boards, scientific reports and laws concerning [industrial emissions](bhopal-and-the-name-on-the-factory-licence) which had scarcely existed when some of Agra's engineering businesses were established.
+In the two decades following the United Nations Conference on the Human Environment in Stockholm in 1972, India had also acquired a larger body of legislation and institutions concerned with environmental protection. Courts could draw on specialist boards, scientific reports and laws concerning [industrial emissions](https://www.thebizdom.in/bhopal-and-the-name-on-the-factory-licence/) which had scarcely existed when some of Agra's engineering businesses were established.
 
 ## The expense of a change in fuel
 

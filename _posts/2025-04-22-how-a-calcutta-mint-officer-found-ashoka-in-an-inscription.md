@@ -94,7 +94,7 @@ The important coins from the northwest were brought to the attention of scholars
 
 ## The king without a familiar name
 
-The stone inscriptions of India presented a related problem. Some of the best-known were engraved on large pillars, others on rocky surfaces. [Copies and impressions of inscriptions](indias-first-printing-press-was-going-somewhere-else) travelled to Calcutta through the network of officials and antiquarians associated with the Asiatic Society. Prinsep could compare examples from geographically separated places which were difficult for one individual to visit.
+The stone inscriptions of India presented a related problem. Some of the best-known were engraved on large pillars, others on rocky surfaces. [Copies and impressions of inscriptions](https://www.thebizdom.in/indias-first-printing-press-was-going-somewhere-else/) travelled to Calcutta through the network of officials and antiquarians associated with the Asiatic Society. Prinsep could compare examples from geographically separated places which were difficult for one individual to visit.
 
 {% include pull.html text="The pillars and rocks acquired a place in a reconstructed history of the Indian subcontinent, while the records from Ceylon acquired corroboration of their own." %}
 
@@ -108,8 +108,8 @@ George Turnour, a civil servant and scholar working in Ceylon, was studying hist
 
 ## Uniform rupees and Prinsep Ghat
 
-Prinsep's fascination with ancient coinage sat alongside his ordinary work on the Company's monetary system. He was involved in discussions over the standardisation of the coins and weights used across British India. The introduction of a [uniform coinage in 1835](the-rupee-that-was-supposed-to-be-worth-two-shillings) was a matter of day-to-day importance to the merchants and governments who dealt with different systems of measurement. The methods of comparison that applied to the ancient objects were also useful to a mint examining the coins circulating in the bazaars.
+Prinsep's fascination with ancient coinage sat alongside his ordinary work on the Company's monetary system. He was involved in discussions over the standardisation of the coins and weights used across British India. The introduction of a [uniform coinage in 1835](https://www.thebizdom.in/the-rupee-that-was-supposed-to-be-worth-two-shillings/) was a matter of day-to-day importance to the merchants and governments who dealt with different systems of measurement. The methods of comparison that applied to the ancient objects were also useful to a mint examining the coins circulating in the bazaars.
 
-In 1838, after his health deteriorated, Prinsep left India. He died in England in April 1840, aged forty. Three years later, a classical pavilion was built beside the Hooghly in Calcutta in his memory. Known today as Prinsep Ghat, its name is familiar to residents of the city who take evening walks and hire boats there. The profession of the man it commemorates is rather less familiar. He spent much of his working life making certain that [one piece of silver](how-american-silver-became-the-mughal-rupee) could be exchanged for another on known terms.
+In 1838, after his health deteriorated, Prinsep left India. He died in England in April 1840, aged forty. Three years later, a classical pavilion was built beside the Hooghly in Calcutta in his memory. Known today as Prinsep Ghat, its name is familiar to residents of the city who take evening walks and hire boats there. The profession of the man it commemorates is rather less familiar. He spent much of his working life making certain that [one piece of silver](https://www.thebizdom.in/how-american-silver-became-the-mughal-rupee/) could be exchanged for another on known terms.
 
 [The world event behind this story: Alexander's army reaches the Punjab](https://timelines.thebizdom.in/bce326-alexander-army-reaches-punjab/)

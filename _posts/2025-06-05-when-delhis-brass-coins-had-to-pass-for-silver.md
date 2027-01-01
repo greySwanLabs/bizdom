@@ -84,7 +84,7 @@ A surviving coin issued during the reign of Muhammad bin Tughluq, the Sultan of 
 
 ## Paper money and token metal
 
-Several centuries earlier, a related proposition had become a regular part of commerce in China. Merchants in Sichuan, in the southwestern part of the country, handled money in a region where heavy metallic currency was inconvenient to transport. Private merchants issued paper instruments to facilitate transactions. Under the Song dynasty, the authorities took over the issue of such notes. By 1024 the state was issuing its own [paper currency](the-curious-history-of-the-one-rupee-note), known as jiaozi.
+Several centuries earlier, a related proposition had become a regular part of commerce in China. Merchants in Sichuan, in the southwestern part of the country, handled money in a region where heavy metallic currency was inconvenient to transport. Private merchants issued paper instruments to facilitate transactions. Under the Song dynasty, the authorities took over the issue of such notes. By 1024 the state was issuing its own [paper currency](https://www.thebizdom.in/the-curious-history-of-the-one-rupee-note/), known as jiaozi.
 
 Paper money depended on a piece of paper being acceptable in exchange for the same goods as a valuable metallic coin. For this to work, merchants had to recognise the notes, believe that others would accept them and have some confidence in the institution responsible for their issue. China's long experience with printing, institutional currency administration and commercial paper gave the authorities several of the tools required to establish such a system.
 
@@ -100,7 +100,7 @@ The new brass and copper coins carried officially sanctioned values well above t
 
 ## Counterfeiters outside the mint
 
-Ziauddin Barani, a fourteenth-century chronicler of the Delhi Sultanate and a hostile observer of many of Tughluq's decisions, described widespread unauthorised manufacture of the new currency. His account has often been repeated in more dramatic forms than the record warrants. The central difficulty was real: the state could issue a coin and declare its value, but there was an established metalworking industry [outside its own mints](money-metals-and-greshams-law).
+Ziauddin Barani, a fourteenth-century chronicler of the Delhi Sultanate and a hostile observer of many of Tughluq's decisions, described widespread unauthorised manufacture of the new currency. His account has often been repeated in more dramatic forms than the record warrants. The central difficulty was real: the state could issue a coin and declare its value, but there was an established metalworking industry [outside its own mints](https://www.thebizdom.in/money-metals-and-greshams-law/).
 
 A merchant could distinguish precious metal from relatively cheap metal more readily than he could distinguish an authorised brass coin from an unauthorised one. If the public could not reliably make the second distinction, the government had to accept the risk of acquiring counterfeits or refuse some of the currency it had itself asked people to accept. Traders dealing outside the Sultan's domains had still less reason to value the new tokens at their declared worth.
 
@@ -110,7 +110,7 @@ It would be unfair to conclude that the Sultan had simply failed to understand t
 
 ## Modern echoes in currency
 
-India's much later [one-rupee note](when-india-printed-a-rupee-that-indians-could-not-spend) would also derive its value from the authority responsible for its issue.
+India's much later [one-rupee note](https://www.thebizdom.in/when-india-printed-a-rupee-that-indians-could-not-spend/) would also derive its value from the authority responsible for its issue.
 
 There are brass and copper examples of Tughluq's token money in collections today, with their legends intact. To a modern numismatist, a scarce example may have a value quite unrelated to either the worth of its metal or the number of ganis proclaimed on its surface. The coin that failed to obtain the Sultan's intended price has acquired another market.
 

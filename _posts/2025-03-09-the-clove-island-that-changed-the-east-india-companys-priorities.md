@@ -80,11 +80,11 @@ The manner in which the affair subsequently entered histories of the East India 
 
 ## Spice monopolies versus Indian cloth
 
-When the English East India Company received its charter on the last day of 1600, some of the most attractive goods available in Asian trade were spices. Nutmeg and mace came principally from the [Banda Islands](spices-a-chilli-and-pepper-story), while the Maluku group supplied cloves. European demand was substantial, and for a business that could obtain supplies on favourable terms, the distance between the place of production and the consumer offered considerable margins.
+When the English East India Company received its charter on the last day of 1600, some of the most attractive goods available in Asian trade were spices. Nutmeg and mace came principally from the [Banda Islands](https://www.thebizdom.in/spices-a-chilli-and-pepper-story/), while the Maluku group supplied cloves. European demand was substantial, and for a business that could obtain supplies on favourable terms, the distance between the place of production and the consumer offered considerable margins.
 
 The difficulty was that a company had to be much more than a buyer to secure a reliable supply. On islands with relatively limited producing areas, the Dutch East India Company, established in 1602, could impose exclusive commercial agreements and support them with armed ships and forts. It had the benefit of a strong capital base, a fleet and an organisation able to maintain a considerable presence in Southeast Asia. The English could not regularly meet it on the same terms.
 
-India gave English merchants a different proposition. Textile manufacturing was distributed across large areas of the subcontinent. Merchants could acquire cottons from the [Coromandel coast, Gujarat or Bengal](when-indian-weavers-could-walk-away-from-the-east-india-company), and trade through ports connected to inland production. They might face considerable difficulty negotiating with an Indian ruler or supplier. Yet the Dutch could not surround the entire industry at its source in the way they attempted to control the production of certain spices on a small Indonesian island.
+India gave English merchants a different proposition. Textile manufacturing was distributed across large areas of the subcontinent. Merchants could acquire cottons from the [Coromandel coast, Gujarat or Bengal](https://www.thebizdom.in/when-indian-weavers-could-walk-away-from-the-east-india-company/), and trade through ports connected to inland production. They might face considerable difficulty negotiating with an Indian ruler or supplier. Yet the Dutch could not surround the entire industry at its source in the way they attempted to control the production of certain spices on a small Indonesian island.
 
 ## The second market for Indian cloth
 
@@ -102,7 +102,7 @@ In the settlement reached in 1654, the Dutch were required to pay compensation t
 
 ## Madras and the cloth economy
 
-By then the English had already established [Fort St George](of-whisky-pumps-and-power-the-merchant-houses-of-madras) at Madras, following an agreement for a settlement in 1639, and were purchasing textiles for several markets. Over succeeding generations, their Indian business reached a scale neither the English nor the Dutch could have predicted in 1623.
+By then the English had already established [Fort St George](https://www.thebizdom.in/of-whisky-pumps-and-power-the-merchant-houses-of-madras/) at Madras, following an agreement for a settlement in 1639, and were purchasing textiles for several markets. Over succeeding generations, their Indian business reached a scale neither the English nor the Dutch could have predicted in 1623.
 
 The economic history of Amboyna is consequently worth reading alongside the history of Indian weaving. The Dutch had a formidable advantage in the production centres for valuable spices. But the cloth that bought some of their spices was manufactured by artisans working far beyond those islands. The English built a great part of their Asian business through an industry which produced something their Dutch competitors also needed to buy.
 

@@ -4419,7 +4419,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "when-indias-cigarette-giant-sold-condoms",
+   "slug": "the-princess-on-your-marie-biscuit",
    "why": "Also about FMCG"
   }
  ],
@@ -5021,8 +5021,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "bhopal-and-the-name-on-the-factory-licence",
-   "why": "Also about Technology"
+   "slug": "netaji-and-the-roman-alphabet",
+   "why": "Also about Communication"
   }
  ],
  "the-judge-who-rewrote-indias-patent-law": [
@@ -5399,7 +5399,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "how-american-silver-became-the-mughal-rupee",
+   "slug": "akbars-tax-calendar",
    "why": "Also about Culture & History"
   }
  ],
@@ -5553,7 +5553,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-black-box-behind-television-ratings",
+   "slug": "bhopal-and-the-name-on-the-factory-licence",
    "why": "Also about Technology"
   }
  ],
@@ -5847,8 +5847,8 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl",
-   "why": "Also about Technology"
+   "slug": "netaji-and-the-roman-alphabet",
+   "why": "Also about Communication"
   }
  ],
  "the-gambler-who-became-frances-banker": [
@@ -6799,7 +6799,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "ather-energy-the-scooter-that-took-five-years-to-reach-the-road",
+   "slug": "the-black-box-behind-television-ratings",
    "why": "Also about Technology"
   }
  ],
@@ -7079,7 +7079,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "firstcrys-delivery-department-became-a-14-billion-company-delhivery-says-it-has-no-reason-to-exist",
+   "slug": "ather-energy-the-scooter-that-took-five-years-to-reach-the-road",
    "why": "Also about Technology"
   }
  ],
@@ -7449,11 +7449,11 @@
  ],
  "james-wilson-and-swadeshi-capital": [
   {
-   "slug": "rain-bets-of-cotton-street",
+   "slug": "why-bengal-has-24-parganas",
    "why": "Also about Finance & Markets"
   },
   {
-   "slug": "the-general-who-lost-america-and-settled-bengals-land-revenue",
+   "slug": "rain-bets-of-cotton-street",
    "why": "Also about Finance & Markets"
   },
   {
@@ -7495,7 +7495,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
+   "slug": "gandhis-gift-to-a-princess",
    "why": "Also about Culture & History"
   },
   {
@@ -7933,7 +7933,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "quizizz-ran-out-of-maths-games-its-next-10-million-quizzes-came-from-teachers",
+   "slug": "dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl",
    "why": "Also about Technology"
   }
  ],
@@ -8227,7 +8227,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-landlords-and-merchant-houses-of-hazratganj",
+   "slug": "akbars-tax-calendar",
    "why": "Also about Culture & History"
   }
  ],
@@ -8349,11 +8349,11 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "vignette-the-little-vine-that-became-a-literary-form",
+   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "when-bombay-refused-indias-time",
+   "slug": "the-landlords-and-merchant-houses-of-hazratganj",
    "why": "Also about Culture & History"
   }
  ],
@@ -8469,6 +8469,20 @@
    "why": "Also about Textiles"
   }
  ],
+ "better-living-through-chemistry": [
+  {
+   "slug": "the-shroffs-a-family-that-shaped-indias-chemical-industry",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-making-of-an-agrochemical-giant-from-india",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "1982-the-year-indian-advertising-changed-forever",
+   "why": "Hand-picked"
+  }
+ ],
  "prahalad-core-competence-and-the-enron-irony": [
   {
    "slug": "city-union-bank-kumbakonams-business-of-lending-to-merchants",
@@ -8483,18 +8497,46 @@
    "why": "Also about Consumer & Retail"
   }
  ],
+ "when-the-west-wore-the-nehru-jacket": [
+  {
+   "slug": "the-suiting-brand-that-gave-dinesh-karthik-his-name",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "when-the-right-to-export-a-shirt-was-worth-money",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-parsis-of-bombay",
+   "why": "Hand-picked"
+  }
+ ],
  "einsteins-nobel-prize-and-the-physics-of-a-leaf": [
   {
    "slug": "the-man-who-gave-microsoft-its-start",
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-bengal-road-contract-that-started-a-fingerprint-system",
+   "slug": "the-element-found-in-andhra-pradesh",
    "why": "Also about Technology"
   },
   {
    "slug": "alcohol-from-cosmetics-to-chemistry",
    "why": "From this story’s reading list"
+  }
+ ],
+ "gandhis-gift-to-a-princess": [
+  {
+   "slug": "brand-story-of-britannia",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-bank-of-bombay-and-the-cotton-bubble",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-fountain-pen-gandhi-asked-for",
+   "why": "Hand-picked"
   }
  ],
  "business-as-usual-a-catchphrase-born-again-in-wartime": [
@@ -8521,7 +8563,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
+   "slug": "akbars-tax-calendar",
    "why": "Also about Culture & History"
   }
  ],
@@ -8537,6 +8579,62 @@
   {
    "slug": "amsterdam-bourse-before-tulip-mania",
    "why": "Also about Finance & Markets"
+  }
+ ],
+ "the-alchemist-and-the-matchstick": [
+  {
+   "slug": "the-shroffs-a-family-that-shaped-indias-chemical-industry",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-making-of-an-agrochemical-giant-from-india",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "four-inventors-a-matchbox-and-a-civil-war-hospital-the-tangled-history-of-foosball",
+   "why": "Hand-picked"
+  }
+ ],
+ "suez-before-suez": [
+  {
+   "slug": "great-eastern-shipping-the-sugar-traders-who-bought-a-ship",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "sumati-morarjee-the-lioness-of-indian-shipping",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-parsi-family-that-built-britains-ships",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-element-found-in-andhra-pradesh": [
+  {
+   "slug": "the-penicillin-factory-that-india-built-with-the-united-nations",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "bhopal-and-the-name-on-the-factory-licence",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-invention-of-glass-and-its-hummingbird-effect",
+   "why": "Hand-picked"
+  }
+ ],
+ "when-indian-football-had-only-70-minutes": [
+  {
+   "slug": "the-durand-cup-how-a-hill-station-recovery-built-asias-oldest-football-tournament",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "bhopal-and-the-name-on-the-factory-licence",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "sindri-the-fertiliser-factory-conceived-during-a-famine",
+   "why": "Hand-picked"
   }
  ],
  "when-pakistan-went-mobile-before-india": [
@@ -8595,6 +8693,48 @@
    "why": "Also about Textiles"
   }
  ],
+ "the-princess-on-your-marie-biscuit": [
+  {
+   "slug": "a-towel-a-biscuit-and-the-faces-that-sold-them",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "parle-the-great-indian-fizz",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "mapro-the-pharmacist-who-built-a-business-around-strawberries",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-king-under-the-umbrella": [
+  {
+   "slug": "the-maratha-potter-who-taught-london-a-surgical-technique",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "cotton-railways-and-the-making-of-bombay",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-panic-of-1873-and-indias-silver-rupee",
+   "why": "Hand-picked"
+  }
+ ],
+ "why-bengal-has-24-parganas": [
+  {
+   "slug": "the-indian-cloth-that-bought-indonesias-spices",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "when-indian-weavers-could-walk-away-from-the-east-india-company",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "calcutta-agency-houses",
+   "why": "Hand-picked"
+  }
+ ],
  "lambretta-from-milan-to-lucknow": [
   {
    "slug": "the-spirit-of-ecstasy",
@@ -8623,6 +8763,20 @@
    "why": "Hand-picked"
   }
  ],
+ "akbars-tax-calendar": [
+  {
+   "slug": "money-metals-and-greshams-law",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-curious-history-of-the-one-rupee-note",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "city-union-bank-kumbakonams-business-of-lending-to-merchants",
+   "why": "Hand-picked"
+  }
+ ],
  "vignette-the-little-vine-that-became-a-literary-form": [
   {
    "slug": "nawal-kishore-empire-of-books",
@@ -8634,6 +8788,20 @@
   },
   {
    "slug": "the-one-rupee-book",
+   "why": "Hand-picked"
+  }
+ ],
+ "before-the-battery-had-chemicals": [
+  {
+   "slug": "reva-the-bangalore-electric-car-that-found-a-market-in-london",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-electric-vehicle-that-arrived-in-parts",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "when-europe-distrusted-zero",
    "why": "Hand-picked"
   }
  ],
@@ -8693,6 +8861,34 @@
    "why": "Also in Bombay"
   }
  ],
+ "netaji-and-the-roman-alphabet": [
+  {
+   "slug": "nawal-kishore-empire-of-books",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-steel-company-gandhi-helped-save",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "s-chand-and-the-textbook-publishers-of-delhi",
+   "why": "Hand-picked"
+  }
+ ],
+ "danone-from-the-pharmacy-to-the-fridge": [
+  {
+   "slug": "hatsun-agro-the-ice-candy-seller-who-built-indias-largest-private-dairy",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "milky-mist-paneer",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "cadbury-dairy-milk-the-chocolate-that-grew-up",
+   "why": "Hand-picked"
+  }
+ ],
  "when-calculation-meant-counting-pebbles": [
   {
    "slug": "the-origin-of-propaganda",
@@ -8703,7 +8899,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-plague-that-redrew-bombay",
+   "slug": "when-bombay-refused-indias-time",
    "why": "Also about Culture & History"
   }
  ],
@@ -8717,7 +8913,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-parsi-family-that-built-britains-ships",
+   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
    "why": "Also about Culture & History"
   }
  ],
@@ -8829,21 +9025,21 @@
    "why": "Also about Food & Beverage"
   },
   {
-   "slug": "havmor-from-karachi-to-ahmedabad",
+   "slug": "danone-from-the-pharmacy-to-the-fridge",
    "why": "Also about Food & Beverage"
   }
  ],
  "alcohol-from-cosmetics-to-chemistry": [
   {
+   "slug": "the-king-under-the-umbrella",
+   "why": "Also about Culture & History"
+  },
+  {
    "slug": "necessity-was-the-mother-of-mathematics",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "how-a-calcutta-mint-officer-found-ashoka-in-an-inscription",
-   "why": "Also about Culture & History"
-  },
-  {
-   "slug": "indias-first-gramophone-record-factory",
+   "slug": "the-plague-that-redrew-bombay",
    "why": "Also about Culture & History"
   }
  ],
@@ -9003,11 +9199,11 @@
  ],
  "how-congress-got-its-hand-symbol": [
   {
-   "slug": "the-pyramid-maslow-never-built",
+   "slug": "when-indian-football-had-only-70-minutes",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "an-apple-called-rambo",
+   "slug": "when-the-west-wore-the-nehru-jacket",
    "why": "Also about Culture & History"
   },
   {
@@ -9039,7 +9235,7 @@
    "why": "Also about Textiles"
   },
   {
-   "slug": "bhiwandis-second-act-from-power-looms-to-online-shopping",
+   "slug": "when-the-west-wore-the-nehru-jacket",
    "why": "Also about Textiles"
   }
  ],
@@ -9087,11 +9283,11 @@
  ],
  "the-origins-of-garnier": [
   {
-   "slug": "the-making-of-mysore-sandal-soap",
+   "slug": "danone-from-the-pharmacy-to-the-fridge",
    "why": "Also about FMCG"
   },
   {
-   "slug": "the-beauty-soap-of-film-stars",
+   "slug": "the-princess-on-your-marie-biscuit",
    "why": "Also about FMCG"
   },
   {

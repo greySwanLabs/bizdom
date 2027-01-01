@@ -76,17 +76,17 @@ sources:
   publisher: Queen's University repository
 ---
 
-Between 1733 and 1738, the English East India Company's annual exports of saltpetre from Bengal varied from roughly 24,000 to 47,000 maunds. The maund was a traditional measure of weight whose value differed across regions and periods. These were substantial consignments of a mineral salt. Unlike the [fine muslins](when-indian-weavers-could-walk-away-from-the-east-india-company) for which Bengal is remembered, much of this cargo was valued by European governments and military suppliers rather than fashionable consumers.
+Between 1733 and 1738, the English East India Company's annual exports of saltpetre from Bengal varied from roughly 24,000 to 47,000 maunds. The maund was a traditional measure of weight whose value differed across regions and periods. These were substantial consignments of a mineral salt. Unlike the [fine muslins](https://www.thebizdom.in/when-indian-weavers-could-walk-away-from-the-east-india-company/) for which Bengal is remembered, much of this cargo was valued by European governments and military suppliers rather than fashionable consumers.
 
 {% include pull.html text="A bulky, low-value mineral could complement a shipment of relatively light, expensive textiles." %}
 
 ## Saltpetre for European gunpowder
 
-Saltpetre, the historical commercial name for [potassium nitrate](the-bomb-they-called-the-gadget), was an important input in the gunpowder industry. The technology had originated in China many centuries earlier. Over time it had spread through Eurasia and become an established part of the business of European warfare. As states maintained larger armies and navies, demand grew for the materials required by their military industries. Supplies from European sources proved insufficient or expensive during periods of particularly heavy demand.
+Saltpetre, the historical commercial name for [potassium nitrate](https://www.thebizdom.in/the-bomb-they-called-the-gadget/), was an important input in the gunpowder industry. The technology had originated in China many centuries earlier. Over time it had spread through Eurasia and become an established part of the business of European warfare. As states maintained larger armies and navies, demand grew for the materials required by their military industries. Supplies from European sources proved insufficient or expensive during periods of particularly heavy demand.
 
 The Gangetic plain offered a remarkably favourable combination of natural conditions and skilled labour. Bihar had deposits of nitrate-bearing material in the soil, especially in areas long occupied by people and animals. Communities including the Nuniyas were associated with the saltpetre trade. Their earnings depended on finding, gathering and preparing material to a quality at which a merchant could sell it. The trade supported buyers, processors, transporters and financiers as well as the workers collecting it.
 
-European companies could buy saltpetre in western India in the early decades of the seventeenth century. But the large producing areas lay much further east. Traders who established themselves at Patna and nearby centres enjoyed access to the commodity before it acquired the costs of a further journey. The [Dutch East India Company](the-indian-cloth-that-bought-indonesias-spices) established a commercial presence at Patna and had refining facilities at Chhapra. The English followed the Dutch into that part of Bihar.
+European companies could buy saltpetre in western India in the early decades of the seventeenth century. But the large producing areas lay much further east. Traders who established themselves at Patna and nearby centres enjoyed access to the commodity before it acquired the costs of a further journey. The [Dutch East India Company](https://www.thebizdom.in/the-indian-cloth-that-bought-indonesias-spices/) established a commercial presence at Patna and had refining facilities at Chhapra. The English followed the Dutch into that part of Bihar.
 
 ## A trade from Patna to the Thames
 

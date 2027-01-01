@@ -89,11 +89,11 @@ Indian mills were expanding in a rather different regulatory setting. Bombay's f
 
 ## What the first Indian Factory Act covered
 
-The Indian Factory Act of 1881 introduced limited regulation. Children below seven years of age were barred from employment in the factories to which the act applied, and the permitted working hours of older children were restricted. Its definition of a regulated factory excluded many smaller establishments, generally applying to premises employing at least 100 workers with [power-driven machinery](davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry). It provided little protection with regard to the long days worked by adult men.
+The Indian Factory Act of 1881 introduced limited regulation. Children below seven years of age were barred from employment in the factories to which the act applied, and the permitted working hours of older children were restricted. Its definition of a regulated factory excluded many smaller establishments, generally applying to premises employing at least 100 workers with [power-driven machinery](https://www.thebizdom.in/davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry/). It provided little protection with regard to the long days worked by adult men.
 
 The debate over further regulation was influenced by pressure from different directions. A Lancashire mill owner could argue that he had to comply with regulations which did not apply to his Indian competitor. A Bombay employer could object that the two industries were operating under different climatic, economic and social conditions, and that an intervention by the colonial government could favour British industrial interests. Neither argument removed the consequences of the long working day for employees in the Indian industry.
 
-Among the people who were concerned about those employees was Narayan Meghaji Lokhande, who had worked as a clerk in a Bombay mill. Lokhande became associated with the [Marathi newspaper Deenbandhu](the-great-indian-newspaper-wars), which had emerged from the social reform movement in Maharashtra. The paper provided a channel through which complaints could travel beyond the gates of a mill.
+Among the people who were concerned about those employees was Narayan Meghaji Lokhande, who had worked as a clerk in a Bombay mill. Lokhande became associated with the [Marathi newspaper Deenbandhu](https://www.thebizdom.in/the-great-indian-newspaper-wars/), which had emerged from the social reform movement in Maharashtra. The paper provided a channel through which complaints could travel beyond the gates of a mill.
 
 {% include pull.html text="Its activities involved giving a collective voice to people who had usually had to negotiate individually with their employers." %}
 
@@ -101,7 +101,7 @@ Among the people who were concerned about those employees was Narayan Meghaji Lo
 
 In February 1890, another question in the House of Commons referred to a petition from the Bombay mill workers dated 24 October 1889. Their demands included a weekly Sunday holiday, a brief rest at midday, limits on the length of the working day and provision for workers injured in accidents. The minister responding to the question said the petition had not reached his department. The exchange captures something of the distance through which an Indian employee's complaint had to travel before it came to the attention of a British minister.
 
-Lokhande helped establish the Bombay Mill Hands' Association in 1890. Indian labour historians regard it as an important precursor of the organised [trade union movement](when-indian-weavers-could-walk-away-from-the-east-india-company), though it did not take precisely the form of later unions. Its activities involved giving a collective voice to people who had usually had to negotiate individually with their employers.
+Lokhande helped establish the Bombay Mill Hands' Association in 1890. Indian labour historians regard it as an important precursor of the organised [trade union movement](https://www.thebizdom.in/when-indian-weavers-could-walk-away-from-the-east-india-company/), though it did not take precisely the form of later unions. Its activities involved giving a collective voice to people who had usually had to negotiate individually with their employers.
 
 ## The 1891 Act and the Sunday holiday
 

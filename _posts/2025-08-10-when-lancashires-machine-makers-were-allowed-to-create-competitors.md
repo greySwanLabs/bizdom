@@ -93,17 +93,17 @@ Gladstone argued in favour of allowing legitimate manufacturers to conduct openl
 
 ## The Bombay customer
 
-The [cotton merchants of Bombay](cotton-railways-and-the-making-of-bombay) understood perfectly well what Lancashire's mills required. For years, merchants and trading houses in western India had been dealing in raw cotton shipped overseas. They operated in a city with an expanding port, an established credit market and connections to British manufacturers. Bombay was already participating in the textile industry. Its participation largely began before the point at which the cotton entered a spinning machine.
+The [cotton merchants of Bombay](https://www.thebizdom.in/cotton-railways-and-the-making-of-bombay/) understood perfectly well what Lancashire's mills required. For years, merchants and trading houses in western India had been dealing in raw cotton shipped overseas. They operated in a city with an expanding port, an established credit market and connections to British manufacturers. Bombay was already participating in the textile industry. Its participation largely began before the point at which the cotton entered a spinning machine.
 
 {% include pull.html text="Indian merchants who wanted to establish the next mills had a local enterprise from which they could learn and a British industry willing to sell them the machinery." %}
 
 ## Davar and Platt Brothers
 
-In the early 1850s, Cowasji Nanabhoy Davar, a Parsi merchant in Bombay, began putting together an Indian-owned mechanised cotton mill. He had connections with the British engineering trade, including [Platt Brothers of Oldham](davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry), one of the major manufacturers of textile machinery. India offered these British engineering companies another market for machines, engineering services and spare parts.
+In the early 1850s, Cowasji Nanabhoy Davar, a Parsi merchant in Bombay, began putting together an Indian-owned mechanised cotton mill. He had connections with the British engineering trade, including [Platt Brothers of Oldham](https://www.thebizdom.in/davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry/), one of the major manufacturers of textile machinery. India offered these British engineering companies another market for machines, engineering services and spare parts.
 
 Davar established the Bombay Spinning and Weaving Company in 1854, with capital of Rs 5 lakh. Its mill began production in 1856. There had been earlier attempts at mechanised cotton production in India, and some of their difficulties indicated the scale of the undertaking. An order for the machinery was only part of the investment. The promoters had to obtain land, construct a building, arrange a source of power, find people who could run and maintain the equipment and finance the stock of raw cotton.
 
-Once a mill had been built, these requirements could be copied or supplied again. Indian merchants who wanted to establish the next mills had a local enterprise from which they could learn and a British industry willing to sell them the machinery. Bombay acquired skilled mechanics and mill employees whose experience made the establishment of further mills less difficult. The cotton trade already provided the city with networks for [purchasing raw material and extending commercial credit](the-bank-of-bombay-and-the-cotton-bubble).
+Once a mill had been built, these requirements could be copied or supplied again. Indian merchants who wanted to establish the next mills had a local enterprise from which they could learn and a British industry willing to sell them the machinery. Bombay acquired skilled mechanics and mill employees whose experience made the establishment of further mills less difficult. The cotton trade already provided the city with networks for [purchasing raw material and extending commercial credit](https://www.thebizdom.in/the-bank-of-bombay-and-the-cotton-bubble/).
 
 ## Competitors and customers
 

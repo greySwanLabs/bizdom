@@ -76,7 +76,7 @@ sources:
   publisher: High Commission of India, Pretoria
 ---
 
-In 1893, two Gujarati merchants doing business in South Africa had a disagreement involving a sum of £40,000. The plaintiff, Dada Abdulla, represented a trading house with considerable interests in Durban. The defendant, Tyeb Haji Khan Muhammad, was based in Pretoria. Their business dealings had produced a collection of correspondence, [account books and obligations](angadias-the-men-who-carried-indias-merchant-wealth) expressed in promissory notes.
+In 1893, two Gujarati merchants doing business in South Africa had a disagreement involving a sum of £40,000. The plaintiff, Dada Abdulla, represented a trading house with considerable interests in Durban. The defendant, Tyeb Haji Khan Muhammad, was based in Pretoria. Their business dealings had produced a collection of correspondence, [account books and obligations](https://www.thebizdom.in/angadias-the-men-who-carried-indias-merchant-wealth/) expressed in promissory notes.
 
 {% include pull.html text="A lawyer could not prepare the case simply by reading the legal instruments." %}
 
@@ -90,13 +90,13 @@ The railway incident has entered the conventional account of Gandhi's life. The 
 
 ## The business behind the case
 
-The trading houses involved in it had grown out of a migration which had quite different beginnings. In 1860, the [first ship carrying indentured Indian labourers](the-ship-called-atlas) to Natal arrived from India. Following the abolition of slavery in the British Empire, sugar producers had obtained arrangements to recruit labour in India under contracts of indenture.
+The trading houses involved in it had grown out of a migration which had quite different beginnings. In 1860, the [first ship carrying indentured Indian labourers](https://www.thebizdom.in/the-ship-called-atlas/) to Natal arrived from India. Following the abolition of slavery in the British Empire, sugar producers had obtained arrangements to recruit labour in India under contracts of indenture.
 
 {% include pull.html text="For his client, it had also been a negotiation over an unusually large item of trade credit." %}
 
 ## Passenger Indians and trade credit
 
-There also developed a business in supplying the Indian population that settled in southern Africa. [Gujarati traders](from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean), some of whom travelled independently of the indenture system, sold goods to the expanding Indian communities and established connections with merchants in different South African towns. They became known as passenger Indians, a distinction from those recruited on labour contracts.
+There also developed a business in supplying the Indian population that settled in southern Africa. [Gujarati traders](https://www.thebizdom.in/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean/), some of whom travelled independently of the indenture system, sold goods to the expanding Indian communities and established connections with merchants in different South African towns. They became known as passenger Indians, a distinction from those recruited on labour contracts.
 
 Trading houses maintained relationships with suppliers, customers and family or community contacts in India. Goods could be supplied on credit, and the recovery of debts might depend on the correspondence and accounts existing between firms situated far apart. Dada Abdulla was one of the established merchants of this economy.
 

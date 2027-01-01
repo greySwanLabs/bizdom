@@ -13598,5 +13598,299 @@
         "bytes": 126672
       }
     ]
+  },
+  "/assets/img/uploads/akbars-tax-calendar.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/akbars-tax-calendar-65c409c045-480.webp",
+        "width": 480,
+        "bytes": 39788
+      },
+      {
+        "src": "/assets/img/responsive/akbars-tax-calendar-65c409c045-960.webp",
+        "width": 960,
+        "bytes": 116416
+      },
+      {
+        "src": "/assets/img/responsive/akbars-tax-calendar-65c409c045-1600.webp",
+        "width": 1600,
+        "bytes": 145048
+      }
+    ]
+  },
+  "/assets/img/uploads/before-the-battery-had-chemicals.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/before-the-battery-had-chemicals-48db406e87-480.webp",
+        "width": 480,
+        "bytes": 33138
+      },
+      {
+        "src": "/assets/img/responsive/before-the-battery-had-chemicals-48db406e87-960.webp",
+        "width": 960,
+        "bytes": 98796
+      },
+      {
+        "src": "/assets/img/responsive/before-the-battery-had-chemicals-48db406e87-1600.webp",
+        "width": 1600,
+        "bytes": 128942
+      }
+    ]
+  },
+  "/assets/img/uploads/better-living-through-chemistry.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/better-living-through-chemistry-c51c7051b0-480.webp",
+        "width": 480,
+        "bytes": 28942
+      },
+      {
+        "src": "/assets/img/responsive/better-living-through-chemistry-c51c7051b0-960.webp",
+        "width": 960,
+        "bytes": 104606
+      },
+      {
+        "src": "/assets/img/responsive/better-living-through-chemistry-c51c7051b0-1600.webp",
+        "width": 1600,
+        "bytes": 137480
+      }
+    ]
+  },
+  "/assets/img/uploads/danone-from-the-pharmacy-to-the-fridge.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/danone-from-the-pharmacy-to-the-fridge-e0605594c8-480.webp",
+        "width": 480,
+        "bytes": 32714
+      },
+      {
+        "src": "/assets/img/responsive/danone-from-the-pharmacy-to-the-fridge-e0605594c8-960.webp",
+        "width": 960,
+        "bytes": 86130
+      },
+      {
+        "src": "/assets/img/responsive/danone-from-the-pharmacy-to-the-fridge-e0605594c8-1600.webp",
+        "width": 1600,
+        "bytes": 148108
+      }
+    ]
+  },
+  "/assets/img/uploads/gandhis-gift-to-a-princess.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/gandhis-gift-to-a-princess-0687ca80ff-480.webp",
+        "width": 480,
+        "bytes": 47186
+      },
+      {
+        "src": "/assets/img/responsive/gandhis-gift-to-a-princess-0687ca80ff-960.webp",
+        "width": 960,
+        "bytes": 135546
+      },
+      {
+        "src": "/assets/img/responsive/gandhis-gift-to-a-princess-0687ca80ff-1600.webp",
+        "width": 1600,
+        "bytes": 166598
+      }
+    ]
+  },
+  "/assets/img/uploads/netaji-and-the-roman-alphabet.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/netaji-and-the-roman-alphabet-f35195223e-480.webp",
+        "width": 480,
+        "bytes": 30982
+      },
+      {
+        "src": "/assets/img/responsive/netaji-and-the-roman-alphabet-f35195223e-960.webp",
+        "width": 960,
+        "bytes": 124594
+      },
+      {
+        "src": "/assets/img/responsive/netaji-and-the-roman-alphabet-f35195223e-1600.webp",
+        "width": 1600,
+        "bytes": 134000
+      }
+    ]
+  },
+  "/assets/img/uploads/suez-before-suez.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/suez-before-suez-5911e8a65a-480.webp",
+        "width": 480,
+        "bytes": 35378
+      },
+      {
+        "src": "/assets/img/responsive/suez-before-suez-5911e8a65a-960.webp",
+        "width": 960,
+        "bytes": 102378
+      },
+      {
+        "src": "/assets/img/responsive/suez-before-suez-5911e8a65a-1600.webp",
+        "width": 1600,
+        "bytes": 135258
+      }
+    ]
+  },
+  "/assets/img/uploads/the-alchemist-and-the-matchstick.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-alchemist-and-the-matchstick-86766fc42d-480.webp",
+        "width": 480,
+        "bytes": 27508
+      },
+      {
+        "src": "/assets/img/responsive/the-alchemist-and-the-matchstick-86766fc42d-960.webp",
+        "width": 960,
+        "bytes": 73738
+      },
+      {
+        "src": "/assets/img/responsive/the-alchemist-and-the-matchstick-86766fc42d-1600.webp",
+        "width": 1600,
+        "bytes": 128170
+      }
+    ]
+  },
+  "/assets/img/uploads/the-element-found-in-andhra-pradesh.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-element-found-in-andhra-pradesh-a3dddd3433-480.webp",
+        "width": 480,
+        "bytes": 26674
+      },
+      {
+        "src": "/assets/img/responsive/the-element-found-in-andhra-pradesh-a3dddd3433-960.webp",
+        "width": 960,
+        "bytes": 70850
+      },
+      {
+        "src": "/assets/img/responsive/the-element-found-in-andhra-pradesh-a3dddd3433-1600.webp",
+        "width": 1600,
+        "bytes": 126078
+      }
+    ]
+  },
+  "/assets/img/uploads/the-king-under-the-umbrella.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-king-under-the-umbrella-076dec4c9c-480.webp",
+        "width": 480,
+        "bytes": 40858
+      },
+      {
+        "src": "/assets/img/responsive/the-king-under-the-umbrella-076dec4c9c-960.webp",
+        "width": 960,
+        "bytes": 116792
+      },
+      {
+        "src": "/assets/img/responsive/the-king-under-the-umbrella-076dec4c9c-1600.webp",
+        "width": 1600,
+        "bytes": 131326
+      }
+    ]
+  },
+  "/assets/img/uploads/the-princess-on-your-marie-biscuit.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-princess-on-your-marie-biscuit-e87a8406c5-480.webp",
+        "width": 480,
+        "bytes": 39218
+      },
+      {
+        "src": "/assets/img/responsive/the-princess-on-your-marie-biscuit-e87a8406c5-960.webp",
+        "width": 960,
+        "bytes": 114266
+      },
+      {
+        "src": "/assets/img/responsive/the-princess-on-your-marie-biscuit-e87a8406c5-1600.webp",
+        "width": 1600,
+        "bytes": 148580
+      }
+    ]
+  },
+  "/assets/img/uploads/when-indian-football-had-only-70-minutes.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-indian-football-had-only-70-minutes-d0efbaa8f7-480.webp",
+        "width": 480,
+        "bytes": 25292
+      },
+      {
+        "src": "/assets/img/responsive/when-indian-football-had-only-70-minutes-d0efbaa8f7-960.webp",
+        "width": 960,
+        "bytes": 101608
+      },
+      {
+        "src": "/assets/img/responsive/when-indian-football-had-only-70-minutes-d0efbaa8f7-1600.webp",
+        "width": 1600,
+        "bytes": 124316
+      }
+    ]
+  },
+  "/assets/img/uploads/why-bengal-has-24-parganas.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/why-bengal-has-24-parganas-3f458efcce-480.webp",
+        "width": 480,
+        "bytes": 43658
+      },
+      {
+        "src": "/assets/img/responsive/why-bengal-has-24-parganas-3f458efcce-960.webp",
+        "width": 960,
+        "bytes": 129228
+      },
+      {
+        "src": "/assets/img/responsive/why-bengal-has-24-parganas-3f458efcce-1600.webp",
+        "width": 1600,
+        "bytes": 145590
+      }
+    ]
+  },
+  "/assets/img/uploads/when-the-west-wore-the-nehru-jacket.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/when-the-west-wore-the-nehru-jacket-f6d1765a7e-480.webp",
+        "width": 480,
+        "bytes": 15984
+      },
+      {
+        "src": "/assets/img/responsive/when-the-west-wore-the-nehru-jacket-f6d1765a7e-960.webp",
+        "width": 960,
+        "bytes": 51618
+      },
+      {
+        "src": "/assets/img/responsive/when-the-west-wore-the-nehru-jacket-f6d1765a7e-1600.webp",
+        "width": 1600,
+        "bytes": 128928
+      }
+    ]
   }
 }
