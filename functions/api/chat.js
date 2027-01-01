@@ -383,12 +383,17 @@ function pickSuggestions(matches, message, history, queryTokens) {
   const focus = new Set((queryTokens || []).map(canon).filter(t => t.length >= 4 && !GENERIC_TERMS.has(t) && !STOP.has(t)));
   for (const t of titleSet) focus.add(t);
 
-  // Subject label for clean fallback chips, e.g. "Nirma" from "The making of Nirma"
+  // Subject label for clean fallback chips: only extract a subject verified in the matched story's own question bank
   let subject = "";
-  const titleWords = firstTitle.split(/[\s,:;-]+/).map(w => w.replace(/[^A-Za-z0-9]/g, "")).filter(Boolean);
-  const properWords = titleWords.filter(w => /^[A-Z][a-zA-Z0-9]{1,}$/.test(w) && !/^(The|Before|After|From|How|Why|What|When|India|Indian|Built|Make|Made|Making|Inside|Behind|Story|Rise|Fall|First|Last|New|Old)$/.test(w));
-  if (properWords.length) subject = (/^[A-Z]{2,5}$/.test(properWords[0]) ? properWords[0] : properWords.slice(0, 2).join(" "));
-  else if (focus.size) subject = Array.from(focus)[0].replace(/^\w/, c => c.toUpperCase());
+  const firstQs = Array.isArray(first && first.qs) ? first.qs : [];
+  for (const fq0 of firstQs) {
+    const mSubj = String(fq0 || "").match(/^How did ([^?]{2,40}) get started\?$/);
+    if (mSubj) {
+      const cand = mSubj[1].trim();
+      const badSingle = /^(Bank|State Bank|Central Bank|Imperial Bank|Union Bank|Hotel|Box|Boxes|Out|Internet|Advertising|Stock|Mill|Mills|Gas|Bus|Soap|Iron|Steel|Cotton|Ice|Oil|Salt|Sugar|Tea|Coffee|Paper)$/i.test(cand);
+      if (!badSingle && !/^(Central|State|Imperial) Bank$/i.test(cand)) { subject = cand; break; }
+    }
+  }
 
   const templateKey = (s) => s.toLowerCase()
     .replace(/[a-z0-9&.'-]+(?:\s+[A-Z][a-z0-9&.'-]+)*/g, "X")
@@ -438,19 +443,35 @@ function pickSuggestions(matches, message, history, queryTokens) {
     }
   }
 
-  // Clean on-subject fallbacks so chips never drift to unrelated stories
-  const subj = subject || "these companies";
-  const fallbackQs = [
-    `How did ${subj} get started?`,
-    `What made ${subj} successful?`,
-    `What challenges did ${subj} face?`
-  ];
+  // Second pass: prefer clean brand questions from the top matched story before generic title-quote fallbacks
+  if (out.length < 3 && matches[0]) {
+    const qs0 = Array.isArray(matches[0].qs) ? matches[0].qs : [];
+    for (const qRaw of qs0) {
+      if (out.length >= 3) break;
+      const q = String(qRaw || "").trim();
+      if (!/^How did [^?]{2,40} get started\?$/.test(q) || out.includes(q)) continue;
+      if (/^How did (?:Bank|State Bank|Central Bank|Imperial Bank|Hotel|Boxes?|Out|Internet|Advertising) get started\?$/.test(q)) continue;
+      const capWords = q.slice(1).match(/\b[A-Z][a-zA-Z0-9]{2,}\b/g) || [];
+      const allowedCaps = (firstTitle + " " + Array.from(focus).join(" ") + " " + message).toLowerCase();
+      const offCaps = capWords.filter(cw => !["India", "Indian"].includes(cw) && !allowedCaps.includes(cw.toLowerCase()));
+      if (offCaps.length > 1) continue;
+      push(q);
+    }
+  }
+
+  // Clean on-subject fallbacks so chips never drift to unrelated stories or invent partial subjects
+  const shortTitle = firstTitle.length > 72 ? firstTitle.slice(0, 72).replace(/\s+\S*$/, "").replace(/[,:\s]+$/, "") : firstTitle.replace(/[?]+$/, "");
+  const fallbackQs = [];
+  if (subject) {
+    fallbackQs.push(`What made ${subject} successful?`, `What challenges did ${subject} face?`);
+  }
+  fallbackQs.push(`What is the story behind "${shortTitle}"?`, `What business lessons does "${shortTitle}" offer?`);
   for (const fq of fallbackQs) {
     if (out.length >= 3) break;
     const msgToks = new Set(tokenize(message).map(canon));
-    const fqToks = tokenize(fq).map(canon).filter(t => !["how", "did", "the", "what", "made"].includes(t));
-    const overlap = fqToks.filter(t => msgToks.has(t)).length / Math.max(1, fqToks.length);
-    if (overlap < 0.8) push(fq);
+    const fqToks = tokenize(fq).map(canon).filter(t => !["how", "did", "the", "what", "made", "is", "story", "behind"].includes(t));
+    const overlap = fqToks.length ? fqToks.filter(t => msgToks.has(t)).length / Math.max(1, fqToks.length) : 0;
+    if (overlap < 0.8 && !out.some(x => x.toLowerCase().replace(/["']/g, "") === fq.toLowerCase().replace(/["']/g, ""))) push(fq);
   }
   return out.slice(0, 3);
 }
