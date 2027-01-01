@@ -1,0 +1,19 @@
+name = "thebizdom-readers"
+main = "index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+preview_urls = false
+
+[triggers]
+crons = ["30 3 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "thebizdom-readers"
+database_id = "f26f6861-d3e4-48e3-bb79-001ccf74bba2"
+
+send_email = [{ name = "EMAIL", allowed_sender_addresses = ["alerts@thebizdom.in"], allowed_destination_addresses = ["sid@enrichdata.in"] }]
+
+# Secrets are never stored in this file. Set with wrangler secret put (or dashboard):
+# TURNSTILE_SECRET, HASH_KEY, ALERT_TO, ACCESS_TEAM_DOMAIN, ACCESS_AUD
+# Public routes are only on https://readers.thebizdom.in. workers.dev and previews are disabled.

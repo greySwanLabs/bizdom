@@ -61,6 +61,7 @@ exclude: [
   'Gemfile',
   'Gemfile.lock',
   'gulpfile.js',
+  'workers',
   'README.md'
 ]
 
