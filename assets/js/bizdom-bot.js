@@ -26,8 +26,8 @@
     "#bd-panel{position:absolute;right:0;bottom:72px;width:372px;max-width:calc(100vw - 32px);height:540px;max-height:calc(100dvh - 150px);background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(10,40,38,.28);display:none;flex-direction:column;overflow:hidden;border:1px solid rgba(15,42,39,.14);}",
     "#bd-bot.open #bd-panel{display:flex;animation:bdbIn .22s ease;}",
     "@keyframes bdbIn{from{opacity:0;transform:translateY(12px) scale(.98);}to{opacity:1;transform:none;}}",
-    "#bd-head{background:" + DEEP + ";color:#fff;padding:14px 16px;flex:none;}",
-    "#bd-head strong{display:block;font-size:15px;letter-spacing:.3px;}",
+    "#bd-head{background:" + DEEP + ";color:#fff;padding:14px 16px;flex:none;display:flex;align-items:flex-start;justify-content:space-between;gap:12px;}",
+    "#bd-head strong{display:block;font-size:15px;letter-spacing:.3px;}" + "#bd-head-l{flex:1;min-width:0;}" + "#bd-fullpage{color:#bfeae4;font-size:11.5px;font-weight:700;white-space:nowrap;text-decoration:none !important;padding:4px 0;min-height:28px;line-height:1.3;}" + "#bd-fullpage:hover{color:#ffffff;}",
     "#bd-head span{display:block;font-size:11.5px;opacity:.78;margin-top:2px;}",
     "#bd-msgs{flex:1;min-height:80px;overflow-y:auto;padding:14px;background:" + PAPER + ";}",
     "#bd-msgs::-webkit-scrollbar{width:6px;}#bd-msgs::-webkit-scrollbar-thumb{background:rgba(15,42,39,.25);border-radius:3px;}",
@@ -86,7 +86,7 @@
     '<svg class="bdb-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>' +
     "</button>" +
     '<div id="bd-panel" role="dialog" aria-label="Bizdom Assistant">' +
-    '<div id="bd-head"><strong>Bizdom Assistant</strong><span>Hundreds of stories on Indian business, then and now</span></div>' +
+    '<div id="bd-head"><div id="bd-head-l"><strong>Bizdom Assistant</strong><span>Hundreds of stories on Indian business, then and now</span></div><a id="bd-fullpage" href="https://ask.thebizdom.in/" target="_blank" rel="noopener">Full page &#8599;</a></div>' +
     '<div id="bd-msgs" aria-live="polite"></div>' +
     '<div id="bd-suggest" role="listbox" aria-label="Suggested questions"></div>' +
     '<div id="bd-starters-wrap"><div id="bd-starters"></div><button type="button" class="bdb-more-btn" id="bd-more-chips">More question ideas ↻</button></div>' +
@@ -112,9 +112,12 @@
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   }
   function render(text) {
-    var html = esc(text).replace(/\s*—\s*/g, ", ");
+    var html = esc(text)
+      .replace(/\s*[—–]\s*/g, ", ")
+      .replace(/\s*Read\s*more\s*:\s*(?:https?:\/\/[^\s<]+|[^\n]+)/gi, "")
+      .replace(/\s*https?:\/\/(?:www\.)?thebizdom\.in\/[^\s<)]*/gi, "");
     html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-    html = html.replace(/(https?:\/\/[^\s<>"')]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>');
+    html = html.replace(/(https?:\/\/[^\s<>"')]+)/g, '<a href="$1" target="_blank" rel="noopener">Read the story</a>');
     return html;
   }
   function scroll() { msgs.scrollTop = msgs.scrollHeight; }
@@ -342,6 +345,8 @@
     busy = true;
     addMsg("user", esc(text));
     history.push({ role: "user", content: text });
+    var fpLink = root.querySelector("#bd-fullpage");
+    if (fpLink) fpLink.href = "https://ask.thebizdom.in/?q=" + encodeURIComponent(text);
     input.value = "";
     sendBtn.disabled = true;
 
@@ -395,7 +400,7 @@
       greeted = true;
       addMsg(
         "bot",
-        "Hello! Ask me anything from hundreds of stories in TheBizdom archive: brands, founders, rivalries, markets or eras. Try a suggested question below, or type your own to see matching questions as you go."
+        "Hello. Ask me anything from hundreds of stories in TheBizdom archive: brands, founders, rivalries, markets or eras. Try a suggested question below, or type your own to see matching questions as you go."
       );
     }
     if (window.innerWidth > 640) input.focus();

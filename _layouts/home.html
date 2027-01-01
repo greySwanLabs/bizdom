@@ -112,25 +112,116 @@ layout: main
 
         <!-- Zone 5: Ask the Archive -->
         <div class="bd-zone">
-            <div class="bd-ask">
-                <div class="bd-ask-copy">
+            <div class="bd-ask bd-ask-v2">
+                <div class="bd-ask-top">
                     <h3>Ask the Archive</h3>
-                    <p>Hundreds of stories about Indian business, from trading houses to startups, searchable in plain English. Try one of these questions or ask your own and get an answer with sources.</p>
-                    <div class="bd-ask-examples">
-                        <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('How did Fevicol become iconic?');}">How did Fevicol become iconic?</button>
-                        <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('How did Nirma compete with Surf?');}">How did Nirma compete with Surf?</button>
-                        <button type="button" class="bd-ask-chip" onclick="if(window.BizdomAssistant){window.BizdomAssistant.ask('Who built India’s first steel plant?');}">Who built India’s first steel plant?</button>
-                    </div>
+                    <a class="bd-ask-full" href="https://ask.thebizdom.in/">Open full Ask page &rarr;</a>
                 </div>
-                <button type="button" onclick="if(window.BizdomAssistant){window.BizdomAssistant.open();}">Ask a question</button>
+                <p class="bd-ask-lead">Hundreds of stories about Indian business, from trading houses to startups, searchable in plain English. Ask a question below or pick a suggestion to get a concise answer with sources from TheBizdom.</p>
+                <form class="bd-ask-form" action="https://ask.thebizdom.in/" method="get">
+                    <input type="text" name="q" class="bd-ask-input" maxlength="1000" required placeholder="Ask about a brand, founder, rivalry or year..." aria-label="Ask the archive a question">
+                    <button type="submit" class="bd-ask-submit">Ask the archive</button>
+                </form>
+                <div class="bd-ask-subrow">
+                    <span class="bd-ask-try-label">Try a question:</span>
+                    <button type="button" class="bd-ask-refresh" id="bd-ask-refresh">More ideas &#8635;</button>
+                </div>
+                <div class="bd-ask-examples" id="bd-ask-examples">
+                    <a class="bd-ask-chip" href="https://ask.thebizdom.in/?q=How%20did%20Nirma%20compete%20with%20Surf%20on%20price%3F">How did Nirma compete with Surf on price?</a>
+                    <a class="bd-ask-chip" href="https://ask.thebizdom.in/?q=Who%20built%20India%27s%20first%20steel%20plant%3F">Who built India&#39;s first steel plant?</a>
+                    <a class="bd-ask-chip" href="https://ask.thebizdom.in/?q=How%20did%20Udupi%20and%20Mangalore%20give%20India%20five%20banks%3F">How did Udupi and Mangalore give India five banks?</a>
+                </div>
+                <div class="bd-ask-footrow">
+                    <span>Prefer to stay on this page?</span>
+                    <button type="button" class="bd-ask-popup" onclick="if(window.BizdomAssistant){window.BizdomAssistant.open();}">Ask in a quick popup</button>
+                </div>
             </div>
             <style>
-            .bd-ask .bd-ask-copy { flex: 1 1 420px; min-width: 0; }
-            .bd-ask .bd-ask-examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-            .bd-ask .bd-ask-chip { background: #f4faf9 !important; color: #0B6F66 !important; border: 1px solid rgba(11,111,102,0.28) !important; border-radius: 999px !important; padding: 8px 14px !important; font-size: 13.5px !important; font-weight: 600 !important; min-height: 44px; text-decoration: none !important; box-shadow: none !important; line-height: 1.35; }
-            .bd-ask .bd-ask-chip:hover, .bd-ask .bd-ask-chip:focus-visible { background: #0B6F66 !important; color: #fff !important; }
-            @media (max-width: 640px) { .bd-ask .bd-ask-copy { flex-basis: 100%; } .bd-ask .bd-ask-examples { flex-direction: column; align-items: stretch; } .bd-ask .bd-ask-chip { white-space: normal; text-align: left; } }
+            .bd-ask.bd-ask-v2 { display: block !important; background: #ffffff !important; background-image: none !important; border: 1px solid rgba(12, 41, 38, 0.14) !important; border-radius: 14px !important; padding: 26px 28px !important; margin-top: 2.6rem !important; box-shadow: 0 4px 16px rgba(15, 42, 39, 0.04); }
+            .bd-ask-v2 .bd-ask-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 8px; }
+            .bd-ask-v2 h3 { margin: 0 !important; font-size: 1.4rem !important; font-weight: 700 !important; color: #141414 !important; }
+            .bd-ask-v2 a.bd-ask-full { background: none !important; border: none !important; color: #0B6F66 !important; font-size: 0.92rem !important; font-weight: 700 !important; padding: 4px 0 !important; min-height: 36px; display: inline-flex; align-items: center; text-decoration: none !important; box-shadow: none !important; border-radius: 0 !important; }
+            .bd-ask-v2 a.bd-ask-full:hover { color: #0F2A27 !important; background: none !important; }
+            .bd-ask-v2 p.bd-ask-lead { margin: 0 0 18px !important; font-size: 0.98rem !important; color: #4A6B67 !important; max-width: 720px; line-height: 1.55; }
+            .bd-ask-v2 .bd-ask-form { display: flex; gap: 10px; margin: 0; }
+            .bd-ask-v2 .bd-ask-input { flex: 1 1 auto; min-width: 0; border: 1.5px solid rgba(15, 42, 39, 0.22) !important; border-radius: 10px !important; padding: 12px 15px !important; font-size: 16px !important; font-family: inherit !important; color: #163936 !important; background: #fcfdfd !important; box-shadow: none !important; height: 50px; line-height: 1.3 !important; }
+            .bd-ask-v2 .bd-ask-input:focus { border-color: #0B6F66 !important; outline: none; background: #fff !important; }
+            .bd-ask-v2 button.bd-ask-submit { background: #0B6F66 !important; color: #ffffff !important; border: none !important; border-radius: 10px !important; padding: 0 24px !important; font-size: 1rem !important; font-weight: 700 !important; min-height: 50px !important; height: 50px !important; white-space: nowrap; cursor: pointer; box-shadow: none !important; text-transform: none !important; letter-spacing: 0 !important; }
+            .bd-ask-v2 button.bd-ask-submit:hover { background: #0F2A27 !important; color: #fff !important; }
+            .bd-ask-v2 .bd-ask-subrow { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
+            .bd-ask-v2 .bd-ask-try-label { font-size: 0.85rem; font-weight: 700; color: #4A6B67; }
+            .bd-ask-v2 button.bd-ask-refresh { background: none !important; border: none !important; color: #0B6F66 !important; font-size: 0.85rem !important; font-weight: 700 !important; padding: 4px 6px !important; min-height: 36px !important; box-shadow: none !important; cursor: pointer; }
+            .bd-ask-v2 button.bd-ask-refresh:hover { background: #eef7f5 !important; color: #0F2A27 !important; }
+            .bd-ask-v2 .bd-ask-examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+            .bd-ask-v2 a.bd-ask-chip { display: inline-flex; align-items: center; background: #f4faf9 !important; color: #0B6F66 !important; border: 1px solid rgba(11,111,102,0.28) !important; border-radius: 999px !important; padding: 8px 14px !important; font-size: 13.5px !important; font-weight: 600 !important; min-height: 44px; text-decoration: none !important; box-shadow: none !important; line-height: 1.35; }
+            .bd-ask-v2 a.bd-ask-chip:hover, .bd-ask-v2 a.bd-ask-chip:focus-visible { background: #0B6F66 !important; color: #ffffff !important; text-decoration: none !important; }
+            .bd-ask-v2 .bd-ask-footrow { margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.86rem; color: #4A6B67; }
+            .bd-ask-v2 button.bd-ask-popup { background: none !important; border: none !important; color: #0B6F66 !important; font-size: 0.86rem !important; font-weight: 700 !important; padding: 2px 0 !important; min-height: 32px !important; box-shadow: none !important; cursor: pointer; border-radius: 0 !important; }
+            .bd-ask-v2 button.bd-ask-popup:hover { color: #0F2A27 !important; background: none !important; }
+            @media (max-width: 640px) {
+                .bd-ask.bd-ask-v2 { padding: 20px 18px !important; }
+                .bd-ask-v2 .bd-ask-form { flex-direction: column; }
+                .bd-ask-v2 button.bd-ask-submit { width: 100%; }
+                .bd-ask-v2 .bd-ask-examples { flex-direction: column; align-items: stretch; }
+                .bd-ask-v2 a.bd-ask-chip { white-space: normal; align-items: flex-start; }
+            }
             </style>
+            <script>
+            (function () {
+                var box = document.getElementById("bd-ask-examples");
+                var btn = document.getElementById("bd-ask-refresh");
+                if (!box || !btn) return;
+                var bank = null, offset = 0;
+                var EVERGREEN = [
+                    "How did Fevicol become iconic?",
+                    "Why did India pledge its gold reserves in 1991?",
+                    "How did Dalda get its name?",
+                    "How did Nirma compete with Surf on price?",
+                    "How did yellow PCO booths connect India?",
+                    "Why was Monkey Brand on a tooth powder tin?",
+                    "How did Udupi and Mangalore give India five banks?",
+                    "How did Polson's butter lead to the birth of Amul?"
+                ];
+                var fallback = Array.prototype.map.call(box.querySelectorAll("a"), function (a) { return a.textContent.trim(); });
+                function render(picks) {
+                    box.innerHTML = "";
+                    picks.slice(0, 3).forEach(function (q) {
+                        q = String(q || "").replace(/\s*[\u2014\u2013]\s*/g, ", ").trim();
+                        if (!q) return;
+                        var a = document.createElement("a");
+                        a.className = "bd-ask-chip";
+                        a.href = "https://ask.thebizdom.in/?q=" + encodeURIComponent(q);
+                        a.textContent = q;
+                        box.appendChild(a);
+                    });
+                }
+                function cycle() {
+                    if (!bank || !bank.pool || !bank.pool.length) { render(fallback); return; }
+                    var picks = [];
+                    var nw = bank.newest || [];
+                    var day = Math.floor(Date.now() / 864e5) + offset * 5;
+                    for (var i = 0; i < nw.length * 2 && picks.length < 2; i++) {
+                        var item = nw[(day + i * 3) % nw.length];
+                        var q = item && (i % 2 === 0 ? item.q : (item.qs && item.qs[1]) || item.q);
+                        if (q && picks.indexOf(q) === -1) picks.push(q);
+                    }
+                    if (picks.length < 2 && bank.pool.length) {
+                        for (var k = 0; k < bank.pool.length && picks.length < 2; k += 11) {
+                            var pq = bank.pool[(day * 7 + offset * 13 + k) % bank.pool.length].q;
+                            if (pq && picks.indexOf(pq) === -1) picks.push(pq);
+                        }
+                    }
+                    var ev = EVERGREEN[(day + offset) % EVERGREEN.length];
+                    if (picks.indexOf(ev) === -1) picks.push(ev);
+                    render(picks);
+                }
+                btn.addEventListener("click", function () { offset++; cycle(); });
+                fetch("/assets/js/ask-questions.json?v=4", { cache: "force-cache" })
+                    .then(function (r) { return r.ok ? r.json() : null; })
+                    .then(function (d) { if (d && d.pool && d.pool.length) { bank = d; cycle(); } })
+                    .catch(function () {});
+            })();
+            </script>
         </div>
         <div class="bd-zone" style="margin-top:1.2rem">
             <h2 class="bd-zone-title">From the Archive<small>Everything else, newest first.</small></h2>

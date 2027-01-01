@@ -272,7 +272,20 @@ def gen_questions(r, surname_like):
         and not head.lower().startswith(("the ", "how ", "what ", "why ", "before ", "from ", "when ", "a ", "an "))
         and len(head.split()) <= 3
     )
-    subj = head if is_simple_head else (ents[0] if ents else head)
+    GENERIC_SUBJ = {"steel", "iron", "coal", "salt", "sugar", "cotton", "cloth", "textile", "textiles", "paper", "soap", "oil"}
+    BAD_SUBJ = {"nizam", "licence raj", "license raj", "maharaja", "raja", "delhi", "bombay", "madras", "calcutta", "mumbai", "kolkata", "bengal", "gujarat", "punjab", "kerala", "london"}
+    title_ents = [e for e in ents if e.lower() in title.lower() and e.lower() not in BAD_SUBJ and "factory" not in e.lower() and not (len(e.split()) == 1 and e.lower() in GENERIC_SUBJ)]
+    clean_h0 = re.sub(r"^The Story of\s+", "", head, flags=re.I).strip()
+    stripped_head = re.sub(r"^(?:Before|After|Inside|Behind)\s+", "", clean_h0, flags=re.I).strip()
+    stripped_ok = 1 <= len(stripped_head.split()) <= 4 and len(stripped_head) <= 42 and stripped_head.split()[0].lower() not in BAD and stripped_head.lower() not in BAD_SUBJ and "factory" not in stripped_head.lower() and not (len(stripped_head.split()) == 1 and stripped_head.lower() in GENERIC_SUBJ)
+    if is_simple_head:
+        subj = head
+    elif title_ents:
+        subj = title_ents[0]
+    elif stripped_ok:
+        subj = stripped_head
+    else:
+        subj = ents[0] if ents else head
     # if title itself contains a known person full-name phrase, use it for person prompts
     person_in_title = None
     for e in ents:
@@ -338,8 +351,10 @@ def gen_questions(r, surname_like):
     if "licence raj" in tl_tags and near(bp, subj, r"licen[cs]e|FERA|import control|tariff|quota|government|permit", 260):
         qs.append(f"How did Licence Raj rules affect {subj}?")
 
-    if clean_head.lower() != subj.lower() and not head.lower().startswith(("how ", "why ", "what ")):
-        qs.append(f"What is the origin of {mid_case(clean_head)}?" if re.search(r"origin|began|started|history", bp[:2500], re.I) else f"What is the story of {mid_case(clean_head)}?")
+    bad_head_starts = {"before", "after", "when", "inside", "the", "a", "an", "from", "during", "against"}
+    first_head = clean_head.split()[0].lower() if clean_head.split() else ""
+    if clean_head.lower() != subj.lower() and not head.lower().startswith(("how ", "why ", "what ")) and first_head not in bad_head_starts:
+        qs.append(f"What is the origin of {clean_head}?" if re.search(r"origin|began|started|history", bp[:2500], re.I) else f"What is the story of {clean_head}?")
     qs.append(f"What were the key turning points for {subj}?")
 
     sec_qs = []
@@ -394,6 +409,10 @@ def gen_questions(r, surname_like):
         ranked_e.sort(key=lambda x: -x[0])
         extra = []
         for cnt, e, is_p in ranked_e:
+            # Single-word tokens in descriptions are often surname fragments (e.g. "Heath") or common nouns;
+            # keep single-word subjects only when they read as a real brand/company name.
+            if len(e.split()) == 1 and e.lower() not in title.lower() and not any(e.lower() in tg.lower() for tg in tags):
+                continue
             cand_q = (f"What were the most important business ventures of {e}?" if is_p else f"How did {e} get started?")
             if cand_q.lower() not in {x.lower() for x in specific_u + extra}:
                 extra.append(cand_q)
@@ -413,7 +432,8 @@ def gen_questions(r, surname_like):
 
     out_merged = [q for q in uqs if q in out] + extra + [q for q in out if q not in uqs and q not in extra]
     uout_final = list(uout_merged)
-    for fallback_q in (f"What is the origin of {clean_head}?", f"What is the business story of {subj}?"):
+    extra_fallback = (f"What were the key decisions of {subj}?", f"How did {subj} grow and change over time?")
+    for fallback_q in (f"What is the business story of {subj}?", extra_fallback[0] if subj_person else extra_fallback[1]):
         if len(uout_final) >= 4:
             break
         if fallback_q.lower() not in {x.lower() for x in uout_final} and fallback_q not in extra:
@@ -483,14 +503,14 @@ def main():
             k = q.lower()
             if k not in seen_q and q.endswith("?"):
                 seen_q.add(k)
-                pool.append({"q": q, "u": r["url"]})
+                pool.append({"q": q, "u": r["url"], "t": r["title"], "c": r["cat"]})
     # guarantee every single post appears in the suggestion pool at least once
     pool_urls = {x["u"] for x in pool}
     for r in ordered:
         if r["url"] not in pool_urls:
             uqs = per_post_uq[r["url"]]
             q = uqs[0] if uqs else f"What is the story behind {head_of(r['title'])}?"
-            pool.append({"q": q, "u": r["url"]})
+            pool.append({"q": q, "u": r["url"], "t": r["title"], "c": r["cat"]})
 
     newest = []
     for r in items[:15]:
@@ -498,6 +518,7 @@ def main():
         newest.append({
             "t": r["title"],
             "u": r["url"],
+            "c": r["cat"],
             "q": qs[0] if qs else f"What is the story behind {head_of(r['title'])}?",
             "qs": qs[:3],
         })
