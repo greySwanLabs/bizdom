@@ -26,8 +26,10 @@ export async function onRequest(context) {
   }
 
   // Root of the subdomain (and /ask) serves the standalone Ask app.
+  // Fetch the canonical directory URL /ask/ so Pages serves it with 200
+  // instead of redirecting /ask/index.html to /ask/.
   if (path === "/" || path === "/index.html" || path === "/ask" || path === "/ask/") {
-    const assetUrl = new URL("/ask/index.html", url.origin);
+    const assetUrl = new URL("/ask/", url.origin);
     const assetRes = await env.ASSETS.fetch(new Request(assetUrl.toString(), request));
     return new Response(assetRes.body, assetRes);
   }
