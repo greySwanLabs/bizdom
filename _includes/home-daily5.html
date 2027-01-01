@@ -1,0 +1,53 @@
+<!-- Daily 5: today's question from play.thebizdom.in -->
+<div class="bd-zone">
+  <a class="bd-d5" id="bd-d5" href="https://play.thebizdom.in/">
+    <span class="bd-d5-mark" aria-hidden="true">?</span>
+    <span class="bd-d5-text">
+      <span class="bd-d5-label">The Daily 5<span id="bd-d5-no"></span></span>
+      <strong class="bd-d5-q" id="bd-d5-q">Five questions from Indian business and beyond. How many can you get?</strong>
+    </span>
+    <span class="bd-d5-go">
+      <span class="bd-d5-btn">Play today's five</span>
+      <span class="bd-d5-note">About 3 minutes, no sign-up</span>
+    </span>
+  </a>
+</div>
+<style>
+.bd-d5,.bd-d5:link,.bd-d5:visited{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center;box-sizing:border-box;min-height:132px;margin-top:2rem;padding:22px 26px;background:#ecf3fe;border-radius:14px;color:#062e6f;text-decoration:none!important;box-shadow:none!important;border-bottom:0!important}
+.bd-d5:hover,.bd-d5:focus-visible,.bd-d5:active{text-decoration:none!important;box-shadow:none!important;border-bottom:0!important}
+.bd-d5-mark{display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;background:#0b6fa0;color:#fff;font-size:1.8rem;font-weight:700;line-height:1}
+.bd-d5-text,.bd-d5-go{display:block}
+.bd-d5-label{display:block;margin-bottom:5px;font-size:.92rem;line-height:1.3;font-weight:700;color:#0b6fa0}
+.bd-d5-q{display:block;font-size:1.22rem;line-height:1.35;font-weight:700;color:#062e6f}
+.bd-d5-go{text-align:center}
+.bd-d5-btn{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:#0b6fa0;color:#fff;font-size:1rem;font-weight:700;white-space:nowrap;transition:background-color .18s ease}
+.bd-d5-note{display:block;margin-top:7px;font-size:.84rem;line-height:1.3;color:#566479}
+.bd-d5:hover .bd-d5-btn{background:#062e6f}
+.bd-d5:focus-visible{outline:3px solid #2ec4b6;outline-offset:3px}
+@media(max-width:760px){
+  .bd-d5,.bd-d5:link,.bd-d5:visited{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:1.6rem;padding:20px}
+  .bd-d5-mark{display:none}
+  .bd-d5-q{font-size:1.12rem;min-height:5.4em}
+}
+</style>
+<script>
+(function(){
+  var q=document.getElementById("bd-d5-q"),no=document.getElementById("bd-d5-no");
+  if(!q||!window.fetch||!window.Intl)return;
+  var base="https://play.thebizdom.in/data/";
+  function json(r){if(!r.ok)throw 0;return r.json();}
+  try{
+    /* The day changes at midnight India time. Nº 1 was 30 July 2026. */
+    var day=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Kolkata",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+    fetch(base+"schedule.json").then(json).then(function(s){
+      if(!s[day])throw 0;
+      return fetch(base+"sets/"+s[day]+".json").then(json);
+    }).then(function(set){
+      var first=set.questions[0].question;
+      if(!first)return;
+      q.textContent=first;
+      no.textContent=", Nº "+(Math.round((Date.parse(day)-Date.parse("2026-07-30"))/864e5)+1);
+    }).catch(function(){});
+  }catch(e){}
+})();
+</script>

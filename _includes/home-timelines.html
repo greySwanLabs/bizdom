@@ -1,0 +1,119 @@
+<!-- Zone 5: Timelines (replaces Ask the Archive) -->
+<div class="bd-zone">
+  <section class="bd-tl" aria-label="Timelines">
+    <div class="bd-tl-head">
+      <h2>Timelines</h2>
+      <p>Something happens in the world. Follow what it did to India first, what that led to, and where it ended up.</p>
+      <button type="button" id="bd-tl-next" hidden>Show another event</button>
+    </div>
+    <ol class="bd-tl-chain" id="bd-tl-chain" aria-live="polite">
+      <li class="w d"><b>1861 to 1865</b><h3><a href="https://timelines.thebizdom.in/1861-american-civil-war-cuts-off/">The American Civil War cuts off Lancashire's cotton</a></h3></li>
+      <li class="d"><b>First effect</b><p>Bombay's cotton exports to Britain jump to £30.37 million in 1864-65. Shares collapse when the war ends, and the Bank of Bombay goes into liquidation in January 1868.</p></li>
+      <li class="c"><b>Second effect</b><p>A share and land mania built on cotton money collapses in 1865. The brokers form an association in 1875, today's BSE.</p></li>
+      <li class="end"><b>Third effect</b><p>A new Bank of Bombay opens in 1868. It joins two others in the Imperial Bank in 1921, which becomes the State Bank of India in 1955.</p></li>
+    </ol>
+    <h3 class="bd-tl-sub">Or follow a whole pathway</h3>
+    <div class="bd-tl-paths">
+      <a href="https://timelines.thebizdom.in/path/cotton/"><img src="https://timelines.thebizdom.in/static/covers/the-bank-of-bombay-and-the-cotton-bubble.jpg" alt="" width="560" height="315" loading="lazy" decoding="async"><span><strong>How India went from selling cloth to the world to selling raw cotton, and back</strong><em>Who decides which country makes the cloth?</em></span></a>
+      <a href="https://timelines.thebizdom.in/path/oil/"><img src="https://timelines.thebizdom.in/static/covers/the-price-of-a-barrel-indias-history-of-oil-shocks.jpg" alt="" width="560" height="315" loading="lazy" decoding="async"><span><strong>India and the price of a barrel</strong><em>Why does a decision made far away reach an Indian kitchen?</em></span></a>
+      <a href="https://timelines.thebizdom.in/path/numbers/"><img src="https://timelines.thebizdom.in/static/covers/when-europe-distrusted-zero.jpg" alt="" width="560" height="315" loading="lazy" decoding="async"><span><strong>From zero to the QR code</strong><em>What did India give to computing, and what did it have to buy back?</em></span></a>
+    </div>
+    <div class="bd-tl-btns">
+      <a class="on" href="https://timelines.thebizdom.in/pathways/">All pathways</a>
+      <a href="https://timelines.thebizdom.in/timeline/">Full timeline</a>
+    </div>
+  </section>
+</div>
+<style>
+.bd-tl{box-sizing:border-box;margin-top:2.6rem;padding:32px;background:#f0f5f3;border-radius:14px;color:#163936}
+.bd-tl *{box-sizing:border-box}
+.bd-tl h2,.bd-tl h3,.bd-tl p,.bd-tl ol,.bd-tl li{margin:0;padding:0;max-width:none}
+.bd-tl-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 28px;align-items:center}
+.bd-tl-head h2{font-size:1.75rem;line-height:1.15;font-weight:700;color:#163936}
+.bd-tl-head p{grid-column:1;font-size:1rem;line-height:1.5;color:#4a6b67;max-width:600px}
+.bd-tl-head button{grid-column:2;grid-row:1/3;min-height:46px;padding:0 20px;border:1.5px solid #23786d;border-radius:8px;background:transparent;color:#163936;font-family:inherit;font-size:.95rem;font-weight:700;line-height:1.2;cursor:pointer}
+.bd-tl-head button[hidden]{display:none}
+.bd-tl-head button:hover{background:#dfebe7}
+.bd-tl-chain{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;margin-top:30px!important}
+.bd-tl-chain li{position:relative;list-style:none;padding:32px 22px 0 0}
+.bd-tl-chain li:last-child{padding-right:0}
+.bd-tl-chain li::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:#23786d}
+.bd-tl-chain li.w::before{top:-2px;width:24px;height:24px;background:#163936}
+.bd-tl-chain li::after{content:"";position:absolute;left:25px;right:9px;top:8px;border-top:4px solid #23786d}
+.bd-tl-chain li.w::after{left:33px}
+.bd-tl-chain li.c::after{border-top-style:dashed}
+.bd-tl-chain li.m::after{border-top-style:dotted}
+.bd-tl-chain li.x::after{border-top:2px dotted #84a09b}
+.bd-tl-chain li.end::after{display:none}
+.bd-tl-chain b{display:block;margin-bottom:5px;font-size:.95rem;line-height:1.3;font-weight:700;color:#23786d}
+.bd-tl-chain li.w b{color:#163936}
+.bd-tl-chain h3{font-size:1.3rem;line-height:1.22;font-weight:700}
+.bd-tl-chain p{font-size:.97rem;line-height:1.5;color:#24413d}
+.bd-tl a,.bd-tl a:link,.bd-tl a:visited{color:#163936;text-decoration:none!important;box-shadow:none!important;border-bottom:0!important}
+.bd-tl a:hover,.bd-tl a:focus-visible,.bd-tl-chain h3 a:hover,.bd-tl-chain h3 a:focus-visible{color:#0b6f66;text-decoration:none!important;box-shadow:none!important;border-bottom:0!important}
+.bd-tl .bd-tl-sub{margin-top:30px;padding-top:24px;border-top:1px solid #c9d6d2;font-size:1.1rem;line-height:1.3;font-weight:700;color:#163936}
+.bd-tl-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:16px}
+.bd-tl-paths a{display:block}
+.bd-tl-paths img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+.bd-tl-paths span{display:block;margin-top:11px}
+.bd-tl-paths strong{display:block;font-size:1.05rem;line-height:1.3;font-weight:700}
+.bd-tl-paths em{display:block;margin-top:4px;font-size:.95rem;line-height:1.42;font-style:normal;color:#4a6b67}
+.bd-tl-paths a:hover strong{color:#0b6f66;text-decoration:none!important}
+.bd-tl-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.bd-tl-btns a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:1.5px solid #163936;border-radius:8px;font-size:1rem;font-weight:700}
+.bd-tl-btns a.on{background:#163936;color:#fff}
+.bd-tl-btns a:hover{background:#0b6f66;border-color:#0b6f66;color:#fff}
+.bd-tl a:focus-visible,.bd-tl button:focus-visible{outline:3px solid #0b6f66;outline-offset:3px;border-radius:6px}
+@media(max-width:860px){
+  .bd-tl{padding:24px 20px}
+  .bd-tl-head{grid-template-columns:minmax(0,1fr)}
+  .bd-tl-head button{grid-column:1;grid-row:auto;justify-self:start;margin-top:10px}
+  .bd-tl-chain{grid-template-columns:minmax(0,1fr);margin-top:24px!important}
+  .bd-tl-chain li,.bd-tl-chain li:last-child{padding:0 0 22px 36px}
+  .bd-tl-chain li:last-child{padding-bottom:0}
+  .bd-tl-chain li::before{left:4px;top:3px}
+  .bd-tl-chain li.w::before{left:0;top:0}
+  .bd-tl-chain li::after,.bd-tl-chain li.w::after{left:10px;right:auto;top:25px;bottom:3px;border-top:0;border-left:4px solid #23786d}
+  .bd-tl-chain li.w::after{top:30px}
+  .bd-tl-chain li.c::after{border-top:0;border-left-style:dashed}
+  .bd-tl-chain li.m::after{border-top:0;border-left-style:dotted}
+  .bd-tl-chain li.x::after{border-top:0;border-left:2px dotted #84a09b}
+  .bd-tl-paths{display:flex;gap:14px;margin:14px -20px 0;padding:4px 20px 10px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:20px;-webkit-overflow-scrolling:touch}
+  .bd-tl-paths a{flex:0 0 min(68vw,260px);scroll-snap-align:start}
+  .bd-tl-btns{margin-top:14px;gap:10px}
+  .bd-tl-btns a{flex:1 1 120px;padding:0 10px}
+}
+</style>
+<script>
+(function(){
+  /* Text copied from the Timelines event pages. l = line style: d direct, c contributing, m made possible later, x debated. */
+  var EV=[
+{"u":"1861-american-civil-war-cuts-off","d":"1861 to 1865","t":"The American Civil War cuts off Lancashire's cotton","e":["Bombay's cotton exports to Britain jump to £30.37 million in 1864-65. Shares collapse when the war ends, and the Bank of Bombay goes into liquidation in January 1868.","A share and land mania built on cotton money collapses in 1865. The brokers form an association in 1875, today's BSE.","A new Bank of Bombay opens in 1868. It joins two others in the Imperial Bank in 1921, which becomes the State Bank of India in 1955."],"l":["d","d","c"]},
+{"u":"1973-arab-producers-cut-oil-supplies","d":"October 1973","t":"Arab producers cut oil supplies and prices rise fourfold","e":["India's import bill climbs. Bombay High is found in 1974 and Burmah-Shell is taken over in 1976. Construction in the Gulf draws Indian workers.","Agents in Bombay and Kerala sell Gulf jobs, and some jobs prove false. The Emigration Act of 1983 brings the trade under law.","About 13.6 lakh people from Kerala live abroad in 1998 and about 22 lakh ten years later. Banks, jewellers and builders grow on what they send home."],"l":["d","d","c"]},
+{"u":"1856-william-perkin-makes-mauve-first","d":"1856","t":"William Perkin makes mauve, the first commercial synthetic dye","e":["German chemists go on to synthesise indigo. BASF sells it from 1897, and Bihar's indigo planters lose their market.","German dye cuts the demand for indigo, and some tenants in Champaran must pay higher rent to stop growing it. Gandhi takes up their case in 1917, and the forced planting ends.","The country that once sold dye to the world now has to learn to make it. Kasturbhai Lalbhai founds Atul in 1947, and Nehru opens its plant in 1952."],"l":["d","d","m"]},
+{"u":"1931-britain-leaves-gold-standard","d":"21 September 1931","t":"Britain leaves the gold standard","e":["Gold becomes dearer in rupees and Indian households sell. About 43 million ounces leave over the ten years to March 1941.","Gold leaves villages to pay debts and taxes, and it helps Britain's balance of payments.","Gold stays the reserve of last resort. In 1991 the nation does what its families did, and sends gold abroad to raise money."],"l":["d","d","m"]},
+{"u":"1834-britain-abolishes-slavery-colonies","d":"1834","t":"Britain abolishes slavery in its colonies","e":["Planters turn to Indian workers on five-year contracts. A first group of 36 reaches Mauritius on the Atlas on 2 November 1834.","Nearly five lakh go to Mauritius alone. Others go to British Guiana, Trinidad, Natal and Fiji, and many families stay.","Gujarati traders follow the workers. A case for one of them, Dada Abdullah, takes Gandhi to South Africa in 1893. Satyagraha begins there in 1906."],"l":["d","d","m"]},
+{"u":"1992-united-states-sanctions-isro-russia","d":"May 1992","t":"The United States sanctions ISRO and Russia's Glavkosmos over rocket engines","e":["Russia sells finished engine stages but not the full technology. India's own stage first fails in April 2010 and flies well on 5 January 2014.","Two decades of tests bring Indian firms into making precise rocket parts.","India ends up with a heavy rocket and an engine of its own, and sells the service. LVM3 puts 36 OneWeb satellites in orbit in October 2022."],"l":["d","d","m"]},
+{"u":"1894-plague-breaks-out-hong-kong","d":"1894","t":"Plague breaks out in Hong Kong","e":["It is detected in Bombay on 18 September 1896. Nearly 400,000 people flee, mills pay daily wages to keep workers, and the City Improvement Trust is created in 1898.","Hundreds of thousands leave Bombay and mills run short of hands. A new Trust cuts wide roads through the old city and lays out Dadar and Matunga.","The outbreak gives India a laboratory. Haffkine has a plague vaccine ready in Bombay within three months, and tests it on himself on 10 January 1897. His laboratory is now the Haffkine Institute."],"l":["d","d","d"]}
+];
+  var box=document.getElementById("bd-tl-chain"),btn=document.getElementById("bd-tl-next");
+  if(!box||!btn)return;
+  var names=["First effect","Second effect","Third effect"];
+  /* A different event each day, changing at midnight India time. */
+  var n=Math.floor((Date.now()+198e5)/864e5)%EV.length;
+  function el(tag,text){var x=document.createElement(tag);if(text)x.textContent=text;return x;}
+  function show(){
+    var v=EV[n],li=el("li"),h=el("h3"),a=el("a",v.t);
+    box.textContent="";
+    li.className="w "+v.l[0];
+    a.href="https://timelines.thebizdom.in/"+v.u+"/";
+    h.appendChild(a);li.appendChild(el("b",v.d));li.appendChild(h);box.appendChild(li);
+    v.e.forEach(function(t,i){
+      var s=el("li");s.className=i<2?v.l[i+1]:"end";
+      s.appendChild(el("b",names[i]));s.appendChild(el("p",t));box.appendChild(s);
+    });
+  }
+  show();btn.hidden=false;
+  btn.addEventListener("click",function(){n=(n+1)%EV.length;show();});
+})();
+</script>
