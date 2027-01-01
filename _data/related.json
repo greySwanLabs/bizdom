@@ -6659,7 +6659,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-canals-that-made-coastal-andhras-industrialists",
+   "slug": "bengals-two-european-cheeses",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -6805,16 +6805,16 @@
  ],
  "the-german-connection-of-cipla": [
   {
+   "slug": "the-balm-bobby-fischer-couldnt-find",
+   "why": "Also about Pharma & Healthcare"
+  },
+  {
    "slug": "before-alkem-laboratories",
    "why": "From this story’s reading list"
   },
   {
    "slug": "aristo-pharmaceuticals-king-mahendra",
    "why": "Also about Pharma & Healthcare"
-  },
-  {
-   "slug": "baidyanath-the-legacy-of-ayurveda",
-   "why": "From this story’s reading list"
   }
  ],
  "the-lyricist-who-hit-the-jackpot": [
@@ -6917,11 +6917,11 @@
  ],
  "the-colours-of-technicolor": [
   {
-   "slug": "the-lady-with-the-torch",
+   "slug": "the-book-that-became-pather-panchali",
    "why": "Also about Cinema"
   },
   {
-   "slug": "from-the-kothas-of-awadh-to-indian-cinema",
+   "slug": "the-lady-with-the-torch",
    "why": "Also about Cinema"
   },
   {
@@ -7135,7 +7135,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "csd-the-army-canteen-and-the-bhutto-connection",
+   "slug": "jayaben-desai-and-the-business-of-photographs",
    "why": "Also about Consumer & Retail"
   }
  ],
@@ -8805,6 +8805,20 @@
    "why": "Hand-picked"
   }
  ],
+ "jayaben-desai-and-the-business-of-photographs": [
+  {
+   "slug": "why-puck-man-became-pac-man",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-second-hand-aeroplanes-that-built-indias-airlines",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "burma-bazaar-the-shops-that-came-home-from-rangoon",
+   "why": "Hand-picked"
+  }
+ ],
  "why-bengal-has-24-parganas": [
   {
    "slug": "the-indian-cloth-that-bought-indonesias-spices",
@@ -8847,6 +8861,20 @@
    "why": "Hand-picked"
   }
  ],
+ "the-book-that-became-pather-panchali": [
+  {
+   "slug": "why-bengal-has-24-parganas",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-east-india-company-and-the-two-revolutions-of-1773",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-failed-quinine-experiment-that-changed-the-business-of-colour",
+   "why": "Hand-picked"
+  }
+ ],
  "akbars-tax-calendar": [
   {
    "slug": "money-metals-and-greshams-law",
@@ -8872,6 +8900,20 @@
   },
   {
    "slug": "the-one-rupee-book",
+   "why": "Hand-picked"
+  }
+ ],
+ "banta-and-the-codd-bottle": [
+  {
+   "slug": "danone-from-the-pharmacy-to-the-fridge",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-wartime-origins-of-fanta",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn",
    "why": "Hand-picked"
   }
  ],
@@ -8913,7 +8955,7 @@
    "why": "From this story’s reading list"
   },
   {
-   "slug": "the-sugar-mills-left-behind-in-uganda",
+   "slug": "ajinomoto-from-umami-to-microchips",
    "why": "Also about Food & Beverage"
   }
  ],
@@ -8941,8 +8983,22 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "burma-bazaar-the-shops-that-came-home-from-rangoon",
+   "slug": "jayaben-desai-and-the-business-of-photographs",
    "why": "Also about Consumer & Retail"
+  }
+ ],
+ "ajinomoto-from-umami-to-microchips": [
+  {
+   "slug": "the-year-india-bought-18000-tonnes-of-wheat-seed",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-fire-that-interrupted-indias-chip-industry",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "raphe-mphibr-the-making-of-indias-first-defence-tech-unicorn",
+   "why": "Hand-picked"
   }
  ],
  "netaji-and-the-roman-alphabet": [
@@ -8956,6 +9012,34 @@
   },
   {
    "slug": "s-chand-and-the-textbook-publishers-of-delhi",
+   "why": "Hand-picked"
+  }
+ ],
+ "the-balm-bobby-fischer-couldnt-find": [
+  {
+   "slug": "the-german-connection-of-cipla",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-parsis-and-the-making-of-bombays-newspaper-industry",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-decade-indias-population-fell",
+   "why": "Hand-picked"
+  }
+ ],
+ "bengals-two-european-cheeses": [
+  {
+   "slug": "danone-from-the-pharmacy-to-the-fridge",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "the-princess-on-your-marie-biscuit",
+   "why": "Hand-picked"
+  },
+  {
+   "slug": "how-british-barracks-and-state-excise-made-india-a-strong-beer-market",
    "why": "Hand-picked"
   }
  ],
@@ -9063,12 +9147,12 @@
    "why": "Also about Publishing & Media"
   },
   {
-   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
+   "slug": "the-book-that-became-pather-panchali",
    "why": "Also about Publishing & Media"
   },
   {
-   "slug": "before-nivea-turned-blue",
-   "why": "From this story’s reading list"
+   "slug": "the-balm-bobby-fischer-couldnt-find",
+   "why": "Also about Publishing & Media"
   }
  ],
  "the-early-days-of-the-indian-stock-market": [
@@ -9367,15 +9451,15 @@
  ],
  "the-origins-of-garnier": [
   {
+   "slug": "before-nivea-turned-blue",
+   "why": "Also about FMCG"
+  },
+  {
    "slug": "danone-from-the-pharmacy-to-the-fridge",
    "why": "Also about FMCG"
   },
   {
-   "slug": "the-princess-on-your-marie-biscuit",
-   "why": "Also about FMCG"
-  },
-  {
-   "slug": "history-of-face-cream",
+   "slug": "bengals-two-european-cheeses",
    "why": "Also about FMCG"
   }
  ],
@@ -9385,11 +9469,11 @@
    "why": "Also about Culture & History"
   },
   {
-   "slug": "eve-curie-the-writer-in-a-family-of-scientists",
+   "slug": "business-as-usual-a-catchphrase-born-again-in-wartime",
    "why": "Also about Culture & History"
   },
   {
-   "slug": "indias-first-printing-press-was-going-somewhere-else",
+   "slug": "eve-curie-the-writer-in-a-family-of-scientists",
    "why": "Also about Culture & History"
   }
  ],
@@ -9431,7 +9515,7 @@
    "why": "Also about Consumer & Retail"
   },
   {
-   "slug": "ttk-prestige-how-a-madras-distributor-built-indias-pressure-cooker-habit",
+   "slug": "csd-the-army-canteen-and-the-bhutto-connection",
    "why": "Also about Consumer & Retail"
   }
  ],

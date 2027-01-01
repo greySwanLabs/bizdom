@@ -14018,5 +14018,131 @@
         "bytes": 114530
       }
     ]
+  },
+  "/assets/img/uploads/ajinomoto-from-umami-to-microchips.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/ajinomoto-from-umami-to-microchips-233f812cbe-480.webp",
+        "width": 480,
+        "bytes": 18678
+      },
+      {
+        "src": "/assets/img/responsive/ajinomoto-from-umami-to-microchips-233f812cbe-960.webp",
+        "width": 960,
+        "bytes": 55200
+      },
+      {
+        "src": "/assets/img/responsive/ajinomoto-from-umami-to-microchips-233f812cbe-1600.webp",
+        "width": 1600,
+        "bytes": 121158
+      }
+    ]
+  },
+  "/assets/img/uploads/banta-and-the-codd-bottle.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/banta-and-the-codd-bottle-3d4f550e84-480.webp",
+        "width": 480,
+        "bytes": 16240
+      },
+      {
+        "src": "/assets/img/responsive/banta-and-the-codd-bottle-3d4f550e84-960.webp",
+        "width": 960,
+        "bytes": 54836
+      },
+      {
+        "src": "/assets/img/responsive/banta-and-the-codd-bottle-3d4f550e84-1600.webp",
+        "width": 1600,
+        "bytes": 124592
+      }
+    ]
+  },
+  "/assets/img/uploads/bengals-two-european-cheeses.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/bengals-two-european-cheeses-9a86f28eea-480.webp",
+        "width": 480,
+        "bytes": 12930
+      },
+      {
+        "src": "/assets/img/responsive/bengals-two-european-cheeses-9a86f28eea-960.webp",
+        "width": 960,
+        "bytes": 40282
+      },
+      {
+        "src": "/assets/img/responsive/bengals-two-european-cheeses-9a86f28eea-1600.webp",
+        "width": 1600,
+        "bytes": 88588
+      }
+    ]
+  },
+  "/assets/img/uploads/jayaben-desai-and-the-business-of-photographs.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/jayaben-desai-and-the-business-of-photographs-34c0727bf2-480.webp",
+        "width": 480,
+        "bytes": 16554
+      },
+      {
+        "src": "/assets/img/responsive/jayaben-desai-and-the-business-of-photographs-34c0727bf2-960.webp",
+        "width": 960,
+        "bytes": 48460
+      },
+      {
+        "src": "/assets/img/responsive/jayaben-desai-and-the-business-of-photographs-34c0727bf2-1600.webp",
+        "width": 1600,
+        "bytes": 109770
+      }
+    ]
+  },
+  "/assets/img/uploads/the-balm-bobby-fischer-couldnt-find.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-balm-bobby-fischer-couldnt-find-f2857aebbc-480.webp",
+        "width": 480,
+        "bytes": 22240
+      },
+      {
+        "src": "/assets/img/responsive/the-balm-bobby-fischer-couldnt-find-f2857aebbc-960.webp",
+        "width": 960,
+        "bytes": 72294
+      },
+      {
+        "src": "/assets/img/responsive/the-balm-bobby-fischer-couldnt-find-f2857aebbc-1600.webp",
+        "width": 1600,
+        "bytes": 116802
+      }
+    ]
+  },
+  "/assets/img/uploads/the-book-that-became-pather-panchali.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-book-that-became-pather-panchali-5f217ce273-480.webp",
+        "width": 480,
+        "bytes": 21706
+      },
+      {
+        "src": "/assets/img/responsive/the-book-that-became-pather-panchali-5f217ce273-960.webp",
+        "width": 960,
+        "bytes": 75836
+      },
+      {
+        "src": "/assets/img/responsive/the-book-that-became-pather-panchali-5f217ce273-1600.webp",
+        "width": 1600,
+        "bytes": 140716
+      }
+    ]
   }
 }
