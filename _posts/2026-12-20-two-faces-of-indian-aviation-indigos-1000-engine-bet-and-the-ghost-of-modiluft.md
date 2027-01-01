@@ -4,7 +4,7 @@ title: "Two Faces of Indian Aviation: IndiGo's 1,000-Engine Bet and the Ghost of
 subtitle: "Two announcements in December 2026 take us back to the first private airlines of the 1990s and a pair of very different aircraft orders at the 2005 Paris Air Show."
 description: "IndiGo's 1,000-engine CFM order, SpiceJet's proposed rescue, and how the corporate shell of ModiLuft became Royal Airways before turning into SpiceJet."
 image: /assets/img/uploads/two-faces-of-indian-aviation-indigos-1000-engine-bet-and-the-ghost-of-modiluft.jpg
-category: markets
+category: brands
 tags:
   - "LPG era"
   - "Airlines"

@@ -11,7 +11,6 @@ tags:
 - Licence Raj
 - Agriculture
 - Manufacturing
-- Industrial Clusters
 - Energy
 author: sidart
 paginate: false

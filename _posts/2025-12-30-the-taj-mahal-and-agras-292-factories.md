@@ -9,10 +9,8 @@ optimized_image: /assets/img/uploads/the-taj-mahal-and-agras-292-factories.jpg
 category: clusters
 tags:
 - LPG era
-- Industrial Clusters
 - Manufacturing
 - Energy
-- India
 author: sidart
 paginate: false
 main_era: LPG (1991-2010)

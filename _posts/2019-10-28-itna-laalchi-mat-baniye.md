@@ -11,7 +11,6 @@ tags:
 - Licence Raj
 - Advertising
 - Culture & History
-- India
 - Communication
 author: sidart
 paginate: false
@@ -24,7 +23,6 @@ business_types:
 - Advertising & Brands
 regions:
 - All India
-- Global
 cover_alt: Itna Laalchi Mat Baniye editorial cover illustration for theBizdom
 questions:
 - What is the story behind Itna Laalchi Mat Baniye?

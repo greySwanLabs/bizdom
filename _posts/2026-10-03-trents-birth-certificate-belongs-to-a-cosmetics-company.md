@@ -29,7 +29,6 @@ business_types:
 regions:
 - Maharashtra
 - Karnataka
-- Global
 cover_alt: Illustrated collage with Simone Tata and Noel Tata between a Lakmé cosmetics advertisement and storefronts of Littlewoods, Westside and Zudio, with logos of TOMCO, Lakmé, Hindustan Lever, Trent and Littlewoods below
 key_facts:
 - label: 5 Dec 1952

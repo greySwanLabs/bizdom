@@ -9,7 +9,6 @@ optimized_image: /assets/img/uploads/the-princess-on-your-marie-biscuit.jpg
 category: brands
 tags:
 - Pre-1947
-- India
 - Bengal
 - FMCG
 - Food & Beverage

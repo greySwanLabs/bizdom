@@ -9,9 +9,10 @@ image: "/assets/img/uploads/vino-cod-a-forgotten-pharmaceutical-enterprise-of-ca
 optimized_image: "/assets/img/uploads/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta.jpg"
 category: brands
 tags:
-  - "Pre-1947"
-  - "Pharma & Healthcare"
-  - "Bengal"
+- Pre-1947
+- Pharma & Healthcare
+- Bengal
+- Calcutta
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

@@ -8,14 +8,14 @@ image: /assets/img/uploads/the-suiting-brand-that-gave-dinesh-karthik-his-name.j
 optimized_image: /assets/img/uploads/the-suiting-brand-that-gave-dinesh-karthik-his-name.jpg
 category: brands
 tags:
-- Pre-1947
 - Textiles
 - Advertising
 - Gujarat
 - Consumer & Retail
+- Licence Raj
 author: sidart
 paginate: false
-main_era: Crown & Swadeshi (1858-1918)
+main_era: Licence Raj (1947-1991)
 eras_covered:
 - War & Freedom (1919-1947)
 - Licence Raj (1947-1991)

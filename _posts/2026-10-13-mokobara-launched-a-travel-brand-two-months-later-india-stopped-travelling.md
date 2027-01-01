@@ -17,6 +17,7 @@ author: sidart
 paginate: false
 main_era: Current (2010-)
 eras_covered:
+- Licence Raj (1947-1991)
 - LPG (1991-2010)
 - Current (2010-)
 business_types:
@@ -25,7 +26,6 @@ business_types:
 regions:
 - Karnataka
 - All India
-- Global
 cover_alt: Pencil-sketch portraits of Mokobara founders Sangeet Agrawal and Navin Parwal behind yellow, blue and green Mokobara suitcases, a black backpack and a beige duffle bag, with an airport departures hall and a Mokobara store behind them and VIP, Safari, Sauce VC and Peak XV Partners logos below
 key_facts:
 - label: Rs 15 crore

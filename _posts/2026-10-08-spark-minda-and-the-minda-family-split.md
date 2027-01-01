@@ -24,7 +24,6 @@ eras_covered:
 business_houses:
 - Spark Minda
 - Uno Minda
-- Maruti Suzuki
 business_types:
 - Automobiles
 - Engineering & Machinery

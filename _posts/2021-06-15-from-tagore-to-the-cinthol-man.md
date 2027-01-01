@@ -8,9 +8,10 @@ image: /assets/img/uploads/tagore-to-cinthol.jpg
 optimized_image: /assets/img/uploads/tagore-to-cinthol.jpg
 description: How Godrej's celebrity endorsements evolved from Rabindranath Tagore's testimonial for its vegetable soaps to Vinod Khanna on horseback and Imran Khan as the 'Cinthol Man' — a brand ambassador who became Pakistan's Prime Minister.
 tags:
-  - "Licence Raj"
-  - "FMCG"
-  - "Bombay"
+- Licence Raj
+- FMCG
+- Bombay
+- Advertising
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"

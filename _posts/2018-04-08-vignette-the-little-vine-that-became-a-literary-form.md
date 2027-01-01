@@ -11,7 +11,6 @@ tags:
 - Pre-1947
 - Culture & History
 - Publishing & Media
-- Calcutta
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
@@ -20,8 +19,8 @@ eras_covered:
 business_types:
 - Media & Publishing
 regions:
-  - "Global"
-  - "Kolkata & Bengal"
+- Kolkata & Bengal
+- 'Global: UK & Europe'
 cover_alt: 'Vignette: The Little Vine That Became a Literary Form, illustrated for theBizdom'
 key_facts:
 - label: Etymology

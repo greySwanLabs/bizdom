@@ -6,7 +6,7 @@ subtitle: How a Hong Kong shipping family, a connection forged at KKR and India'
 description: How merchant navy captain Harry Banga put Rs 25 crore into Falguni Nayar's Nykaa through a KKR connection and turned it into about Rs 5,000 crore.
 image: /assets/img/uploads/nykaas-first-big-backer-was-a-merchant-navy-captain.jpg
 optimized_image: /assets/img/uploads/nykaas-first-big-backer-was-a-merchant-navy-captain.jpg
-category: markets
+category: founders
 tags:
   - "Current era"
   - "Finance & Markets"
@@ -17,11 +17,10 @@ author: sidart
 paginate: false
 main_era: Current (2010-)
 eras_covered:
+- Licence Raj (1947-1991)
 - LPG (1991-2010)
 - Current (2010-)
-business_houses:
-- Munjal (Hero)
-- Marico (Mariwala)
+business_houses: []
 business_types:
 - Retail & E-commerce
 - Banking & Finance
@@ -29,7 +28,6 @@ business_types:
 regions:
 - Maharashtra
 - Punjab & Haryana
-- Global
 cover_alt: Pencil-sketch collage of Harry Banga, Falguni Nayar and a younger businessman beside the ship T.S. Dufferin off the Gateway of India and a cargo vessel, with Caravel Group and KKR logos at bottom left and Nykaa makeup products and a pink Nykaa bag on the right
 key_facts:
 - label: Rs 25 crore

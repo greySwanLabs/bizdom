@@ -10,8 +10,6 @@ category: markets
 tags:
 - Current era
 - Finance & Markets
-- India
-- Global
 - Energy
 author: sidart
 paginate: false

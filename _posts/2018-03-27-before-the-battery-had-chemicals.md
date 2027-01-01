@@ -23,7 +23,6 @@ business_types:
 - Energy & Oil
 - Engineering & Machinery
 regions:
-- Global
 - 'Global: UK & Europe'
 - 'Global: Americas'
 cover_alt: Leyden jar glass cylinders and brass electrodes beside an early electrical experiment bench

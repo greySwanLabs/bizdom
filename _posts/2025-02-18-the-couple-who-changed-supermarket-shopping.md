@@ -20,7 +20,7 @@ eras_covered:
 business_types:
   - "Retail & E-commerce"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
 sources:
   - title: "Is Data Overhyped?"
     publisher: "TheGreySwan"

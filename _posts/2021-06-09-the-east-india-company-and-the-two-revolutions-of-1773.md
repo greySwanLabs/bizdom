@@ -6,7 +6,7 @@ subtitle: Parliament was trying to rescue a company which had acquired the right
 description: How the East India Company's Bengal revenue troubles and the 1773 Tea Act helped trigger both the Boston Tea Party and India's Regulating Act.
 image: /assets/img/uploads/the-east-india-company-and-the-two-revolutions-of-1773.jpg
 optimized_image: /assets/img/uploads/the-east-india-company-and-the-two-revolutions-of-1773.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Bengal
@@ -24,7 +24,8 @@ business_types:
 - Banking & Finance
 regions:
 - Kolkata & Bengal
-- Global
+- 'Global: UK & Europe'
+- 'Global: Americas'
 cover_alt: Vintage collage of a wooden East India Company tea chest with E.I.C. emblem beside loose tea leaves, shipping crates and an old map
 key_facts:
 - label: Aug 1765
@@ -63,6 +64,8 @@ read_next:
 - thomas-lipton-the-man-who-invented-himself
 - penny-universities-the-coffeehouses-of-london
 - virji-vora-and-the-pepper-trade
+business_houses:
+- East India Company
 ---
 
 For a housewife in Boston contemplating a packet of tea in 1773, there was little obvious connection between her purchase and a rice field in Bengal. One of the striking things about the pamphlets written against the East India Company in the American colonies is that their authors nevertheless made the connection. Mercy Otis Warren, the Massachusetts writer and historian, warned of the prospect of Americans being reduced to the condition of the Company's Asian subjects.

@@ -4,7 +4,7 @@ title: "CESC: The London Company That Switched On Calcutta"
 subtitle: "How a £1,000 British enterprise founded in 1897 became India's pioneering commercial power utility and eventually the cornerstone of the Goenka business empire."
 description: "From a 5.64 square mile licence and a 1,000-kilowatt station on Emambagh Lane to the RP-Sanjiv Goenka Group flagship: the 125-year history of CESC, India's first commercial power utility."
 image: /assets/img/uploads/cesc-the-london-company-that-switched-on-calcutta.jpg
-category: markets
+category: founders
 tags:
   - "Pre-1947"
   - "Energy"

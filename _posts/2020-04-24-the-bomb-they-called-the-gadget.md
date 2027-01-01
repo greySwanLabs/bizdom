@@ -8,9 +8,10 @@ image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 optimized_image: /assets/img/uploads/the-bomb-they-called-the-gadget.jpg
 category: tech
 tags:
-  - "Pre-1947"
-  - "Engineering"
-  - "Global"
+- Pre-1947
+- Engineering
+- Global
+- Defence
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

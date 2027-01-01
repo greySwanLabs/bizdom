@@ -6,9 +6,9 @@ image: "/assets/img/uploads/lalit-modi-man-of-many-season-d83f809a.png"
 optimized_image: "/assets/img/uploads/lalit-modi-man-of-many-season-d83f809a.png"
 category: founders
 tags:
-  - "LPG era"
-  - "Publishing & Media"
-  - "India"
+- LPG era
+- Publishing & Media
+- Culture & History
 author: sidart
 main_era: "LPG (1991-2010)"
 eras_covered:

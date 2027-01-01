@@ -8,9 +8,10 @@ image: /assets/img/uploads/woodlands-and-dasaprakash-the-making-of-the-udupi-hot
 optimized_image: /assets/img/uploads/woodlands-and-dasaprakash-the-making-of-the-udupi-hotel.jpg
 category: "founders"
 tags:
-  - "Pre-1947"
-  - "Food & Beverage"
-  - "Madras"
+- Pre-1947
+- Food & Beverage
+- Madras
+- Karnataka
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

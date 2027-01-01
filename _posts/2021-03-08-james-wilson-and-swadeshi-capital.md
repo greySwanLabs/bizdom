@@ -15,8 +15,9 @@ author: "sidart"
 paginate: False
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
 business_houses:
   - "Tata"
 communities:

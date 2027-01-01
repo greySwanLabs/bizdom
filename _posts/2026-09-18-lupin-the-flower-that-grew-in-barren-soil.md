@@ -10,7 +10,6 @@ category: founders
 tags:
 - Pharma & Healthcare
 - Licence Raj
-- Current era
 - Maharashtra
 author: sidart
 paginate: false

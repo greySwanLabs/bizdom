@@ -24,7 +24,7 @@ business_types:
 regions:
 - Goa
 - Tamil Nadu
-- Global
+- 'Global: UK & Europe'
 cover_alt: Antique wooden printing press with metal type trays and early printed pages in Goa
 key_facts:
 - label: '1556'

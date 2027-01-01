@@ -6,13 +6,14 @@ subtitle: The Gramophone Company initially sent recordings from India to Europe 
 description: Fred Gaisberg recorded in Calcutta in 1902 for pressing in Hanover, and the Gramophone Company opened a Dum Dum record factory in 1908.
 image: /assets/img/uploads/indias-first-gramophone-record-factory.jpg
 optimized_image: /assets/img/uploads/indias-first-gramophone-record-factory.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Calcutta
 - Culture & History
 - Manufacturing
 - Global
+- Publishing & Media
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
@@ -23,7 +24,7 @@ business_types:
 - Consumer Durables & Electronics
 regions:
 - Kolkata & Bengal
-- Global
+- 'Global: UK & Europe'
 cover_alt: Early gramophone factory in Dum Dum with shellac discs, record presses and lac resin
 key_facts:
 - label: '1902'

@@ -24,7 +24,7 @@ business_types:
 - Transport & Logistics
 regions:
 - Maharashtra
-- Global
+- 'Global: UK & Europe'
 cover_alt: Vintage collage of a brass telegraph key beside a cross-section of submarine cable and an old world map
 key_facts:
 - label: 14 June 1870

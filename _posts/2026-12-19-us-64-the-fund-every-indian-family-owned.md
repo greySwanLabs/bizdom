@@ -6,9 +6,8 @@ description: "How a statutory mutual fund built in 1964 came to behave like a fi
 image: /assets/img/uploads/us-64-the-fund-every-indian-family-owned.jpg
 category: markets
 tags:
-  - "LPG era"
-  - "Finance & Markets"
-  - "India"
+- LPG era
+- Finance & Markets
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

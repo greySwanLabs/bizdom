@@ -6,13 +6,13 @@ subtitle: Charles Cornwallis surrendered at Yorktown in 1781. Twelve years later
 description: How Cornwallis Permanent Settlement of 1793 fixed Bengal land tax for zamindars and created a large property market around tax defaults.
 image: /assets/img/uploads/the-general-who-lost-america-and-settled-bengals-land-revenue.jpg
 optimized_image: /assets/img/uploads/the-general-who-lost-america-and-settled-bengals-land-revenue.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Bengal
 - Calcutta
-- Finance & Markets
 - Agriculture
+- Culture & History
 author: sidart
 paginate: false
 main_era: Company Raj (1757-1857)
@@ -65,6 +65,8 @@ read_next:
 - when-indian-weavers-could-walk-away-from-the-east-india-company
 - the-rulebook-written-after-a-famine
 - the-loan-behind-a-shipload-of-malabar-ivory
+business_houses:
+- East India Company
 ---
 
 In the autumn of 1781 Lord Cornwallis surrendered his army at Yorktown, an event remembered chiefly as the decisive British defeat in the American War of Independence. Within five years the same general had arrived in India as governor-general. His most durable contribution to the country's economy was not a military undertaking, but a decision about its agricultural taxes.

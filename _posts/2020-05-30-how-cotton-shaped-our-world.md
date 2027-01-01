@@ -11,14 +11,15 @@ image: "/assets/img/uploads/how-cotton-shaped-our-world-d9038fc3.png"
 optimized_image: "/assets/img/uploads/how-cotton-shaped-our-world-ce2a334a.png"
 category: markets
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Global"
+- Pre-1947
+- Commodities
+- Global
+- Textiles
 author: sidart
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "Company Raj (1757-1857)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
 business_types:
   - "Textiles & Apparel"
 regions:

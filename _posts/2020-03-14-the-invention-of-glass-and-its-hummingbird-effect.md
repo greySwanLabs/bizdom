@@ -22,7 +22,7 @@ business_types:
   - "Engineering & Machinery"
   - "Crafts & Small Industry"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
 ---
 ---
 

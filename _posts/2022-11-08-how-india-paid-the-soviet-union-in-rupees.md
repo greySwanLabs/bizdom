@@ -12,7 +12,6 @@ tags:
 - Global
 - Finance & Markets
 - Commodities
-- India
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)
@@ -24,9 +23,9 @@ business_types:
 - Commodities
 - Steel, Metals & Mining
 regions:
-- Global
 - All India
 - Madhya Pradesh & Chhattisgarh
+- 'Global: UK & Europe'
 cover_alt: Vintage Indian steel plant, tea chests and cotton bales beside Soviet trade ledger books
 key_facts:
 - label: December 1953

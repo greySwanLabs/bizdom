@@ -12,7 +12,6 @@ tags:
 - Finance & Markets
 - Maharashtra
 - Consumer & Retail
-- Global
 author: sidart
 paginate: false
 main_era: Current (2010-)

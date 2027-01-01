@@ -6,11 +6,10 @@ description: "An all-4G network, free domestic voice calls on Jio plans and the 
 image: /assets/img/uploads/jio-2016-the-price-war-that-ended-indian-telecoms-crowd.jpg
 category: tech
 tags:
-  - "Current era"
-  - "Communication"
-  - "Technology"
-  - "India"
-  - "Bombay"
+- Current era
+- Communication
+- Technology
+- Bombay
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

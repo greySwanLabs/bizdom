@@ -8,9 +8,10 @@ image: /assets/img/uploads/davar-and-chhotalal-the-men-who-built-indias-cotton-m
 optimized_image: /assets/img/uploads/davar-and-chhotalal-the-men-who-built-indias-cotton-mill-industry.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Textiles"
-  - "Bombay"
+- Pre-1947
+- Textiles
+- Bombay
+- Gujarat
 author: sidart
 paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"

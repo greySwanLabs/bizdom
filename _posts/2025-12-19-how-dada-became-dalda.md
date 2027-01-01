@@ -8,9 +8,8 @@ image: /assets/img/uploads/how-dada-became-dalda.jpg
 optimized_image: /assets/img/uploads/how-dada-became-dalda.jpg
 category: brands
 tags:
-  - "Pre-1947"
-  - "FMCG"
-  - "India"
+- Pre-1947
+- FMCG
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

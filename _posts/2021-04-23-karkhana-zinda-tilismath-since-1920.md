@@ -6,9 +6,10 @@ author: sidart
 image: "/assets/img/uploads/karkhana-zinda-tilismath-since-1920-c8c59b39.jpg"
 category: brands
 tags:
-  - "Pre-1947"
-  - "Pharma & Healthcare"
-  - "South India"
+- Pre-1947
+- Pharma & Healthcare
+- South India
+- Advertising
 subtitle: Made during the Nizams rule in Hyderabad.
 description: Har Ghar Ki Dawa, Zinda Tilismath! One of the most trusted remedy passed
   on by generations (in Hyderabad) to treat many household ailments.

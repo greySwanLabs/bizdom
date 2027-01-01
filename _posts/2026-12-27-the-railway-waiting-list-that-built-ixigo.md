@@ -26,7 +26,6 @@ business_types:
 regions:
 - Delhi NCR
 - All India
-- Global
 cover_alt: Cover artwork with an Indian Railways WAP-7 electric locomotive at a platform, Aloke Bajpai and Rajnish Kumar holding model airplanes under the ixigo logo and title, with IRCTC and MakeMyTrip logos
 key_facts:
 - label: Rs 17

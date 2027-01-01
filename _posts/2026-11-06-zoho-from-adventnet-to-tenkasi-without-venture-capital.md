@@ -6,10 +6,11 @@ description: "How a 1996 telecom-software firm turned down Silicon Valley invest
 image: /assets/img/uploads/zoho-from-adventnet-to-tenkasi-without-venture-capital.jpg
 category: tech
 tags:
-  - "LPG era"
-  - "Technology"
-  - "Tamil Nadu"
-  - "South India"
+- LPG era
+- Technology
+- Tamil Nadu
+- South India
+- Madras
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

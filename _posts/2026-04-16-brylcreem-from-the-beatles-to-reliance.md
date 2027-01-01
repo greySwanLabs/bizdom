@@ -8,10 +8,9 @@ image: "/assets/img/uploads/brylcreem-from-the-beatles-to-reliance.jpg"
 optimized_image: "/assets/img/uploads/brylcreem-from-the-beatles-to-reliance.jpg"
 category: "brands"
 tags:
-  - "LPG era"
-  - "Current era"
-  - "FMCG"
-  - "Consumer & Retail"
+- LPG era
+- FMCG
+- Consumer & Retail
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"

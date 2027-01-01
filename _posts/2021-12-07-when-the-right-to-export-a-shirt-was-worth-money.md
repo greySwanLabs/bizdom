@@ -26,7 +26,6 @@ business_types:
 regions:
 - Tamil Nadu
 - Delhi NCR
-- Global
 cover_alt: Vintage garment export collage of folded khaki trousers and sewing machine beside fabric rolls and a shipping crate with freight tags
 key_facts:
 - label: '1974'

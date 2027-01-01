@@ -6,12 +6,11 @@ description: "An American chipmaker's 1985 Bangalore experiment helped establish
 image: /assets/img/uploads/the-bullock-cart-satellite-dish-how-texas-instruments-came-to-bangalore.jpg
 category: tech
 tags:
-  - "Licence Raj"
-  - "Technology"
-  - "Communication"
-  - "India"
-  - "Karnataka"
-  - "Engineering"
+- Licence Raj
+- Technology
+- Communication
+- Karnataka
+- Engineering
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

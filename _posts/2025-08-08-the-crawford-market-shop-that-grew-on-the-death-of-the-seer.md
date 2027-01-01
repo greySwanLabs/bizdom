@@ -12,7 +12,6 @@ tags:
 - Consumer & Retail
 - Engineering
 - Bombay
-- India
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)

@@ -6,7 +6,7 @@ subtitle: "How Assam's tea gardens, coal mines and railways led to the discovery
 description: "How Assam's tea gardens, coal mines and railways led to the discovery of oil and the eventual creation of Oil India Limited."
 image: "/assets/img/uploads/the-jungle-origins-of-indian-petroleum.jpg"
 optimized_image: "/assets/img/uploads/the-jungle-origins-of-indian-petroleum.jpg"
-category: "markets"
+category: clusters
 tags:
   - "Pre-1947"
   - "Assam"
@@ -15,8 +15,10 @@ author: "sidart"
 paginate: False
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "Licence Raj (1947-1991)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_houses:
   - "Burmah Shell"
 communities:

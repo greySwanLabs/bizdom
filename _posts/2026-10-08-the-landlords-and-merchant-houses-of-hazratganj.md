@@ -6,7 +6,7 @@ subtitle: How Awadh’s taluqdars, Marwari property developers, Parsi merchants 
 description: How Awadh taluqdars, Marwari Halwasiyas, Parsi merchants and Sindhi cinema operators built Lucknow's Hazratganj into a grand commercial boulevard.
 image: /assets/img/uploads/the-landlords-and-merchant-houses-of-hazratganj.jpg
 optimized_image: /assets/img/uploads/the-landlords-and-merchant-houses-of-hazratganj.jpg
-category: clusters
+category: culture
 tags:
 - Pre-1947
 - North India

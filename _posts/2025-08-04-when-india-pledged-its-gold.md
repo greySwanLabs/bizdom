@@ -8,9 +8,8 @@ image: /assets/img/uploads/when-india-pledged-its-gold.jpg
 optimized_image: /assets/img/uploads/when-india-pledged-its-gold.jpg
 category: markets
 tags:
-  - "LPG era"
-  - "Finance & Markets"
-  - "India"
+- LPG era
+- Finance & Markets
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

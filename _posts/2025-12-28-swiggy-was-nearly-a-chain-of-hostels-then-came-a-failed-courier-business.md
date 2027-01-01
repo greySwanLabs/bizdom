@@ -25,7 +25,6 @@ business_types:
 regions:
 - Karnataka
 - All India
-- Global
 cover_alt: Cover artwork showing the three Swiggy co-founders seated at a table beside a Swiggy delivery rider on a motorbike in Bengaluru, with a courier parcel box nearby and Zomato and Foodpanda logos
 key_facts:
 - label: 40 orders a day

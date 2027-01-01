@@ -6,19 +6,19 @@ description: "The Amalner oil mill, the exit of IBM, the Santoor soap business a
 image: /assets/img/uploads/wipro-the-vanaspati-company-that-wrote-software.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Technology"
-  - "Consumer & Retail"
-  - "FMCG"
-  - "India"
-  - "Karnataka"
+- Licence Raj
+- Technology
+- Consumer & Retail
+- FMCG
+- Karnataka
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_houses:
   - "Premji (Wipro)"
 communities:

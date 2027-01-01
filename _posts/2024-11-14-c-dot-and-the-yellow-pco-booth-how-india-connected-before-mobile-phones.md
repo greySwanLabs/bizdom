@@ -6,9 +6,10 @@ description: "How Sam Pitroda's C-DOT built a digital exchange for Indian villag
 image: /assets/img/uploads/c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones.jpg
 category: tech
 tags:
-  - "Licence Raj"
-  - "Communication"
-  - "Delhi"
+- Licence Raj
+- Communication
+- Delhi
+- Technology
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

@@ -27,7 +27,6 @@ business_types:
 regions:
 - Rajasthan
 - Maharashtra
-- Global
 cover_alt: Portraits of Minimalist co-founders Mohit and Rahul Yadav beside Minimalist Niacinamide 10%, Salicylic Acid 2% and Sepicalm 3% skincare bottles and packaging, with the blue Hindustan Unilever Limited logo above
 key_facts:
 - label: Rs 2,955 crore

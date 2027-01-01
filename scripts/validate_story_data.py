@@ -21,6 +21,15 @@ APPROVED_FIELDS = {
 }
 BANNED = APPROVED.get("banned") or {}
 BROAD_ERAS = set(APPROVED.get("eras") or [])
+ERA_TO_BROAD = {
+    "Before 1757": "Pre-1947",
+    "Company Raj (1757-1857)": "Pre-1947",
+    "Crown & Swadeshi (1858-1918)": "Pre-1947",
+    "War & Freedom (1919-1947)": "Pre-1947",
+    "Licence Raj (1947-1991)": "Licence Raj",
+    "LPG (1991-2010)": "LPG era",
+    "Current (2010-)": "Current era",
+}
 VALID_ERAS_FULL = set(APPROVED.get("detailed_eras") or [])
 
 for path in sorted((ROOT / "_posts").glob("*.md")):
@@ -67,8 +76,21 @@ for path in sorted((ROOT / "_posts").glob("*.md")):
             if approved_key and v not in (APPROVED.get(approved_key) or []):
                 warnings.append(f"{path.name}: unapproved {field} value {v!r} (add to _data/approved_tags.yml if intentional)")
 
-    if not (set(tags) & BROAD_ERAS):
-        errors.append(f"{path.name}: missing era tag (one of {sorted(BROAD_ERAS)})")
+    era_tags = [t for t in tags if t in BROAD_ERAS]
+    main_era = meta.get("main_era")
+    expected_broad = ERA_TO_BROAD.get(main_era)
+    if len(era_tags) != 1 or era_tags[0] != expected_broad:
+        errors.append(f"{path.name}: must have exactly one era tag matching main_era ({main_era!r} -> {expected_broad!r}), found {era_tags}")
+    ec_list = meta.get("eras_covered") or []
+    if isinstance(ec_list, str):
+        ec_list = [ec_list]
+    if main_era not in ec_list:
+        errors.append(f"{path.name}: main_era {main_era!r} is not listed in eras_covered")
+    reg_list = meta.get("regions") or []
+    if isinstance(reg_list, str):
+        reg_list = [reg_list]
+    if "Global" in reg_list and len(reg_list) > 1:
+        errors.append(f"{path.name}: region 'Global' must not appear beside named regions")
 
     for required_field in ("business_types", "regions"):
         rvals = meta.get(required_field) or []

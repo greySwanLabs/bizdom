@@ -6,13 +6,12 @@ subtitle: How General Electric's Indian back office acquired a particularly cove
 description: How General Electric's Indian back office acquired a particularly coveted Wall Street ticker.
 image: /assets/img/uploads/from-ge-to-g.jpg
 optimized_image: /assets/img/uploads/from-ge-to-g.jpg
-category: founders
+category: tech
 tags:
 - LPG era
 - Technology
 - Delhi
 - Global
-- India
 author: sidart
 paginate: false
 main_era: LPG (1991-2010)
@@ -23,7 +22,6 @@ business_types:
 - Telecom & IT
 regions:
 - Delhi NCR
-- Global
 - 'Global: Americas'
 cover_alt: From GE to G editorial cover illustration for theBizdom
 questions:

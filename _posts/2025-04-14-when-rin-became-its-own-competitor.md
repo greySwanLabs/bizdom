@@ -20,8 +20,8 @@ eras_covered:
 business_houses:
   - "Hindustan Lever (Unilever)"
 business_types:
-  - "FMCG & Personal Care"
-  - "Capital Markets"
+- FMCG & Personal Care
+- Advertising & Brands
 regions:
   - "All India"
 ---

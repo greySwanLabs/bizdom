@@ -8,9 +8,10 @@ image: /assets/img/uploads/polson-the-butter-brand-that-led-to-the-birth-of-amul
 optimized_image: /assets/img/uploads/polson-the-butter-brand-that-led-to-the-birth-of-amul.jpg
 category: brands
 tags:
-  - "Pre-1947"
-  - "Consumer & Retail"
-  - "Bombay"
+- Pre-1947
+- Consumer & Retail
+- Bombay
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

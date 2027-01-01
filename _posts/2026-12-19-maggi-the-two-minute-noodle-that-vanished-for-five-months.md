@@ -8,11 +8,10 @@ image: "/assets/img/uploads/maggi-the-two-minute-noodle-that-vanished-for-five-m
 optimized_image: "/assets/img/uploads/maggi-the-two-minute-noodle-that-vanished-for-five-months.jpg"
 category: "brands"
 tags:
-  - "Current era"
-  - "Food & Beverage"
-  - "FMCG"
-  - "Consumer & Retail"
-  - "Global"
+- Current era
+- Food & Beverage
+- FMCG
+- Consumer & Retail
 author: "sidart"
 paginate: False
 main_era: "Current (2010-)"

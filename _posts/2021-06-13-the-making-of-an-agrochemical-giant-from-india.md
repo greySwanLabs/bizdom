@@ -11,9 +11,9 @@ optimized_image: "/assets/img/uploads/the-making-of-an-agrochemical-giant-from-i
 image: "/assets/img/uploads/the-making-of-an-agrochemical-giant-from-india-73d47e53.png"
 category: founders
 tags:
-  - "Licence Raj"
-  - "Commodities"
-  - "Bombay"
+- Licence Raj
+- Bombay
+- Agriculture
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"

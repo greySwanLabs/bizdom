@@ -8,9 +8,10 @@ image: /assets/img/uploads/the-mathematician-who-beat-the-casino.jpg
 optimized_image: /assets/img/uploads/the-mathematician-who-beat-the-casino.jpg
 category: tech
 tags:
-  - "Licence Raj"
-  - "Finance & Markets"
-  - "Global"
+- Licence Raj
+- Finance & Markets
+- Global
+- Technology
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
@@ -20,7 +21,7 @@ business_types:
   - "Telecom & IT"
   - "Capital Markets"
 regions:
-  - "Global"
+- 'Global: Americas'
 sources:
   - title: "The Master Algorithm of Money Making"
     publisher: "TheGreySwan"

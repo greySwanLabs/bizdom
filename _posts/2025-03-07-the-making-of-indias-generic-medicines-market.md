@@ -9,9 +9,8 @@ image: "/assets/img/uploads/the-making-of-indias-generic-medicines-market.jpg"
 optimized_image: "/assets/img/uploads/the-making-of-indias-generic-medicines-market.jpg"
 category: markets
 tags:
-  - "Current era"
-  - "Pharma & Healthcare"
-  - "India"
+- Current era
+- Pharma & Healthcare
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

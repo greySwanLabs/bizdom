@@ -13,14 +13,14 @@ subtitle: The invention of cold cream is credited to a physician in second-centu
   Greece.
 description: One of the first people who used cold cream was Galen, a physician working
   in second century Greece. He made it by mixing white wax and olive oil.
-main_era: "Crown & Swadeshi (1858-1918)"
+main_era: Before 1757
 eras_covered:
   - "Before 1757"
   - "Current (2010-)"
 business_types:
   - "FMCG & Personal Care"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
 ---
 ---
 

@@ -10,6 +10,8 @@ tags:
 - Pre-1947
 - Commodities
 - South India
+- Textiles
+- Indian Ocean
 date: '2020-07-11 19:52:47'
 subtitle: The present-day Andhra Pradesh has about 600 km long coastline and it would be very hard to ignore their maritime history.
 main_era: Before 1757

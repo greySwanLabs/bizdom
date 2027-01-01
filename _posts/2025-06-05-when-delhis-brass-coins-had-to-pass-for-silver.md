@@ -11,7 +11,6 @@ tags:
 - Pre-1947
 - Delhi
 - Finance & Markets
-- India
 - Global
 author: sidart
 paginate: false

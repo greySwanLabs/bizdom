@@ -9,7 +9,6 @@ optimized_image: /assets/img/uploads/when-indian-football-had-only-70-minutes.jp
 category: culture
 tags:
 - Licence Raj
-- India
 - Maharashtra
 - South India
 - Culture & History

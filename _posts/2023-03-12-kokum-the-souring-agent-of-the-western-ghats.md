@@ -19,7 +19,9 @@ eras_covered:
 business_types:
   - "Food & Beverage"
 regions:
-  - "All India"
+- Maharashtra
+- Goa
+- Karnataka
 ---
 ---
 

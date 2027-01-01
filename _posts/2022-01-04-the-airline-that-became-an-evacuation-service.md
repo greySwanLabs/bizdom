@@ -6,16 +6,16 @@ subtitle: In the summer of 1990, the network that had carried Indian workers to 
 description: How the 1990 Iraqi invasion of Kuwait turned Gulf labour routes into a massive airlift and strained Indian household and national finances.
 image: /assets/img/uploads/the-airline-that-became-an-evacuation-service.jpg
 optimized_image: /assets/img/uploads/the-airline-that-became-an-evacuation-service.jpg
-category: markets
+category: culture
 tags:
-- LPG era
 - Airlines
 - Global
 - Logistics
-- Finance & Markets
+- Licence Raj
+- Culture & History
 author: sidart
 paginate: false
-main_era: LPG (1991-2010)
+main_era: Licence Raj (1947-1991)
 eras_covered:
 - Licence Raj (1947-1991)
 - LPG (1991-2010)

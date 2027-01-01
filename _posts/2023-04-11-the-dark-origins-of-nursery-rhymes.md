@@ -8,9 +8,10 @@ image: /assets/img/uploads/the-dark-origins-of-nursery-rhymes.jpg
 optimized_image: /assets/img/uploads/the-dark-origins-of-nursery-rhymes.jpg
 category: "culture"
 tags:
-  - "Pre-1947"
-  - "Culture & History"
-  - "Global"
+- Pre-1947
+- Culture & History
+- Global
+- Publishing & Media
 author: sidart
 main_era: "Before 1757"
 eras_covered:

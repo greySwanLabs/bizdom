@@ -16,8 +16,10 @@ author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
-  - "Licence Raj (1947-1991)"
-  - "Current (2010-)"
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- Current (2010-)
 business_houses:
   - "TVS"
 communities:

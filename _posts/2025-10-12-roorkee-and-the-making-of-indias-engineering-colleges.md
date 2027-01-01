@@ -6,12 +6,13 @@ subtitle: How canals, military engineers and the Public Works Department shaped 
 description: Roorkee opened in 1848, yet India paid £192,048 to train European engineers at Cooper's Hill in Surrey. How canals, PWD and mill owners shaped engineering...
 image: /assets/img/uploads/roorkee-and-the-making-of-indias-engineering-colleges.jpg
 optimized_image: /assets/img/uploads/roorkee-and-the-making-of-indias-engineering-colleges.jpg
-category: "markets"
+category: culture
 tags:
-  - "Pre-1947"
-  - "Engineering"
-  - "North India"
-  - "Education"
+- Pre-1947
+- Engineering
+- North India
+- Education
+- Culture & History
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)
@@ -23,7 +24,6 @@ eras_covered:
 - LPG (1991-2010)
 business_houses:
 - East India Company
-- Tata
 business_types:
 - Education
 - Engineering & Machinery

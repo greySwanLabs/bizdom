@@ -8,9 +8,11 @@ image: /assets/img/uploads/from-cambay-to-zanzibar-the-gujarati-merchants-of-the
 optimized_image: /assets/img/uploads/from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Indian Ocean"
+- Pre-1947
+- Commodities
+- Indian Ocean
+- Textiles
+- Gujarat
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

@@ -18,7 +18,7 @@ eras_covered:
 business_types:
   - "Telecom & IT"
 regions:
-  - "Global"
+- 'Global: Americas'
 ---
 ---
 

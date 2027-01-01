@@ -24,8 +24,9 @@ business_types:
 - Transport & Logistics
 regions:
 - Maharashtra
-- Global
 - Gujarat
+- 'Global: UK & Europe'
+- 'Global: Gulf & Africa'
 cover_alt: Early 1800s voyage map from Europe through Constantinople and Baghdad to Bombay harbour
 key_facts:
 - label: 2 July 1802

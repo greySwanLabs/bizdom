@@ -24,7 +24,8 @@ business_types:
 regions:
 - Delhi NCR
 - All India
-- Global
+- 'Global: China & East Asia'
+- 'Global: Gulf & Africa'
 cover_alt: Blue Tokai founders Matt Chitharanjan and Namrata Asthana beside Blue Tokai peacock-logo coffee bags and a cup of coffee, with a Blue Tokai street café, Tokyo storefront and Starbucks logo in the background
 key_facts:
 - label: Rs 518 crore

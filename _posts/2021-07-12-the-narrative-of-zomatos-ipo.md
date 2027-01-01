@@ -13,9 +13,10 @@ category: markets
 tags:
 - Current era
 - Finance & Markets
-- India
+- Food & Beverage
 main_era: Current (2010-)
 eras_covered:
+- LPG (1991-2010)
 - Current (2010-)
 business_types:
   - "Food & Beverage"

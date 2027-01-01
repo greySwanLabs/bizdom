@@ -8,9 +8,10 @@ image: /assets/img/uploads/why-stationery-and-stationary-sound-alike.jpg
 optimized_image: /assets/img/uploads/why-stationery-and-stationary-sound-alike.jpg
 category: "culture"
 tags:
-  - "Pre-1947"
-  - "Culture & History"
-  - "Global"
+- Pre-1947
+- Culture & History
+- Global
+- Publishing & Media
 author: sidart
 paginate: false
 main_era: "Before 1757"

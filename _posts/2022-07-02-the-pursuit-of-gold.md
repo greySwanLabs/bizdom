@@ -4,20 +4,22 @@ author: sidart
 layout: post
 date: '2022-07-02 12:15:05'
 image: /assets/img/uploads/the-pursuit-of-gold-52bea965.png
-category: markets
+category: clusters
 tags:
 - Pre-1947
-- Finance & Markets
 - South India
+- Karnataka
+- Commodities
 description: History is not merely a record of the past. History is a full of stories. Stories of strife and conflict, sacrifice and triumph, deceit and treachery, hope and despair. This is a history of Hopeium of Gold.
 subtitle: Kolar Gold Fields in Karnataka is known as ‘Little England’. There are good reasons for this name. Gold has been mined here for ages
 main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
+- Company Raj (1757-1857)
 - Crown & Swadeshi (1858-1918)
 - War & Freedom (1919-1947)
 - Licence Raj (1947-1991)
 business_types:
-- Gems & Jewellery
+- Steel, Metals & Mining
 regions:
 - Karnataka
 key_facts:

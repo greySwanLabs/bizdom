@@ -23,7 +23,6 @@ business_types:
 - Banking & Finance
 regions:
 - Gujarat
-- Global
 - 'Global: Americas'
 cover_alt: A silver Mughal rupee coin beside silver bars and a wooden balance scale
 key_facts:

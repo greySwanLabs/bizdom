@@ -6,13 +6,14 @@ subtitle: Why a struggling truck-booking startup turned to bike taxis, what Rapi
 description: Rapido replaced 20 per cent auto commissions with a Rs 15 daily subscription, forcing Ola and Uber to follow. Here is how its model and Swiggy rivalry grew.
 image: /assets/img/uploads/the-rs-15-subscription-behind-rapidos-3-billion-rise.jpg
 optimized_image: /assets/img/uploads/the-rs-15-subscription-behind-rapidos-3-billion-rise.jpg
-category: markets
+category: brands
 tags:
 - Current era
 - Auto & Mobility
 - Consumer & Retail
 - Finance & Markets
 - Karnataka
+- Logistics
 author: sidart
 paginate: false
 main_era: Current (2010-)
@@ -25,7 +26,6 @@ business_types:
 regions:
 - Karnataka
 - All India
-- Global
 cover_alt: Illustrated portraits of the three Rapido co-founders beside a yellow Rapido motorcycle and a yellow-and-green Rapido autorickshaw under the Rapido logo, with Ola, Uber and Swiggy logos at the bottom
 key_facts:
 - label: Rs 15

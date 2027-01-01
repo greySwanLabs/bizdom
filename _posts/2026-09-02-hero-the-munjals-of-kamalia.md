@@ -6,12 +6,11 @@ description: "How four brothers displaced by Partition built a bicycle-parts wor
 image: /assets/img/uploads/hero-the-munjals-of-kamalia.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Auto & Mobility"
-  - "Engineering"
-  - "Punjab"
-  - "North India"
-  - "India"
+- Licence Raj
+- Auto & Mobility
+- Engineering
+- Punjab
+- North India
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

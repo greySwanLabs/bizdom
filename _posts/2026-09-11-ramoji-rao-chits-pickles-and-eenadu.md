@@ -6,13 +6,12 @@ description: "How a chit-fund entrepreneur reinvented Telugu journalism with dis
 image: /assets/img/uploads/ramoji-rao-chits-pickles-and-eenadu.jpg
 category: "founders"
 tags:
-  - "Licence Raj"
-  - "Publishing & Media"
-  - "Cinema"
-  - "Food & Beverage"
-  - "Finance & Markets"
-  - "South India"
-  - "India"
+- Licence Raj
+- Publishing & Media
+- Cinema
+- Food & Beverage
+- Finance & Markets
+- South India
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

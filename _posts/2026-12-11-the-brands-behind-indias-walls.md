@@ -6,7 +6,7 @@ subtitle: "How Astral and Polycab won over the plumbers and electricians who dec
 description: "The stories of Sandeep Engineer's Astral and Inder Jaisinghani's Polycab, two Bombay-linked builders of brands built on trade relationships with installers."
 image: /assets/img/uploads/the-brands-behind-indias-walls.jpg
 optimized_image: /assets/img/uploads/the-brands-behind-indias-walls.jpg
-category: founders
+category: brands
 tags:
   - "Current era"
   - "Engineering"

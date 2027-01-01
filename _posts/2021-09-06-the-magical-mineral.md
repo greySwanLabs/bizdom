@@ -21,7 +21,7 @@ business_types:
   - "Gems & Jewellery"
   - "Words & Ideas"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
 ---
 ---
 

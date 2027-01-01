@@ -24,7 +24,6 @@ business_types:
 regions:
 - Maharashtra
 - All India
-- Global
 cover_alt: Amitava Saha in a blue and yellow Xpressbees polo shirt beside blue and yellow Xpressbees container trucks and vans outside a sorting hub, with Xpressbees, FirstCry, Alibaba.com, Blackstone and Delhivery logos above
 key_facts:
 - label: $1.4 billion

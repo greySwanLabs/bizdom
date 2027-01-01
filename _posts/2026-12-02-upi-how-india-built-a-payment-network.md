@@ -6,10 +6,9 @@ description: "How a bank-owned payment utility combined instant transfers, inter
 image: /assets/img/uploads/upi-how-india-built-a-payment-network.jpg
 category: markets
 tags:
-  - "Current era"
-  - "Technology"
-  - "Finance & Markets"
-  - "India"
+- Current era
+- Technology
+- Finance & Markets
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

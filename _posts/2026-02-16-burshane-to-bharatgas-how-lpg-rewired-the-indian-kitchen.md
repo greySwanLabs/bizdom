@@ -4,7 +4,7 @@ title: "Burshane to Bharatgas: How LPG Rewired the Indian Kitchen"
 subtitle: "From Burmah-Shell's 1955 struggle to find 25 takers for bottled gas in Solapur to nearly 33 crore LPG households, the seventy-year makeover of the Indian kitchen."
 description: "How Burmah-Shell's Burshane brand, nationalised as Bharatgas in 1976, and rivals like Indane turned bottled cooking gas from a suspicious luxury into an Indian kitchen essential."
 image: /assets/img/uploads/burshane-to-bharatgas-how-lpg-rewired-the-indian-kitchen.jpg
-category: markets
+category: brands
 tags:
   - "Licence Raj"
   - "Energy"

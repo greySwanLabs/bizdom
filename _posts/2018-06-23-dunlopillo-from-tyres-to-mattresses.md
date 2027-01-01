@@ -8,17 +8,16 @@ image: "/assets/img/uploads/dunlopillo-from-tyres-to-mattresses.jpg"
 optimized_image: "/assets/img/uploads/dunlopillo-from-tyres-to-mattresses.jpg"
 category: brands
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Bengal"
+- Pre-1947
+- Bengal
+- Consumer & Retail
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"
 eras_covered:
   - "War & Freedom (1919-1947)"
 business_types:
-  - "Consumer Durables & Electronics"
-  - "Agriculture & Plantations"
+- Consumer Durables & Electronics
 regions:
   - "Kolkata & Bengal"
 ---

@@ -8,9 +8,8 @@ image: /assets/img/uploads/wheeler-higginbotham-railway-booksellers.jpg
 optimized_image: /assets/img/uploads/wheeler-higginbotham-railway-booksellers.jpg
 category: "founders"
 tags:
-  - "Pre-1947"
-  - "Publishing & Media"
-  - "India"
+- Pre-1947
+- Publishing & Media
 author: sidart
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:

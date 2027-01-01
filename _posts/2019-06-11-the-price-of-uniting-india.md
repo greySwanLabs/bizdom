@@ -6,11 +6,9 @@ subtitle: How the privy purse became the financial instrument for integrating In
 description: How the privy purse became the financial instrument for integrating India's princely states.
 image: /assets/img/uploads/the-price-of-uniting-india.jpg
 optimized_image: /assets/img/uploads/the-price-of-uniting-india.jpg
-category: markets
+category: culture
 tags:
 - Licence Raj
-- India
-- Finance & Markets
 - Culture & History
 - North India
 author: sidart

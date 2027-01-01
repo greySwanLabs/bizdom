@@ -23,8 +23,9 @@ business_types:
 - Agriculture & Plantations
 regions:
 - Tamil Nadu
-- North East
-- Global
+- 'Global: UK & Europe'
+- 'Global: Americas'
+- Kolkata & Bengal
 cover_alt: Vintage collage of dried cinchona bark beside a brown bottle labelled QUININE, a tin of cinchona bark, a mortar and a Nilgiris map
 key_facts:
 - label: '1820'

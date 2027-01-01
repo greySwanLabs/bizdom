@@ -9,7 +9,6 @@ optimized_image: /assets/img/uploads/the-element-found-in-andhra-pradesh.jpg
 category: tech
 tags:
 - Pre-1947
-- India
 - South India
 - Technology
 - Manufacturing
@@ -24,7 +23,7 @@ business_types:
 regions:
 - Andhra & Telangana
 - Tamil Nadu
-- Global
+- 'Global: UK & Europe'
 cover_alt: 1868 solar eclipse sketches and prism spectra over coastal Andhra observatory
 questions:
 - How do scientists identify an element using spectroscopy?

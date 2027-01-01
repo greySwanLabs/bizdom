@@ -18,7 +18,8 @@ eras_covered:
 business_types:
   - "Banking & Finance"
 regions:
-  - "Global"
+- 'Global: UK & Europe'
+- All India
 ---
 ---
 

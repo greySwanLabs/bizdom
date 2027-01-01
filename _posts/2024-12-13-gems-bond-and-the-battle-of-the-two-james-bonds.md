@@ -8,9 +8,11 @@ image: "/assets/img/uploads/gems-bond-and-the-battle-of-the-two-james-bonds.jpg"
 optimized_image: "/assets/img/uploads/gems-bond-and-the-battle-of-the-two-james-bonds.jpg"
 category: "brands"
 tags:
-  - "Consumer & Retail"
-  - "Publishing & Media"
-  - "Current era"
+- Consumer & Retail
+- Publishing & Media
+- Current era
+- Food & Beverage
+- Advertising
 business_houses:
   - "Cadbury (Mondelez)"
 author: "sidart"
@@ -24,9 +26,9 @@ business_types:
   - "Advertising & Brands"
   - "Food & Beverage"
 regions:
-  - "All India"
-  - "Delhi NCR"
-  - "Global"
+- All India
+- Delhi NCR
+- 'Global: UK & Europe'
 ---
 
 On 25 May 2007, the Delhi High Court granted Cadbury India an interim injunction against a small confectionery manufacturer called Neeraj Food Products. The latter had been selling chocolates under the name James Bond, in little blue packets that looked remarkably like Cadbury Gems.

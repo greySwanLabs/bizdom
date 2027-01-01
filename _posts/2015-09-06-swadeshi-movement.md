@@ -6,11 +6,12 @@ subtitle: The Original Atmanirbhar Bharat Abhiyan
 description: The story of Swadeshi Movement and how it shaped our trade and industries.
 image: /assets/img/uploads/swadeshi-movement-371ec32c.png
 optimized_image: /assets/img/uploads/swadeshi-movement-673b7c4e.png
-category: markets
+category: culture
 tags:
-  - "Pre-1947"
-  - "Bengal"
-  - "Textiles"
+- Pre-1947
+- Bengal
+- Textiles
+- Culture & History
 business_houses:
   - "Tata"
 author: sidart
@@ -18,12 +19,14 @@ main_era: Crown & Swadeshi (1858-1918)
 eras_covered:
 - Crown & Swadeshi (1858-1918)
 - War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
 business_types:
 - Policy & Regulation
 - Textiles & Apparel
 regions:
 - Kolkata & Bengal
 - Maharashtra
+- Punjab & Haryana
 key_facts:
 - label: Meaning
   value: Buy Indian goods, boycott British ones

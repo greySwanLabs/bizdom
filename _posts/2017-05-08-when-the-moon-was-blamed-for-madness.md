@@ -12,7 +12,6 @@ tags:
 - Culture & History
 - Pharma & Healthcare
 - Global
-- India
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

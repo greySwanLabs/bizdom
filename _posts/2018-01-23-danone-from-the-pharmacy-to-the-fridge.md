@@ -24,7 +24,6 @@ business_types:
 - Food & Beverage
 - FMCG & Personal Care
 regions:
-- Global
 - 'Global: Americas'
 cover_alt: Vintage yoghurt jars and milk bottles beside an early twentieth century pharmacy counter
 questions:

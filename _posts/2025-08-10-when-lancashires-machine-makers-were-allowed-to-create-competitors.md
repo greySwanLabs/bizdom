@@ -13,6 +13,7 @@ tags:
 - Maharashtra
 - Manufacturing
 - Global
+- Bombay
 author: sidart
 paginate: false
 main_era: Company Raj (1757-1857)
@@ -26,7 +27,6 @@ business_types:
 regions:
 - Maharashtra
 - 'Global: UK & Europe'
-- Global
 cover_alt: Victorian textile machinery crates being loaded for Bombay beside drawings of ring spinning frames
 key_facts:
 - label: 10 August 1843

@@ -8,9 +8,10 @@ description: Mr. Lipton created his own currency, expanded the tea market, and p
 image: "/assets/img/uploads/thomas-lipton-the-man-who-invented-himself-b7221b41.jpg"
 category: founders
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Global"
+- Pre-1947
+- Commodities
+- Global
+- Food & Beverage
 author: sidart
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:

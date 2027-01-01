@@ -10,7 +10,6 @@ category: markets
 tags:
 - Finance & Markets
 - Technology
-- India
 - Current era
 author: sidart
 paginate: false

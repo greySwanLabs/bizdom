@@ -8,9 +8,10 @@ image: /assets/img/uploads/forbes-from-cotton-trading-to-aquaguard.jpg
 optimized_image: /assets/img/uploads/forbes-from-cotton-trading-to-aquaguard.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Commodities"
-  - "Bombay"
+- Pre-1947
+- Commodities
+- Bombay
+- Textiles
 author: sidart
 main_era: "Company Raj (1757-1857)"
 eras_covered:

@@ -8,9 +8,10 @@ image: "/assets/img/uploads/when-the-times-of-india-started-taking-shares-instea
 optimized_image: "/assets/img/uploads/when-the-times-of-india-started-taking-shares-instead-of-cash.jpg"
 category: "markets"
 tags:
-  - "Publishing & Media"
-  - "Finance & Markets"
-  - "LPG era"
+- Publishing & Media
+- Finance & Markets
+- LPG era
+- Advertising
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"

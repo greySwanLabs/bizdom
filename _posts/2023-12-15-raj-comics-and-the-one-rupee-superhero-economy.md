@@ -8,10 +8,9 @@ image: "/assets/img/uploads/raj-comics-and-the-one-rupee-superhero-economy.jpg"
 optimized_image: "/assets/img/uploads/raj-comics-and-the-one-rupee-superhero-economy.jpg"
 category: "brands"
 tags:
-  - "Publishing & Media"
-  - "Culture & History"
-  - "Licence Raj"
-  - "LPG era"
+- Publishing & Media
+- Culture & History
+- LPG era
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"

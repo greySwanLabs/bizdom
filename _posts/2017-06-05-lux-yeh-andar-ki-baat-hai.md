@@ -9,9 +9,10 @@ image: /assets/img/uploads/lux-innerwear.jpg
 optimized_image: /assets/img/uploads/lux-innerwear.jpg
 description: The story of Lux Industries — Girdharilal Todi's Biswanath Hosiery Mills, B.R. Chopra's offhand line 'Yeh toh andar ki baat hai', the 1992 Sunny Deol commercial, and how innerwear went national on satellite TV.
 tags:
-  - "LPG era"
-  - "Textiles"
-  - "Bengal"
+- LPG era
+- Textiles
+- Bengal
+- Advertising
 main_era: "LPG (1991-2010)"
 eras_covered:
   - "Licence Raj (1947-1991)"

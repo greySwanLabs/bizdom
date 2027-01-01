@@ -21,7 +21,7 @@ eras_covered:
 business_types:
   - "Food & Beverage"
 regions:
-  - "Global"
+- 'Global: Americas'
 ---
 ---
 

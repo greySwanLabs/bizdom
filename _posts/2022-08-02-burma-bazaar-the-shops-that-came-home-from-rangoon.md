@@ -26,7 +26,6 @@ business_types:
 regions:
 - Tamil Nadu
 - 'Global: Burma & SE Asia'
-- Global
 cover_alt: Bustling 1970s Madras street market with watch shops, radios and noodle stalls under a Burma Bazaar sign
 key_facts:
 - label: October 1967

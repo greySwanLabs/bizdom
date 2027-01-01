@@ -9,7 +9,6 @@ optimized_image: /assets/img/uploads/the-alchemist-and-the-matchstick.jpg
 category: tech
 tags:
 - Pre-1947
-- India
 - Tamil Nadu
 - Manufacturing
 - Global
@@ -21,11 +20,11 @@ eras_covered:
 - Crown & Swadeshi (1858-1918)
 business_types:
 - Chemicals & Paints
-- Agriculture & Plantations
+- Crafts & Small Industry
 regions:
 - Tamil Nadu
 - Kolkata & Bengal
-- Global
+- 'Global: UK & Europe'
 cover_alt: Glowing phosphorus vial in a dark alchemist laboratory beside vintage safety matchboxes
 questions:
 - How did Hennig Brand discover phosphorus in 1669?

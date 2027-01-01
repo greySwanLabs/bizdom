@@ -13,6 +13,7 @@ tags:
 - Finance & Markets
 - Consumer & Retail
 - Karnataka
+- Logistics
 author: sidart
 paginate: false
 main_era: Current (2010-)
@@ -24,7 +25,6 @@ business_types:
 regions:
 - Karnataka
 - All India
-- Global
 cover_alt: BlackBuck founders seated on stools at left, a tarpaulin-covered cargo truck passing a FASTag toll plaza on the right under a large red BlackBuck logo, with the Flipkart logo in the bottom corner
 key_facts:
 - label: Rs 2,235 crore

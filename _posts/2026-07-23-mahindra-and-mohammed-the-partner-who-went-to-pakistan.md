@@ -6,12 +6,11 @@ description: "The steel-trading partnership founded in 1945, the finance ministe
 image: /assets/img/uploads/mahindra-and-mohammed-the-partner-who-went-to-pakistan.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Auto & Mobility"
-  - "Engineering"
-  - "India"
-  - "Punjab"
-  - "Bombay"
+- Licence Raj
+- Auto & Mobility
+- Engineering
+- Punjab
+- Bombay
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

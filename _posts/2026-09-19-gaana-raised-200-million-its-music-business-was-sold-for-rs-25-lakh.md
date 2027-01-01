@@ -6,7 +6,7 @@ subtitle: Why India's telecom and media giants struggled to make money from musi
 description: Gaana raised over $200 million yet sold for Rs 25 lakh, while Wynk shut down. Why labels like TIPS and Spotify won India's music streaming economics.
 image: /assets/img/uploads/gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh.jpg
 optimized_image: /assets/img/uploads/gaana-raised-200-million-its-music-business-was-sold-for-rs-25-lakh.jpg
-category: markets
+category: tech
 tags:
 - Current era
 - Technology

@@ -6,11 +6,10 @@ description: "Six DCM employees, a calculator business in a Delhi barsati, an in
 image: /assets/img/uploads/hcl-six-men-who-left-dcm.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Technology"
-  - "Engineering"
-  - "India"
-  - "Delhi"
+- Licence Raj
+- Technology
+- Engineering
+- Delhi
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

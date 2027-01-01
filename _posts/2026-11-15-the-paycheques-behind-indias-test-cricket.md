@@ -7,15 +7,14 @@ description: "How cement companies, banks, scooter makers and a landmark broadca
 image: /assets/img/uploads/the-paycheques-behind-indias-test-cricket.jpg
 category: "culture"
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Finance & Markets"
-  - "Publishing & Media"
-  - "Bombay"
-  - "Tamil Nadu"
-  - "Engineering"
-  - "Auto & Mobility"
-  - "Culture & History"
+- Licence Raj
+- Finance & Markets
+- Publishing & Media
+- Bombay
+- Tamil Nadu
+- Engineering
+- Auto & Mobility
+- Culture & History
 business_houses:
   - "ACC"
 author: sidart

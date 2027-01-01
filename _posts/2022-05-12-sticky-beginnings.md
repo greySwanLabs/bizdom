@@ -3,9 +3,10 @@ title: Sticky beginnings
 author: sidart
 category: brands
 tags:
-  - "Licence Raj"
-  - "FMCG"
-  - "Bombay"
+- Licence Raj
+- FMCG
+- Bombay
+- Advertising
 date: '2022-05-12 09:00:00'
 layout: post
 image: /assets/img/uploads/sticky-beginnings.jpg

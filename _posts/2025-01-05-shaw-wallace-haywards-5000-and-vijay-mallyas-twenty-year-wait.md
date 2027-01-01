@@ -33,7 +33,6 @@ business_types:
 regions:
 - Kolkata & Bengal
 - Maharashtra
-- Global
 cover_alt: Vijay Mallya waited 20 years to buy Shaw Wallace. Its biggest beer went to his rival, illustrated for theBizdom
 key_facts:
 - label: Origins in Konnagar

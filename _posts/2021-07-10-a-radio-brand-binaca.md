@@ -5,10 +5,10 @@ layout: post
 image: "/assets/img/uploads/a-radio-brand-binaca-2e546573.jpg"
 category: brands
 tags:
-  - "Licence Raj"
-  - "FMCG"
-  - "India"
-  - "Publishing & Media"
+- Licence Raj
+- FMCG
+- Publishing & Media
+- Advertising
 subtitle: Binaca got changed to Cibaca, but still lost.
 description: In the 1970s, Hindi music lovers would tune in every week to listen to
   Binaca Geetmala, a popular countdown show of Hindi film songs.

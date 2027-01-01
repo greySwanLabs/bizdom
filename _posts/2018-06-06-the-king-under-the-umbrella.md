@@ -12,7 +12,6 @@ tags:
 - Maharashtra
 - Bombay
 - Culture & History
-- India
 author: sidart
 paginate: false
 main_era: Before 1757

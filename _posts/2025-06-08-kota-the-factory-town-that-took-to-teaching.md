@@ -8,9 +8,8 @@ image: "/assets/img/uploads/kota-the-factory-town-that-took-to-teaching.jpg"
 optimized_image: "/assets/img/uploads/kota-the-factory-town-that-took-to-teaching.jpg"
 category: "clusters"
 tags:
-  - "Licence Raj"
-  - "Industrial Clusters"
-  - "Education"
+- Licence Raj
+- Education
 author: "sidart"
 paginate: False
 main_era: "Licence Raj (1947-1991)"

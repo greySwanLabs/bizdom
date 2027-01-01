@@ -10,15 +10,16 @@ category: founders
 tags:
 - Pre-1947
 - Finance & Markets
-- India
 author: sidart
 paginate: false
 main_era: War & Freedom (1919-1947)
 eras_covered:
-  - "Crown & Swadeshi (1858-1918)"
-  - "War & Freedom (1919-1947)"
-  - "Licence Raj (1947-1991)"
-  - "LPG (1991-2010)"
+- Company Raj (1757-1857)
+- Crown & Swadeshi (1858-1918)
+- War & Freedom (1919-1947)
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_houses:
   - "Tata"
   - "Birla"

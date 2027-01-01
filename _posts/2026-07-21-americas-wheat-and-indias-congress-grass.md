@@ -6,11 +6,13 @@ subtitle: "The unintended ecological legacy of India's dependence on American fo
 description: "The unintended ecological legacy of India's dependence on American food aid."
 image: "/assets/img/uploads/americas-wheat-and-indias-congress-grass.jpg"
 optimized_image: "/assets/img/uploads/americas-wheat-and-indias-congress-grass.jpg"
-category: markets
+category: culture
 tags:
-  - "Licence Raj"
-  - "Commodities"
-  - "Global"
+- Licence Raj
+- Commodities
+- Global
+- Culture & History
+- Agriculture
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

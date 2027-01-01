@@ -6,7 +6,7 @@ subtitle: How the founder of UTV persuaded an online retailer to give up watches
 description: Ronnie Screwvala backed Valyoo's four shopping sites, then pushed Peyush Bansal to keep only Lenskart. How a Rs 70 crore bet grew nearly 47-fold.
 image: /assets/img/uploads/ronnie-screwvala-backed-four-shopping-sites-only-lenskart-remained.jpg
 optimized_image: /assets/img/uploads/ronnie-screwvala-backed-four-shopping-sites-only-lenskart-remained.jpg
-category: markets
+category: founders
 tags:
 - Current era
 - Consumer & Retail
@@ -24,7 +24,6 @@ business_types:
 regions:
 - Delhi NCR
 - All India
-- Global
 cover_alt: Cover artwork with Peyush Bansal and Ronnie Screwvala beside the Lenskart logo, eyeglasses and a Lenskart case, alongside a UTV sign, a wristwatch and a handbag
 key_facts:
 - label: Rs 70 crore

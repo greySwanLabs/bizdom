@@ -7,9 +7,10 @@ image: "/assets/img/uploads/brand-story-of-tilda-0e83ee7e.jpg"
 optimized_image: "/assets/img/uploads/brand-story-of-tilda-0e83ee7e.jpg"
 category: brands
 tags:
-  - "Licence Raj"
-  - "Commodities"
-  - "Global"
+- Licence Raj
+- Commodities
+- Global
+- Food & Beverage
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:

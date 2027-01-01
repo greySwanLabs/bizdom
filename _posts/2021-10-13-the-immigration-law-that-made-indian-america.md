@@ -6,13 +6,13 @@ subtitle: The United States abolished the old national quotas in 1965. India had
 description: How the US Immigration Act of 1965 met Indias growing pool of engineers and doctors and seeded a diaspora of hotel owners and software firms.
 image: /assets/img/uploads/the-immigration-law-that-made-indian-america.jpg
 optimized_image: /assets/img/uploads/the-immigration-law-that-made-indian-america.jpg
-category: markets
+category: culture
 tags:
-- LPG era
 - Global
 - Culture & History
 - Education
 - Technology
+- Licence Raj
 author: sidart
 paginate: false
 main_era: Licence Raj (1947-1991)
@@ -26,7 +26,6 @@ business_types:
 - Pharma & Healthcare
 regions:
 - 'Global: Americas'
-- Kerala
 - Gujarat
 cover_alt: Vintage collage of an Indian passport open at a visa page beside a highway motel sign and a stethoscope on an American map
 key_facts:

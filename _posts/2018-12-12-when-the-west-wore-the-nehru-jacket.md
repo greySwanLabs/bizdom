@@ -10,7 +10,6 @@ category: culture
 tags:
 - Licence Raj
 - Textiles
-- India
 - Global
 - Culture & History
 author: sidart
@@ -25,7 +24,6 @@ business_types:
 - Textiles & Apparel
 - Retail & E-commerce
 regions:
-- Global
 - 'Global: Americas'
 - Gujarat
 cover_alt: Black and white portrait of Nehru beside a tailored Nehru jacket on a stand and the Beatles in matching jackets

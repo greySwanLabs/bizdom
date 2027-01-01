@@ -8,9 +8,8 @@ image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 optimized_image: /assets/img/uploads/gin-tonic-and-the-british-empire.jpg
 category: "culture"
 tags:
-  - "Pre-1947"
-  - "Food & Beverage"
-  - "India"
+- Pre-1947
+- Food & Beverage
 author: sidart
 paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"

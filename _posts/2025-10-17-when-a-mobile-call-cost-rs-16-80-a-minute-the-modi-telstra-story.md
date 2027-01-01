@@ -6,9 +6,10 @@ description: "The story of Modi Telstra's MobileNet, India's first cellular call
 image: /assets/img/uploads/when-a-mobile-call-cost-rs-16-80-a-minute-the-modi-telstra-story.jpg
 category: tech
 tags:
-  - "LPG era"
-  - "Communication"
-  - "Delhi"
+- LPG era
+- Communication
+- Delhi
+- Technology
 author: sidart
 paginate: false
 main_era: "LPG (1991-2010)"

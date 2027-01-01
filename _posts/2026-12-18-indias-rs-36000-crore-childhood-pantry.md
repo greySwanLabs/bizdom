@@ -32,12 +32,12 @@ business_types:
   - "Pharma & Healthcare"
   - "Advertising & Brands"
 regions:
-  - "Tamil Nadu"
-  - "Punjab & Haryana"
-  - "Gujarat"
-  - "Uttar Pradesh"
-  - "Himachal & Uttarakhand"
-  - "Global"
+- Tamil Nadu
+- Punjab & Haryana
+- Gujarat
+- Uttar Pradesh
+- Himachal & Uttarakhand
+- 'Global: UK & Europe'
 ---
 
 In a 1954 advertising film preserved by the British Film Institute, a woman named Mrs Ring has a rather demanding day. Apart from running the household, she has to look after the accounts of her husband's plumbing business. A cup of Cadbury's Bourn-Vita, the advertiser suggests, is what she needs.

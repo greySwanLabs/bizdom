@@ -26,7 +26,6 @@ eras_covered:
 - Current (2010-)
 business_houses:
 - Piramal
-- Biyani (Future)
 business_types:
 - Pharma & Healthcare
 - Banking & Finance
@@ -34,7 +33,7 @@ business_types:
 regions:
 - Maharashtra
 - Gujarat
-- Global
+- 'Global: Americas'
 cover_alt: How the Piramals turned a cotton mill inheritance into a $3.72-billion pharmaceutical deal, illustrated for theBizdom
 key_facts:
 - label: Mill origins

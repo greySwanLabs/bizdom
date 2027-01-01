@@ -6,7 +6,7 @@ subtitle: "On 15 December 1953, the heads of America's major cigarette companies
 description: "On 15 December 1953, the heads of America's major cigarette companies gathered at New York's Plaza Hotel."
 image: /assets/img/uploads/the-business-of-manufacturing-doubt.jpg
 optimized_image: /assets/img/uploads/the-business-of-manufacturing-doubt.jpg
-category: markets
+category: brands
 tags:
   - "Licence Raj"
   - "Commodities"

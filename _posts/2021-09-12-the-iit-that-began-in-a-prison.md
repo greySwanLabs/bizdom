@@ -6,7 +6,7 @@ subtitle: "How India's first IIT started life inside a colonial detention camp a
 description: "How India's first IIT started life inside a colonial detention camp at Hijli."
 image: /assets/img/uploads/the-iit-that-began-in-a-prison.jpg
 optimized_image: /assets/img/uploads/the-iit-that-began-in-a-prison.jpg
-category: markets
+category: culture
 tags:
   - "Pre-1947"
   - "Culture & History"

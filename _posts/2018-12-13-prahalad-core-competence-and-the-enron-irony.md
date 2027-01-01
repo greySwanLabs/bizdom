@@ -26,11 +26,10 @@ business_types:
   - "Banking & Finance"
   - "Retail & E-commerce"
 regions:
-  - "Tamil Nadu"
-  - "Maharashtra"
-  - "Bihar & Jharkhand"
-  - "Global: Americas"
-  - "Global"
+- Tamil Nadu
+- Maharashtra
+- Bihar & Jharkhand
+- 'Global: Americas'
 ---
 
 In March 1999, the Tata Iron and Steel Company received Rs 118 crore for its 40 per cent stake in a company making tapered roller bearings in Jamshedpur. The Tatas explained their withdrawal from Tata Timken in terms familiar to anybody who read the Indian pink papers in the 1990s. They wanted to concentrate on their core competence.

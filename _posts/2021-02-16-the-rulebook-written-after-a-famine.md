@@ -6,13 +6,14 @@ subtitle: The disaster of 1876–78 produced a set of administrative rules that 
 description: How the 1876-78 Great Famine let grain leave India while millions starved, prompting the 1880 Famine Commission and provincial famine codes.
 image: /assets/img/uploads/the-rulebook-written-after-a-famine.jpg
 optimized_image: /assets/img/uploads/the-rulebook-written-after-a-famine.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - South India
 - Commodities
 - Agriculture
 - Madras
+- Culture & History
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

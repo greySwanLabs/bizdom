@@ -1,6 +1,6 @@
 ---
-title: "Culture"
+title: "Culture & History"
 layout: category
 slug: culture
-description: "Cinema, music, comics, sport and publishing as Indian businesses, and the stories behind everyday words, food and habits."
+description: "How customs, places, words, sport, cinema and big events shaped Indian life and business."
 ---

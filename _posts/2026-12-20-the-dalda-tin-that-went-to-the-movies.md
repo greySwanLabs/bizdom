@@ -5,16 +5,16 @@ title: "The Dalda Tin That Went to the Movies"
 subtitle: "How a cooking-fat brand used travelling cinema, radio and jingles to teach India the language of mass advertising."
 description: "How a cooking-fat brand used travelling cinema, radio and jingles to teach India the language of mass advertising."
 image: /assets/img/uploads/the-dalda-tin-that-went-to-the-movies.jpg
-category: culture
+category: brands
 tags:
-  - "Licence Raj"
-  - "India"
-  - "Consumer & Retail"
-  - "FMCG"
-  - "Food & Beverage"
-  - "Publishing & Media"
-  - "Cinema"
-  - "Bombay"
+- Licence Raj
+- Consumer & Retail
+- FMCG
+- Food & Beverage
+- Publishing & Media
+- Cinema
+- Bombay
+- Advertising
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

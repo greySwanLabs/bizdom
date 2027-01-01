@@ -22,7 +22,6 @@ business_types:
 - Advertising & Brands
 - Consumer Durables & Electronics
 regions:
-- Global
 - 'Global: Americas'
 cover_alt: Why Puck Man Became Pac-Man editorial cover illustration for theBizdom
 questions:

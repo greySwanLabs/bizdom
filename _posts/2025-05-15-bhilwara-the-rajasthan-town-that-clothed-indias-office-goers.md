@@ -8,14 +8,13 @@ image: /assets/img/uploads/bhilwara-the-rajasthan-town-that-clothed-indias-offic
 optimized_image: /assets/img/uploads/bhilwara-the-rajasthan-town-that-clothed-indias-office-goers.jpg
 category: clusters
 tags:
-- Pre-1947
 - Textiles
-- Industrial Clusters
 - Manufacturing
 - Advertising
+- Licence Raj
 author: sidart
 paginate: false
-main_era: Crown & Swadeshi (1858-1918)
+main_era: Licence Raj (1947-1991)
 eras_covered:
 - Crown & Swadeshi (1858-1918)
 - War & Freedom (1919-1947)
@@ -30,7 +29,6 @@ business_types:
 - Banking & Finance
 regions:
 - Rajasthan
-- Global
 cover_alt: Bhilwara textile mill machinery with Shah Rukh Khan, Mayur Suitings branding and a Phad cloth scroll
 key_facts:
 - label: Origins

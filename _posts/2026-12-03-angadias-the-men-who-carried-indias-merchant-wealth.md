@@ -8,11 +8,10 @@ image: /assets/img/uploads/angadias-the-men-who-carried-indias-merchant-wealth.j
 optimized_image: /assets/img/uploads/angadias-the-men-who-carried-indias-merchant-wealth.jpg
 category: markets
 tags:
-  - "Pre-1947"
-  - "Finance & Markets"
-  - "Commodities"
-  - "Gujarat"
-  - "India"
+- Pre-1947
+- Finance & Markets
+- Commodities
+- Gujarat
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

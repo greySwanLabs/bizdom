@@ -6,11 +6,10 @@ description: "How an Amritsar drug distributor bought for Rs 2.5 lakh became an 
 image: /assets/img/uploads/ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational.jpg
 category: founders
 tags:
-  - "Licence Raj"
-  - "Pharma & Healthcare"
-  - "India"
-  - "Punjab"
-  - "Delhi"
+- Licence Raj
+- Pharma & Healthcare
+- Punjab
+- Delhi
 author: sidart
 paginate: false
 main_era: "Licence Raj (1947-1991)"

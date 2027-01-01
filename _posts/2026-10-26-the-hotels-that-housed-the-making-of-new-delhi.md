@@ -5,14 +5,13 @@ title: "The Hotels That Housed the Making of New Delhi"
 subtitle: "From Civil Lines verandahs and the Imperial's drawing rooms to the twelve rooms that gave Delhi Nirula's."
 description: "From Civil Lines verandahs and the Imperial's drawing rooms to the twelve rooms that gave Delhi Nirula's."
 image: /assets/img/uploads/the-hotels-that-housed-the-making-of-new-delhi.jpg
-category: founders
+category: culture
 tags:
-  - "Pre-1947"
-  - "India"
-  - "Delhi"
-  - "Consumer & Retail"
-  - "Food & Beverage"
-  - "Culture & History"
+- Pre-1947
+- Delhi
+- Consumer & Retail
+- Food & Beverage
+- Culture & History
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

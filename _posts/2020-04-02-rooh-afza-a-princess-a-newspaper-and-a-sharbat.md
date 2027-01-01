@@ -9,9 +9,10 @@ image: /assets/img/uploads/rooh-afza.jpg
 optimized_image: /assets/img/uploads/rooh-afza.jpg
 description: The story of Rooh Afza — Hakim Hafiz Abdul Majeed's 1906 Hamdard Dawakhana, the mystery of its name in Urdu poetry, Mirza Noor Ahmad's 1910 label, and a brand that came to be made in three countries.
 tags:
-  - "Pre-1947"
-  - "Pharma & Healthcare"
-  - "Delhi"
+- Pre-1947
+- Pharma & Healthcare
+- Delhi
+- Food & Beverage
 main_era: "Crown & Swadeshi (1858-1918)"
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"

@@ -10,7 +10,6 @@ category: markets
 tags:
 - Licence Raj
 - Pharma & Healthcare
-- India
 - Global
 - Manufacturing
 author: sidart
@@ -25,7 +24,7 @@ business_types:
 - Policy & Regulation
 regions:
 - All India
-- Global
+- 'Global: UK & Europe'
 cover_alt: Legal report pages and scales of justice beside laboratory glassware and medicine tablets
 key_facts:
 - label: 1957 to 1959

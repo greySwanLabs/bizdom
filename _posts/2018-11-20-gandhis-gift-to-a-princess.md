@@ -10,7 +10,6 @@ category: culture
 tags:
 - Pre-1947
 - Textiles
-- India
 - Global
 - Culture & History
 author: sidart
@@ -21,7 +20,6 @@ eras_covered:
 business_types:
 - Textiles & Apparel
 regions:
-- Maharashtra
 - 'Global: UK & Europe'
 - All India
 cover_alt: Handwoven cotton cloth with embroidery beside royal wedding invitation card

@@ -13,7 +13,7 @@ tags:
   - "Global"
 author: sidart
 paginate: false
-main_era: "Crown & Swadeshi (1858-1918)"
+main_era: Before 1757
 eras_covered:
   - "Before 1757"
 business_types:

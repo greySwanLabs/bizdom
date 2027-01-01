@@ -6,11 +6,10 @@ description: "How a Kozhencherry trading house turned household jewellery into a
 image: /assets/img/uploads/muthoot-the-gold-loan-bankers-of-kerala.jpg
 category: founders
 tags:
-  - "Current era"
-  - "Finance & Markets"
-  - "Kerala"
-  - "South India"
-  - "India"
+- Current era
+- Finance & Markets
+- Kerala
+- South India
 author: sidart
 paginate: false
 main_era: "Current (2010-)"

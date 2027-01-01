@@ -9,19 +9,20 @@ image: "/assets/img/uploads/the-women-who-knew-too-much-5d60bd6c.png"
 optimized_image: "/assets/img/uploads/the-women-who-knew-too-much-5d60bd6c.png"
 category: "culture"
 tags:
-  - "Licence Raj"
-  - "Technology"
-  - "South India"
+- Licence Raj
+- South India
+- Culture & History
+- Karnataka
 author: sidart
 main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"
   - "Current (2010-)"
 business_types:
-  - "Telecom & IT"
-  - "Media & Publishing"
+- Media & Publishing
+- Words & Ideas
 regions:
-  - "Andhra & Telangana"
+- Karnataka
 ---
 ---
 

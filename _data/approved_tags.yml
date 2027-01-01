@@ -45,9 +45,7 @@ story_tags:
 - Food & Beverage
 - Global
 - Gujarat
-- India
 - Indian Ocean
-- Industrial Clusters
 - Karnataka
 - Kerala
 - Licence Raj
@@ -316,6 +314,8 @@ banned:
   - Merchant Houses
   - Kota
   - Indore
+  - India
+  - Industrial Clusters
   business_houses:
   - Reliance
   - Hindustan Motors (Birla)

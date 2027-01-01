@@ -18,8 +18,7 @@ main_era: "Licence Raj (1947-1991)"
 eras_covered:
   - "Licence Raj (1947-1991)"
 business_houses:
-  - "Jindal"
-  - "Tata"
+- Jindal
 communities:
   - "Marwari"
 business_types:

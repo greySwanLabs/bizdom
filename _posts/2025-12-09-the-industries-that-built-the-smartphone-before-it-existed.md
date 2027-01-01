@@ -15,7 +15,7 @@ tags:
   - "Global"
 author: sidart
 paginate: false
-main_era: LPG (1991-2010)
+main_era: Licence Raj (1947-1991)
 eras_covered:
   - "Crown & Swadeshi (1858-1918)"
   - "Licence Raj (1947-1991)"
@@ -24,7 +24,6 @@ business_types:
 - Telecom & IT
 - Consumer Durables & Electronics
 regions:
-- Global
 - 'Global: Americas'
 - 'Global: UK & Europe'
 - 'Global: China & East Asia'

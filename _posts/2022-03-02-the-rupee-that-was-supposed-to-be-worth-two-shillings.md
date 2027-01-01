@@ -12,7 +12,6 @@ tags:
 - Finance & Markets
 - Commodities
 - Global
-- India
 author: sidart
 paginate: false
 main_era: War & Freedom (1919-1947)

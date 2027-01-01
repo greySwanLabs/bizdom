@@ -8,9 +8,10 @@ image: /assets/img/uploads/before-edison-there-was-swan.jpg
 optimized_image: /assets/img/uploads/before-edison-there-was-swan.jpg
 category: tech
 tags:
-  - "Pre-1947"
-  - "Technology"
-  - "Global"
+- Pre-1947
+- Technology
+- Global
+- Energy
 author: sidart
 paginate: false
 main_era: "Crown & Swadeshi (1858-1918)"

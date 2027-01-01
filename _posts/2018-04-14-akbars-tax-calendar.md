@@ -6,13 +6,11 @@ subtitle: Akbar's revenue calendar reform and the lunar mismatch that Bengali sh
 description: The Bengali tradition of Haal Khata, when shopkeepers open new account books each April, traces back to Mughal tax calendars and Akbar's reforms.
 image: /assets/img/uploads/akbars-tax-calendar.jpg
 optimized_image: /assets/img/uploads/akbars-tax-calendar.jpg
-category: markets
+category: culture
 tags:
 - Pre-1947
 - Bengal
-- Finance & Markets
 - Culture & History
-- India
 author: sidart
 paginate: false
 main_era: Before 1757
@@ -25,6 +23,7 @@ business_types:
 regions:
 - Kolkata & Bengal
 - All India
+- 'Global: Pakistan & Bangladesh'
 cover_alt: Old Bengali ledger books with red ink opening rituals beside an imperial calendar manuscript
 questions:
 - What is the Haal Khata ritual observed by Bengali shopkeepers?

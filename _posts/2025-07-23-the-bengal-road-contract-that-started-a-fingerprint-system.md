@@ -11,7 +11,6 @@ tags:
 - Pre-1947
 - Bengal
 - Technology
-- India
 - Global
 author: sidart
 paginate: false

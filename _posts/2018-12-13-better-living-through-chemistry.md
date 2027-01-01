@@ -24,7 +24,6 @@ business_types:
 - Advertising & Brands
 - Textiles & Apparel
 regions:
-- Global
 - 'Global: Americas'
 cover_alt: Vintage 1930s DuPont chemistry exhibition poster motif beside nylon stockings and radio
 questions:

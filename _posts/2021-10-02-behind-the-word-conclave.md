@@ -12,7 +12,7 @@ tags:
   - "Pre-1947"
   - "Culture & History"
   - "Global"
-main_era: "War & Freedom (1919-1947)"
+main_era: Before 1757
 eras_covered:
   - "Before 1757"
   - "Current (2010-)"

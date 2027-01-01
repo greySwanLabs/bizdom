@@ -8,11 +8,10 @@ image: "/assets/img/uploads/arvind-the-ahmedabad-mill-that-bet-on-denim.jpg"
 optimized_image: "/assets/img/uploads/arvind-the-ahmedabad-mill-that-bet-on-denim.jpg"
 category: "founders"
 tags:
-  - "LPG era"
-  - "Textiles"
-  - "Gujarat"
-  - "Consumer & Retail"
-  - "Global"
+- LPG era
+- Textiles
+- Gujarat
+- Consumer & Retail
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"

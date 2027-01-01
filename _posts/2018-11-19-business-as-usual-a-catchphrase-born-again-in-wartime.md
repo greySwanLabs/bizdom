@@ -13,6 +13,7 @@ tags:
 - Consumer & Retail
 - Culture & History
 - Publishing & Media
+- Global
 author: sidart
 paginate: false
 main_era: Crown & Swadeshi (1858-1918)

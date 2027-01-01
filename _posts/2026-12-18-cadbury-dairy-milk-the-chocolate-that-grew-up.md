@@ -8,20 +8,20 @@ image: "/assets/img/uploads/cadbury-dairy-milk-the-chocolate-that-grew-up.jpg"
 optimized_image: "/assets/img/uploads/cadbury-dairy-milk-the-chocolate-that-grew-up.jpg"
 category: "brands"
 tags:
-  - "LPG era"
-  - "Food & Beverage"
-  - "FMCG"
-  - "Consumer & Retail"
-  - "Bombay"
-  - "Global"
+- LPG era
+- Food & Beverage
+- FMCG
+- Consumer & Retail
+- Bombay
 business_houses:
   - "Cadbury (Mondelez)"
 author: "sidart"
 paginate: False
 main_era: "LPG (1991-2010)"
 eras_covered:
-  - "LPG (1991-2010)"
-  - "Current (2010-)"
+- Licence Raj (1947-1991)
+- LPG (1991-2010)
+- Current (2010-)
 business_types:
   - "Food & Beverage"
 regions:

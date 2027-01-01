@@ -8,11 +8,10 @@ image: "/assets/img/uploads/hyderabad-allwyn-ballot-boxes-to-indian-kitchen.jpg"
 optimized_image: "/assets/img/uploads/hyderabad-allwyn-ballot-boxes-to-indian-kitchen.jpg"
 category: "brands"
 tags:
-  - "Licence Raj"
-  - "LPG era"
-  - "Engineering"
-  - "Auto & Mobility"
-  - "Consumer & Retail"
+- Licence Raj
+- Engineering
+- Auto & Mobility
+- Consumer & Retail
 author: "sidart"
 paginate: False
 main_era: "Licence Raj (1947-1991)"

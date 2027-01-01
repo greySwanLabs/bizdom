@@ -6,12 +6,11 @@ description: "How a Shimla hotel clerk bought his employer's property and built 
 image: /assets/img/uploads/oberoi-the-clerk-who-bought-clarkes.jpg
 category: founders
 tags:
-  - "Pre-1947"
-  - "Consumer & Retail"
-  - "India"
-  - "Punjab"
-  - "Delhi"
-  - "Bombay"
+- Pre-1947
+- Consumer & Retail
+- Punjab
+- Delhi
+- Bombay
 author: sidart
 paginate: false
 main_era: "War & Freedom (1919-1947)"

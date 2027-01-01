@@ -6,11 +6,12 @@ subtitle: From the Wadia shipbuilders of Bombay and Walchand Hirachand's shipyar
 description: From the Wadia shipbuilders of Bombay and Walchand Hirachand's shipyard in Visakhapatnam to a Pune startup building boats that need no sailors. And why the latter wants to spend ₹725 crore building a shipyard of its own.
 image: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo.jpg
 optimized_image: /assets/img/uploads/the-250-year-arc-behind-sagar-defences-3409-crore-ipo.jpg
-category: markets
+category: founders
 tags:
 - Current era
 - Engineering
 - Defence
+- Bombay
 author: sidart
 paginate: false
 main_era: Current (2010-)
