@@ -30,6 +30,8 @@ layout: minimal
       <details class="bd-taxonomy-entry" id="{{ entry.anchor }}">
         <summary><span>{{ entry.name }}</span><span>{{ entry.posts.size }} {% if entry.posts.size == 1 %}story{% else %}stories{% endif %}</span></summary>
         {% for alias in entry.aliases %}<span id="{{ alias }}" class="bd-tag-alias" aria-hidden="true"></span>{% endfor %}
+        {% assign u = nil %}{% if group.id == 'business-houses' %}{% assign u = site.data.archive_urls.business_houses[entry.name] %}{% elsif group.id == 'regions' %}{% assign u = site.data.archive_urls.regions[entry.name] %}{% endif %}
+        {% if u %}<p><a href="{{ site.baseurl }}{{ u }}">Open the {{ entry.name | remove_first: 'Global: ' | escape }} page</a></p>{% endif %}
         <ul class="bd-taxonomy-list">
           {% for post in entry.posts %}
           <li><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a><time datetime="{{ post.date }}">{{ post.date | date: "%d %b %Y" }}</time></li>

@@ -17,7 +17,7 @@ layout: null
   </url>
 {% endunless %}{% endfor %}
 {% for page in site.pages %}
-  {% if page.layout == 'category' or page.layout == 'era' or page.layout == 'collection' or page.url == '/about/' or page.url == '/newsletter/' or page.url == '/tags/' or page.url == '/staff/' or page.url == '/collections/' or page.url == '/contact/' %}
+  {% if page.layout == 'category' or page.layout == 'era' or page.layout == 'collection' or page.layout == 'archive' or page.url == '/follow/' or page.url == '/glossary/' or page.url == '/about/' or page.url == '/newsletter/' or page.url == '/tags/' or page.url == '/staff/' or page.url == '/collections/' or page.url == '/contact/' %}
   <url>
     <loc>{{ site.url }}{{ site.baseurl }}{{ page.url | replace:'index.html','' }}</loc>
     {% if page.date %}<lastmod>{{ page.date | date_to_xmlschema }}</lastmod>{% endif %}

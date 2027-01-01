@@ -60,7 +60,7 @@
 
     <title>{{ title | escape_once }}</title>
     <meta name="description" content="{{ description | escape_once }}">
-    {% if page.layout == '404' or page.layout == 'message-sent' or page.url contains '404.html' %}
+    {% if page.layout == '404' or page.layout == 'message-sent' or page.noindex or page.url contains '404.html' %}
     <meta name="robots" content="noindex,follow">
     {% else %}
     <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
@@ -197,6 +197,10 @@
     {% if page.layout == 'post' %}<link rel="stylesheet" href="{{ '/assets/css/bd-story.css' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}">{% endif %}
     <link rel="canonical" href="{{ url }}">
     <link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ '/feed.xml' | prepend: site.baseurl | prepend: site.url }}" />
+    {% if page.layout == 'category' %}{% assign feed_pillar = site.data.pillars | where: "slug", page.slug | first %}{% if feed_pillar %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}: {{ feed_pillar.short | escape }}" href="{{ site.url }}{{ site.baseurl }}/category/{{ page.slug }}/feed.xml" />{% endif %}{% endif %}
+    <link rel="stylesheet" href="{{ '/assets/css/bd-extras.css' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}">
+    <link rel="manifest" href="{{ site.baseurl }}/manifest.webmanifest">
+    <script src="{{ '/assets/js/bd-extras.js' | prepend: site.baseurl }}?v={{ site.time | date: '%Y%m%d%H%M' }}"></script>
 
     <!-- Include extra styles -->
     {% include extra-css.html %}

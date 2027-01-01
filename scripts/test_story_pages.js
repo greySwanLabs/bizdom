@@ -29,7 +29,7 @@ fs.mkdirSync(out, { recursive: true });
         const story = document.querySelector('.bd-story');
         const body = document.querySelector('.bd-body');
         const next = [...document.querySelectorAll('.bd-next-grid > a')];
-        const smallButtons = [...document.querySelectorAll('.bd-story button')].filter(b => b.getBoundingClientRect().height < 43.5).length;
+        const smallButtons = [...document.querySelectorAll('.bd-story button:not(.bd-gloss)')].filter(b => b.getBoundingClientRect().height < 43.5).length;
         const hidden = [...document.querySelectorAll('.bd-body h2,.bd-body h3')].some(h => /^Further reading/i.test(h.textContent));
         return {
           title: document.querySelector('h1')?.textContent.trim(),

@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /category/founders/feed.xml
+pillar: founders
+---
+{% assign pillar = site.data.pillars | where: "slug", page.pillar | first %}{% assign feed_title = site.name | append: ": " | append: pillar.short %}{% assign feed_about = pillar.short | append: " stories from " | append: site.name %}{% assign feed_link = "/category/" | append: page.pillar | append: "/" %}{% assign feed_posts = site.posts | where_exp: "post", "post.is_generated != true" | where_exp: "post", "post.category == page.pillar" %}{% include rss.xml posts=feed_posts title=feed_title description=feed_about link=feed_link %}
