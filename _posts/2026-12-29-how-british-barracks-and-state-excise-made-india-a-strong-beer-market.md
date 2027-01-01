@@ -30,7 +30,7 @@ regions:
 - Karnataka
 - Himachal & Uttarakhand
 - Bihar & Jharkhand
-cover_alt: How British Barracks and State Excise Made India a Strong-Beer Market, illustrated for TheBizdom
+cover_alt: How British Barracks and State Excise Made India a Strong-Beer Market, illustrated for theBizdom
 key_facts:
 - label: BSE debut
   value: Carlsberg India listed on 24 December 2026 at Rs 510 (20% premium), finishing day one at Rs 29,025 crore market cap

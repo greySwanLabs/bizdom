@@ -35,7 +35,7 @@ regions:
 - Maharashtra
 - Gujarat
 - Global
-cover_alt: How the Piramals turned a cotton mill inheritance into a $3.72-billion pharmaceutical deal, illustrated for TheBizdom
+cover_alt: How the Piramals turned a cotton mill inheritance into a $3.72-billion pharmaceutical deal, illustrated for theBizdom
 key_facts:
 - label: Mill origins
   value: Morarji Goculdas founded his Bombay mill in 1871; management passed to Piramal Chaturbhuj in 1934-35

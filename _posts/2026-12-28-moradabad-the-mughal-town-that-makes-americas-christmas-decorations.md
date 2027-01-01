@@ -27,7 +27,7 @@ business_types:
 regions:
   - "Uttar Pradesh"
   - "Global: Americas"
-cover_alt: 'Moradabad: The Mughal Town That Makes America''s Christmas Decorations, illustrated for TheBizdom'
+cover_alt: 'Moradabad: The Mughal Town That Makes America''s Christmas Decorations, illustrated for theBizdom'
 key_facts:
 - label: Festive exports
   value: India exported Rs 1,085 crore of Christmas articles in the first nine months of 2026; Uttar Pradesh accounted for over 42%

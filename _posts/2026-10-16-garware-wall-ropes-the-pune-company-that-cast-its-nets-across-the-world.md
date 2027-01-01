@@ -91,7 +91,7 @@ Garware's expertise in fibre strength, mesh construction and knot stability also
 
 Its products include tennis nets, football goal nets, cricket practice nets, baseball netting and protective barriers. Industry reports have identified Garware among the suppliers of sporting nets used at Wimbledon and football World Cups.
 
-There is a parallel here with the stories of Stag International and Nivia, previously covered on TheBizdom. While Meerut and Jalandhar developed sporting goods businesses through their inherited manufacturing traditions, Garware entered the industry through its expertise in industrial polymers.
+There is a parallel here with the stories of Stag International and Nivia, previously covered on theBizdom. While Meerut and Jalandhar developed sporting goods businesses through their inherited manufacturing traditions, Garware entered the industry through its expertise in industrial polymers.
 
 Between FY2018 and FY2020, Garware received the country's highest sports goods exporter award for three consecutive years.
 

@@ -200,7 +200,7 @@ In the years since the first oil shock, India has built refineries much larger t
 
 ---
 
-*Research note:* Historical crude production and imports: [RBI, Handbook of Statistics, Table 34](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=9540). FY2025–26 figures use the July 2026 parliamentary reply for consistency rather than later revisions. The undated Exencial graphic supplied for this article is used as an analytical framing; its episode definitions and original release date could not be independently established. The supplied *Crude and Investing* note informed the industrial discussion; unverified estimates of company margins, feedstock elasticities and hedging savings have been omitted. All dated economic evidence used is from 12 November 2026 or earlier. The cover is a generated editorial illustration; the charts are original TheBizdom graphics.
+*Research note:* Historical crude production and imports: [RBI, Handbook of Statistics, Table 34](https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=9540). FY2025–26 figures use the July 2026 parliamentary reply for consistency rather than later revisions. The undated Exencial graphic supplied for this article is used as an analytical framing; its episode definitions and original release date could not be independently established. The supplied *Crude and Investing* note informed the industrial discussion; unverified estimates of company margins, feedstock elasticities and hedging savings have been omitted. All dated economic evidence used is from 12 November 2026 or earlier. The cover is a generated editorial illustration; the charts are original theBizdom graphics.
 
 ## Further reading
 

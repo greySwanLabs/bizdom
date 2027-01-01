@@ -35,7 +35,7 @@ regions:
 - Maharashtra
 - Rajasthan
 - Kolkata & Bengal
-cover_alt: 'Angadias: The men who carried India''s merchant wealth, illustrated for TheBizdom'
+cover_alt: 'Angadias: The men who carried India''s merchant wealth, illustrated for theBizdom'
 key_facts:
 - label: Hundi credit
   value: Rs 15 lakh in hundis discounted by TG's Calcutta branch in 1872-73

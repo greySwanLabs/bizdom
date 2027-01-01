@@ -27,7 +27,7 @@ business_types:
 regions:
 - Gujarat
 - 'Global: Pakistan & Bangladesh'
-cover_alt: The Intelligence Officer Behind Refugee, illustrated for TheBizdom
+cover_alt: The Intelligence Officer Behind Refugee, illustrated for theBizdom
 key_facts:
 - label: Source story
   value: Love Across the Salt Desert, published in the 1979 collection Sword and Abyss

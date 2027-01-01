@@ -30,7 +30,7 @@ business_types:
 regions:
 - 'Global: Americas'
 - Punjab & Haryana
-cover_alt: When Punjab met Mexico in the fields of California, illustrated for TheBizdom
+cover_alt: When Punjab met Mexico in the fields of California, illustrated for theBizdom
 key_facts:
 - label: Land held (1920)
   value: 2,099 acres owned; 86,340 acres under lease or crop-sharing

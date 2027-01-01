@@ -24,7 +24,7 @@ business_types:
 - Consumer Durables & Electronics
 regions:
 - Global
-cover_alt: Non-Stick, Before Teflon editorial cover illustration for TheBizdom
+cover_alt: Non-Stick, Before Teflon editorial cover illustration for theBizdom
 questions:
 - What is the story behind Non-Stick, Before Teflon?
 - What were the key turning points for Non-Stick, Before Teflon?

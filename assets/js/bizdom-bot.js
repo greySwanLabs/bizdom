@@ -400,7 +400,7 @@
       greeted = true;
       addMsg(
         "bot",
-        "Hello. Ask me anything from hundreds of stories in TheBizdom archive: brands, founders, rivalries, markets or eras. Try a suggested question below, or type your own to see matching questions as you go."
+        "Hello. Ask me anything from hundreds of stories in theBizdom archive: brands, founders, rivalries, markets or eras. Try a suggested question below, or type your own to see matching questions as you go."
       );
     }
     if (window.innerWidth > 640) input.focus();

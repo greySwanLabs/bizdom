@@ -25,7 +25,7 @@ business_types:
 - Advertising & Brands
 regions:
 - Maharashtra
-cover_alt: 'Chal Meri Luna: The Moped That Became a Trophy, illustrated for TheBizdom'
+cover_alt: 'Chal Meri Luna: The Moped That Became a Trophy, illustrated for theBizdom'
 key_facts:
 - label: Initial capital
   value: Rs 15 lakh given by H.K. Firodia to Arun Firodia to build a sub-50 kg moped under Rs 2,000

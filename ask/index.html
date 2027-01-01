@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Ask the Archive | TheBizdom</title>
-  <meta name="description" content="Hundreds of stories about Indian business history, searchable in plain English. Ask TheBizdom about brands, founders, business houses, markets and industrial clusters.">
+  <title>Ask the Archive | theBizdom</title>
+  <meta name="description" content="Hundreds of stories about Indian business history, searchable in plain English. Ask theBizdom about brands, founders, business houses, markets and industrial clusters.">
   <link rel="canonical" href="https://ask.thebizdom.in/">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="TheBizdom">
-  <meta property="og:title" content="Ask the Archive | TheBizdom">
+  <meta property="og:site_name" content="theBizdom">
+  <meta property="og:title" content="Ask the Archive | theBizdom">
   <meta property="og:description" content="Hundreds of stories about Indian business history, answered in plain English with sources from the archive.">
   <meta property="og:url" content="https://ask.thebizdom.in/">
   <meta name="twitter:card" content="summary">
@@ -115,7 +115,7 @@
       font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.12em;
-      text-transform: uppercase;
+      text-transform: none;
       color: var(--link);
       background: var(--soft);
       border: 1px solid rgba(11, 111, 102, 0.2);
@@ -475,24 +475,51 @@
       #composer-form .ask-btn { width: auto; min-height: 46px; padding: 0 18px; }
       .composer-hint { font-size: 0.73rem; margin-top: 6px; }
     }
+
+    .topbar .brand { text-transform: none !important; }
+    .top-nav a, .top-nav a:link, .top-nav a:visited, .top-nav a:hover, .top-nav a:focus {
+      text-decoration: none !important; box-shadow: none !important; border-bottom: 0 !important;
+    }
+    .top-nav { display: flex !important; align-items: center; gap: 4px; }
+    .top-nav a { padding: 4px 10px; border-radius: 8px; font-size: 14.5px; white-space: nowrap; }
+    .top-nav a[aria-current="page"], .top-nav a[aria-current="page"]:hover { background: rgba(46, 196, 182, 0.24); color: #fff !important; }
+    .top-nav a:hover { background: rgba(255, 255, 255, 0.1); }
+    .ask-menu { display: none; position: relative; margin-left: auto; }
+    .ask-menu summary { list-style: none; cursor: pointer; color: #fff; font-weight: 700; font-size: 0.95rem; min-height: 44px; display: inline-flex; align-items: center; padding: 0 12px; border: 1px solid rgba(255,255,255,0.3); border-radius: 8px; }
+    .ask-menu summary::-webkit-details-marker { display: none; }
+    .ask-menu nav { position: absolute; right: 0; top: calc(100% + 6px); width: 250px; background: var(--deep); border: 1px solid rgba(255,255,255,0.2); border-radius: 10px; padding: 8px; z-index: 120; box-shadow: 0 14px 34px rgba(0,0,0,0.3); }
+    .ask-menu nav a { display: flex; align-items: center; min-height: 44px; padding: 8px 12px; color: #fff !important; font-weight: 600; font-size: 0.98rem; border-radius: 6px; text-decoration: none !important; box-shadow: none !important; }
+    .ask-menu nav a:hover { background: rgba(255,255,255,0.1); }
+    .ask-menu nav a[aria-current="page"] { background: rgba(46,196,182,0.24); }
+    .ask-menu summary:focus-visible, .ask-menu nav a:focus-visible { outline: 3px solid #2EC4B6; outline-offset: 2px; }
+    @media (max-width: 1023px) {
+      .topbar > .top-nav { display: none !important; }
+      .ask-menu { display: block; }
+    }
+    footer.bd-foot .bd-foot-family { margin: 0 0 10px; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; }
+    footer.bd-foot .bd-foot-family a { margin: 0; min-height: 36px; display: inline-flex; align-items: center; text-decoration: none !important; box-shadow: none !important; }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="top-left">
-      <a class="brand" href="https://www.thebizdom.in/">TheBizdom</a>
+      <a class="brand" href="https://www.thebizdom.in/">theBizdom</a>
       <span class="brand-tag">Ask the Archive</span>
     </div>
-    <nav class="top-nav" aria-label="Site links">
-      <a href="https://www.thebizdom.in/collections/">Collections</a>
-      <a class="nav-hide-sm" href="https://www.thebizdom.in/">All stories</a>
-    </nav>
+    <nav class="top-nav" aria-label="theBizdom network"><a href="https://www.thebizdom.in/">Stories</a><a href="https://timelines.thebizdom.in/">Timelines</a><a href="https://play.thebizdom.in/">Play</a><a href="https://ask.thebizdom.in/" aria-current="page">Ask</a><a href="https://www.thebizdom.in/collections/">Collections</a></nav>
+    <details class="ask-menu">
+      <summary>Menu</summary>
+      <nav aria-label="theBizdom network and stories">
+          <a href="https://www.thebizdom.in/">Stories</a><a href="https://timelines.thebizdom.in/">Timelines</a><a href="https://play.thebizdom.in/">Play</a><a href="https://ask.thebizdom.in/" aria-current="page">Ask</a><a href="https://www.thebizdom.in/collections/">Collections</a>
+          <a href="https://www.thebizdom.in/">All stories</a>
+      </nav>
+    </details>
   </header>
 
   <main class="wrap" id="main-wrap">
     <section id="start-view">
       <div class="hero">
-        <span class="eyebrow">TheBizdom Research Assistant</span>
+        <span class="eyebrow">theBizdom Research Assistant</span>
         <h1>Ask the Archive</h1>
         <p class="lead">Hundreds of stories about Indian business, from colonial trading houses and textile mills to today's unicorns. Ask a question in plain English and get a concise answer linked to the original stories.</p>
       </div>
@@ -540,13 +567,14 @@
         <input class="ask-input" id="composer-input" type="text" maxlength="1000" placeholder="Ask a follow-up or a new question..." aria-label="Ask a follow-up question">
         <button class="ask-btn" id="composer-submit" type="submit">Ask</button>
       </form>
-      <div class="composer-hint">Answers use published stories from TheBizdom. Source links open the original articles.</div>
+      <div class="composer-hint">Answers use published stories from theBizdom. Source links open the original articles.</div>
     </div>
   </div>
 
   <footer class="bd-foot" id="page-foot">
+    <nav class="bd-foot-family" aria-label="theBizdom sites and newsletter"><a href="https://www.thebizdom.in/">Stories</a><a href="https://timelines.thebizdom.in/">Timelines</a><a href="https://play.thebizdom.in/">Play</a><a href="https://ask.thebizdom.in/">Ask</a><a href="https://www.thebizdom.in/collections/">Collections</a><a href="https://www.thebizdom.in/newsletter/">Newsletter</a><a href="https://www.thebizdom.in/contact/">Contact</a></nav>
     <p>
-      <a href="https://www.thebizdom.in/">TheBizdom</a>
+      <a href="https://www.thebizdom.in/">theBizdom</a>
       <a href="https://www.thebizdom.in/collections/">Reading Collections</a>
       <a href="https://www.thebizdom.in/about/">About</a>
       <a href="https://datalab.affluenceq.com/">DataLab</a>
@@ -882,7 +910,7 @@
       $("chat-view").hidden = false;
       $("composer-wrap").hidden = false;
       $("page-foot").hidden = true;
-      document.title = "Ask the Archive | TheBizdom";
+      document.title = "Ask the Archive | theBizdom";
     }
 
     function updateShareUrl() {
@@ -1081,7 +1109,7 @@
       $("chat-view").hidden = true;
       $("composer-wrap").hidden = true;
       $("page-foot").hidden = false;
-      document.title = "Ask the Archive | TheBizdom";
+      document.title = "Ask the Archive | theBizdom";
       updateShareUrl();
       window.scrollTo({ top: 0, behavior: "smooth" });
       setTimeout(function () { $("hero-input").focus(); }, 250);
@@ -1125,6 +1153,17 @@
       setTimeout(function () { $("hero-input").focus(); }, 200);
     }
   })();
+
+    (function () {
+      var m = document.querySelector('.ask-menu');
+      if (!m) return;
+      document.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); }
+      });
+      document.addEventListener('click', function (ev) {
+        if (m.open && !m.contains(ev.target)) m.open = false;
+      });
+    })();
   </script>
 </body>
 </html>

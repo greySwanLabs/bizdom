@@ -28,7 +28,7 @@ regions:
   - "Madhya Pradesh & Chhattisgarh"
   - "Maharashtra"
   - "Punjab & Haryana"
-cover_alt: 'Gwalior Suitings: The Rise and Fall of the Nawab''s Fabric, illustrated for TheBizdom'
+cover_alt: 'Gwalior Suitings: The Rise and Fall of the Nawab''s Fabric, illustrated for theBizdom'
 key_facts:
 - label: Origins
   value: Incorporated on 25 August 1947 as Gwalior Rayon Silk Manufacturing (Weaving) Co. Ltd. by Ghanshyam Das Birla

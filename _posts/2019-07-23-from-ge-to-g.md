@@ -25,7 +25,7 @@ regions:
 - Delhi NCR
 - Global
 - 'Global: Americas'
-cover_alt: From GE to G editorial cover illustration for TheBizdom
+cover_alt: From GE to G editorial cover illustration for theBizdom
 questions:
 - What is the story behind From GE to G?
 - What were the key turning points for From GE to G?

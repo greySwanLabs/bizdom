@@ -90,7 +90,7 @@ questions:
 
 **The Lost Companies of India — Part 1**
 
-*Editorial illustration, generated for TheBizdom; the archival-style documents and buildings are illustrative, not original historical records.*
+*Editorial illustration, generated for theBizdom; the archival-style documents and buildings are illustrative, not original historical records.*
 
 In 1939, the assets controlled by Martin Burn, India's second-largest business group, were worth nearly four times those of the Birlas. Two other business houses, Bird and Andrew Yule, individually controlled more assets than the Birla, Walchand and Mafatlal groups put together.
 
@@ -106,7 +106,7 @@ The list gives us a useful starting point for investigating some of the forgotte
 
 *Source: Markovits (1985), as reproduced in Khanna and Palepu (2005), Table 5.4. Historical nominal asset values.*
 
-Further down the list were several names familiar to readers of TheBizdom. Walchand was ranked 25th, Mafatlal 28th, British India Corporation 29th, Lalbhai 30th and Shriram 33rd. Swedish Match, associated with India's WIMCO match manufacturing business, occupied the 34th position.
+Further down the list were several names familiar to readers of theBizdom. Walchand was ranked 25th, Mafatlal 28th, British India Corporation 29th, Lalbhai 30th and Shriram 33rd. Swedish Match, associated with India's WIMCO match manufacturing business, occupied the 34th position.
 
 Forbes, whose commercial journey began with John Forbes arriving in Bombay in 1764, was ranked 40th, while Williamson, associated with the tea business of eastern India, was ranked 44th.
 

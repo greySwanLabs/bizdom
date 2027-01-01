@@ -28,7 +28,7 @@ regions:
 - Maharashtra
 - Delhi NCR
 - 'Global: Gulf & Africa'
-cover_alt: The Crawford Market shop that grew on the death of the seer, illustrated for TheBizdom
+cover_alt: The Crawford Market shop that grew on the death of the seer, illustrated for theBizdom
 key_facts:
 - label: Measurement chaos
   value: 143 weight, 150 volume and 180 land-area systems found in 1950

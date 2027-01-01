@@ -30,7 +30,7 @@ business_types:
 regions:
 - Gujarat
 - Maharashtra
-cover_alt: 'The Mafatlals: From Cotton Mills to Petrochemicals and School Uniforms, illustrated for TheBizdom'
+cover_alt: 'The Mafatlals: From Cotton Mills to Petrochemicals and School Uniforms, illustrated for theBizdom'
 key_facts:
 - label: 1963 TIME profile
   value: Group valued at $61.9 million, employing 25,000 people and making about 4% of India's cloth

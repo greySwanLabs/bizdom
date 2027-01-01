@@ -29,7 +29,7 @@ regions:
 - Maharashtra
 - Gujarat
 - All India
-cover_alt: When India printed a rupee that Indians could not spend, illustrated for TheBizdom
+cover_alt: When India printed a rupee that Indians could not spend, illustrated for theBizdom
 key_facts:
 - label: Auction price
   value: $26,400 for a 1959 Rs 100 HAJ note in Hong Kong (Dec 2024)

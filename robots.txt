@@ -1,4 +1,4 @@
-# robots.txt for TheBizdom (https://www.thebizdom.in)
+# robots.txt for theBizdom (https://www.thebizdom.in)
 # The archive is open to search engines, AI assistants and answer engines.
 
 User-agent: *

@@ -25,7 +25,7 @@ business_types:
 regions:
 - Global
 - 'Global: Americas'
-cover_alt: The Black Box Behind Television Ratings, illustrated for TheBizdom
+cover_alt: The Black Box Behind Television Ratings, illustrated for theBizdom
 key_facts:
 - label: Founding loan
   value: Arthur C. Nielsen borrowed $45,000 to start his Chicago business in 1923
