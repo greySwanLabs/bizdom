@@ -1,6 +1,5 @@
 let gulp         = require('gulp'),
     concat       = require('gulp-concat'),
-    imagemin     = require('gulp-imagemin'),
     include      = require('gulp-include'),
     plumber      = require('gulp-plumber'),
     rename       = require('gulp-rename'),
@@ -155,13 +154,12 @@ const js = gulp.parallel(mainJs, previewJs);
 /**
  * Images Task
  * 
- * All images are optimized and copied to assets folder.
+ * All images are copied to assets folder without recompression.
  */
 function images() {
   notify('Copying image files...');
   return gulp.src('src/img/**/*.{jpg,png,gif,svg}')
     .pipe(plumber())
-    .pipe(imagemin({ optimizationLevel: 5, progressive: true, interlaced: true }))
     .pipe(gulp.dest('assets/img/'));
 }
 
