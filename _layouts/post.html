@@ -50,7 +50,7 @@
             <div class="bd-byline" data-pagefind-ignore>
               <p>Siddharth Misra<br>
                 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>, {{ words | divided_by: 200 | at_least: 1 }} min read
-                {%- if page.updated %}<br>Updated <time datetime="{{ page.updated | date: "%Y-%m-%d" }}">{{ page.updated | date: "%-d %B %Y" }}</time>{% endif %}
+                {%- if page.updated %}<br>Updated <time datetime="{{ page.updated | date: "%Y-%m-%d" }}">{{ page.updated | date: "%-d %B %Y" }}</time>{% if page.reader_credit and page.reader_credit != "" %} with help from {{ page.reader_credit | escape }}{% endif %}{% endif %}
               </p>
               {% include bd-share.html %}
             </div>
@@ -70,6 +70,7 @@
           <div class="bd-col" data-pagefind-ignore>
             {% include bd-sources.html %}
             <div class="bd-share-end">{% include bd-share.html %}</div>
+            {% include bd-memories.html %}
             {% include bd-quiz.html %}
             {% include bd-ask.html %}
             {% include bd-newsletter.html %}
@@ -80,6 +81,7 @@
 
           <div class="bd-col" data-pagefind-ignore>
             {% include bd-more-on.html %}
+            {% include bd-improve.html %}
             <p class="bd-author"><span>Written by <a href="{{ site.baseurl }}/authors/sid-misra/">Siddharth Misra</a></span>
               <a href="{{ site.baseurl }}/contact/">Report a correction</a></p>
           </div>

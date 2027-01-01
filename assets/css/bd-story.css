@@ -80,3 +80,48 @@
   .bd-next a{display:grid;grid-template-columns:128px 1fr;gap:0 14px}
   .bd-next picture{grid-row:1/3}.bd-next small{margin:0}.bd-next b{font-size:17px}
 }
+
+.bd-memories,.bd-improve{background:#fff;border:1px solid var(--bd-line);border-radius:8px;padding:22px 24px}
+.bd-closed-form{height:0!important;max-height:0!important;overflow:hidden!important;visibility:hidden!important;margin:0!important;padding-top:0!important;padding-bottom:0!important;border-width:0!important}
+.bd-mem-wrap{margin-bottom:8px}
+.bd-saw-gone{visibility:hidden;position:absolute;pointer-events:none}
+.bd-mem-wrap:not(.bd-closed-form) .bd-mem-showall{margin-bottom:6px}
+.bd-mem-q{margin:0 0 14px;color:var(--bd-ink)}
+.bd-mem-list{display:grid;gap:14px;margin:16px 0 8px}
+.bd-mem-item{border-top:1px solid var(--bd-line);padding-top:12px}
+.bd-mem-text{margin:0;font-size:17px;line-height:1.55;color:var(--bd-ink);white-space:pre-wrap;overflow-wrap:anywhere}
+.bd-mem-by{margin:6px 0 0;color:var(--bd-meta);font-size:14px;overflow-wrap:anywhere}
+.bd-mem-actions{margin-top:16px}
+.bd-mem-showall{margin-top:10px;background:#fff;color:var(--bd-link);border:1px solid var(--bd-link)}
+.bd-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:8px;font:600 16px/1.2 "Titillium Web","Helvetica Neue",Helvetica,sans-serif;cursor:pointer;text-decoration:none;box-sizing:border-box;max-width:100%}
+.bd-btn:disabled{opacity:.6;cursor:default}
+.bd-mem-open{background:#fff;color:var(--bd-link);border:1px solid var(--bd-link)}
+.bd-btn-primary{background:var(--bd-link);color:#fff;border:1px solid var(--bd-link)}
+.bd-improve-h{margin:0;font-size:0;line-height:1;background:transparent;color:var(--bd-ink)}
+.bd-improve-toggle{width:100%;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;background:none;border:0;padding:0;text-align:left;font:700 23px/1.25 "Titillium Web","Helvetica Neue",Helvetica,sans-serif;color:var(--bd-ink);cursor:pointer;-webkit-tap-highlight-color:transparent;background:transparent}
+.bd-improve-toggle::after{content:"+";font-size:22px;color:var(--bd-link);flex-shrink:0}
+.bd-improve-toggle[aria-expanded="true"]{margin-bottom:12px}
+.bd-improve-toggle[aria-expanded="true"]::after{content:"\2212"}
+.bd-choices{border:0;padding:0;margin:0 0 6px}
+.bd-vh{position:absolute;clip:rect(0 0 0 0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0;margin:-1px;border:0;white-space:nowrap}
+.bd-radio{display:flex;align-items:center;gap:10px;min-height:44px;font-size:16px;color:var(--bd-ink);cursor:pointer}
+.bd-radio input[type="radio"]{width:18px;height:18px;flex-shrink:0;margin:0;padding:0}
+.bd-fg{margin-top:14px}
+.bd-fg label{display:block;font-weight:600;font-size:16px;color:var(--bd-ink);margin:0 0 5px}
+.bd-mform input[type="text"],.bd-mform input[type="email"],.bd-mform input[type="url"],.bd-mform textarea{width:100%;max-width:100%;box-sizing:border-box;min-height:48px;padding:10px 12px;border:1px solid var(--bd-meta);border-radius:8px;background:#fff;color:var(--bd-ink);font:400 16px/1.45 "Titillium Web","Helvetica Neue",Helvetica,sans-serif}
+.bd-mform textarea{min-height:116px;resize:vertical}
+.bd-fn{font-size:14px;line-height:1.4;color:var(--bd-meta);margin:5px 0 0}
+.bd-fnote{font-size:14px;line-height:1.45;color:var(--bd-meta);margin:14px 0 12px}
+.bd-fnote a{color:var(--bd-link);text-decoration:none}
+.bd-hp{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);margin:-1px;padding:0;border:0}
+.bd-ts{margin-top:12px;max-width:100%}
+.bd-fmsg{margin:12px 0 0;font-size:16px;font-weight:600;line-height:1.4}
+.bd-fmsg:empty{display:none}
+.bd-fmsg.is-ok{color:var(--bd-link)}
+.bd-fmsg.is-err{color:#a33}
+.bd-memories :focus-visible,.bd-improve :focus-visible{outline:3px solid var(--bd-link);outline-offset:2px}
+@media(max-width:640px){
+  .bd-memories,.bd-improve{padding:18px}
+  .bd-improve-toggle{font-size:20px}
+}
+@media print{.bd-memories,.bd-improve{display:none!important}}

@@ -41,7 +41,7 @@
 
 @media print{
   @page{margin:18mm}
-  .bar-header,.sidebar,.overlay,.search-wrapper,.bd-read-progress,.bd-share,.bd-share-end,.bd-quiz,.bd-askbox,.bd-news,.bd-next,.bd-more,.bd-contents,.bd-gloss-card,.bd-story .bd-follow-line,body>footer,#bd-bot,#bd-fab,#bd-panel{display:none!important}
+  .bar-header,.sidebar,.overlay,.search-wrapper,.bd-read-progress,.bd-share,.bd-share-end,.bd-quiz,.bd-askbox,.bd-news,.bd-memories,.bd-improve,.bd-next,.bd-more,.bd-contents,.bd-gloss-card,.bd-story .bd-follow-line,body>footer,#bd-bot,#bd-fab,#bd-panel{display:none!important}
   html,body{overflow:visible!important;height:auto!important;background:#fff!important;color:#000!important}
   .bd-gloss:focus-visible{outline:0}
   p,li{orphans:3;widows:3}

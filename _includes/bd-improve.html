@@ -1,0 +1,38 @@
+<section class="bd-block bd-improve" data-pagefind-ignore data-improve-section data-story="{{ page.url | remove: '/' | escape }}" data-mem-origin="https://readers.thebizdom.in">
+  <h2 class="bd-improve-h">
+    <button type="button" class="bd-improve-toggle" data-imp-open aria-expanded="false" aria-controls="bd-improve-form">How can we improve this story?</button>
+  </h2>
+  <form class="bd-mform bd-improve-form bd-closed-form" id="bd-improve-form" data-imp-form data-kind="improve">
+    <fieldset class="bd-choices">
+      <legend class="bd-vh">Choose what your note is about</legend>
+      <label class="bd-radio"><input type="radio" name="reason" value="wrong" checked><span>Something is wrong</span></label>
+      <label class="bd-radio"><input type="radio" name="reason" value="source"><span>I have a source or photo</span></label>
+      <label class="bd-radio"><input type="radio" name="reason" value="missing"><span>Something is missing</span></label>
+    </fieldset>
+    <div class="bd-fg">
+      <label for="imp-message">Tell us more</label>
+      <textarea id="imp-message" name="message" rows="4" required minlength="20" maxlength="1500" aria-describedby="imp-message-note"></textarea>
+      <p class="bd-fn" id="imp-message-note">Between 20 and 1500 characters.</p>
+    </div>
+    <div class="bd-fg">
+      <label for="imp-link">Link to a source</label>
+      <input type="url" id="imp-link" name="link" maxlength="500" inputmode="url" aria-describedby="imp-link-note">
+      <p class="bd-fn" id="imp-link-note">Starts with http:// or https://</p>
+    </div>
+    <div class="bd-fg">
+      <label for="imp-email">Email</label>
+      <input type="email" id="imp-email" name="email" maxlength="200" autocomplete="email" aria-describedby="imp-email-note">
+      <p class="bd-fn" id="imp-email-note">Never shown. Add it if you have a photo, so we can write back and ask for it.</p>
+    </div>
+    <div class="bd-fg">
+      <label for="imp-credit">If we use this, how should we thank you?</label>
+      <input type="text" id="imp-credit" name="name" maxlength="60" aria-describedby="imp-credit-note">
+      <p class="bd-fn" id="imp-credit-note">For example: a reader in Pune</p>
+    </div>
+    <p class="bd-hp" aria-hidden="true"><label for="imp-website">Website</label><input type="text" id="imp-website" name="website" tabindex="-1" autocomplete="off"></p>
+    <div class="bd-ts" data-ts-box data-sitekey="{{ site.turnstile_site_key | escape }}"></div>
+    <p class="bd-fnote">This goes only to the editor and is not published.</p>
+    <button type="submit" class="bd-btn bd-btn-primary bd-imp-send" data-imp-send>Send</button>
+  </form>
+  <p class="bd-fmsg" data-imp-msg role="status" aria-live="polite"></p>
+</section>
