@@ -14144,5 +14144,845 @@
         "bytes": 140716
       }
     ]
+  },
+  "/assets/img/uploads/a-1-recipe-deal-and-phoebes-french-grandmother.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/a-1-recipe-deal-and-phoebes-french-grandmother-caee263e89-480.webp",
+        "width": 480,
+        "bytes": 30840
+      },
+      {
+        "src": "/assets/img/responsive/a-1-recipe-deal-and-phoebes-french-grandmother-caee263e89-960.webp",
+        "width": 960,
+        "bytes": 79624
+      },
+      {
+        "src": "/assets/img/responsive/a-1-recipe-deal-and-phoebes-french-grandmother-caee263e89-1600.webp",
+        "width": 1600,
+        "bytes": 135722
+      }
+    ]
+  },
+  "/assets/img/uploads/a-1-welder-a-garage-and-indias-favourite-digger.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/a-1-welder-a-garage-and-indias-favourite-digger-cabce3ee5f-480.webp",
+        "width": 480,
+        "bytes": 26802
+      },
+      {
+        "src": "/assets/img/responsive/a-1-welder-a-garage-and-indias-favourite-digger-cabce3ee5f-960.webp",
+        "width": 960,
+        "bytes": 67544
+      },
+      {
+        "src": "/assets/img/responsive/a-1-welder-a-garage-and-indias-favourite-digger-cabce3ee5f-1600.webp",
+        "width": 1600,
+        "bytes": 113936
+      }
+    ]
+  },
+  "/assets/img/uploads/a-60-loan-air-force-glare-and-tom-cruise.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/a-60-loan-air-force-glare-and-tom-cruise-0ec6e792dc-480.webp",
+        "width": 480,
+        "bytes": 19226
+      },
+      {
+        "src": "/assets/img/responsive/a-60-loan-air-force-glare-and-tom-cruise-0ec6e792dc-960.webp",
+        "width": 960,
+        "bytes": 45360
+      },
+      {
+        "src": "/assets/img/responsive/a-60-loan-air-force-glare-and-tom-cruise-0ec6e792dc-1600.webp",
+        "width": 1600,
+        "bytes": 76906
+      }
+    ]
+  },
+  "/assets/img/uploads/before-visa-every-country-had-its-own-card.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/before-visa-every-country-had-its-own-card-a4bee12f77-480.webp",
+        "width": 480,
+        "bytes": 19700
+      },
+      {
+        "src": "/assets/img/responsive/before-visa-every-country-had-its-own-card-a4bee12f77-960.webp",
+        "width": 960,
+        "bytes": 52230
+      },
+      {
+        "src": "/assets/img/responsive/before-visa-every-country-had-its-own-card-a4bee12f77-1600.webp",
+        "width": 1600,
+        "bytes": 90560
+      }
+    ]
+  },
+  "/assets/img/uploads/chiquita-fyffes-and-the-blue-banana-sticker.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/chiquita-fyffes-and-the-blue-banana-sticker-bf0ebac16b-480.webp",
+        "width": 480,
+        "bytes": 21872
+      },
+      {
+        "src": "/assets/img/responsive/chiquita-fyffes-and-the-blue-banana-sticker-bf0ebac16b-960.webp",
+        "width": 960,
+        "bytes": 51914
+      },
+      {
+        "src": "/assets/img/responsive/chiquita-fyffes-and-the-blue-banana-sticker-bf0ebac16b-1600.webp",
+        "width": 1600,
+        "bytes": 89034
+      }
+    ]
+  },
+  "/assets/img/uploads/elisha-otis-and-the-rope-that-changed-skylines.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/elisha-otis-and-the-rope-that-changed-skylines-e9e825900a-480.webp",
+        "width": 480,
+        "bytes": 29552
+      },
+      {
+        "src": "/assets/img/responsive/elisha-otis-and-the-rope-that-changed-skylines-e9e825900a-960.webp",
+        "width": 960,
+        "bytes": 87766
+      },
+      {
+        "src": "/assets/img/responsive/elisha-otis-and-the-rope-that-changed-skylines-e9e825900a-1600.webp",
+        "width": 1600,
+        "bytes": 118810
+      }
+    ]
+  },
+  "/assets/img/uploads/four-fingers-in-the-miami-sand.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/four-fingers-in-the-miami-sand-b74918ff30-480.webp",
+        "width": 480,
+        "bytes": 29524
+      },
+      {
+        "src": "/assets/img/responsive/four-fingers-in-the-miami-sand-b74918ff30-960.webp",
+        "width": 960,
+        "bytes": 77278
+      },
+      {
+        "src": "/assets/img/responsive/four-fingers-in-the-miami-sand-b74918ff30-1600.webp",
+        "width": 1600,
+        "bytes": 132794
+      }
+    ]
+  },
+  "/assets/img/uploads/from-a-nine-seat-root-beer-stand-to-hotel-keys.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-a-nine-seat-root-beer-stand-to-hotel-keys-ef93cb246c-480.webp",
+        "width": 480,
+        "bytes": 29518
+      },
+      {
+        "src": "/assets/img/responsive/from-a-nine-seat-root-beer-stand-to-hotel-keys-ef93cb246c-960.webp",
+        "width": 960,
+        "bytes": 77344
+      },
+      {
+        "src": "/assets/img/responsive/from-a-nine-seat-root-beer-stand-to-hotel-keys-ef93cb246c-1600.webp",
+        "width": 1600,
+        "bytes": 128546
+      }
+    ]
+  },
+  "/assets/img/uploads/from-tamil-kattumaram-to-modern-catamaran.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-tamil-kattumaram-to-modern-catamaran-ba85fff3f2-480.webp",
+        "width": 480,
+        "bytes": 23110
+      },
+      {
+        "src": "/assets/img/responsive/from-tamil-kattumaram-to-modern-catamaran-ba85fff3f2-960.webp",
+        "width": 960,
+        "bytes": 59486
+      },
+      {
+        "src": "/assets/img/responsive/from-tamil-kattumaram-to-modern-catamaran-ba85fff3f2-1600.webp",
+        "width": 1600,
+        "bytes": 102028
+      }
+    ]
+  },
+  "/assets/img/uploads/from-the-civil-services-to-indian-terrain.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-the-civil-services-to-indian-terrain-87b5b28ef6-480.webp",
+        "width": 480,
+        "bytes": 22406
+      },
+      {
+        "src": "/assets/img/responsive/from-the-civil-services-to-indian-terrain-87b5b28ef6-960.webp",
+        "width": 960,
+        "bytes": 56868
+      },
+      {
+        "src": "/assets/img/responsive/from-the-civil-services-to-indian-terrain-87b5b28ef6-1600.webp",
+        "width": 1600,
+        "bytes": 98398
+      }
+    ]
+  },
+  "/assets/img/uploads/from-victorian-seashell-boxes-to-oil-tankers.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/from-victorian-seashell-boxes-to-oil-tankers-ab2b297cab-480.webp",
+        "width": 480,
+        "bytes": 25390
+      },
+      {
+        "src": "/assets/img/responsive/from-victorian-seashell-boxes-to-oil-tankers-ab2b297cab-960.webp",
+        "width": 960,
+        "bytes": 63044
+      },
+      {
+        "src": "/assets/img/responsive/from-victorian-seashell-boxes-to-oil-tankers-ab2b297cab-1600.webp",
+        "width": 1600,
+        "bytes": 106424
+      }
+    ]
+  },
+  "/assets/img/uploads/gits-food-and-the-soup-packets-mistaken-for-soap.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/gits-food-and-the-soup-packets-mistaken-for-soap-a8485d8836-480.webp",
+        "width": 480,
+        "bytes": 23800
+      },
+      {
+        "src": "/assets/img/responsive/gits-food-and-the-soup-packets-mistaken-for-soap-a8485d8836-960.webp",
+        "width": 960,
+        "bytes": 60078
+      },
+      {
+        "src": "/assets/img/responsive/gits-food-and-the-soup-packets-mistaken-for-soap-a8485d8836-1600.webp",
+        "width": 1600,
+        "bytes": 103432
+      }
+    ]
+  },
+  "/assets/img/uploads/how-a-crossword-loving-aunt-launched-simon-schuster.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-a-crossword-loving-aunt-launched-simon-schuster-efa6514820-480.webp",
+        "width": 480,
+        "bytes": 26180
+      },
+      {
+        "src": "/assets/img/responsive/how-a-crossword-loving-aunt-launched-simon-schuster-efa6514820-960.webp",
+        "width": 960,
+        "bytes": 68426
+      },
+      {
+        "src": "/assets/img/responsive/how-a-crossword-loving-aunt-launched-simon-schuster-efa6514820-1600.webp",
+        "width": 1600,
+        "bytes": 115520
+      }
+    ]
+  },
+  "/assets/img/uploads/how-a-grunge-anthem-sold-out-a-teen-deodorant.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-a-grunge-anthem-sold-out-a-teen-deodorant-8ba00cf5c1-480.webp",
+        "width": 480,
+        "bytes": 20430
+      },
+      {
+        "src": "/assets/img/responsive/how-a-grunge-anthem-sold-out-a-teen-deodorant-8ba00cf5c1-960.webp",
+        "width": 960,
+        "bytes": 49296
+      },
+      {
+        "src": "/assets/img/responsive/how-a-grunge-anthem-sold-out-a-teen-deodorant-8ba00cf5c1-1600.webp",
+        "width": 1600,
+        "bytes": 82934
+      }
+    ]
+  },
+  "/assets/img/uploads/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world-6743f00b3b-480.webp",
+        "width": 480,
+        "bytes": 24654
+      },
+      {
+        "src": "/assets/img/responsive/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world-6743f00b3b-960.webp",
+        "width": 960,
+        "bytes": 63998
+      },
+      {
+        "src": "/assets/img/responsive/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world-6743f00b3b-1600.webp",
+        "width": 1600,
+        "bytes": 105414
+      }
+    ]
+  },
+  "/assets/img/uploads/how-an-1867-scottish-partnership-became-an-indian-psu.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-an-1867-scottish-partnership-became-an-indian-psu-d0c5089159-480.webp",
+        "width": 480,
+        "bytes": 29804
+      },
+      {
+        "src": "/assets/img/responsive/how-an-1867-scottish-partnership-became-an-indian-psu-d0c5089159-960.webp",
+        "width": 960,
+        "bytes": 79092
+      },
+      {
+        "src": "/assets/img/responsive/how-an-1867-scottish-partnership-became-an-indian-psu-d0c5089159-1600.webp",
+        "width": 1600,
+        "bytes": 133720
+      }
+    ]
+  },
+  "/assets/img/uploads/how-desmondji-made-an-indian-agave-spirit.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-desmondji-made-an-indian-agave-spirit-7aaa90a53f-480.webp",
+        "width": 480,
+        "bytes": 26428
+      },
+      {
+        "src": "/assets/img/responsive/how-desmondji-made-an-indian-agave-spirit-7aaa90a53f-960.webp",
+        "width": 960,
+        "bytes": 71448
+      },
+      {
+        "src": "/assets/img/responsive/how-desmondji-made-an-indian-agave-spirit-7aaa90a53f-1600.webp",
+        "width": 1600,
+        "bytes": 120568
+      }
+    ]
+  },
+  "/assets/img/uploads/how-fujifilm-turned-camera-film-into-skincare.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-fujifilm-turned-camera-film-into-skincare-d7fca7f0d5-480.webp",
+        "width": 480,
+        "bytes": 19714
+      },
+      {
+        "src": "/assets/img/responsive/how-fujifilm-turned-camera-film-into-skincare-d7fca7f0d5-960.webp",
+        "width": 960,
+        "bytes": 45382
+      },
+      {
+        "src": "/assets/img/responsive/how-fujifilm-turned-camera-film-into-skincare-d7fca7f0d5-1600.webp",
+        "width": 1600,
+        "bytes": 75812
+      }
+    ]
+  },
+  "/assets/img/uploads/how-gullivers-boiled-eggs-named-computer-byte-order.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-gullivers-boiled-eggs-named-computer-byte-order-ecaa5295c0-480.webp",
+        "width": 480,
+        "bytes": 20218
+      },
+      {
+        "src": "/assets/img/responsive/how-gullivers-boiled-eggs-named-computer-byte-order-ecaa5295c0-960.webp",
+        "width": 960,
+        "bytes": 54288
+      },
+      {
+        "src": "/assets/img/responsive/how-gullivers-boiled-eggs-named-computer-byte-order-ecaa5295c0-1600.webp",
+        "width": 1600,
+        "bytes": 94722
+      }
+    ]
+  },
+  "/assets/img/uploads/how-the-south-indian-wet-grinder-powered-craft-chocolate.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/how-the-south-indian-wet-grinder-powered-craft-chocolate-4f89a0c2d1-480.webp",
+        "width": 480,
+        "bytes": 25034
+      },
+      {
+        "src": "/assets/img/responsive/how-the-south-indian-wet-grinder-powered-craft-chocolate-4f89a0c2d1-960.webp",
+        "width": 960,
+        "bytes": 70830
+      },
+      {
+        "src": "/assets/img/responsive/how-the-south-indian-wet-grinder-powered-craft-chocolate-4f89a0c2d1-1600.webp",
+        "width": 1600,
+        "bytes": 121032
+      }
+    ]
+  },
+  "/assets/img/uploads/indian-cheesecloth-hong-kong-faxes-and-four-letters.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/indian-cheesecloth-hong-kong-faxes-and-four-letters-56f7b8071f-480.webp",
+        "width": 480,
+        "bytes": 17182
+      },
+      {
+        "src": "/assets/img/responsive/indian-cheesecloth-hong-kong-faxes-and-four-letters-56f7b8071f-960.webp",
+        "width": 960,
+        "bytes": 41012
+      },
+      {
+        "src": "/assets/img/responsive/indian-cheesecloth-hong-kong-faxes-and-four-letters-56f7b8071f-1600.webp",
+        "width": 1600,
+        "bytes": 71962
+      }
+    ]
+  },
+  "/assets/img/uploads/nalli-silks-and-the-kanchipuram-gift-for-a-king.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/nalli-silks-and-the-kanchipuram-gift-for-a-king-73d0da8300-480.webp",
+        "width": 480,
+        "bytes": 29732
+      },
+      {
+        "src": "/assets/img/responsive/nalli-silks-and-the-kanchipuram-gift-for-a-king-73d0da8300-960.webp",
+        "width": 960,
+        "bytes": 84042
+      },
+      {
+        "src": "/assets/img/responsive/nalli-silks-and-the-kanchipuram-gift-for-a-king-73d0da8300-1600.webp",
+        "width": 1600,
+        "bytes": 142910
+      }
+    ]
+  },
+  "/assets/img/uploads/nintendo-before-mario-from-playing-cards-to-toys.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/nintendo-before-mario-from-playing-cards-to-toys-e69326b352-480.webp",
+        "width": 480,
+        "bytes": 27378
+      },
+      {
+        "src": "/assets/img/responsive/nintendo-before-mario-from-playing-cards-to-toys-e69326b352-960.webp",
+        "width": 960,
+        "bytes": 66696
+      },
+      {
+        "src": "/assets/img/responsive/nintendo-before-mario-from-playing-cards-to-toys-e69326b352-1600.webp",
+        "width": 1600,
+        "bytes": 112822
+      }
+    ]
+  },
+  "/assets/img/uploads/no-cannons-allowed-just-orange-scissors.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/no-cannons-allowed-just-orange-scissors-3b83cac5d3-480.webp",
+        "width": 480,
+        "bytes": 24734
+      },
+      {
+        "src": "/assets/img/responsive/no-cannons-allowed-just-orange-scissors-3b83cac5d3-960.webp",
+        "width": 960,
+        "bytes": 71026
+      },
+      {
+        "src": "/assets/img/responsive/no-cannons-allowed-just-orange-scissors-3b83cac5d3-1600.webp",
+        "width": 1600,
+        "bytes": 122618
+      }
+    ]
+  },
+  "/assets/img/uploads/palmer-coxs-sprites-and-kodaks-one-dollar-camera.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/palmer-coxs-sprites-and-kodaks-one-dollar-camera-861c6a63bd-480.webp",
+        "width": 480,
+        "bytes": 24994
+      },
+      {
+        "src": "/assets/img/responsive/palmer-coxs-sprites-and-kodaks-one-dollar-camera-861c6a63bd-960.webp",
+        "width": 960,
+        "bytes": 68612
+      },
+      {
+        "src": "/assets/img/responsive/palmer-coxs-sprites-and-kodaks-one-dollar-camera-861c6a63bd-1600.webp",
+        "width": 1600,
+        "bytes": 118344
+      }
+    ]
+  },
+  "/assets/img/uploads/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank-f1b6cda067-480.webp",
+        "width": 480,
+        "bytes": 34344
+      },
+      {
+        "src": "/assets/img/responsive/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank-f1b6cda067-960.webp",
+        "width": 960,
+        "bytes": 100040
+      },
+      {
+        "src": "/assets/img/responsive/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank-f1b6cda067-1600.webp",
+        "width": 1600,
+        "bytes": 131676
+      }
+    ]
+  },
+  "/assets/img/uploads/r-e-grant-govan-the-aviator-who-first-headed-the-bcci.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/r-e-grant-govan-the-aviator-who-first-headed-the-bcci-20f0ef7267-480.webp",
+        "width": 480,
+        "bytes": 22166
+      },
+      {
+        "src": "/assets/img/responsive/r-e-grant-govan-the-aviator-who-first-headed-the-bcci-20f0ef7267-960.webp",
+        "width": 960,
+        "bytes": 56438
+      },
+      {
+        "src": "/assets/img/responsive/r-e-grant-govan-the-aviator-who-first-headed-the-bcci-20f0ef7267-1600.webp",
+        "width": 1600,
+        "bytes": 97020
+      }
+    ]
+  },
+  "/assets/img/uploads/s-kumars-one-father-six-sons-and-a-bond-detour.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/s-kumars-one-father-six-sons-and-a-bond-detour-a3a2ae02cf-480.webp",
+        "width": 480,
+        "bytes": 29908
+      },
+      {
+        "src": "/assets/img/responsive/s-kumars-one-father-six-sons-and-a-bond-detour-a3a2ae02cf-960.webp",
+        "width": 960,
+        "bytes": 84062
+      },
+      {
+        "src": "/assets/img/responsive/s-kumars-one-father-six-sons-and-a-bond-detour-a3a2ae02cf-1600.webp",
+        "width": 1600,
+        "bytes": 144466
+      }
+    ]
+  },
+  "/assets/img/uploads/studds-and-the-escorts-detour-into-helmets.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/studds-and-the-escorts-detour-into-helmets-0df7d3a405-480.webp",
+        "width": 480,
+        "bytes": 26382
+      },
+      {
+        "src": "/assets/img/responsive/studds-and-the-escorts-detour-into-helmets-0df7d3a405-960.webp",
+        "width": 960,
+        "bytes": 67960
+      },
+      {
+        "src": "/assets/img/responsive/studds-and-the-escorts-detour-into-helmets-0df7d3a405-1600.webp",
+        "width": 1600,
+        "bytes": 113380
+      }
+    ]
+  },
+  "/assets/img/uploads/the-airbag-patent-that-came-too-early.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-airbag-patent-that-came-too-early-189fdd7a36-480.webp",
+        "width": 480,
+        "bytes": 31044
+      },
+      {
+        "src": "/assets/img/responsive/the-airbag-patent-that-came-too-early-189fdd7a36-960.webp",
+        "width": 960,
+        "bytes": 93768
+      },
+      {
+        "src": "/assets/img/responsive/the-airbag-patent-that-came-too-early-189fdd7a36-1600.webp",
+        "width": 1600,
+        "bytes": 126900
+      }
+    ]
+  },
+  "/assets/img/uploads/the-bird-designed-to-sell-colour-television-sets.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-bird-designed-to-sell-colour-television-sets-f6bb80f90d-480.webp",
+        "width": 480,
+        "bytes": 17232
+      },
+      {
+        "src": "/assets/img/responsive/the-bird-designed-to-sell-colour-television-sets-f6bb80f90d-960.webp",
+        "width": 960,
+        "bytes": 41978
+      },
+      {
+        "src": "/assets/img/responsive/the-bird-designed-to-sell-colour-television-sets-f6bb80f90d-1600.webp",
+        "width": 1600,
+        "bytes": 74084
+      }
+    ]
+  },
+  "/assets/img/uploads/the-free-giveaway-that-swallowed-the-company.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-free-giveaway-that-swallowed-the-company-20eee0b470-480.webp",
+        "width": 480,
+        "bytes": 29328
+      },
+      {
+        "src": "/assets/img/responsive/the-free-giveaway-that-swallowed-the-company-20eee0b470-960.webp",
+        "width": 960,
+        "bytes": 79896
+      },
+      {
+        "src": "/assets/img/responsive/the-free-giveaway-that-swallowed-the-company-20eee0b470-1600.webp",
+        "width": 1600,
+        "bytes": 135252
+      }
+    ]
+  },
+  "/assets/img/uploads/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor-5f7c73dceb-480.webp",
+        "width": 480,
+        "bytes": 25624
+      },
+      {
+        "src": "/assets/img/responsive/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor-5f7c73dceb-960.webp",
+        "width": 960,
+        "bytes": 66082
+      },
+      {
+        "src": "/assets/img/responsive/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor-5f7c73dceb-1600.webp",
+        "width": 1600,
+        "bytes": 112576
+      }
+    ]
+  },
+  "/assets/img/uploads/the-slogan-of-the-century-and-element-six.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-slogan-of-the-century-and-element-six-7779d798f6-480.webp",
+        "width": 480,
+        "bytes": 21760
+      },
+      {
+        "src": "/assets/img/responsive/the-slogan-of-the-century-and-element-six-7779d798f6-960.webp",
+        "width": 960,
+        "bytes": 52596
+      },
+      {
+        "src": "/assets/img/responsive/the-slogan-of-the-century-and-element-six-7779d798f6-1600.webp",
+        "width": 1600,
+        "bytes": 87584
+      }
+    ]
+  },
+  "/assets/img/uploads/the-watch-thief-who-gave-us-the-term-con-man.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/the-watch-thief-who-gave-us-the-term-con-man-01f3bcd234-480.webp",
+        "width": 480,
+        "bytes": 34374
+      },
+      {
+        "src": "/assets/img/responsive/the-watch-thief-who-gave-us-the-term-con-man-01f3bcd234-960.webp",
+        "width": 960,
+        "bytes": 96194
+      },
+      {
+        "src": "/assets/img/responsive/the-watch-thief-who-gave-us-the-term-con-man-01f3bcd234-1600.webp",
+        "width": 1600,
+        "bytes": 125748
+      }
+    ]
+  },
+  "/assets/img/uploads/two-founders-who-never-met-united-four-decades-after-death.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/two-founders-who-never-met-united-four-decades-after-death-bdebb1c20e-480.webp",
+        "width": 480,
+        "bytes": 21602
+      },
+      {
+        "src": "/assets/img/responsive/two-founders-who-never-met-united-four-decades-after-death-bdebb1c20e-960.webp",
+        "width": 960,
+        "bytes": 57266
+      },
+      {
+        "src": "/assets/img/responsive/two-founders-who-never-met-united-four-decades-after-death-bdebb1c20e-1600.webp",
+        "width": 1600,
+        "bytes": 99668
+      }
+    ]
+  },
+  "/assets/img/uploads/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo-248134f19e-480.webp",
+        "width": 480,
+        "bytes": 20386
+      },
+      {
+        "src": "/assets/img/responsive/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo-248134f19e-960.webp",
+        "width": 960,
+        "bytes": 47352
+      },
+      {
+        "src": "/assets/img/responsive/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo-248134f19e-1600.webp",
+        "width": 1600,
+        "bytes": 77854
+      }
+    ]
+  },
+  "/assets/img/uploads/why-paper-boat-started-publishing-books.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/why-paper-boat-started-publishing-books-74ae4a1bdf-480.webp",
+        "width": 480,
+        "bytes": 30972
+      },
+      {
+        "src": "/assets/img/responsive/why-paper-boat-started-publishing-books-74ae4a1bdf-960.webp",
+        "width": 960,
+        "bytes": 85630
+      },
+      {
+        "src": "/assets/img/responsive/why-paper-boat-started-publishing-books-74ae4a1bdf-1600.webp",
+        "width": 1600,
+        "bytes": 145120
+      }
+    ]
+  },
+  "/assets/img/uploads/why-the-intel-8085-ends-in-five.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/why-the-intel-8085-ends-in-five-ca3dbde045-480.webp",
+        "width": 480,
+        "bytes": 25396
+      },
+      {
+        "src": "/assets/img/responsive/why-the-intel-8085-ends-in-five-ca3dbde045-960.webp",
+        "width": 960,
+        "bytes": 65582
+      },
+      {
+        "src": "/assets/img/responsive/why-the-intel-8085-ends-in-five-ca3dbde045-1600.webp",
+        "width": 1600,
+        "bytes": 110876
+      }
+    ]
+  },
+  "/assets/img/uploads/why-the-irish-harp-and-guinness-face-opposite-ways.jpg": {
+    "width": 1600,
+    "height": 900,
+    "variants": [
+      {
+        "src": "/assets/img/responsive/why-the-irish-harp-and-guinness-face-opposite-ways-ef61ac7b37-480.webp",
+        "width": 480,
+        "bytes": 23512
+      },
+      {
+        "src": "/assets/img/responsive/why-the-irish-harp-and-guinness-face-opposite-ways-ef61ac7b37-960.webp",
+        "width": 960,
+        "bytes": 60766
+      },
+      {
+        "src": "/assets/img/responsive/why-the-irish-harp-and-guinness-face-opposite-ways-ef61ac7b37-1600.webp",
+        "width": 1600,
+        "bytes": 102248
+      }
+    ]
   }
 }
