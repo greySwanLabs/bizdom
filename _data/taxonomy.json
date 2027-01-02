@@ -285,6 +285,11 @@
               "date": "2018-11-14"
             },
             {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
               "title": "When Europe Distrusted Zero",
               "url": "/when-europe-distrusted-zero/",
               "date": "2018-10-13"
@@ -298,6 +303,11 @@
               "title": "Suez Before Suez",
               "url": "/suez-before-suez/",
               "date": "2018-09-22 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
             },
             {
               "title": "The King Under the Umbrella",
@@ -786,9 +796,64 @@
               "date": "2018-12-13 11:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
               "title": "Suez Before Suez",
               "url": "/suez-before-suez/",
               "date": "2018-09-22 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -1752,9 +1817,39 @@
               "date": "2018-11-19 09:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
               "title": "The Alchemist and the Matchstick",
               "url": "/the-alchemist-and-the-matchstick/",
               "date": "2018-10-11 11:00:00 +0530"
+            },
+            {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
             },
             {
               "title": "Suez Before Suez",
@@ -1762,9 +1857,59 @@
               "date": "2018-09-22 11:00:00 +0530"
             },
             {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
               "title": "The Element Found in Andhra Pradesh",
               "url": "/the-element-found-in-andhra-pradesh/",
               "date": "2018-08-18 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -2981,6 +3126,81 @@
               "title": "Business as Usual: A Catchphrase Born Again in Wartime",
               "url": "/business-as-usual-a-catchphrase-born-again-in-wartime/",
               "date": "2018-11-19 09:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
             },
             {
               "title": "Dunlopillo: From Tyres to Mattresses",
@@ -5104,14 +5324,159 @@
               "date": "2018-11-19 09:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
               "title": "When Indian Football Had Only 70 Minutes",
               "url": "/when-indian-football-had-only-70-minutes/",
               "date": "2018-07-21 11:00:00 +0530"
             },
             {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
               "title": "When Pakistan Went Mobile Before India",
               "url": "/when-pakistan-went-mobile-before-india/",
               "date": "2018-07-06 10:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -6630,9 +6995,129 @@
               "date": "2018-12-12 11:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
               "title": "When Pakistan Went Mobile Before India",
               "url": "/when-pakistan-went-mobile-before-india/",
               "date": "2018-07-06 10:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -8284,6 +8769,96 @@
               "title": "The Origin of Humour",
               "url": "/the-origin-of-humour/",
               "date": "2018-11-14"
+            },
+            {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -12140,6 +12715,51 @@
               "date": "2018-11-19 09:00:00 +0530"
             },
             {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
               "title": "Chal Meri Luna: The Moped That Became a Trophy",
               "url": "/chal-meri-luna-the-moped-that-became-a-trophy/",
               "date": "2018-05-08 10:00:00 +0530"
@@ -12339,6 +12959,11 @@
               "title": "Mr. Parry of Parry's Cornerwale",
               "url": "/mr-parry-of-parrys-cornerwale/",
               "date": "2021-01-02 20:08:17"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
             }
           ]
         },
@@ -12512,6 +13137,16 @@
               "date": "2021-02-13"
             },
             {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
               "title": "Lambretta: From Milan to Lucknow",
               "url": "/lambretta-from-milan-to-lucknow/",
               "date": "2018-05-13"
@@ -12571,6 +13206,11 @@
               "title": "The Second-Hand Aeroplanes That Built India's Airlines",
               "url": "/the-second-hand-aeroplanes-that-built-indias-airlines/",
               "date": "2021-09-28 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
             }
           ]
         },
@@ -12959,9 +13599,24 @@
               "date": "2018-12-13 10:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
               "title": "When Europe Distrusted Zero",
               "url": "/when-europe-distrusted-zero/",
               "date": "2018-10-13"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -13382,6 +14037,11 @@
               "date": "2018-08-18 11:00:00 +0530"
             },
             {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
               "url": "/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl/",
               "date": "2018-06-16 11:00:00 +0530"
@@ -13694,6 +14354,41 @@
               "date": "2019-04-08 10:00:00 +0530"
             },
             {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
               "title": "Dunlopillo: From Tyres to Mattresses",
               "url": "/dunlopillo-from-tyres-to-mattresses/",
               "date": "2018-06-23"
@@ -13850,6 +14545,11 @@
               "date": "2020-02-22"
             },
             {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
               "title": "The Alchemist and the Matchstick",
               "url": "/the-alchemist-and-the-matchstick/",
               "date": "2018-10-11 11:00:00 +0530"
@@ -13980,6 +14680,16 @@
               "title": "The Nuclear Suppliers' Club and the Indian Factory",
               "url": "/the-nuclear-suppliers-club-and-the-indian-factory/",
               "date": "2021-12-21 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
             },
             {
               "title": "Before the Battery Had Chemicals",
@@ -14326,6 +15036,36 @@
               "title": "How a Theory About Growing Companies Became a Reason to Sell Businesses",
               "url": "/prahalad-core-competence-and-the-enron-irony/",
               "date": "2018-12-13 10:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -14713,6 +15453,16 @@
               "title": "The Making of Mysore Sandal Soap",
               "url": "/the-making-of-mysore-sandal-soap/",
               "date": "2021-05-05"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
             },
             {
               "title": "The Princess on Your Marie Biscuit",
@@ -15176,6 +15926,51 @@
               "date": "2019-03-12 19:00:00 +0530"
             },
             {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
+            },
+            {
               "title": "The Princess on Your Marie Biscuit",
               "url": "/the-princess-on-your-marie-biscuit/",
               "date": "2018-06-12 11:00:00 +0530"
@@ -15331,6 +16126,11 @@
               "title": "Bad luck to any man",
               "url": "/bad-luck-to-any-man/",
               "date": "2021-02-07 18:21:22"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
             }
           ]
         },
@@ -15392,6 +16192,11 @@
               "title": "Itna Laalchi Mat Baniye",
               "url": "/itna-laalchi-mat-baniye/",
               "date": "2019-10-28 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
             }
           ]
         },
@@ -15698,6 +16503,26 @@
               "title": "Business as Usual: A Catchphrase Born Again in Wartime",
               "url": "/business-as-usual-a-catchphrase-born-again-in-wartime/",
               "date": "2018-11-19 09:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
             },
             {
               "title": "The Book That Became Pather Panchali",
@@ -16049,6 +16874,11 @@
               "title": "Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta",
               "url": "/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/",
               "date": "2019-10-23"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
             },
             {
               "title": "The Element Found in Andhra Pradesh",
@@ -16773,6 +17603,11 @@
               "title": "Before Essar became Essar",
               "url": "/before-essar-became-essar/",
               "date": "2020-08-18 09:00:00"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
             }
           ]
         },
@@ -17094,6 +17929,16 @@
               "title": "From GE to G",
               "url": "/from-ge-to-g/",
               "date": "2019-07-23 11:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
             },
             {
               "title": "When Pakistan Went Mobile Before India",
@@ -17467,6 +18312,26 @@
               "date": "2018-11-20 11:00:00 +0530"
             },
             {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
               "url": "/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl/",
               "date": "2018-06-16 11:00:00 +0530"
@@ -17581,6 +18446,11 @@
               "title": "Alcohol and the Business of War",
               "url": "/alcohol-and-the-business-of-war/",
               "date": "2019-09-09"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
             },
             {
               "title": "Alcohol: From Cosmetics to Chemistry",
@@ -17814,6 +18684,16 @@
               "date": "2019-11-12"
             },
             {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
               "title": "Suez Before Suez",
               "url": "/suez-before-suez/",
               "date": "2018-09-22 11:00:00 +0530"
@@ -17973,6 +18853,11 @@
               "title": "The Origin of Humour",
               "url": "/the-origin-of-humour/",
               "date": "2018-11-14"
+            },
+            {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
             },
             {
               "title": "The King Under the Umbrella",
@@ -18628,6 +19513,16 @@
               "date": "2018-11-20 11:00:00 +0530"
             },
             {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
               "url": "/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl/",
               "date": "2018-06-16 11:00:00 +0530"
@@ -18789,6 +19684,11 @@
               "date": "2018-08-18 11:00:00 +0530"
             },
             {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Football Had Only 70 Minutes",
               "url": "/when-indian-football-had-only-70-minutes/",
               "date": "2018-07-21 11:00:00 +0530"
@@ -18863,6 +19763,11 @@
               "title": "How a Theory About Growing Companies Became a Reason to Sell Businesses",
               "url": "/prahalad-core-competence-and-the-enron-irony/",
               "date": "2018-12-13 10:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
             }
           ]
         },
@@ -19234,6 +20139,16 @@
               "title": "How Coca-Cola’s Delhi Bottler Gave India Campa Cola",
               "url": "/campa-cola-pure-drinks/",
               "date": "2019-03-12 19:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -19728,6 +20643,91 @@
               "date": "2018-11-19 09:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
+            },
+            {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
               "title": "Levi Strauss and the Birth of Blue Jeans",
               "url": "/levi-strauss-and-the-birth-of-blue-jeans/",
               "date": "2018-06-14"
@@ -19938,6 +20938,16 @@
               "title": "The Japanese Origins of the Rickshaw",
               "url": "/the-japanese-origins-of-the-rickshaw/",
               "date": "2019-11-12"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
             },
             {
               "title": "When Pakistan Went Mobile Before India",
@@ -20783,6 +21793,21 @@
               "date": "2018-11-14"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
               "title": "When Europe Distrusted Zero",
               "url": "/when-europe-distrusted-zero/",
               "date": "2018-10-13"
@@ -20793,9 +21818,39 @@
               "date": "2018-10-11 11:00:00 +0530"
             },
             {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
               "title": "The Element Found in Andhra Pradesh",
               "url": "/the-element-found-in-andhra-pradesh/",
               "date": "2018-08-18 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
             },
             {
               "title": "The Princess on Your Marie Biscuit",
@@ -20952,6 +22007,11 @@
               "title": "18th June in Goa",
               "url": "/18th-june-in-goa/",
               "date": "2021-06-18 00:00:40"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
             }
           ]
         },
@@ -21583,6 +22643,11 @@
               "date": "2020-07-18 05:18:16"
             },
             {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
               "title": "Mysore Lamps: The Royal Factory That Lit the Taj Mahal",
               "url": "/mysore-lamps-the-royal-factory-that-lit-the-taj-mahal/",
               "date": "2018-03-22"
@@ -22125,6 +23190,11 @@
               "date": "2018-10-11 11:00:00 +0530"
             },
             {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
               "title": "When Indian Football Had Only 70 Minutes",
               "url": "/when-indian-football-had-only-70-minutes/",
               "date": "2018-07-21 11:00:00 +0530"
@@ -22214,6 +23284,11 @@
               "title": "SteelMint: Desi Data Masters",
               "url": "/steelmint-desi-data-masters/",
               "date": "2021-05-27 13:12:29"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
             }
           ],
           "aliases": [
@@ -23180,9 +24255,34 @@
               "date": "2018-09-22 11:00:00 +0530"
             },
             {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Football Had Only 70 Minutes",
               "url": "/when-indian-football-had-only-70-minutes/",
               "date": "2018-07-21 11:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
             },
             {
               "title": "The King Under the Umbrella",
@@ -23436,6 +24536,11 @@
               "title": "Swadeshi Movement",
               "url": "/swadeshi-movement/",
               "date": "2020-07-04 17:30:00"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
             }
           ]
         },
@@ -23542,6 +24647,11 @@
               "title": "Why Air Conditioners Are Measured in Tons of Ice",
               "url": "/why-air-conditioners-are-measured-in-tons-of-ice/",
               "date": "2019-04-08 10:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
             },
             {
               "title": "Lalit Modi: Man of Many Season",
@@ -23870,6 +24980,11 @@
               "date": "2018-12-13 10:00:00 +0530"
             },
             {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
               "title": "The Alchemist and the Matchstick",
               "url": "/the-alchemist-and-the-matchstick/",
               "date": "2018-10-11 11:00:00 +0530"
@@ -23878,6 +24993,21 @@
               "title": "The Element Found in Andhra Pradesh",
               "url": "/the-element-found-in-andhra-pradesh/",
               "date": "2018-08-18 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "The Balm Bobby Fischer Couldn't Find",
@@ -24284,6 +25414,61 @@
               "date": "2018-11-19 09:00:00 +0530"
             },
             {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
               "title": "Chal Meri Luna: The Moped That Became a Trophy",
               "url": "/chal-meri-luna-the-moped-that-became-a-trophy/",
               "date": "2018-05-08 10:00:00 +0530"
@@ -24413,6 +25598,11 @@
               "title": "The Making of an Agrochemical giant from india",
               "url": "/the-making-of-an-agrochemical-giant-from-india/",
               "date": "2020-12-26 22:48:40"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
             }
           ],
           "aliases": [
@@ -24447,6 +25637,11 @@
               "title": "The Second-Hand Aeroplanes That Built India's Airlines",
               "url": "/the-second-hand-aeroplanes-that-built-indias-airlines/",
               "date": "2021-09-28 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
             }
           ]
         },
@@ -24642,6 +25837,16 @@
               "title": "The Japanese Origins of the Rickshaw",
               "url": "/the-japanese-origins-of-the-rickshaw/",
               "date": "2019-11-12"
+            },
+            {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
             },
             {
               "title": "Lambretta: From Milan to Lucknow",
@@ -24868,6 +26073,11 @@
               "title": "Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta",
               "url": "/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/",
               "date": "2019-10-23"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
             },
             {
               "title": "Dunlopillo: From Tyres to Mattresses",
@@ -25550,6 +26760,11 @@
               "date": "2020-03-05 23:16:42"
             },
             {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
               "title": "The King Under the Umbrella",
               "url": "/the-king-under-the-umbrella/",
               "date": "2018-06-06 11:00:00 +0530"
@@ -25711,6 +26926,11 @@
               "date": "2019-10-23"
             },
             {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
               "title": "Why Bengal Has 24 Parganas",
               "url": "/why-bengal-has-24-parganas/",
               "date": "2018-05-19 11:00:00 +0530"
@@ -25855,6 +27075,16 @@
               "title": "Mughal-E-Azam: The surrounding drama",
               "url": "/mughal-e-azam-the-drama-around-it/",
               "date": "2021-04-10 08:12:23"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
             },
             {
               "title": "Chal Meri Luna: The Moped That Became a Trophy",
@@ -26151,6 +27381,16 @@
               "title": "How Cotton Shaped our World?",
               "url": "/how-cotton-shaped-our-world/",
               "date": "2020-05-30 05:18:05"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
             },
             {
               "title": "The Business of Manufacturing Doubt",
@@ -26850,6 +28090,86 @@
               "date": "2018-11-19 09:00:00 +0530"
             },
             {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
               "title": "Dunlopillo: From Tyres to Mattresses",
               "url": "/dunlopillo-from-tyres-to-mattresses/",
               "date": "2018-06-23"
@@ -27292,6 +28612,56 @@
               "title": "The Origin of Humour",
               "url": "/the-origin-of-humour/",
               "date": "2018-11-14"
+            },
+            {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
             },
             {
               "title": "When Indian Football Had Only 70 Minutes",
@@ -28135,6 +29505,16 @@
               "date": "2019-03-12 19:00:00 +0530"
             },
             {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
               "url": "/dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl/",
               "date": "2018-06-16 11:00:00 +0530"
@@ -28197,6 +29577,11 @@
               "title": "The IIT That Began in a Prison",
               "url": "/the-iit-that-began-in-a-prison/",
               "date": "2021-09-12"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
             }
           ]
         },
@@ -28268,6 +29653,16 @@
               "title": "SBI and the Worst That Was Always Over",
               "url": "/sbi-and-the-worst-that-was-always-over/",
               "date": "2019-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
             },
             {
               "title": "Before the Battery Had Chemicals",
@@ -28612,6 +30007,46 @@
               "title": "Why Air Conditioners Are Measured in Tons of Ice",
               "url": "/why-air-conditioners-are-measured-in-tons-of-ice/",
               "date": "2019-04-08 10:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
             },
             {
               "title": "Before the Battery Had Chemicals",
@@ -29224,9 +30659,24 @@
               "date": "2018-12-13 10:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
               "title": "When Europe Distrusted Zero",
               "url": "/when-europe-distrusted-zero/",
               "date": "2018-10-13"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -29462,6 +30912,31 @@
               "title": "The Making of Mysore Sandal Soap",
               "url": "/the-making-of-mysore-sandal-soap/",
               "date": "2021-05-05"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
             },
             {
               "title": "The Princess on Your Marie Biscuit",
@@ -29906,6 +31381,56 @@
               "title": "How Coca-Cola’s Delhi Bottler Gave India Campa Cola",
               "url": "/campa-cola-pure-drinks/",
               "date": "2019-03-12 19:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "The Princess on Your Marie Biscuit",
@@ -30929,9 +32454,39 @@
               "date": "2018-11-14"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
               "title": "When Europe Distrusted Zero",
               "url": "/when-europe-distrusted-zero/",
               "date": "2018-10-13"
+            },
+            {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
             },
             {
               "title": "The Alchemist and the Matchstick",
@@ -30939,9 +32494,114 @@
               "date": "2018-10-11 11:00:00 +0530"
             },
             {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
               "title": "Suez Before Suez",
               "url": "/suez-before-suez/",
               "date": "2018-09-22 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
             },
             {
               "title": "When Pakistan Went Mobile Before India",
@@ -31394,9 +33054,19 @@
               "date": "2020-06-20 23:11:01"
             },
             {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
               "title": "Suez Before Suez",
               "url": "/suez-before-suez/",
               "date": "2018-09-22 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
             }
           ]
         },
@@ -32725,9 +34395,64 @@
               "date": "2018-12-12 11:00:00 +0530"
             },
             {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
+              "title": "The Pan Parag Ad That Got Shammi Kapoor Scolded by Raj Kapoor",
+              "url": "/the-pan-parag-ad-that-got-shammi-kapoor-scolded-by-raj-kapoor/",
+              "date": "2018-08-02 11:00:00 +0530"
+            },
+            {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Football Had Only 70 Minutes",
               "url": "/when-indian-football-had-only-70-minutes/",
               "date": "2018-07-21 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
@@ -32919,6 +34644,11 @@
               "title": "Maritime Trade History of Kalinga",
               "url": "/maritime-trade-orissa/",
               "date": "2020-06-20 23:11:01"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
             },
             {
               "title": "Suez Before Suez",
@@ -33282,6 +35012,36 @@
               "date": "2018-12-13 10:00:00 +0530"
             },
             {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "How a Grunge Anthem Sold Out a Teen Deodorant",
+              "url": "/how-a-grunge-anthem-sold-out-a-teen-deodorant/",
+              "date": "2018-09-17 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
               "title": "When Pakistan Went Mobile Before India",
               "url": "/when-pakistan-went-mobile-before-india/",
               "date": "2018-07-06 10:00:00 +0530"
@@ -33418,6 +35178,11 @@
               "date": "2021-01-02 20:08:17"
             },
             {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
               "title": "The Balm Bobby Fischer Couldn't Find",
               "url": "/the-balm-bobby-fischer-couldnt-find/",
               "date": "2018-02-08 11:00:00 +0530"
@@ -33524,9 +35289,19 @@
               "date": "2021-05-05"
             },
             {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Football Had Only 70 Minutes",
               "url": "/when-indian-football-had-only-70-minutes/",
               "date": "2018-07-21 11:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
             },
             {
               "title": "The King Under the Umbrella",
@@ -33735,14 +35510,109 @@
               "date": "2018-12-13 11:00:00 +0530"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
               "title": "The Alchemist and the Matchstick",
               "url": "/the-alchemist-and-the-matchstick/",
               "date": "2018-10-11 11:00:00 +0530"
             },
             {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "Studds and the Escorts Detour into Helmets",
+              "url": "/studds-and-the-escorts-detour-into-helmets/",
+              "date": "2018-08-26 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
               "title": "The Element Found in Andhra Pradesh",
               "url": "/the-element-found-in-andhra-pradesh/",
               "date": "2018-08-18 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "Gits Food and the Soup Packets Mistaken for Soap",
+              "url": "/gits-food-and-the-soup-packets-mistaken-for-soap/",
+              "date": "2018-07-24 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
+              "title": "How DesmondJi Made an Indian Agave Spirit",
+              "url": "/how-desmondji-made-an-indian-agave-spirit/",
+              "date": "2018-07-18 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             },
             {
               "title": "Banta and the Codd Bottle",
@@ -33917,6 +35787,11 @@
               "title": "The Price of Uniting India",
               "url": "/the-price-of-uniting-india/",
               "date": "2019-06-11 11:00:00 +0530"
+            },
+            {
+              "title": "Why Indigo Paints Put a Multicoloured Zebra on Its Logo",
+              "url": "/why-indigo-paints-put-a-multicoloured-zebra-on-its-logo/",
+              "date": "2018-07-12 11:00:00 +0530"
             },
             {
               "title": "Lambretta: From Milan to Lucknow",
@@ -34192,6 +36067,11 @@
               "title": "Vino-Cod: A Forgotten Pharmaceutical Enterprise of Calcutta",
               "url": "/vino-cod-a-forgotten-pharmaceutical-enterprise-of-calcutta/",
               "date": "2019-10-23"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
             },
             {
               "title": "The Balm Bobby Fischer Couldn't Find",
@@ -35440,6 +37320,26 @@
               "date": "2018-11-14"
             },
             {
+              "title": "Two Founders Who Never Met, United Four Decades After Death",
+              "url": "/two-founders-who-never-met-united-four-decades-after-death/",
+              "date": "2018-10-29 11:00:00 +0530"
+            },
+            {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
+            },
+            {
+              "title": "How a Tiny Indiana Town Became the Orthopaedic Capital of the World",
+              "url": "/how-a-tiny-indiana-town-became-the-orthopaedic-capital-of-the-world/",
+              "date": "2018-10-20 11:00:00 +0530"
+            },
+            {
               "title": "When Europe Distrusted Zero",
               "url": "/when-europe-distrusted-zero/",
               "date": "2018-10-13"
@@ -35450,14 +37350,109 @@
               "date": "2018-10-11 11:00:00 +0530"
             },
             {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "The Slogan of the Century and Element Six",
+              "url": "/the-slogan-of-the-century-and-element-six/",
+              "date": "2018-09-29 11:00:00 +0530"
+            },
+            {
+              "title": "Chiquita, Fyffes and the Blue Banana Sticker",
+              "url": "/chiquita-fyffes-and-the-blue-banana-sticker/",
+              "date": "2018-09-23 11:00:00 +0530"
+            },
+            {
               "title": "Suez Before Suez",
               "url": "/suez-before-suez/",
               "date": "2018-09-22 11:00:00 +0530"
             },
             {
+              "title": "Why the Irish Harp and Guinness Face Opposite Ways",
+              "url": "/why-the-irish-harp-and-guinness-face-opposite-ways/",
+              "date": "2018-09-14 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A $1 Recipe Deal and Phoebe's French Grandmother",
+              "url": "/a-1-recipe-deal-and-phoebes-french-grandmother/",
+              "date": "2018-09-08 11:00:00 +0530"
+            },
+            {
+              "title": "A $60 Loan, Air Force Glare, and Tom Cruise",
+              "url": "/a-60-loan-air-force-glare-and-tom-cruise/",
+              "date": "2018-09-05 11:00:00 +0530"
+            },
+            {
+              "title": "From a Nine-Seat Root Beer Stand to Hotel Keys",
+              "url": "/from-a-nine-seat-root-beer-stand-to-hotel-keys/",
+              "date": "2018-09-02 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
+              "title": "From Victorian Seashell Boxes to Oil Tankers",
+              "url": "/from-victorian-seashell-boxes-to-oil-tankers/",
+              "date": "2018-08-20 11:00:00 +0530"
+            },
+            {
               "title": "The Element Found in Andhra Pradesh",
               "url": "/the-element-found-in-andhra-pradesh/",
               "date": "2018-08-18 11:00:00 +0530"
+            },
+            {
+              "title": "No Cannons Allowed, Just Orange Scissors",
+              "url": "/no-cannons-allowed-just-orange-scissors/",
+              "date": "2018-08-17 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
+              "title": "R. E. Grant Govan, the Aviator Who First Headed the BCCI",
+              "url": "/r-e-grant-govan-the-aviator-who-first-headed-the-bcci/",
+              "date": "2018-08-05 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "How an 1867 Scottish Partnership Became an Indian PSU",
+              "url": "/how-an-1867-scottish-partnership-became-an-indian-psu/",
+              "date": "2018-07-21 12:00:00 +0530"
+            },
+            {
+              "title": "The Free Giveaway That Swallowed the Company",
+              "url": "/the-free-giveaway-that-swallowed-the-company/",
+              "date": "2018-07-09 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
             },
             {
               "title": "Dunlopillo: From Tyres to Mattresses",
@@ -35931,6 +37926,31 @@
               "date": "2018-11-19 09:00:00 +0530"
             },
             {
+              "title": "The Watch Thief Who Gave Us the Term 'Con Man'",
+              "url": "/the-watch-thief-who-gave-us-the-term-con-man/",
+              "date": "2018-10-23 11:00:00 +0530"
+            },
+            {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "How a Crossword-Loving Aunt Launched Simon & Schuster",
+              "url": "/how-a-crossword-loving-aunt-launched-simon-schuster/",
+              "date": "2018-08-14 11:00:00 +0530"
+            },
+            {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
+              "title": "Why Paper Boat Started Publishing Books",
+              "url": "/why-paper-boat-started-publishing-books/",
+              "date": "2018-07-15 11:00:00 +0530"
+            },
+            {
               "title": "The Book That Became Pather Panchali",
               "url": "/the-book-that-became-pather-panchali/",
               "date": "2018-05-02 11:00:00 +0530"
@@ -36302,14 +38322,34 @@
               "date": "2020-07-11 19:52:47"
             },
             {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
               "title": "The Element Found in Andhra Pradesh",
               "url": "/the-element-found-in-andhra-pradesh/",
               "date": "2018-08-18 11:00:00 +0530"
             },
             {
+              "title": "Pattabhi Sitaramayya, the JVP Committee and Andhra Bank",
+              "url": "/pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank/",
+              "date": "2018-08-08 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
               "title": "When Indian Football Had Only 70 Minutes",
               "url": "/when-indian-football-had-only-70-minutes/",
               "date": "2018-07-21 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             }
           ]
         },
@@ -36423,9 +38463,24 @@
               "date": "2018-12-13 10:00:00 +0530"
             },
             {
+              "title": "From Tamil Kattumaram to Modern Catamaran",
+              "url": "/from-tamil-kattumaram-to-modern-catamaran/",
+              "date": "2018-10-26 11:00:00 +0530"
+            },
+            {
               "title": "The Alchemist and the Matchstick",
               "url": "/the-alchemist-and-the-matchstick/",
               "date": "2018-10-11 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
+            },
+            {
+              "title": "How the South Indian Wet Grinder Powered Craft Chocolate",
+              "url": "/how-the-south-indian-wet-grinder-powered-craft-chocolate/",
+              "date": "2018-07-03 11:00:00 +0530"
             }
           ]
         },
@@ -36914,9 +38969,64 @@
               "date": "2018-12-09"
             },
             {
+              "title": "Before Visa, Every Country Had Its Own Card",
+              "url": "/before-visa-every-country-had-its-own-card/",
+              "date": "2018-10-17 11:00:00 +0530"
+            },
+            {
+              "title": "How Gulliver's Boiled Eggs Named Computer Byte Order",
+              "url": "/how-gullivers-boiled-eggs-named-computer-byte-order/",
+              "date": "2018-10-14 11:00:00 +0530"
+            },
+            {
+              "title": "The Airbag Patent That Came Too Early",
+              "url": "/the-airbag-patent-that-came-too-early/",
+              "date": "2018-10-11 12:00:00 +0530"
+            },
+            {
+              "title": "Palmer Cox's Sprites and Kodak's One-Dollar Camera",
+              "url": "/palmer-coxs-sprites-and-kodaks-one-dollar-camera/",
+              "date": "2018-10-08 11:00:00 +0530"
+            },
+            {
+              "title": "Why the Intel 8085 Ends in Five",
+              "url": "/why-the-intel-8085-ends-in-five/",
+              "date": "2018-10-05 11:00:00 +0530"
+            },
+            {
+              "title": "Four Fingers in the Miami Sand",
+              "url": "/four-fingers-in-the-miami-sand/",
+              "date": "2018-10-02 11:00:00 +0530"
+            },
+            {
+              "title": "How Fujifilm Turned Camera Film into Skincare",
+              "url": "/how-fujifilm-turned-camera-film-into-skincare/",
+              "date": "2018-09-26 11:00:00 +0530"
+            },
+            {
+              "title": "The Bird Designed to Sell Colour Television Sets",
+              "url": "/the-bird-designed-to-sell-colour-television-sets/",
+              "date": "2018-09-20 11:00:00 +0530"
+            },
+            {
+              "title": "Nintendo Before Mario: From Playing Cards to Toys",
+              "url": "/nintendo-before-mario-from-playing-cards-to-toys/",
+              "date": "2018-09-11 11:00:00 +0530"
+            },
+            {
+              "title": "A £1 Welder, a Garage, and India's Favourite Digger",
+              "url": "/a-1-welder-a-garage-and-indias-favourite-digger/",
+              "date": "2018-08-23 11:00:00 +0530"
+            },
+            {
               "title": "The Element Found in Andhra Pradesh",
               "url": "/the-element-found-in-andhra-pradesh/",
               "date": "2018-08-18 11:00:00 +0530"
+            },
+            {
+              "title": "Elisha Otis and the Rope That Changed Skylines",
+              "url": "/elisha-otis-and-the-rope-that-changed-skylines/",
+              "date": "2018-08-11 11:00:00 +0530"
             },
             {
               "title": "When Pakistan Went Mobile Before India",
@@ -37246,6 +39356,26 @@
               "title": "Gandhi's Gift to a Princess",
               "url": "/gandhis-gift-to-a-princess/",
               "date": "2018-11-20 11:00:00 +0530"
+            },
+            {
+              "title": "Indian Cheesecloth, Hong Kong Faxes, and Four Letters",
+              "url": "/indian-cheesecloth-hong-kong-faxes-and-four-letters/",
+              "date": "2018-08-29 11:00:00 +0530"
+            },
+            {
+              "title": "From the Civil Services to Indian Terrain",
+              "url": "/from-the-civil-services-to-indian-terrain/",
+              "date": "2018-07-30 11:00:00 +0530"
+            },
+            {
+              "title": "S. Kumars: One Father, Six Sons, and a Bond Detour",
+              "url": "/s-kumars-one-father-six-sons-and-a-bond-detour/",
+              "date": "2018-07-27 11:00:00 +0530"
+            },
+            {
+              "title": "Nalli Silks and the Kanchipuram Gift for a King",
+              "url": "/nalli-silks-and-the-kanchipuram-gift-for-a-king/",
+              "date": "2018-07-06 11:00:00 +0530"
             },
             {
               "title": "DCM: From the Bankers of Bahadur Shah Zafar to the Birth of HCL",
