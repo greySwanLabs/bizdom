@@ -29,6 +29,12 @@
 .bd-follow code{padding:10px 12px;border-radius:6px;background:#eef2f0;color:var(--bd-ink);font-size:16px;overflow-wrap:anywhere}
 .bd-gloss-list{margin:0}.bd-gloss-list div{padding:14px 0;border-top:1px solid #d5deda;scroll-margin-top:72px}
 .bd-gloss-list dt{font-weight:700;font-size:19px}.bd-gloss-list dd{margin:2px 0 0}
+.bd-glossary [hidden]{display:none!important}
+.bd-gloss-find{margin:20px 0 0}.bd-gloss-find label{display:block;margin:0 0 6px;font-weight:700}
+.bd-gloss-find input{display:block;width:100%;height:48px;margin:0;padding:0 14px;border:1px solid #7c8b86;border-radius:8px;background:#fff;color:var(--bd-ink);font:inherit}
+.bd-follow .bd-gloss-find p{min-height:26px;margin:6px 0 0;color:var(--bd-meta)}
+.bd-gloss-az{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin:8px 0 0}
+.bd-gloss-az a{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #d5deda;border-radius:8px;background:#fff;font-weight:700;text-decoration:none}
 .bd-gloss{display:inline;margin:0;padding:0;border:0;border-bottom:2px dotted var(--bd-link);background:none;color:inherit;font:inherit;text-align:inherit;cursor:help}
 .bd-gloss-card{position:fixed;inset:auto 0 24px;width:min(100% - 32px,440px);margin:0 auto;padding:18px 20px;border:0;border-radius:10px;background:var(--bd-ink);color:#fff;box-shadow:0 8px 32px rgba(0,0,0,.35);font:400 17px/1.5 "Titillium Web","Helvetica Neue",Helvetica,sans-serif}
 .bd-gloss-card p{margin:4px 0 0}.bd-story .bd-gloss-card a{color:#9fe5dc}

@@ -1,54 +1,1261 @@
-# term: shown in the pop-up and on /glossary/.
+# The words on /glossary/, and the pop-ups inside stories. One entry for each word.
+# term: shown on the page and in the pop-up.
 # match: exact spellings to look for in stories. Capitals matter.
-# story: the slug of a story that explains more. Optional.
-- term: Agency house
-  match: [agency house, agency houses]
-  meaning: A private trading partnership, mostly British, that handled trade, remittances, loans and savings for others in Company-era India.
+# meaning: one or two plain sentences.
+# story: the slug of a published story that uses the word. Required.
+# inline: false keeps a common or ambiguous word on /glossary/ only, with no pop-up in stories.
+- term: "Achkan"
+  match: ["achkan"]
+  meaning: "A long, buttoned coat worn by men. The Nehru jacket is based on it and the bandhgala."
+  story: when-the-west-wore-the-nehru-jacket
+- term: "Active pharmaceutical ingredient"
+  match: ["active pharmaceutical ingredient", "active pharmaceutical ingredients"]
+  meaning: "The part of a medicine that does the work."
+  story: the-three-entrepreneurial-lives-of-anji-reddy
+- term: "Agency house"
+  match: ["agency house", "agency houses"]
+  meaning: "A private trading partnership, mostly British, that handled trade, remittances, loans and savings for others in Company-era India."
   story: calcutta-agency-houses
-- term: Badla
-  match: [badla]
-  meaning: A system on Indian stock exchanges for carrying a trade into the next settlement period by paying a charge. It was abolished in 2001.
-  story: kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
-- term: Chit fund
-  match: [chit fund, chit funds]
-  meaning: A savings group whose members pay in regularly and take turns to receive the pooled money, often by bidding for it.
-- term: Debenture
-  match: [debenture, debentures]
-  meaning: A loan to a company, split into units that investors can buy. A convertible debenture can be exchanged for shares.
-- term: Diwani
-  match: [diwani]
-  meaning: The right to collect revenue. The East India Company obtained it for Bengal, Bihar and Orissa in 1765.
-  story: the-east-india-company-and-the-two-revolutions-of-1773
-- term: Hundi
-  match: [hundi, hundis]
-  meaning: A traditional Indian bill of exchange, used by merchants to send money, give credit and pay in another town.
+- term: "Amalgamation"
+  match: ["amalgamation"]
+  meaning: "The joining of two or more companies into one."
+  story: brand-story-of-britannia
+- term: "Amin"
+  match: ["amin", "amins"]
+  meaning: "An official who measured land for revenue."
+  story: roorkee-and-the-making-of-indias-engineering-colleges
+  inline: false
+- term: "Ancillary"
+  match: ["ancillary", "ancillaries"]
+  meaning: "Describes the smaller factories that supply parts to a larger one."
+  story: hero-the-munjals-of-kamalia
+- term: "Angadia"
+  match: ["angadia", "angadias"]
+  meaning: "A courier trusted to carry money, diamonds and documents between trading towns."
   story: angadias-the-men-who-carried-indias-merchant-wealth
-- term: Jagir
-  match: [jagir]
-  meaning: The right to the revenue of a piece of land, granted to a person by a ruler.
-- term: Licence Raj
-  match: [Licence Raj]
-  meaning: The decades before the 1991 reforms when many Indian businesses needed government permission to start, expand or import.
-- term: Managing agency
-  match: [managing agency, managing agencies, managing agent, managing agents]
-  meaning: A firm that ran other companies under contract for a fee or commission. The system was abolished in India in 1970.
-  story: the-business-of-managing-other-peoples-businesses
-- term: Pargana
-  match: [pargana, parganas]
-  meaning: A group of villages treated as one unit for administration and revenue.
-  story: why-bengal-has-24-parganas
-- term: Princely state
-  match: [princely state, princely states]
-  meaning: A state ruled by an Indian prince under British supremacy. More than 560 had to be brought into independent India.
-  story: the-price-of-uniting-india
-- term: Promoter
-  match: [promoter, promoters]
-  meaning: In Indian business, the person or group that founded or controls a company.
-- term: Vanaspati
-  match: [vanaspati]
-  meaning: Vegetable oil hardened with hydrogen to resemble ghee.
+- term: "Anna"
+  match: ["anna", "annas"]
+  meaning: "One-sixteenth of a rupee. Annas were replaced when the rupee was divided into 100 paise in 1957."
+  story: the-crawford-market-shop-that-grew-on-the-death-of-the-seer
+- term: "Arbitrage"
+  match: ["arbitrage"]
+  meaning: "Buying something where it is cheap and selling it where it is dear, to profit from the gap."
+  story: surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock
+- term: "Attar"
+  match: ["attar"]
+  meaning: "A natural perfume made by distilling flowers, herbs or even baked earth, often into sandalwood oil."
+  story: kannauj-the-making-of-indias-perfume-industry
+- term: "Aurung"
+  match: ["aurung", "aurungs"]
+  meaning: "A group of weaving villages in Bengal that made cloth for a trading company."
+  story: the-map-underneath
+- term: "Authorised capital"
+  match: ["authorised capital"]
+  meaning: "The highest value of shares a company is allowed to issue under its rules."
+  story: csd-the-army-canteen-and-the-bhutto-connection
+- term: "Badla"
+  match: ["badla"]
+  meaning: "A system on Indian stock exchanges for carrying a trade into the next settlement period by paying a charge. It was abolished in 2001."
+  story: kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
+- term: "Bahi"
+  match: ["bahi", "bahis"]
+  meaning: "A traditional account book kept by Indian merchants."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Bakelite"
+  match: ["Bakelite"]
+  meaning: "An early synthetic plastic that is hard and resists heat."
+  story: the-failed-quinine-experiment-that-changed-the-business-of-colour
+- term: "Balance of payments"
+  match: ["balance of payments"]
+  meaning: "The record of all money flowing between a country and the rest of the world."
+  story: the-price-of-a-barrel-indias-history-of-oil-shocks
+- term: "Bandhgala"
+  match: ["bandhgala"]
+  meaning: "A jacket with a high, closed collar."
+  story: when-the-west-wore-the-nehru-jacket
+- term: "Bania"
+  match: ["bania", "banias", "Bania", "Banias"]
+  meaning: "A member of one of several communities of traders and moneylenders. The word comes from the Sanskrit for merchant."
+  story: of-banias-agarwals-and-marwaris
+- term: "Banian"
+  match: ["banian", "banians"]
+  meaning: "An Indian broker who supplied Europeans in Calcutta with money, contacts and market knowledge. Today the word also means a vest."
+  story: calcutta-agency-houses
+  inline: false
+- term: "Banyan"
+  match: ["banyan"]
+  meaning: "A spreading fig tree, named by Europeans after the Indian merchants (banias) who met under it."
+  story: the-indian-trade-routes-hidden-in-the-english-dictionary
+  inline: false
+- term: "Bareja"
+  match: ["bareja"]
+  meaning: "A covered enclosure that protects betel vines from sun and wind."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Barsat ka satta"
+  match: ["barsat ka satta"]
+  meaning: "Betting on whether it would rain, a craze in old Calcutta."
+  story: rain-bets-of-cotton-street
+- term: "Basa"
+  match: ["basa", "basas"]
+  meaning: "A lodging that gave meals and a bed to young men who had come to another city for work, run by Marwari merchants."
+  story: tarachand-ghanshyamdas-the-great-marwari-firm
+- term: "Bazzaz"
+  match: ["bazzaz"]
+  meaning: "Arabic for a cloth merchant. The surname Bajaj is traced to it."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Beedi"
+  match: ["beedi", "beedis"]
+  meaning: "A small Indian cigarette of tobacco rolled in a leaf."
+  story: the-desais-from-beedis-to-mothers-recipe
+- term: "Bhapka"
+  match: ["bhapka"]
+  meaning: "The copper vessel in which perfume vapour is collected and cooled."
+  story: kannauj-the-making-of-indias-perfume-industry
+- term: "Bhujia"
+  match: ["bhujia"]
+  meaning: "A crisp, fried snack of spiced gram flour, linked above all with Bikaner."
+  story: haldiram-their-man-and-women
+- term: "BIFR"
+  match: ["BIFR"]
+  meaning: "The Board for Industrial and Financial Reconstruction, a body set up to revive or close sick companies. It was dissolved in 2016."
+  story: carona-the-forgotten-rival-of-bata
+- term: "Bill of exchange"
+  match: ["bill of exchange", "bills of exchange"]
+  meaning: "A written order telling someone to pay a stated sum to another person, now or on a fixed date."
+  story: the-story-of-bombay-stock-exchange
+- term: "Bioequivalence"
+  match: ["bioequivalence"]
+  meaning: "Proof that a generic medicine acts in the body in the same way as the original."
+  story: ranbaxy-the-rise-and-fall-of-indias-first-pharma-multinational
+- term: "Black money"
+  match: ["black money"]
+  meaning: "Income hidden from the tax authorities."
+  story: from-ideology-to-modernity-the-30th-anniversary-of-lpg
+- term: "Blast furnace"
+  match: ["blast furnace", "blast furnaces"]
+  meaning: "A tall furnace that turns iron ore into molten iron."
+  story: before-tata-steel
+- term: "Body shopping"
+  match: ["body shopping"]
+  meaning: "Sending programmers to work at a client's office abroad."
+  story: the-millennium-bug-that-built-an-industry
+- term: "Bonus issue"
+  match: ["bonus issue"]
+  meaning: "Free extra shares given to existing shareholders."
+  story: mrf-from-toy-balloons-to-indias-tyre-giant
+- term: "Bretton Woods"
+  match: ["Bretton Woods"]
+  meaning: "The 1944 meeting in the United States that set post-war rules for world money and created the IMF and the World Bank."
+  story: bretton-woods-the-making-and-unmaking-of-an-economic-order
+- term: "Bubble"
+  match: ["bubble"]
+  meaning: "A rise in prices far beyond what something is worth, followed by a crash."
+  story: newton-and-the-bubble
+  inline: false
+- term: "Bulk drug"
+  match: ["bulk drug", "bulk drugs"]
+  meaning: "The raw medicine, before it is made into tablets, capsules or syrup."
+  story: the-three-entrepreneurial-lives-of-anji-reddy
+- term: "Bullion"
+  match: ["bullion"]
+  meaning: "Gold or silver in bars, valued by weight."
+  story: virji-vora-and-the-pepper-trade
+- term: "Buyback"
+  match: ["buyback"]
+  meaning: "When a seller agrees to buy an item back. A company can also buy back its own shares."
+  story: malabar-gold-the-jeweller-owned-by-its-neighbours
+  inline: false
+- term: "Calico"
+  match: ["calico"]
+  meaning: "Plain cotton cloth, named after Calicut on the Malabar coast."
+  story: the-indian-trade-routes-hidden-in-the-english-dictionary
+- term: "Cantonment"
+  match: ["cantonment"]
+  meaning: "An area set aside for soldiers, often a town within a town."
+  story: the-pursuit-of-gold
+- term: "Capital adequacy"
+  match: ["capital adequacy"]
+  meaning: "How much of its own money a bank or lender holds against the loans it has made."
+  story: the-truck-loans-behind-sundaram-finance
+- term: "Carbon black"
+  match: ["carbon black"]
+  meaning: "A fine black powder, made from oil, that strengthens tyre rubber."
+  story: rp-goenka-indias-original-takeover-tycoon
+- term: "Charkha"
+  match: ["charkha"]
+  meaning: "A spinning wheel. Gandhi made it a symbol of self-reliance."
+  story: swadeshi-movement
+- term: "Chintz"
+  match: ["chintz"]
+  meaning: "Printed or painted cotton cloth. The name comes from the Hindi word chhint."
+  story: the-indian-trade-routes-hidden-in-the-english-dictionary
+- term: "Chit fund"
+  match: ["chit fund", "chit funds"]
+  meaning: "A savings group whose members pay in regularly and take turns to receive the pooled money, often by bidding for it."
+  story: the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks
+- term: "Cinchona"
+  match: ["cinchona"]
+  meaning: "A South American tree whose bark gives quinine."
+  story: how-a-south-american-tree-reached-the-nilgiris
+- term: "CKD"
+  match: ["CKD"]
+  meaning: "Completely knocked down. A vehicle shipped as a kit of parts and put together in another country."
+  story: mahindra-and-mohammed-the-partner-who-went-to-pakistan
+- term: "Coir"
+  match: ["coir"]
+  meaning: "Fibre from coconut husk, used for rope and mats."
+  story: alleppey-coir-how-an-irish-american-entrepreneur-put-kerala-on-the-worlds-floors
+- term: "Collateral"
+  match: ["collateral"]
+  meaning: "Something of value pledged to a lender, who can sell it if the loan is not repaid."
+  story: the-bank-of-bombay-and-the-cotton-bubble
+- term: "Commission agent"
+  match: ["commission agent", "commission agents"]
+  meaning: "A trader who buys or sells goods for others and earns a percentage of the value."
+  story: the-making-of-marico
+- term: "Containerisation"
+  match: ["containerisation"]
+  meaning: "Moving goods in standard steel boxes that fit ships, trains and trucks."
+  story: how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland
+- term: "Contract manufacturing"
+  match: ["contract manufacturing", "contract manufacturer"]
+  meaning: "Making goods for another company, which sells them under its own name."
+  story: crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller
+- term: "Controller of Capital Issues"
+  match: ["Controller of Capital Issues"]
+  meaning: "The government office that approved share issues and their prices until 1992."
+  story: infosys-and-the-controller-of-capital-issues
+- term: "Copra"
+  match: ["copra"]
+  meaning: "Dried coconut, pressed to make oil."
+  story: the-making-of-marico
+- term: "Cottage industry"
+  match: ["cottage industry", "cottage industries"]
+  meaning: "Goods made at home or in small workshops, often by a family."
+  story: swadeshi-movement
+- term: "Cowrie"
+  match: ["cowrie", "cowries"]
+  meaning: "A small sea shell, much of it from the Maldives, used as small change in Bengal and other parts of Asia."
+  story: the-indian-trade-routes-hidden-in-the-english-dictionary
+- term: "Crore"
+  match: ["crore"]
+  meaning: "Ten million, or 100 lakh. Written 1,00,00,000 in India."
+  story: the-first-mobile-call-was-to-a-rival
+  inline: false
+- term: "Cross-holding"
+  match: ["cross-holding", "cross-holdings"]
+  meaning: "When companies in a group own shares in one another."
+  story: tvs-the-bus-company-of-madurai
+- term: "Customs duty"
+  match: ["customs duty", "customs duties"]
+  meaning: "A tax on goods crossing a border."
+  story: the-khodays-from-silk-to-peter-scot
+- term: "Dadni merchant"
+  match: ["dadni merchants", "dadni"]
+  meaning: "An Indian merchant in Bengal who took advances from a European company and supplied it with cloth."
+  story: the-map-underneath
+- term: "Dalali"
+  match: ["dalali"]
+  meaning: "Brokerage, the fee a dalal (broker) earns for bringing a buyer and a seller together."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Dark store"
+  match: ["dark store", "dark stores"]
+  meaning: "A small warehouse, closed to shoppers, that packs online orders for fast delivery."
+  story: baazee-vanished-its-people-shaped-indias-next-internet
+- term: "Darshani hundi"
+  match: ["darshani hundi"]
+  meaning: "A hundi payable as soon as it was presented."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Debenture"
+  match: ["debenture", "debentures"]
+  meaning: "A loan to a company, split into units that investors can buy. A convertible debenture can be exchanged for shares."
+  story: from-coca-colas-bottling-territories-to-flipkarts-delivery-routes
+- term: "Debottlenecking"
+  match: ["debottlenecking"]
+  meaning: "Raising a plant's output by fixing the one step that holds it back."
+  story: more-from-less-the-chemistry-of-indian-industry
+- term: "Deg"
+  match: ["deg"]
+  meaning: "The copper vessel in which flowers are heated to make attar."
+  story: kannauj-the-making-of-indias-perfume-industry
+- term: "Delisting"
+  match: ["delisting", "delisted"]
+  meaning: "Removing a company's shares from a stock exchange."
+  story: of-whisky-pumps-and-power-the-merchant-houses-of-madras
+- term: "Demat"
+  match: ["demat", "dematerialised"]
+  meaning: "Shares held as electronic entries, not paper certificates."
+  story: how-cdsl-caught-up-with-nsdl
+- term: "Demerger"
+  match: ["demerger", "demerged"]
+  meaning: "Splitting part of a company into a separate one."
+  story: orient-fans-from-pspo-to-captain-cool
+- term: "Depository"
+  match: ["depository"]
+  meaning: "An institution that holds shares in electronic form and records who owns them. India has two, NSDL and CDSL."
+  story: how-cdsl-caught-up-with-nsdl
+- term: "Devaluation"
+  match: ["devaluation", "devalued"]
+  meaning: "A deliberate cut in the value of a country's currency against others."
+  story: when-india-pledged-its-gold
+- term: "Die-casting"
+  match: ["die-casting"]
+  meaning: "Forcing molten metal into a mould to make many identical parts."
+  story: aligarh-the-making-of-indias-lock-industry
+- term: "Disinvestment"
+  match: ["disinvestment"]
+  meaning: "The sale of the government's shares in a company it owns."
+  story: the-company-that-ibm-left-behind
+- term: "Dividend"
+  match: ["dividend", "dividends"]
+  meaning: "The part of a company's profit paid to its shareholders."
+  story: the-original-equity-cult-of-india
+- term: "Diwan"
+  match: ["diwan"]
+  meaning: "A chief minister or chief manager. Princely states had diwans, and so did some companies and estates."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+  inline: false
+- term: "Diwani"
+  match: ["diwani"]
+  meaning: "The right to collect revenue. The East India Company obtained it for Bengal, Bihar and Orissa in 1765."
+  story: the-east-india-company-and-the-two-revolutions-of-1773
+- term: "Dry port"
+  match: ["dry port"]
+  meaning: "An inland depot where containers clear customs far from the sea."
+  story: how-a-steel-box-brought-indias-seaports-hundreds-of-kilometres-inland
+- term: "Dubash"
+  match: ["dubash"]
+  meaning: "An interpreter and broker who worked between Indian and European traders. The word means a person of two languages."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Duka"
+  match: ["duka", "dukas"]
+  meaning: "A small provision store in East Africa, many of them opened by Gujarati migrants. It comes from the Indian word for shop."
+  story: from-cambay-to-zanzibar-the-gujarati-merchants-of-the-indian-ocean
+- term: "Durbar"
+  match: ["durbar"]
+  meaning: "A ruler's court, or a grand public assembly held by one."
+  story: nawal-kishore-empire-of-books
+- term: "Durwan"
+  match: ["durwan", "durwans"]
+  meaning: "A doorkeeper or guard."
+  story: tarachand-ghanshyamdas-the-great-marwari-firm
+- term: "East India Company"
+  match: ["East India Company"]
+  meaning: "The English company, founded in 1600, that came to trade with India and ended up ruling much of it."
+  story: the-east-india-company-and-the-two-revolutions-of-1773
+  inline: false
+- term: "Equity"
+  match: ["equity"]
+  meaning: "Ownership in a company, held as shares."
+  story: mysore-lamps-the-royal-factory-that-lit-the-taj-mahal
+  inline: false
+- term: "Excise duty"
+  match: ["excise duty", "excise duties"]
+  meaning: "A tax on goods made within the country."
+  story: the-chemist-who-took-on-the-multinationals
+- term: "Face value"
+  match: ["face value"]
+  meaning: "The value printed on a share, note or coin, which can differ from its market price."
+  story: mysore-lamps-the-royal-factory-that-lit-the-taj-mahal
+- term: "Fatka"
+  match: ["fatka"]
+  meaning: "Speculative forward trading in jute, started by Marwari traders in Calcutta around 1905."
+  story: indias-largest-business-houses-1939
+- term: "FERA"
+  match: ["FERA"]
+  meaning: "The Foreign Exchange Regulation Act of 1973. It generally limited foreign ownership of Indian companies to 40 per cent."
+  story: rp-goenka-indias-original-takeover-tycoon
+- term: "Five-Year Plan"
+  match: ["Five-Year Plan", "Five Year Plan", "Five-Year Plans"]
+  meaning: "The government's plan for the economy over five years. India made them from 1951 to 2017."
+  story: jaquar-the-making-of-an-indian-bath-fittings-brand
+- term: "Forging"
+  match: ["forging", "forgings"]
+  meaning: "Shaping hot metal by hammering or pressing it."
+  story: hindustan-motors-the-iconic-and-historic-car-makers
+  inline: false
+- term: "Foundry"
+  match: ["foundry", "foundries"]
+  meaning: "A workshop where metal is melted and poured into moulds."
+  story: the-steel-company-gandhi-helped-save
+- term: "Franchise"
+  match: ["franchise", "franchisee", "franchisees"]
+  meaning: "The right to run a business under another company's name and rules, in return for a fee."
+  story: from-a-nine-seat-root-beer-stand-to-hotel-keys
+  inline: false
+- term: "Free trade"
+  match: ["free trade"]
+  meaning: "Trade between countries with few or no duties and limits. In Mughal India it could also mean the right to trade without paying customs."
+  story: maritime-trade-orissa
+  inline: false
+- term: "Futures"
+  match: ["futures"]
+  meaning: "Contracts to buy or sell something at a fixed price on a later date."
+  story: amsterdam-bourse-before-tulip-mania
+  inline: false
+- term: "Gaddi"
+  match: ["gaddi", "gaddis"]
+  meaning: "A merchant's place of business. The word means the cushioned seat he sat on while working."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Generic medicine"
+  match: ["generic medicine", "generic medicines", "generic drug", "generic drugs"]
+  meaning: "A copy of a medicine whose patent has ended or does not apply, sold without the original brand."
+  story: the-making-of-indias-generic-medicines-market
+- term: "Ghee"
+  match: ["ghee"]
+  meaning: "Clarified butter."
   story: how-dada-became-dalda
-- term: Zamindar
-  match: [zamindar, zamindars]
-  meaning: A landholder who collected rent from cultivators and paid land revenue to the government.
+  inline: false
+- term: "Ginning"
+  match: ["ginning"]
+  meaning: "Separating cotton fibre from its seeds."
+  story: how-cotton-shaped-our-world
+- term: "Global depositary receipt"
+  match: ["global depositary receipt", "global depositary receipts"]
+  meaning: "A certificate sold abroad that stands for shares in a company listed elsewhere."
+  story: axis-bank-from-uti-to-indias-affluent-banking-market
+- term: "Godown"
+  match: ["godown", "godowns"]
+  meaning: "A warehouse."
+  story: the-indian-trade-routes-hidden-in-the-english-dictionary
+- term: "Gold loan"
+  match: ["gold loan", "gold loans"]
+  meaning: "A loan given against gold jewellery, which the lender keeps until the money is repaid."
+  story: manappurams-return-to-gold
+- term: "Gold standard"
+  match: ["gold standard"]
+  meaning: "A system in which a currency could be exchanged for a fixed amount of gold."
+  story: when-indias-households-sold-their-gold
+- term: "Gomashta"
+  match: ["gomashta", "gomashtas", "gomastas"]
+  meaning: "A clerk or agent who worked for a merchant, a banking firm or a trading company."
+  story: tarachand-ghanshyamdas-the-great-marwari-firm
+- term: "Green Revolution"
+  match: ["Green Revolution"]
+  meaning: "The jump in India's grain harvests from the 1960s, brought by new seeds, fertiliser and irrigation."
+  story: sindri-the-fertiliser-factory-conceived-during-a-famine
+- term: "Gresham's law"
+  match: ["Gresham's Law", "Gresham’s Law", "Gresham's law", "Gresham’s law"]
+  meaning: "\"Bad money drives out good.\" People spend the coin worth less and keep the one worth more."
+  story: money-metals-and-greshams-law
+- term: "Grey cloth"
+  match: ["grey cloth"]
+  meaning: "Woven cloth that has not yet been bleached, dyed or printed."
+  story: bhiwandis-second-act-from-power-looms-to-online-shopping
+- term: "Grey market"
+  match: ["grey market"]
+  meaning: "Unofficial trading, such as in shares that are not yet listed."
+  story: kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
+- term: "GST"
+  match: ["GST"]
+  meaning: "The Goods and Services Tax, which replaced many separate Indian taxes in 2017."
+  story: before-tally-was-tally
+  inline: false
+- term: "Guild"
+  match: ["guild", "guilds"]
+  meaning: "An association of people in the same trade that sets its rules and protects its members."
+  story: why-stationery-and-stationary-sound-alike
+- term: "Guinea"
+  match: ["guinea", "guineas"]
+  meaning: "A British gold coin, valued at 21 shillings from 1717."
+  story: money-metals-and-greshams-law
+- term: "Gunny"
+  match: ["gunny"]
+  meaning: "Coarse jute cloth, mostly used for sacks."
+  story: the-salt-wars-how-tata-salt-turned-a-commodity-into-a-national-brand
+- term: "Gur"
+  match: ["gur"]
+  meaning: "Jaggery."
+  story: dcm-from-the-bankers-of-bahadur-shah-zafar-to-the-birth-of-hcl
+  inline: false
+- term: "Halwai"
+  match: ["halwai", "halwais"]
+  meaning: "A maker and seller of sweets."
+  story: rajasthans-sweet-shops-that-outlived-their-maharajas
+- term: "Handloom"
+  match: ["handloom", "handlooms"]
+  meaning: "A loom worked by hand, without electric or steam power."
+  story: nalli-silks-and-the-kanchipuram-gift-for-a-king
+- term: "Harkara"
+  match: ["harkara", "harkaras"]
+  meaning: "A messenger who also gathered intelligence."
+  story: roorkee-and-the-making-of-indias-engineering-colleges
+- term: "Haveli"
+  match: ["haveli", "havelis"]
+  meaning: "A large traditional house, often built by a rich merchant family."
+  story: the-dadhas-of-madras
+- term: "Hessian"
+  match: ["hessian"]
+  meaning: "Strong, plain jute cloth used for packing."
+  story: how-the-first-world-war-changed-bengals-jute-trade
+- term: "Holding company"
+  match: ["holding company", "holding companies"]
+  meaning: "A company whose main purpose is to own shares in other companies."
+  story: brand-story-of-britannia
+- term: "Hon"
+  match: ["hon"]
+  meaning: "A gold coin of southern and western India. Shivaji issued his own."
+  story: the-king-under-the-umbrella
+  inline: false
+- term: "Hosiery"
+  match: ["hosiery"]
+  meaning: "Knitted wear. In India the word usually covers vests, underwear and socks."
+  story: lux-yeh-andar-ki-baat-hai
+- term: "Hostile takeover"
+  match: ["hostile takeover"]
+  meaning: "Buying control of a company against the wishes of those who run it."
+  story: the-battle-for-lt-the-chhabrias-ambanis-and-birlas
+- term: "Hundi"
+  match: ["hundi", "hundis"]
+  meaning: "A traditional Indian bill of exchange, used by merchants to send money, give credit and pay in another town."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Import licence"
+  match: ["import licence", "import licences"]
+  meaning: "Government permission to bring in goods from abroad."
+  story: from-ideology-to-modernity-the-30th-anniversary-of-lpg
+- term: "Import substitution"
+  match: ["import substitution"]
+  meaning: "Making goods at home in place of buying them from abroad."
+  story: hd-vasudeva-and-hawkins-starting-a-pressure-cooker-empire-at-age-54-after-partition
+- term: "Inam"
+  match: ["inam"]
+  meaning: "Land or revenue given as a grant or reward."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Indentured labour"
+  match: ["indentured"]
+  meaning: "Work under a contract that bound a person to an employer, often overseas, for a fixed number of years."
+  story: the-ship-called-atlas
+- term: "Indigo"
+  match: ["indigo"]
+  meaning: "A blue dye, made from a plant until synthetic indigo replaced it."
+  story: the-failed-quinine-experiment-that-changed-the-business-of-colour
+- term: "Industrial licence"
+  match: ["industrial licence", "industrial licences", "industrial licensing"]
+  meaning: "Government permission to set up or expand a factory. Most industries needed one until 1991."
+  story: carona-and-industrial-licensing
+- term: "Insolvency"
+  match: ["insolvency"]
+  meaning: "Being unable to pay one's debts."
+  story: jio-2016-the-price-war-that-ended-indian-telecoms-crowd
+- term: "IPO"
+  match: ["IPO", "IPOs", "initial public offering"]
+  meaning: "Initial public offering. The first time a company sells its shares to the public."
+  story: the-story-of-bombay-stock-exchange
+  inline: false
+- term: "Jacquard loom"
+  match: ["Jacquard loom"]
+  meaning: "A loom fitted with a chain of punched cards that decide the pattern of the cloth."
+  story: story-of-automation
+- term: "Jaggery"
+  match: ["jaggery"]
+  meaning: "Unrefined sugar made by boiling cane juice or palm sap."
+  story: sugar-shakkar-cheeni-and-misri
+- term: "Jagir"
+  match: ["jagir"]
+  meaning: "The right to the revenue of a piece of land, granted to a person by a ruler."
+  story: why-bengal-has-24-parganas
+- term: "Jaitha"
+  match: ["jaitha", "jaithas"]
+  meaning: "A platform on which cotton dealers in Bombay displayed their bales."
+  story: cotton-railways-and-the-making-of-bombay
+- term: "Jamdani"
+  match: ["jamdani"]
+  meaning: "Fine cotton cloth from the Dhaka region with patterns woven in by hand."
+  story: the-map-underneath
+- term: "Jangad"
+  match: ["jangad"]
+  meaning: "A note signed when diamonds are handed to a broker or buyer to inspect, before any sale is made."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Jobber"
+  match: ["jobber", "jobbers"]
+  meaning: "A dealer who quoted buying and selling prices for certain shares and earned from the gap."
+  story: the-early-days-of-the-indian-stock-market
+- term: "Joint stock company"
+  match: ["joint stock company", "joint-stock company", "joint stock companies", "joint-stock companies"]
+  meaning: "A company owned by many people, each holding shares."
+  story: the-parsis-of-bombay
+- term: "Joint venture"
+  match: ["joint venture", "joint ventures"]
+  meaning: "A business owned and run together by two or more companies."
+  story: bengals-two-european-cheeses
+  inline: false
+- term: "Jokhmi hundi"
+  match: ["jokhmi hundi"]
+  meaning: "A hundi that had to be paid only if the goods it financed arrived safely."
+  story: virji-vora-and-the-pepper-trade
+- term: "Karigar"
+  match: ["karigar", "karigars"]
+  meaning: "A skilled craftsman."
+  story: surats-diamond-polishers-from-palanpur-traders-to-the-lab-grown-shock
+- term: "Kerb trading"
+  match: ["kerb trading"]
+  meaning: "Share dealing outside the exchange's official hours and rules."
+  story: kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
+- term: "Khadi"
+  match: ["khadi"]
+  meaning: "Cloth spun and woven by hand."
+  story: the-steel-company-gandhi-helped-save
+- term: "Khansama"
+  match: ["khansama"]
+  meaning: "A cook, often in a royal or wealthy household."
+  story: rajasthans-sweet-shops-that-outlived-their-maharajas
+- term: "Khatavahi"
+  match: ["khatavahi"]
+  meaning: "The ledger of a traditional Marwari firm."
+  story: tarachand-ghanshyamdas-the-great-marwari-firm
+- term: "Khazana"
+  match: ["khazana"]
+  meaning: "A treasury. The khazanchi was the person in charge of it."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Kirana"
+  match: ["kirana"]
+  meaning: "A small neighbourhood shop selling groceries and daily needs."
+  story: the-green-packet-that-took-tata-tea-past-hindustan-lever
+- term: "Kuri"
+  match: ["kuri"]
+  meaning: "A form of chit fund found in Kerala and on the Karnataka coast."
+  story: the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks
+- term: "Lac"
+  match: ["lac"]
+  meaning: "The resin made by lac insects. Shellac is refined from it."
+  story: indias-first-gramophone-record-factory
+- term: "Lakh"
+  match: ["lakh"]
+  meaning: "One hundred thousand. Written 1,00,000 in India."
+  story: csd-the-army-canteen-and-the-bhutto-connection
+  inline: false
+- term: "Letter of credit"
+  match: ["letter of credit", "letters of credit"]
+  meaning: "A letter from a bank or treasury promising that the person or firm named in it will be paid."
+  story: the-indian-bankers-of-the-silk-road
+- term: "Letter of intent"
+  match: ["letter of intent", "letters of intent"]
+  meaning: "A government's or company's written statement that it plans to approve or sign something, if conditions are met."
+  story: maruti-800-the-peoples-car-that-took-two-attempts
+- term: "Leveraged buyout"
+  match: ["leveraged buyout"]
+  meaning: "Buying a company mostly with borrowed money."
+  story: the-green-packet-that-took-tata-tea-past-hindustan-lever
+- term: "Licence Raj"
+  match: ["Licence Raj"]
+  meaning: "The decades before the 1991 reforms when many Indian businesses needed government permission to start, expand or import."
+  story: the-singhania-import-list-playbook-how-jk-tyre-built-indias-first-radials-in-1977
+- term: "Liquidation"
+  match: ["liquidation"]
+  meaning: "Closing a company and selling what it owns to pay its debts."
+  story: the-bank-of-bombay-and-the-cotton-bubble
+- term: "Loan-to-value ratio"
+  match: ["loan-to-value"]
+  meaning: "The size of a loan compared with the value of what is pledged for it."
+  story: manappurams-return-to-gold
+- term: "Mahajan"
+  match: ["mahajan"]
+  meaning: "A merchant or moneylender. In Ahmedabad it also meant an association of merchants in one line of business."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Mahmudi"
+  match: ["mahmudi", "mahmudis"]
+  meaning: "A silver coin once used in the trade of Gujarat."
+  story: virji-vora-and-the-pepper-trade
+- term: "Mainframe"
+  match: ["mainframe", "mainframes"]
+  meaning: "A large, powerful computer shared by many users."
+  story: the-company-that-ibm-left-behind
+- term: "Managing agency"
+  match: ["managing agency", "managing agencies", "managing agent", "managing agents"]
+  meaning: "A firm that ran other companies under contract for a fee or commission. The system was abolished in India in 1970."
+  story: the-business-of-managing-other-peoples-businesses
+- term: "Mandi"
+  match: ["mandi"]
+  meaning: "A wholesale market, usually for farm produce."
+  story: tiruppur-the-making-of-indias-banian-town
+- term: "Market capitalisation"
+  match: ["market capitalisation"]
+  meaning: "The total value of a company's shares at the current price."
+  story: the-man-who-bet-on-bandwidth
+- term: "Matka"
+  match: ["matka"]
+  meaning: "A numbers-betting game that grew up in Bombay around cotton prices."
+  story: rain-bets-of-cotton-street
+- term: "Maund"
+  match: ["maund", "maunds"]
+  meaning: "An old Indian unit of weight. It varied from place to place, and was later fixed at about 37 kg."
+  story: the-map-underneath
+- term: "Medical representative"
+  match: ["medical representative", "medical representatives"]
+  meaning: "A salesperson who visits doctors to explain and promote a company's medicines."
+  story: the-making-of-indias-generic-medicines-market
+- term: "Microfinance"
+  match: ["microfinance"]
+  meaning: "Very small loans and other banking services for people with low incomes."
+  story: manappurams-return-to-gold
+- term: "Military hotel"
+  match: ["military hotel"]
+  meaning: "A south Indian restaurant that serves meat."
+  story: a-frankie-a-fudge-and-a-military-mess-india-before-mcdonalds
+- term: "Mirdha"
+  match: ["mirdha", "mirdhas"]
+  meaning: "A man who helped survey land for revenue."
+  story: roorkee-and-the-making-of-indias-engineering-colleges
+- term: "Misl"
+  match: ["misl"]
+  meaning: "One of the Sikh groups, each under its own chief, that held power in eighteenth-century Punjab."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Mohur"
+  match: ["mohur"]
+  meaning: "A gold coin issued by Sher Shah Suri, the Mughals and later the East India Company."
+  story: money-metals-and-greshams-law
+- term: "Molasses"
+  match: ["molasses"]
+  meaning: "The thick syrup left after sugar is made. It is used to distil alcohol."
+  story: shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait
+- term: "Monopoly"
+  match: ["monopoly"]
+  meaning: "Control of a whole market by one seller."
+  story: making-of-tea-capitalism-culture-and-more
+  inline: false
+- term: "MRTP Act"
+  match: ["MRTP"]
+  meaning: "The Monopolies and Restrictive Trade Practices Act of 1969, which limited the growth of large business houses."
+  story: hcl-six-men-who-left-dcm
+- term: "Muddati hundi"
+  match: ["muddati hundi"]
+  meaning: "A hundi payable after a fixed period."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Munim"
+  match: ["munim", "munims"]
+  meaning: "The chief clerk or manager of a traditional Indian firm, who ran a branch and kept its accounts."
+  story: tarachand-ghanshyamdas-the-great-marwari-firm
+- term: "Muslin"
+  match: ["muslin"]
+  meaning: "Very fine cotton cloth. Dhaka's was the most famous."
+  story: the-indian-trade-routes-hidden-in-the-english-dictionary
+- term: "Mutual fund"
+  match: ["mutual fund", "mutual funds"]
+  meaning: "A pool of many people's money, invested for them by managers."
+  story: us-64-the-fund-every-indian-family-owned
+- term: "Namkeen"
+  match: ["namkeen"]
+  meaning: "Savoury snacks."
+  story: balaji-wafers-the-rajkot-cinema-canteen-that-took-on-lays
+- term: "Nankeen"
+  match: ["nankeens"]
+  meaning: "A hard-wearing cotton cloth from China."
+  story: the-american-tariff-that-encouraged-cotton-mills
+- term: "Nationalisation"
+  match: ["nationalisation", "nationalised"]
+  meaning: "When a government takes over a private company or industry."
+  story: pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank
+- term: "Nawab"
+  match: ["nawab", "Nawab", "Nawabs"]
+  meaning: "A title of Muslim rulers and nobles in India, such as the Nawab of Bengal."
+  story: why-bengal-has-24-parganas
+  inline: false
+- term: "Naya paisa"
+  match: ["naya paisa"]
+  meaning: "The name used from 1957 to 1964 for the new coin worth one-hundredth of a rupee. \"Naya\" means new."
+  story: the-crawford-market-shop-that-grew-on-the-death-of-the-seer
+- term: "NBFC"
+  match: ["NBFC", "NBFCs", "non-banking financial company", "non-banking financial companies"]
+  meaning: "Non-banking financial company. It lends money but is not a full bank."
+  story: manappurams-return-to-gold
+- term: "NCLT"
+  match: ["NCLT"]
+  meaning: "The National Company Law Tribunal, which hears company cases, including insolvency and mergers."
+  story: jio-2016-the-price-war-that-ended-indian-telecoms-crowd
+- term: "Net worth"
+  match: ["net worth"]
+  meaning: "What a company or person owns, minus what they owe."
+  story: carona-the-forgotten-rival-of-bata
+- term: "Nizam"
+  match: ["Nizam", "Nizams"]
+  meaning: "The title of the rulers of Hyderabad until 1948."
+  story: the-nizams-1000-experiment-with-chloroform
+  inline: false
+- term: "Non-performing asset"
+  match: ["non-performing assets", "NPA", "NPAs"]
+  meaning: "A loan on which the borrower has stopped paying, usually for 90 days or more."
+  story: sbi-and-the-worst-that-was-always-over
+- term: "Octroi"
+  match: ["octroi"]
+  meaning: "A tax on goods entering a town."
+  story: bhiwandis-second-act-from-power-looms-to-online-shopping
+- term: "Offer for sale"
+  match: ["offer for sale"]
+  meaning: "A share sale in which existing owners sell their shares, so the company itself gets no money."
+  story: the-inox-story-the-paper-traders-who-built-a-business-around-thin-air
+- term: "Open outcry"
+  match: ["open outcry"]
+  meaning: "Trading by shouting and hand signals on the floor of an exchange."
+  story: the-early-days-of-the-indian-stock-market
+- term: "Operation Flood"
+  match: ["Operation Flood"]
+  meaning: "The programme begun in 1970 that linked village milk cooperatives to city buyers across India."
+  story: dhara-and-operation-golden-flow-how-nddb-took-on-indias-edible-oil-cartel
+- term: "Original equipment manufacturer"
+  match: ["original equipment manufacturer", "OEM", "OEMs"]
+  meaning: "A company whose finished product, such as a scooter, uses parts bought from other makers."
+  story: aligarh-the-making-of-indias-lock-industry
+- term: "Over-the-counter"
+  match: ["over-the-counter"]
+  meaning: "Sold without a doctor's prescription."
+  story: crocin-the-fever-medicine-that-had-to-advertise-itself-as-a-painkiller
+- term: "Overdraft"
+  match: ["overdraft"]
+  meaning: "An arrangement that lets a customer draw more from a bank account than it holds, up to a limit."
+  story: surajmull-nagarmull-the-marwari-acquisition-empire
+- term: "Paan"
+  match: ["paan"]
+  meaning: "Betel leaf folded around areca nut and other fillings, and chewed."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Pagoda"
+  match: ["pagoda", "pagodas"]
+  meaning: "A gold coin widely used in southern India."
+  story: when-indian-weavers-could-walk-away-from-the-east-india-company
+- term: "Paid-up capital"
+  match: ["paid-up capital"]
+  meaning: "The money shareholders have actually paid a company for their shares."
+  story: pattabhi-sitaramayya-the-jvp-committee-and-andhra-bank
+- term: "Paikar"
+  match: ["paikars"]
+  meaning: "A middleman in Bengal who dealt between weavers and larger merchants."
+  story: the-map-underneath
+- term: "Paisa"
+  match: ["paisa", "paise"]
+  meaning: "One-hundredth of a rupee since 1957."
+  story: campa-cola-pure-drinks
+  inline: false
+- term: "Panjika"
+  match: ["panjika", "panjikas"]
+  meaning: "A traditional Bengali almanac."
+  story: butto-kristo-paul-co-the-counter-before-the-factory
+- term: "Paramountcy"
+  match: ["paramountcy"]
+  meaning: "The supreme authority the British Crown claimed over India's princely states. It ended in 1947."
+  story: the-price-of-uniting-india
+- term: "Pargana"
+  match: ["pargana", "parganas"]
+  meaning: "A group of villages treated as one unit for administration and revenue."
+  story: why-bengal-has-24-parganas
+- term: "Partition"
+  match: ["Partition"]
+  meaning: "The division of British India into India and Pakistan in August 1947."
+  story: the-businesses-that-crossed-the-radcliffe-line
+  inline: false
+- term: "Patent"
+  match: ["patent", "patents"]
+  meaning: "The right to stop others making or selling an invention for a fixed time."
+  story: the-judge-who-rewrote-indias-patent-law
+  inline: false
+- term: "Patwari"
+  match: ["patwari"]
+  meaning: "The person who keeps a village's land records."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "PCO"
+  match: ["PCO"]
+  meaning: "Public Call Office, a booth or shop where anyone could pay to make a phone call."
+  story: c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones
+- term: "Permanent Settlement"
+  match: ["Permanent Settlement"]
+  meaning: "The 1793 system in Bengal that fixed for ever the revenue each zamindar paid to the government."
+  story: the-general-who-lost-america-and-settled-bengals-land-revenue
+- term: "Pig iron"
+  match: ["pig iron"]
+  meaning: "Crude iron straight from a blast furnace."
+  story: before-tata-steel
+- term: "Ponzi scheme"
+  match: ["Ponzi scheme", "Ponzi schemes", "Ponzi Scheme"]
+  meaning: "A fraud that pays earlier investors with money from new ones."
+  story: the-great-gambler-of-borrowed-capital
+- term: "Potdar"
+  match: ["potdar"]
+  meaning: "Persian for the keeper of a treasury or store. The surname Poddar is traced to it."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Power loom"
+  match: ["power loom", "power looms", "powerloom", "powerlooms"]
+  meaning: "A loom driven by a motor or engine."
+  story: bhiwandis-second-act-from-power-looms-to-online-shopping
+- term: "Preference shares"
+  match: ["preference shares"]
+  meaning: "Shares that are paid dividends before ordinary shares, usually without a vote."
+  story: kotak-mahindra-bank-the-finance-company-inside-a-bank
+- term: "Presidency"
+  match: ["Presidency"]
+  meaning: "One of the three main divisions of British India, governed from Calcutta, Bombay and Madras."
+  story: when-a-trading-company-had-three-armies
+  inline: false
+- term: "Price band"
+  match: ["price band"]
+  meaning: "The range within which investors can bid for shares in an IPO."
+  story: the-250-year-arc-behind-sagar-defences-3409-crore-ipo
+- term: "Princely state"
+  match: ["princely state", "princely states"]
+  meaning: "A state ruled by an Indian prince under British supremacy. More than 560 had to be brought into independent India."
+  story: the-price-of-uniting-india
+- term: "Private equity"
+  match: ["private equity"]
+  meaning: "Money from investors that buys large stakes in companies, often to improve and later sell them."
+  story: from-ge-to-g
+- term: "Private label"
+  match: ["private label", "private labels"]
+  meaning: "Goods sold under a shop's own brand."
+  story: csd-the-army-canteen-and-the-bhutto-connection
+- term: "Privy purse"
+  match: ["privy purse", "privy purses"]
+  meaning: "The yearly payment the Indian government made to former rulers who had joined their states to India. It was abolished in 1971."
+  story: the-price-of-uniting-india
+- term: "Process patent"
+  match: ["process patent", "process patents"]
+  meaning: "A patent on a way of making something, not on the thing itself."
+  story: the-making-of-indias-generic-medicines-market
+- term: "Product patent"
+  match: ["product patent", "product patents"]
+  meaning: "A patent on the substance or object itself, however it is made."
+  story: the-making-of-indias-generic-medicines-market
+- term: "Promissory note"
+  match: ["promissory note", "promissory notes"]
+  meaning: "A signed promise to pay a stated sum."
+  story: the-40000-business-dispute-that-took-gandhi-to-south-africa
+- term: "Promoter"
+  match: ["promoter", "promoters"]
+  meaning: "In Indian business, the person or group that founded or controls a company."
+  story: forest-essentials-hotel-soap
+- term: "Provident fund"
+  match: ["provident fund"]
+  meaning: "A retirement saving that both worker and employer pay into."
+  story: campa-cola-pure-drinks
+- term: "Public sector undertaking"
+  match: ["public sector undertaking", "public sector undertakings", "PSU", "PSUs", "public-sector undertaking"]
+  meaning: "A company owned mainly by the government."
+  story: sindri-the-fertiliser-factory-conceived-during-a-famine
+- term: "Punched card"
+  match: ["punched card", "punched cards"]
+  meaning: "A stiff card with holes that stored data or instructions for a machine."
+  story: the-stuffed-moose-the-teashop-and-the-first-business-computers
+- term: "Qanungo"
+  match: ["Qanungo"]
+  meaning: "The official who kept the revenue records of a pargana."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Quick commerce"
+  match: ["quick commerce"]
+  meaning: "Online shopping delivered within minutes."
+  story: flipkart-the-making-of-an-indian-retailer
+- term: "Quinine"
+  match: ["quinine"]
+  meaning: "A medicine from cinchona bark, long the main treatment for malaria."
+  story: how-a-south-american-tree-reached-the-nilgiris
+- term: "Quota"
+  match: ["quota", "quotas"]
+  meaning: "A fixed limit or share, for example on imports, factory output or train seats."
+  story: the-company-that-ibm-left-behind
+  inline: false
+- term: "Rabri"
+  match: ["rabri"]
+  meaning: "A sweet made by slowly thickening milk."
+  story: rajasthans-sweet-shops-that-outlived-their-maharajas
+- term: "Remittance"
+  match: ["remittance", "remittances"]
+  meaning: "Money sent from one place to another, often by people working far from home."
+  story: federal-bank-how-keralas-remittance-business-financed-its-expansion
+- term: "Repo rate"
+  match: ["repo rate"]
+  meaning: "The interest rate at which the Reserve Bank of India lends to banks for short periods."
+  story: the-price-of-a-barrel-indias-history-of-oil-shocks
+- term: "Reverse merger"
+  match: ["reverse merger"]
+  meaning: "When a parent company is merged into its own subsidiary, or a larger company into a smaller one."
+  story: the-origins-of-icici
+- term: "Rokarvahi"
+  match: ["rokarvahi"]
+  meaning: "The cash book of a traditional Marwari firm."
+  story: tarachand-ghanshyamdas-the-great-marwari-firm
+- term: "Rolling settlement"
+  match: ["rolling settlement"]
+  meaning: "Settling each day's share trades a fixed number of days later, not in one batch."
+  story: kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
+- term: "Royal charter"
+  match: ["royal charter"]
+  meaning: "A document from a king or queen giving rights to a company or other body."
+  story: why-stationery-and-stationary-sound-alike
+- term: "Royalty"
+  match: ["royalty", "royalties"]
+  meaning: "A payment for using someone's work, brand or invention, often a share of sales."
+  story: the-business-of-singing-happy-birthday
+  inline: false
+- term: "Rupiya"
+  match: ["rupiya"]
+  meaning: "The silver coin introduced by Sher Shah Suri, weighing about 11.5 grams. The modern rupee descends from it."
+  story: money-metals-and-greshams-law
+- term: "Saakh"
+  match: ["saakh"]
+  meaning: "A merchant's reputation and creditworthiness, taken together."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Sachet"
+  match: ["sachet", "sachets"]
+  meaning: "A small sealed packet holding enough for one use."
+  story: the-business-of-remembering
+- term: "Sah-jog hundi"
+  match: ["sah-jog hundi"]
+  meaning: "A hundi payable only to a known and creditworthy merchant."
+  story: angadias-the-men-who-carried-indias-merchant-wealth
+- term: "Saltpetre"
+  match: ["saltpetre"]
+  meaning: "A mineral needed to make gunpowder. Bihar was a major source."
+  story: the-map-underneath
+- term: "Sarafa bazaar"
+  match: ["sarafa bazaar"]
+  meaning: "The jewellers' market in many north Indian towns. The name comes from sarraf, a money changer."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Sarkar"
+  match: ["sarkar", "sarkars"]
+  meaning: "Government. In Mughal records it meant a district, made up of several parganas."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+  inline: false
+- term: "Scheme of arrangement"
+  match: ["scheme of arrangement"]
+  meaning: "A court-approved plan to merge, split or reorganise a company."
+  story: from-the-civil-services-to-indian-terrain
+- term: "SEBI"
+  match: ["SEBI"]
+  meaning: "The Securities and Exchange Board of India, which regulates the share market."
+  story: kerb-markets-and-vanishing-companies-why-sebi-keeps-fighting-indias-parallel-stock-market
+  inline: false
+- term: "Securitisation"
+  match: ["securitisation"]
+  meaning: "Bundling loans together and selling them to investors."
+  story: shriram-finance-and-the-second-hand-truck
+- term: "Seer"
+  match: ["seer"]
+  meaning: "An old Indian unit of weight, a little under one kilogram. Forty seers made a maund."
+  story: the-crawford-market-shop-that-grew-on-the-death-of-the-seer
+- term: "Semiconductor"
+  match: ["semiconductor", "semiconductors"]
+  meaning: "A material such as silicon that controls electric current. Computer chips are made from it."
+  story: the-eight-men-who-left-shockley
+  inline: false
+- term: "Sepoy"
+  match: ["sepoy", "sepoys"]
+  meaning: "An Indian soldier serving in a European company's army or the British Indian Army."
+  story: when-a-trading-company-had-three-armies
+- term: "Shah-gumastha"
+  match: ["shah-gumastha"]
+  meaning: "A partnership used by the bankers of Shikarpur. One side gave the money and the other travelled and did business with it."
+  story: finolex-the-chhabrias-of-shikarpur
+- term: "Shanbhogue"
+  match: ["shanbhogue", "shanbhogues"]
+  meaning: "A village accountant and keeper of land records in the Kannada country."
+  story: the-banking-coast-how-udupi-and-mangalore-gave-india-five-banks
+- term: "Shellac"
+  match: ["shellac"]
+  meaning: "A natural resin from lac insects, used in varnish and in early gramophone records."
+  story: indias-first-gramophone-record-factory
+- term: "Sheristadar"
+  match: ["sheristadar"]
+  meaning: "The head clerk or record keeper of a government office."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Short selling"
+  match: ["short selling", "short-sellers", "short sellers"]
+  meaning: "Selling borrowed shares in the hope of buying them back more cheaply."
+  story: the-silver-gambler-and-the-quiet-millionaire
+- term: "Shreni"
+  match: ["shreni"]
+  meaning: "In ancient India, an association of people in the same trade or craft."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Shreshthi"
+  match: ["shreshthi"]
+  meaning: "Sanskrit for a leading merchant or the head of a guild. Chettiar and several other merchant titles are traced to it."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Shroff"
+  match: ["shroff", "shroffs", "sarraf"]
+  meaning: "A money changer who tested coins and knew what each was worth. Many also took deposits and lent money."
+  story: virji-vora-and-the-pepper-trade
+- term: "Sick industrial company"
+  match: ["sick industrial company"]
+  meaning: "A factory-owning company whose losses had used up its net worth, as defined by a 1985 law."
+  story: carona-the-forgotten-rival-of-bata
+- term: "Sikka rupee"
+  match: ["sikka"]
+  meaning: "A newly minted rupee, which was accepted at a higher value than older, worn ones."
+  story: virji-vora-and-the-pepper-trade
+- term: "Silver standard"
+  match: ["silver standard"]
+  meaning: "A system in which a currency's value rests on silver. India was on one until 1893."
+  story: the-rupee-that-was-supposed-to-be-worth-two-shillings
+- term: "Soda ash"
+  match: ["soda ash"]
+  meaning: "Sodium carbonate, used to make glass and detergents."
+  story: the-sahu-jains-of-najibabad
+- term: "Special purpose vehicle"
+  match: ["special purpose vehicle", "special purpose vehicles"]
+  meaning: "A separate company set up for a single project or deal."
+  story: malabar-gold-the-jeweller-owned-by-its-neighbours
+- term: "Speculation"
+  match: ["speculation"]
+  meaning: "Buying or selling in the hope of gaining from price changes."
+  story: newton-and-the-bubble
+  inline: false
+- term: "Spindle"
+  match: ["spindles", "spindle"]
+  meaning: "The rod on which a spinning machine twists and winds yarn. A mill's size is often given in spindles."
+  story: calico-mills-the-making-of-the-sarabhai-empire
+- term: "Sponge iron"
+  match: ["sponge iron"]
+  meaning: "Iron made by removing oxygen from ore without melting it."
+  story: before-essar-became-essar
+- term: "Sterling balances"
+  match: ["sterling balances"]
+  meaning: "The money Britain owed India, held in London, mostly for goods and services supplied in the Second World War."
+  story: britain-india-sterling-balances
+- term: "Stock split"
+  match: ["stock split"]
+  meaning: "Dividing each share into several smaller ones, with the total value unchanged."
+  story: when-the-times-of-india-started-taking-shares-instead-of-cash
+- term: "Stockist"
+  match: ["stockist", "stockists"]
+  meaning: "A wholesaler who keeps a company's goods in stock and supplies them to shops."
+  story: aristo-pharmaceuticals-king-mahendra
+- term: "Subah"
+  match: ["subah"]
+  meaning: "A province of the Mughal empire."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Subsidiary"
+  match: ["subsidiary", "subsidiaries"]
+  meaning: "A company controlled by another company."
+  story: prahalad-core-competence-and-the-enron-irony
+  inline: false
+- term: "Surrogate advertising"
+  match: ["surrogate advertising"]
+  meaning: "Advertising a product that cannot be advertised, such as liquor, through another with the same name."
+  story: shaw-wallace-haywards-5000-and-vijay-mallyas-twenty-year-wait
+- term: "Swadeshi"
+  match: ["swadeshi", "Swadeshi"]
+  meaning: "\"Of one's own country.\" The movement to buy Indian goods and give up foreign ones."
+  story: swadeshi-movement
+- term: "Swaraj"
+  match: ["Swaraj", "swaraj"]
+  meaning: "Self-rule, the aim of India's freedom movement."
+  story: swadeshi-movement
+  inline: false
+- term: "Talukdar"
+  match: ["Talukdar"]
+  meaning: "A large landholder, especially in Awadh."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+  inline: false
+- term: "Tariff"
+  match: ["tariff", "tariffs"]
+  meaning: "A tax on imports. It can also mean a list of charges, such as phone rates."
+  story: the-american-tariff-that-encouraged-cotton-mills
+  inline: false
+- term: "Technical collaboration"
+  match: ["technical collaboration"]
+  meaning: "An agreement in which one company, often foreign, gives another its designs and know-how."
+  story: mysore-lamps-the-royal-factory-that-lit-the-taj-mahal
+- term: "Tehsil"
+  match: ["tehsil"]
+  meaning: "A part of a district, run for revenue by a tehsildar."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Term sheet"
+  match: ["term sheet"]
+  meaning: "A short document setting out the main terms of an investment before the full contract."
+  story: swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business
+- term: "Thana"
+  match: ["thana"]
+  meaning: "A police station or the area under it. In older use, a military post."
+  story: how-well-do-you-know-about-the-origins-of-some-indian-occupational-surnames
+- term: "Thekedar"
+  match: ["thekedar", "thekedars"]
+  meaning: "A contractor."
+  story: the-railway-contractors-of-kutch
+- term: "Thikana"
+  match: ["thikana", "thikanas"]
+  meaning: "An estate held by a Rajput noble."
+  story: shekhawati-region-hub-of-army-traders
+- term: "Tinkathia"
+  match: ["tinkathia"]
+  meaning: "The system that made Champaran farmers grow indigo on three-twentieths of their land."
+  story: the-failed-quinine-experiment-that-changed-the-business-of-colour
+- term: "Tola"
+  match: ["tola"]
+  meaning: "An old Indian unit of weight, about 11.66 grams, used above all for gold and silver."
+  story: the-crawford-market-shop-that-grew-on-the-death-of-the-seer
+- term: "Trademark"
+  match: ["trademark", "trademarks"]
+  meaning: "A name, logo or sign that only its owner may use for its goods."
+  story: lambretta-from-milan-to-lucknow
+  inline: false
+- term: "Trunk call"
+  match: ["trunk call"]
+  meaning: "A long-distance call, once connected by an operator."
+  story: c-dot-and-the-yellow-pco-booth-how-india-connected-before-mobile-phones
+- term: "Turnkey"
+  match: ["turnkey"]
+  meaning: "A project handed over complete and ready to use."
+  story: williamson-magor-victim-of-a-massive-debt-trap
+- term: "Unani"
+  match: ["Unani"]
+  meaning: "A system of medicine with Greek roots, developed by Arab and Persian physicians and practised in India."
+  story: rooh-afza-a-princess-a-newspaper-and-a-sharbat
+- term: "Unicorn"
+  match: ["unicorn", "unicorns"]
+  meaning: "A private start-up valued at $1 billion or more."
+  story: dream11-the-8-billion-fantasy-business-that-parliament-stopped-in-four-days
+- term: "UPI"
+  match: ["UPI"]
+  meaning: "Unified Payments Interface, the system behind instant phone payments between Indian bank accounts."
+  story: upi-how-india-built-a-payment-network
+  inline: false
+- term: "Vanaspati"
+  match: ["vanaspati"]
+  meaning: "Vegetable oil hardened with hydrogen to resemble ghee."
+  story: how-dada-became-dalda
+- term: "Venture capital"
+  match: ["venture capital"]
+  meaning: "Money invested in young companies in return for a share of ownership."
+  story: swiggy-was-nearly-a-chain-of-hostels-then-came-a-failed-courier-business
+- term: "Viceroy"
+  match: ["viceroy", "Viceroy"]
+  meaning: "The head of the British government in India from 1858 to 1947."
+  story: the-geologist-who-helped-build-jamshedpur
+  inline: false
+- term: "Viscose"
+  match: ["viscose"]
+  meaning: "A soft fibre made from plant cellulose."
+  story: bhilwara-the-rajasthan-town-that-clothed-indias-office-goers
+- term: "Vulcanisation"
+  match: ["vulcanisation"]
+  meaning: "Treating rubber with sulphur and heat to make it strong and elastic."
+  story: before-michelin-made-tyres
+- term: "White knight"
+  match: ["white knight"]
+  meaning: "A friendly buyer who rescues a company from an unwanted takeover."
+  story: williamson-magor-victim-of-a-massive-debt-trap
+  inline: false
+- term: "White Revolution"
+  match: ["White Revolution"]
+  meaning: "The growth in India's milk production brought by Operation Flood."
+  story: nilkamal-how-a-bombay-button-maker-built-indias-plastic-chair-empire
+- term: "Winding up"
+  match: ["winding up"]
+  meaning: "The legal process of closing a company for good."
+  story: mysore-lamps-the-royal-factory-that-lit-the-taj-mahal
+  inline: false
+- term: "Wootz"
+  match: ["wootz"]
+  meaning: "A high-quality crucible steel made in southern India and prized abroad."
+  story: before-tata-steel
+- term: "Working capital"
+  match: ["working capital"]
+  meaning: "The money a business needs for its daily running, such as buying stock and paying wages."
+  story: csd-the-army-canteen-and-the-bhutto-connection
+  inline: false
+- term: "Worsted"
+  match: ["worsted"]
+  meaning: "Smooth woollen cloth made from combed fibres."
+  story: the-suiting-brand-that-gave-dinesh-karthik-his-name
+- term: "Write-off"
+  match: ["write-off"]
+  meaning: "Removing a debt from the books because it is unlikely to be paid."
+  story: city-union-bank-kumbakonams-business-of-lending-to-merchants
+- term: "Zamindar"
+  match: ["zamindar", "zamindars"]
+  meaning: "A landholder who collected rent from cultivators and paid land revenue to the government."
   story: the-general-who-lost-america-and-settled-bengals-land-revenue

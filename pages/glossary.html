@@ -2,14 +2,56 @@
 title: "Glossary of Indian business history"
 layout: plain
 permalink: /glossary/
-description: "Plain meanings for the words that turn up in Indian business history, from badla and hundi to managing agency."
+description: "Plain meanings for the words used in our stories on Indian business history, from angadia and badla to hundi, managing agency and zamindar."
 ---
-<main class="bd-follow">
+{% assign groups = site.data.glossary | group_by_exp: "t", "t.term | slice: 0 | upcase" | sort: "name" %}
+<main class="bd-follow bd-glossary">
   <h1>Glossary</h1>
-  <p class="bd-follow-lead">Words that turn up often in Indian business history.</p>
-  <dl class="bd-gloss-list">
-    {% assign terms = site.data.glossary | sort: "term" %}
-    {% for t in terms %}<div id="{{ t.term | slugify }}"><dt>{{ t.term }}</dt><dd>{{ t.meaning }}{% if t.story %} <a href="{{ site.baseurl }}/{{ t.story }}/">Read the story</a>{% endif %}</dd></div>
-    {% endfor %}
-  </dl>
+  <p class="bd-follow-lead">{{ site.data.glossary | size }} words used in our stories, in plain English.</p>
+  <div class="bd-gloss-find" hidden>
+    <label for="bd-gloss-q">Find a word</label>
+    <input id="bd-gloss-q" type="search" autocomplete="off" spellcheck="false">
+    <p role="status"></p>
+  </div>
+  <nav class="bd-gloss-az" aria-label="Letters">
+    {% for g in groups %}<a href="#letter-{{ g.name | downcase }}">{{ g.name }}</a>{% endfor %}
+  </nav>
+  {% for g in groups %}{% assign terms = g.items | sort_natural: "term" %}
+  <section class="bd-gloss-letter">
+    <h2 id="letter-{{ g.name | downcase }}">{{ g.name }}</h2>
+    <dl class="bd-gloss-list">
+      {% for t in terms %}<div id="{{ t.term | slugify }}"><dt>{{ t.term }}</dt><dd>{{ t.meaning }}{% if t.story_title %} <a href="{{ site.baseurl }}/{{ t.story }}/">{{ t.story_title | escape }}</a>{% endif %}</dd></div>
+      {% endfor %}
+    </dl>
+  </section>
+  {% endfor %}
 </main>
+<script>
+(function () {
+  var box = document.querySelector('.bd-gloss-find'), input = box.querySelector('input'), status = box.querySelector('[role=status]');
+  var letters = document.querySelector('.bd-gloss-az');
+  var sections = [].map.call(document.querySelectorAll('.bd-gloss-letter'), function (section) {
+    return { el: section, rows: [].map.call(section.querySelectorAll('dl > div'), function (row) {
+      return { el: row, term: row.querySelector('dt').textContent.toLowerCase(), text: row.querySelector('dd').firstChild.textContent.toLowerCase() };
+    }) };
+  });
+  function filter() {
+    var q = input.value.trim().toLowerCase(), total = 0;
+    sections.forEach(function (s) {
+      var shown = 0;
+      s.rows.forEach(function (r) {
+        var hit = !q || r.term.indexOf(q) > -1 || r.text.indexOf(q) > -1;
+        r.el.hidden = !hit;
+        if (hit) shown++;
+      });
+      s.el.hidden = !shown;
+      total += shown;
+    });
+    letters.hidden = !!q;
+    status.textContent = !q ? '' : total ? total + (total === 1 ? ' word' : ' words') : 'No words match. Try a shorter spelling.';
+  }
+  input.addEventListener('input', filter);
+  box.hidden = false;
+  filter();
+})();
+</script>
